@@ -1,0 +1,53 @@
+{
+  "analysis_version": "1.0.0",
+  "unit_tests": {
+    "passed": 38,
+    "failed": 0,
+    "suite": "python -m unittest discover -s tests -p test_*.py"
+  },
+  "notebook": {
+    "cells": 22,
+    "code_cells": 13,
+    "schema_validation": "passed",
+    "python_syntax": "passed",
+    "self_contained": true
+  },
+  "notebook_execution_engine": "Fresh IPython process; this workspace does not permit local Jupyter kernel sockets.",
+  "synthetic_end_to_end": {
+    "fixture": "tests/make_fixture.py",
+    "status": "completed",
+    "cell_errors": 0,
+    "evaluation_records": 78,
+    "independent_common_target_commands": 62,
+    "heldout_prediction_records": 3720,
+    "scientific_battery_evidence": false
+  },
+  "live_source_check": {
+    "repository": "SergeiVKalinin/PYBAMM_Optimization",
+    "source_commit": "3a09b66feb9ee1867da15ed1494670ba7b51e0d5",
+    "run_path": "2 Evolutionary Control/results2/20261222T194411Z_four_grammars_full_29dec4",
+    "status": "awaiting_data",
+    "cell_errors": 0,
+    "actual_data_fitted": false
+  },
+  "producer_simulations_started_by_this_work": 0,
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "3.1.2",
+    "matplotlib": "3.10.8"
+  },
+  "source_hashes": {
+    "build_notebook.py": "47af40ac445b2a131da8c36e52561495fb56621f0dcfe6f307829089744b546a",
+    "posthoc_analysis.py": "ab5073da71d12f8cb15175127525270c2474c0928c0952ca90c44dda3881cc67",
+    "posthoc_archive.py": "162fd70aa205d92692c4549c97173fb64221ca3ab534d58de99a64ac7d7e3735",
+    "posthoc_features.py": "e1b4f48c5dd13c1876222e382c94632ddcf77aae7af6a1a5319277c7eba25f4c",
+    "posthoc_models.py": "87d0a44357c1584f8c336cc5e45d00d0dac80587d1cd25a34c8accd2ccf59e16"
+  },
+  "limits": [
+    "The current FULL run had only startup metadata at verification time.",
+    "Synthetic checks validate software behavior, not physical hypotheses.",
+    "The saved source run and commit are recorded separately from analysis code.",
+    "The Colab service itself was not used during verification."
+  ]
+}
