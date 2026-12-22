@@ -1,0 +1,50 @@
+{
+  "run_id": "light_6a158143af2c",
+  "mode": "light",
+  "operational_full_charge_SOC": 0.99,
+  "model": "SPMe",
+  "thermal": "lumped",
+  "variable_duration": true,
+  "duration_bounds_s": [
+    1800.0,
+    21600.0
+  ],
+  "new_simulations_this_execution": 286,
+  "cached_evaluations_this_execution": 0,
+  "execution_wall_s": 1005.5992603300001,
+  "stages": {
+    "references": {
+      "attempts": 4,
+      "target_reached": 0,
+      "unresolved": 4,
+      "unsuccessful_evaluations": 1
+    },
+    "grid": {
+      "attempts": 192,
+      "target_reached": 17,
+      "unresolved": 175,
+      "unsuccessful_evaluations": 67,
+      "completed_in_program": 17,
+      "median_finish_time_min": 0.0,
+      "median_finish_damage_mAh": 0.0
+    },
+    "paired": {
+      "attempts": 18,
+      "target_reached": 2,
+      "unresolved": 16,
+      "unsuccessful_evaluations": 8,
+      "completed_in_program": 2,
+      "median_finish_time_min": 0.0,
+      "median_finish_damage_mAh": 0.0
+    },
+    "benchmark": {
+      "attempts": 72,
+      "target_reached": 4,
+      "unresolved": 68,
+      "unsuccessful_evaluations": 18,
+      "completed_in_program": 4,
+      "median_finish_time_min": 0.0,
+      "median_finish_damage_mAh": 0.0
+    }
+  }
+}

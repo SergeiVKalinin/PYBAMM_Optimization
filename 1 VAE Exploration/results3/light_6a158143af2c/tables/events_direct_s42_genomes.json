@@ -1,0 +1,718 @@
+[
+  {
+    "row": 57,
+    "grammar": "events",
+    "family": "C2_packets",
+    "complexity": 3,
+    "n_knots": 361,
+    "duration_s": 15642.733179164068,
+    "variable_duration": true,
+    "is_common_reference": false,
+    "is_composition": false,
+    "mean_voltage_V": 4.074748323336987,
+    "target_rms_V": 0.09066242843792911,
+    "raw_mean": -0.06345320240451721,
+    "raw_rms": 0.5176946028887612,
+    "mean_stratum": 6,
+    "rms_stratum": 1,
+    "requested_mean_stratum": 6,
+    "requested_rms_stratum": 1,
+    "coverage_reassigned": false,
+    "interpolation_relative_rms": 0.002079605787908382,
+    "factor_count_without_duration": 18,
+    "factor_count": 19,
+    "nominal_gene_count": 20,
+    "factor_count_kind": "generic_continuous_parameter_upper_bound",
+    "discrete_choices": {
+      "family": "C2_packets",
+      "packet_count": 3,
+      "pulse_packets": 1,
+      "carriers": [
+        "sine",
+        "pulse",
+        "sine"
+      ],
+      "coefficient_signs": [
+        -1,
+        -1,
+        1
+      ]
+    },
+    "genome": {
+      "kind": "packets",
+      "packets": [
+        {
+          "carrier": "sine",
+          "center": 0.2211450659766838,
+          "width": 0.20947585222544202,
+          "cycles": 2.15004097977888,
+          "phase": 0.5588211219704287,
+          "duty": null,
+          "coefficient": -1.0
+        },
+        {
+          "carrier": "pulse",
+          "center": 0.7528345954148913,
+          "width": 0.33364364789595125,
+          "cycles": 2.705242256288466,
+          "phase": 0.05757579939185109,
+          "duty": 0.5889390936549539,
+          "coefficient": -0.8961658476108691
+        },
+        {
+          "carrier": "sine",
+          "center": 0.5272032629808254,
+          "width": 0.1163014947424371,
+          "cycles": 1.176281719040328,
+          "phase": 0.19209099567278876,
+          "duty": null,
+          "coefficient": 0.8859029471892894
+        }
+      ],
+      "drift": 0.8244820566219204
+    },
+    "waveform_id": "8223413caaffb7acdd28a3a7594d4ee9b734ba0b3ec4aa267d347d34be294c81",
+    "shape_group_id": "8223413caaffb7acdd28a3a7594d4ee9b734ba0b3ec4aa267d347d34be294c81",
+    "program_id": "59105d832f41583153029d47b3dd4e5919241300819a7c5163a3fbe2eee15ed9",
+    "generation_seed": 193086,
+    "proposal_attempt": 1
+  },
+  {
+    "row": 32,
+    "grammar": "events",
+    "family": "C3_multiscale",
+    "complexity": 8,
+    "n_knots": 361,
+    "duration_s": 8581.555626395439,
+    "variable_duration": true,
+    "is_common_reference": false,
+    "is_composition": false,
+    "mean_voltage_V": 4.439258658712792,
+    "target_rms_V": 0.10043211754270771,
+    "raw_mean": 0.040632532817505784,
+    "raw_rms": 0.5931730875758601,
+    "mean_stratum": 10,
+    "rms_stratum": 2,
+    "requested_mean_stratum": 10,
+    "requested_rms_stratum": 2,
+    "coverage_reassigned": false,
+    "interpolation_relative_rms": 0.000592675657081387,
+    "factor_count_without_duration": 26,
+    "factor_count": 27,
+    "nominal_gene_count": 28,
+    "factor_count_kind": "generic_continuous_parameter_upper_bound",
+    "discrete_choices": {
+      "family": "C3_multiscale",
+      "atom_count": 8,
+      "scale_bands": [
+        0,
+        1,
+        2,
+        0,
+        1,
+        2,
+        0,
+        1
+      ],
+      "coefficient_signs": [
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        -1
+      ]
+    },
+    "genome": {
+      "kind": "multiscale",
+      "atoms": [
+        {
+          "center": 0.204232487619311,
+          "scale": 0.030516339624700795,
+          "coefficient": 1.0,
+          "scale_band": 0
+        },
+        {
+          "center": 0.22852035160922712,
+          "scale": 0.09270183037530647,
+          "coefficient": -0.49329118201512456,
+          "scale_band": 1
+        },
+        {
+          "center": 0.3646648635682802,
+          "scale": 0.2823387211128631,
+          "coefficient": -0.22596633343676098,
+          "scale_band": 2
+        },
+        {
+          "center": 0.24212951603310184,
+          "scale": 0.054710918769048496,
+          "coefficient": -0.8121669600774781,
+          "scale_band": 0
+        },
+        {
+          "center": 0.9817284548551165,
+          "scale": 0.090865487285151,
+          "coefficient": 0.877020820002941,
+          "scale_band": 1
+        },
+        {
+          "center": 0.6939956257501002,
+          "scale": 0.2408527748545189,
+          "coefficient": 0.5286539386198915,
+          "scale_band": 2
+        },
+        {
+          "center": 0.2076931094829706,
+          "scale": 0.0237256651158727,
+          "coefficient": -0.35300301544467383,
+          "scale_band": 0
+        },
+        {
+          "center": 0.20743883237864302,
+          "scale": 0.06481611003885909,
+          "coefficient": -0.3269259920988671,
+          "scale_band": 1
+        }
+      ],
+      "drift": 0.033972116362863236
+    },
+    "waveform_id": "c32b392f1a819a6d42b40c064f05294948036c099bc1b6b3b0d83b572e26cf4d",
+    "shape_group_id": "c32b392f1a819a6d42b40c064f05294948036c099bc1b6b3b0d83b572e26cf4d",
+    "program_id": "3c0a7abebfe38a083eb20be56c37f3c07e3a62b0e188b02a34a3de640e7d7490",
+    "generation_seed": 193086,
+    "proposal_attempt": 1
+  },
+  {
+    "row": 46,
+    "grammar": "events",
+    "family": "reference_ramp_down",
+    "complexity": 0,
+    "n_knots": 361,
+    "duration_s": 4573.106758318733,
+    "variable_duration": true,
+    "is_common_reference": true,
+    "is_composition": false,
+    "mean_voltage_V": 3.520943530518191,
+    "target_rms_V": 0.06955683236892217,
+    "raw_mean": -0.5,
+    "raw_rms": 0.2886773620178136,
+    "mean_stratum": 0,
+    "rms_stratum": 1,
+    "requested_mean_stratum": 0,
+    "requested_rms_stratum": 1,
+    "coverage_reassigned": false,
+    "interpolation_relative_rms": 0.0,
+    "factor_count_without_duration": 2,
+    "factor_count": 3,
+    "nominal_gene_count": 3,
+    "factor_count_kind": "generic_continuous_parameter_upper_bound",
+    "discrete_choices": {
+      "family": "reference_ramp_down",
+      "subtype": "ramp_down"
+    },
+    "genome": {
+      "kind": "reference",
+      "subtype": "ramp",
+      "direction": -1
+    },
+    "waveform_id": "189a1450a6663d7b284cb61fb6218fff92dab7bd891b7294cbf66f25cc12ae60",
+    "shape_group_id": "189a1450a6663d7b284cb61fb6218fff92dab7bd891b7294cbf66f25cc12ae60",
+    "program_id": "369faf185022944185134636077f1a322b346cc4d97b45468638203bd96afe57",
+    "generation_seed": 193086,
+    "proposal_attempt": 1
+  },
+  {
+    "row": 23,
+    "grammar": "events",
+    "family": "C1_localized_events",
+    "complexity": 3,
+    "n_knots": 361,
+    "duration_s": 4064.5076272796396,
+    "variable_duration": true,
+    "is_common_reference": false,
+    "is_composition": false,
+    "mean_voltage_V": 4.302700297610287,
+    "target_rms_V": 0.2360429935276123,
+    "raw_mean": -0.14708871168588789,
+    "raw_rms": 0.24245968665842946,
+    "mean_stratum": 9,
+    "rms_stratum": 4,
+    "requested_mean_stratum": 9,
+    "requested_rms_stratum": 4,
+    "coverage_reassigned": false,
+    "interpolation_relative_rms": 0.0020295909792910076,
+    "factor_count_without_duration": 11,
+    "factor_count": 12,
+    "nominal_gene_count": 13,
+    "factor_count_kind": "generic_continuous_parameter_upper_bound",
+    "discrete_choices": {
+      "family": "C1_localized_events",
+      "event_count": 3,
+      "asymmetric": false,
+      "event_kinds": [
+        "cosine",
+        "cosine",
+        "rounded_window"
+      ],
+      "coefficient_signs": [
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "genome": {
+      "kind": "events",
+      "events": [
+        {
+          "kind": "cosine",
+          "center": 0.5342564242677833,
+          "width": 0.08161455153165809,
+          "left_fraction": 0.5,
+          "coefficient": -1.0
+        },
+        {
+          "kind": "cosine",
+          "center": 0.18433579856302526,
+          "width": 0.18542388403596777,
+          "left_fraction": 0.5,
+          "coefficient": -0.7425032979541026
+        },
+        {
+          "kind": "rounded_window",
+          "center": 0.6474385655589519,
+          "width": 0.1345606837172343,
+          "left_fraction": 0.5,
+          "coefficient": -0.3710144969952287
+        }
+      ],
+      "drift": -0.14947685266777389
+    },
+    "waveform_id": "fc7a33de1c24e0d020772588640be02515c45dc54267c9ccf4616df62851d16c",
+    "shape_group_id": "fc7a33de1c24e0d020772588640be02515c45dc54267c9ccf4616df62851d16c",
+    "program_id": "fdcf79a7ab12be79ecebfc7eac7c7d4171bb4247fc03340f3ac1ee81252b294e",
+    "generation_seed": 193086,
+    "proposal_attempt": 6
+  },
+  {
+    "row": 6,
+    "grammar": "events",
+    "family": "C3_multiscale",
+    "complexity": 6,
+    "n_knots": 361,
+    "duration_s": 2140.6466459017706,
+    "variable_duration": true,
+    "is_common_reference": false,
+    "is_composition": false,
+    "mean_voltage_V": 4.509927650863765,
+    "target_rms_V": 0.028725585009889344,
+    "raw_mean": -0.05972583961797849,
+    "raw_rms": 0.6950135160275603,
+    "mean_stratum": 11,
+    "rms_stratum": 0,
+    "requested_mean_stratum": 11,
+    "requested_rms_stratum": 0,
+    "coverage_reassigned": false,
+    "interpolation_relative_rms": 0.000819457608550081,
+    "factor_count_without_duration": 20,
+    "factor_count": 21,
+    "nominal_gene_count": 22,
+    "factor_count_kind": "generic_continuous_parameter_upper_bound",
+    "discrete_choices": {
+      "family": "C3_multiscale",
+      "atom_count": 6,
+      "scale_bands": [
+        0,
+        1,
+        2,
+        0,
+        1,
+        2
+      ],
+      "coefficient_signs": [
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "genome": {
+      "kind": "multiscale",
+      "atoms": [
+        {
+          "center": 0.5084707973305892,
+          "scale": 0.04648071859585327,
+          "coefficient": 1.0,
+          "scale_band": 0
+        },
+        {
+          "center": 0.09875742401806098,
+          "scale": 0.13572615887231881,
+          "coefficient": 0.9681547588995956,
+          "scale_band": 1
+        },
+        {
+          "center": 0.5140912688968851,
+          "scale": 0.17381359769864566,
+          "coefficient": 0.7544694174850239,
+          "scale_band": 2
+        },
+        {
+          "center": 0.23150761344028536,
+          "scale": 0.021214313476340604,
+          "coefficient": -0.6647178678476233,
+          "scale_band": 0
+        },
+        {
+          "center": 0.07282382745528237,
+          "scale": 0.1248838396407783,
+          "coefficient": -0.8168994085520995,
+          "scale_band": 1
+        },
+        {
+          "center": 0.1667338598399899,
+          "scale": 0.20322391188156916,
+          "coefficient": -0.7979171127664311,
+          "scale_band": 2
+        }
+      ],
+      "drift": -0.7939625781130761
+    },
+    "waveform_id": "471e1d54879f1ab2442a31fae902d4fc7465998a20e19487b4ca0d45c9d090b7",
+    "shape_group_id": "471e1d54879f1ab2442a31fae902d4fc7465998a20e19487b4ca0d45c9d090b7",
+    "program_id": "fdf9d3c4711f9ad75b9fd0275cf56ab5f9eca3c413f336940edb347aeacf642c",
+    "generation_seed": 193086,
+    "proposal_attempt": 1
+  },
+  {
+    "row": 11,
+    "grammar": "events",
+    "family": "C3_multiscale",
+    "complexity": 2,
+    "n_knots": 361,
+    "duration_s": 9326.52501358938,
+    "variable_duration": true,
+    "is_common_reference": false,
+    "is_composition": false,
+    "mean_voltage_V": 3.881535963491572,
+    "target_rms_V": 0.048932627033993106,
+    "raw_mean": 0.05129235506603435,
+    "raw_rms": 0.40220003129778964,
+    "mean_stratum": 4,
+    "rms_stratum": 0,
+    "requested_mean_stratum": 4,
+    "requested_rms_stratum": 0,
+    "coverage_reassigned": false,
+    "interpolation_relative_rms": 0.0006356348405836971,
+    "factor_count_without_duration": 8,
+    "factor_count": 9,
+    "nominal_gene_count": 10,
+    "factor_count_kind": "generic_continuous_parameter_upper_bound",
+    "discrete_choices": {
+      "family": "C3_multiscale",
+      "atom_count": 2,
+      "scale_bands": [
+        0,
+        1
+      ],
+      "coefficient_signs": [
+        1,
+        1
+      ]
+    },
+    "genome": {
+      "kind": "multiscale",
+      "atoms": [
+        {
+          "center": 0.4797440833250721,
+          "scale": 0.045347216985355605,
+          "coefficient": 1.0,
+          "scale_band": 0
+        },
+        {
+          "center": 0.07463685047650981,
+          "scale": 0.09788649825271446,
+          "coefficient": 0.9192109066109968,
+          "scale_band": 1
+        }
+      ],
+      "drift": 0.4426499034521527
+    },
+    "waveform_id": "5962800e89e07097a46f7696ea8e4925f3cab054bcc3ed097adb6f2ff591037f",
+    "shape_group_id": "5962800e89e07097a46f7696ea8e4925f3cab054bcc3ed097adb6f2ff591037f",
+    "program_id": "ab7cb74094249246a9f137dd3984e6e92dccc50825228a0699c0a9cd7f71d8a4",
+    "generation_seed": 193086,
+    "proposal_attempt": 1
+  },
+  {
+    "row": 4,
+    "grammar": "events",
+    "family": "events_composition",
+    "complexity": 8,
+    "n_knots": 361,
+    "duration_s": 6775.467349209196,
+    "variable_duration": true,
+    "is_common_reference": false,
+    "is_composition": true,
+    "mean_voltage_V": 4.314136322019982,
+    "target_rms_V": 0.11034355029546472,
+    "raw_mean": -1.1102230246251565e-16,
+    "raw_rms": 0.9622247599730399,
+    "mean_stratum": 9,
+    "rms_stratum": 2,
+    "requested_mean_stratum": 9,
+    "requested_rms_stratum": 2,
+    "coverage_reassigned": false,
+    "interpolation_relative_rms": 0.001619315214692915,
+    "factor_count_without_duration": 41,
+    "factor_count": 42,
+    "nominal_gene_count": 44,
+    "factor_count_kind": "generic_continuous_parameter_upper_bound",
+    "discrete_choices": {
+      "family": "events_composition",
+      "operator": "unit_rms_blend",
+      "children": [
+        {
+          "family": "C1_localized_events",
+          "event_count": 5,
+          "asymmetric": true,
+          "event_kinds": [
+            "rounded_window",
+            "rounded_window",
+            "cosine",
+            "rounded_window",
+            "rounded_window"
+          ],
+          "coefficient_signs": [
+            -1,
+            1,
+            1,
+            1,
+            -1
+          ]
+        },
+        {
+          "family": "C2_packets",
+          "packet_count": 3,
+          "pulse_packets": 3,
+          "carriers": [
+            "pulse",
+            "pulse",
+            "pulse"
+          ],
+          "coefficient_signs": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    "genome": {
+      "kind": "composition",
+      "children": [
+        {
+          "kind": "events",
+          "events": [
+            {
+              "kind": "rounded_window",
+              "center": 0.17047298344513953,
+              "width": 0.2410424689666687,
+              "left_fraction": 0.30703422395681207,
+              "coefficient": -1.0
+            },
+            {
+              "kind": "rounded_window",
+              "center": 0.2059306480383035,
+              "width": 0.3096688172818303,
+              "left_fraction": 0.7670302322058128,
+              "coefficient": 0.7029981906969283
+            },
+            {
+              "kind": "cosine",
+              "center": 0.9087995068425296,
+              "width": 0.08172470294426706,
+              "left_fraction": 0.5822091992289088,
+              "coefficient": 0.6977988838602684
+            },
+            {
+              "kind": "rounded_window",
+              "center": 0.8890423029780192,
+              "width": 0.1900798882124435,
+              "left_fraction": 0.5690069006090451,
+              "coefficient": 0.5545198500583413
+            },
+            {
+              "kind": "rounded_window",
+              "center": 0.5337547135792418,
+              "width": 0.06005942962977033,
+              "left_fraction": 0.4594227471663555,
+              "coefficient": -0.7442119245930621
+            }
+          ],
+          "drift": 0.992161239381425
+        },
+        {
+          "kind": "packets",
+          "packets": [
+            {
+              "carrier": "pulse",
+              "center": 0.5174310110288072,
+              "width": 0.10153786029827397,
+              "cycles": 1.1963024433992524,
+              "phase": 0.07995143723097431,
+              "duty": 0.518096446105732,
+              "coefficient": 1.0
+            },
+            {
+              "carrier": "pulse",
+              "center": 0.542388976885146,
+              "width": 0.3196718000854595,
+              "cycles": 3.2526914368625746,
+              "phase": 0.0014733882913456897,
+              "duty": 0.3678309071723481,
+              "coefficient": 0.4275189141536362
+            },
+            {
+              "carrier": "pulse",
+              "center": 0.6606924593946926,
+              "width": 0.11145661734249131,
+              "cycles": 1.118926696377958,
+              "phase": 0.1386325426748145,
+              "duty": 0.538026469489678,
+              "coefficient": 0.2647385432806716
+            }
+          ],
+          "drift": 0.6713871788279064
+        }
+      ],
+      "child_mean": [
+        0.05578822570777031,
+        0.019798773675760745
+      ],
+      "child_rms": [
+        0.8042331381420267,
+        0.3970172217739866
+      ],
+      "mix_weight": 0.39222137992951045,
+      "operator": "unit_rms_blend"
+    },
+    "waveform_id": "814f5919a4f0eb18157ffa7c979c6b9b8bee52078aa0b1e96249f7dc68ae9adf",
+    "shape_group_id": "814f5919a4f0eb18157ffa7c979c6b9b8bee52078aa0b1e96249f7dc68ae9adf",
+    "program_id": "5d2ba1c17549cf68abfa0d2b0a0876d559acbe45a63546d6a58c51fc33177be8",
+    "generation_seed": 193086,
+    "proposal_attempt": 1
+  },
+  {
+    "row": 20,
+    "grammar": "events",
+    "family": "C1_localized_events",
+    "complexity": 7,
+    "n_knots": 361,
+    "duration_s": 3889.285674767242,
+    "variable_duration": true,
+    "is_common_reference": false,
+    "is_composition": false,
+    "mean_voltage_V": 3.8877245629447725,
+    "target_rms_V": 0.04086126822731209,
+    "raw_mean": -0.03513368042169568,
+    "raw_rms": 0.4569528170663971,
+    "mean_stratum": 4,
+    "rms_stratum": 0,
+    "requested_mean_stratum": 4,
+    "requested_rms_stratum": 0,
+    "coverage_reassigned": false,
+    "interpolation_relative_rms": 0.0028992392564918448,
+    "factor_count_without_duration": 30,
+    "factor_count": 31,
+    "nominal_gene_count": 32,
+    "factor_count_kind": "generic_continuous_parameter_upper_bound",
+    "discrete_choices": {
+      "family": "C1_localized_events",
+      "event_count": 7,
+      "asymmetric": true,
+      "event_kinds": [
+        "cosine",
+        "rounded_window",
+        "gaussian",
+        "gaussian",
+        "gaussian",
+        "gaussian",
+        "cosine"
+      ],
+      "coefficient_signs": [
+        1,
+        1,
+        1,
+        -1,
+        1,
+        1,
+        -1
+      ]
+    },
+    "genome": {
+      "kind": "events",
+      "events": [
+        {
+          "kind": "cosine",
+          "center": 0.7166584273926246,
+          "width": 0.057600846823024125,
+          "left_fraction": 0.38208321414108415,
+          "coefficient": 1.0
+        },
+        {
+          "kind": "rounded_window",
+          "center": 0.7347845106244187,
+          "width": 0.057421087221767565,
+          "left_fraction": 0.5605361592370024,
+          "coefficient": 0.38988250805825136
+        },
+        {
+          "kind": "gaussian",
+          "center": 0.21945993572355885,
+          "width": 0.07747573388098784,
+          "left_fraction": 0.48114186010811477,
+          "coefficient": 0.5572412562444116
+        },
+        {
+          "kind": "gaussian",
+          "center": 0.3959119222830172,
+          "width": 0.17959037533567443,
+          "left_fraction": 0.8860416854960161,
+          "coefficient": -0.45629710180867955
+        },
+        {
+          "kind": "gaussian",
+          "center": 0.5071648637905943,
+          "width": 0.11355923051327205,
+          "left_fraction": 0.7103573556313891,
+          "coefficient": 0.6810442408536834
+        },
+        {
+          "kind": "gaussian",
+          "center": 0.5634091910597098,
+          "width": 0.057320586781677535,
+          "left_fraction": 0.7563651589302995,
+          "coefficient": 0.5057069761308483
+        },
+        {
+          "kind": "cosine",
+          "center": 0.5522653132785209,
+          "width": 0.34772756336919786,
+          "left_fraction": 0.5371428422610368,
+          "coefficient": -0.8793990500631335
+        }
+      ],
+      "drift": -0.6283206732891216
+    },
+    "waveform_id": "c6769311a1506401a76112425f88734c9b6b5490343050092edc47bc12bb08ce",
+    "shape_group_id": "c6769311a1506401a76112425f88734c9b6b5490343050092edc47bc12bb08ce",
+    "program_id": "2406b1b970217fdcb2162f55dda82042d3a80a5ea02b10e431d175928a76a8e0",
+    "generation_seed": 193086,
+    "proposal_attempt": 1
+  }
+]

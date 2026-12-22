@@ -1,0 +1,2022 @@
+{
+  "specification": {
+    "grammar": "stages",
+    "n": 2400,
+    "n_knots": 361,
+    "horizon_s": 10800.0,
+    "v_min": 3.4,
+    "v_max": 4.6,
+    "seed": 12021,
+    "duration_bounds_s": [
+      1800.0,
+      21600.0
+    ],
+    "variable_duration": true,
+    "generator_config": null,
+    "generator_version": "voltage-grammars-2.0.0"
+  },
+  "identity": "3f0d82b2ce33bc30ff0c7e277d9d6636cb67f8d0708581aa6900434007c4ca80",
+  "generation_report": {
+    "n_requested": 2400,
+    "n_unique": 2400,
+    "n_unique_programs": 2400,
+    "n_unique_shapes": 2400,
+    "total_proposals": 5068,
+    "resolution_rejections": 0,
+    "descriptor_target_rejections": 2668,
+    "no_feasible_rms_rejections": 0,
+    "duplicate_proposals_replaced": 0,
+    "invalid_or_unresolved_shape_rejections": 0,
+    "coverage_reassignments": 147,
+    "canonical_tolerance_V": 0.0001,
+    "n_common_references": 120,
+    "family_requested_counts": {
+      "A1_nonlinear_ramp": 600,
+      "A2_multistage": 600,
+      "A3_polynomial_spline": 600,
+      "stages_composition": 480,
+      "reference": 120
+    },
+    "family_realized_counts": {
+      "stages_composition": 480,
+      "A3_polynomial_spline": 600,
+      "A2_multistage": 600,
+      "A1_nonlinear_ramp": 600,
+      "reference_constant": 40,
+      "reference_ramp_up": 40,
+      "reference_ramp_down": 40
+    },
+    "split_sizes": {
+      "train": 1920,
+      "val": 240,
+      "test": 240
+    },
+    "mean_edges_V": [
+      3.4299999999999997,
+      3.5249999999999995,
+      3.6199999999999997,
+      3.715,
+      3.8099999999999996,
+      3.9049999999999994,
+      3.9999999999999996,
+      4.095,
+      4.1899999999999995,
+      4.284999999999999,
+      4.379999999999999,
+      4.475,
+      4.569999999999999
+    ],
+    "rms_edges_V": [
+      0.02,
+      0.05,
+      0.1,
+      0.16,
+      0.22,
+      0.32
+    ],
+    "joint_coverage": [
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 6,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 1,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 2,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 8,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 10,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 0,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 5,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 3,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 9,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 4,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 8,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 7,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 7,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 2,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 9,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 3,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 11,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 6,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 0,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 3,
+        "shortfall": 7
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 6,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 8,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 1,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 8,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 7,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 9,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 1,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 1,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 11,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 7,
+        "shortfall": 3
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 6,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 9,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 10,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 5,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 7,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 11,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 8,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 4,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 9,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 0,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 10,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 7,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 0,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 11,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 8,
+        "shortfall": 2
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 10,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 6,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 4,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 0,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 5,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 5,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 3,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 2,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 1,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 5,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 4,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 4,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 2,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 11,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 10,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 3,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 3,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A1_nonlinear_ramp",
+        "mean_stratum": 2,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 6,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 1,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 2,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 8,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 10,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 0,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 5,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 3,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 9,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 4,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 8,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 7,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 7,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 2,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 9,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 3,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 11,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 6,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 0,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 2,
+        "shortfall": 8
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 6,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 8,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 1,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 8,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 7,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 9,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 1,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 1,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 11,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 2,
+        "shortfall": 8
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 6,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 9,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 10,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 5,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 7,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 11,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 8,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 4,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 9,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 0,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 10,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 7,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 0,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 3,
+        "shortfall": 7
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 11,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 4,
+        "shortfall": 6
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 10,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 9,
+        "shortfall": 1
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 6,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 4,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 0,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 5,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 5,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 3,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 12,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 2,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 1,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 8,
+        "shortfall": 2
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 5,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 4,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 12,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 4,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 2,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 12,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 11,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 10,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 3,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 3,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 12,
+        "shortfall": 0
+      },
+      {
+        "family": "A2_multistage",
+        "mean_stratum": 2,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 6,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 1,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 2,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 8,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 10,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 0,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 5,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 3,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 9,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 4,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 8,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 7,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 7,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 2,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 9,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 3,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 11,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 6,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 0,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 0,
+        "shortfall": 10
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 6,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 8,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 1,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 8,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 7,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 9,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 1,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 1,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 11,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 0,
+        "shortfall": 10
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 6,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 9,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 10,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 5,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 7,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 11,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 8,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 4,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 9,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 0,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 10,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 7,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 0,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 1,
+        "shortfall": 9
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 11,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 1,
+        "shortfall": 9
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 10,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 7,
+        "shortfall": 3
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 6,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 4,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 0,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 12,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 5,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 5,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 3,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 2,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 1,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 7,
+        "shortfall": 3
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 5,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 4,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 4,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 2,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 12,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 11,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 10,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 3,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 3,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 12,
+        "shortfall": 0
+      },
+      {
+        "family": "A3_polynomial_spline",
+        "mean_stratum": 2,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 6,
+        "rms_stratum": 3,
+        "requested": 8,
+        "realized": 8,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 1,
+        "rms_stratum": 2,
+        "requested": 8,
+        "realized": 8,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 2,
+        "rms_stratum": 4,
+        "requested": 8,
+        "realized": 8,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 8,
+        "rms_stratum": 0,
+        "requested": 8,
+        "realized": 8,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 10,
+        "rms_stratum": 0,
+        "requested": 8,
+        "realized": 8,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 0,
+        "rms_stratum": 2,
+        "requested": 8,
+        "realized": 8,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 5,
+        "rms_stratum": 1,
+        "requested": 8,
+        "realized": 8,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 3,
+        "rms_stratum": 2,
+        "requested": 8,
+        "realized": 8,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 9,
+        "rms_stratum": 4,
+        "requested": 8,
+        "realized": 8,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 4,
+        "rms_stratum": 1,
+        "requested": 8,
+        "realized": 8,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 8,
+        "rms_stratum": 1,
+        "requested": 8,
+        "realized": 8,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 7,
+        "rms_stratum": 3,
+        "requested": 8,
+        "realized": 8,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 7,
+        "rms_stratum": 0,
+        "requested": 8,
+        "realized": 8,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 2,
+        "rms_stratum": 1,
+        "requested": 8,
+        "realized": 9,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 9,
+        "rms_stratum": 2,
+        "requested": 8,
+        "realized": 8,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 3,
+        "rms_stratum": 1,
+        "requested": 8,
+        "realized": 8,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 11,
+        "rms_stratum": 1,
+        "requested": 8,
+        "realized": 8,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 6,
+        "rms_stratum": 1,
+        "requested": 8,
+        "realized": 8,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 0,
+        "rms_stratum": 4,
+        "requested": 8,
+        "realized": 0,
+        "shortfall": 8
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 6,
+        "rms_stratum": 4,
+        "requested": 8,
+        "realized": 9,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 8,
+        "rms_stratum": 4,
+        "requested": 8,
+        "realized": 9,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 1,
+        "rms_stratum": 3,
+        "requested": 8,
+        "realized": 8,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 8,
+        "rms_stratum": 2,
+        "requested": 8,
+        "realized": 9,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 7,
+        "rms_stratum": 2,
+        "requested": 8,
+        "realized": 9,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 9,
+        "rms_stratum": 1,
+        "requested": 8,
+        "realized": 9,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 1,
+        "rms_stratum": 0,
+        "requested": 8,
+        "realized": 8,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 1,
+        "rms_stratum": 1,
+        "requested": 8,
+        "realized": 8,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 11,
+        "rms_stratum": 4,
+        "requested": 8,
+        "realized": 0,
+        "shortfall": 8
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 6,
+        "rms_stratum": 0,
+        "requested": 8,
+        "realized": 8,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 9,
+        "rms_stratum": 0,
+        "requested": 8,
+        "realized": 9,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 10,
+        "rms_stratum": 1,
+        "requested": 8,
+        "realized": 9,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 5,
+        "rms_stratum": 0,
+        "requested": 8,
+        "realized": 9,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 7,
+        "rms_stratum": 1,
+        "requested": 8,
+        "realized": 9,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 11,
+        "rms_stratum": 2,
+        "requested": 8,
+        "realized": 8,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 8,
+        "rms_stratum": 3,
+        "requested": 8,
+        "realized": 9,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 4,
+        "rms_stratum": 2,
+        "requested": 8,
+        "realized": 9,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 9,
+        "rms_stratum": 3,
+        "requested": 8,
+        "realized": 9,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 0,
+        "rms_stratum": 1,
+        "requested": 8,
+        "realized": 9,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 10,
+        "rms_stratum": 2,
+        "requested": 8,
+        "realized": 9,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 7,
+        "rms_stratum": 4,
+        "requested": 8,
+        "realized": 8,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 0,
+        "rms_stratum": 3,
+        "requested": 8,
+        "realized": 3,
+        "shortfall": 5
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 11,
+        "rms_stratum": 3,
+        "requested": 8,
+        "realized": 2,
+        "shortfall": 6
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 10,
+        "rms_stratum": 4,
+        "requested": 8,
+        "realized": 5,
+        "shortfall": 3
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 6,
+        "rms_stratum": 2,
+        "requested": 8,
+        "realized": 9,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 4,
+        "rms_stratum": 0,
+        "requested": 8,
+        "realized": 9,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 0,
+        "rms_stratum": 0,
+        "requested": 8,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 5,
+        "rms_stratum": 2,
+        "requested": 8,
+        "realized": 9,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 5,
+        "rms_stratum": 3,
+        "requested": 8,
+        "realized": 9,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 3,
+        "rms_stratum": 4,
+        "requested": 8,
+        "realized": 9,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 2,
+        "rms_stratum": 0,
+        "requested": 8,
+        "realized": 9,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 1,
+        "rms_stratum": 4,
+        "requested": 8,
+        "realized": 6,
+        "shortfall": 2
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 5,
+        "rms_stratum": 4,
+        "requested": 8,
+        "realized": 9,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 4,
+        "rms_stratum": 4,
+        "requested": 8,
+        "realized": 9,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 4,
+        "rms_stratum": 3,
+        "requested": 8,
+        "realized": 9,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 2,
+        "rms_stratum": 2,
+        "requested": 8,
+        "realized": 9,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 11,
+        "rms_stratum": 0,
+        "requested": 8,
+        "realized": 9,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 10,
+        "rms_stratum": 3,
+        "requested": 8,
+        "realized": 9,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 3,
+        "rms_stratum": 0,
+        "requested": 8,
+        "realized": 9,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 3,
+        "rms_stratum": 3,
+        "requested": 8,
+        "realized": 9,
+        "shortfall": 0
+      },
+      {
+        "family": "stages_composition",
+        "mean_stratum": 2,
+        "rms_stratum": 3,
+        "requested": 8,
+        "realized": 9,
+        "shortfall": 0
+      }
+    ],
+    "unfilled_joint_cells": 21,
+    "count_definition": "Continuous parameter upper bound conditional on discrete genome; not measured intrinsic dimension",
+    "normalization": "Time mean and dynamic RMS; asymmetric extrema bounded analytically; no voltage clipping",
+    "resolution_definition": "Minimum feature/edge intervals plus comparison with four-times-denser analytical rendering"
+  },
+  "generator_config": {
+    "mean_bins": 12,
+    "rms_edges_V": [
+      0.02,
+      0.05,
+      0.1,
+      0.16,
+      0.22,
+      0.32
+    ],
+    "target_attempts": 12,
+    "max_attempts": 100,
+    "edge_intervals": 4,
+    "feature_intervals": 8,
+    "resolution_rms_tolerance": 0.035,
+    "resolution_max_tolerance": 0.08,
+    "max_frequency_cycles": 12.0
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "pybamm_version": "25.12.2",
+  "model": "SPMe",
+  "parameter_set": "OKane2022",
+  "thermal": "lumped",
+  "soc0": 0.2,
+  "soc_target": 0.99,
+  "c_zero_mol_m3": 1001.2745706299941,
+  "c_initial_mol_m3": 6811.765390323458,
+  "c_target_mol_m3": 29763.204128112633,
+  "c_one_mol_m3": 30053.72866909731,
+  "initial_ocv_V": 3.485547460780698,
+  "nominal_capacity_Ah": 5.0,
+  "nominal_upper_cutoff_V": 4.2,
+  "runtime_upper_cutoff_V": 4.609999999999999,
+  "definition": "First attainment of negative-electrode volume-averaged concentration calibrated at soc_target under nominal parameter-set SOC limits.",
+  "damage_definition": "Accumulated positive net plating charge up to the target, mAh; a plating-risk proxy rather than total lifetime damage."
+}

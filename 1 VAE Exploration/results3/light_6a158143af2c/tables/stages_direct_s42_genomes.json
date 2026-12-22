@@ -1,0 +1,422 @@
+[
+  {
+    "row": 1,
+    "grammar": "stages",
+    "family": "stages_composition",
+    "complexity": 11,
+    "n_knots": 361,
+    "duration_s": 5064.773853724237,
+    "variable_duration": true,
+    "is_common_reference": false,
+    "is_composition": true,
+    "mean_voltage_V": 4.338163315954132,
+    "target_rms_V": 0.14218999022533813,
+    "raw_mean": 5.551115123125783e-17,
+    "raw_rms": 0.8504353281185785,
+    "mean_stratum": 9,
+    "rms_stratum": 2,
+    "requested_mean_stratum": 9,
+    "requested_rms_stratum": 2,
+    "coverage_reassigned": false,
+    "interpolation_relative_rms": 0.0001892707379593563,
+    "factor_count_without_duration": 15,
+    "factor_count": 16,
+    "nominal_gene_count": 17,
+    "factor_count_kind": "generic_continuous_parameter_upper_bound",
+    "discrete_choices": {
+      "family": "stages_composition",
+      "operator": "unit_rms_blend",
+      "children": [
+        {
+          "family": "A1_nonlinear_ramp",
+          "curve": "exponential",
+          "direction": 1
+        },
+        {
+          "family": "A3_polynomial_spline",
+          "coefficient_prior": "balanced",
+          "first_coefficient_sign": 1,
+          "basis": "legendre",
+          "order": 10
+        }
+      ]
+    },
+    "genome": {
+      "kind": "composition",
+      "children": [
+        {
+          "kind": "ramp",
+          "curve": "exponential",
+          "start": 0.05474108387978474,
+          "width": 0.8783004230475076,
+          "direction": 1,
+          "curvature": -5.379552096111613
+        },
+        {
+          "kind": "polynomial",
+          "basis": "legendre",
+          "coefficients": [
+            1.0,
+            0.7346683820985624,
+            -0.4218872257842945,
+            -0.845302384836687,
+            0.7542794721200805,
+            -0.5987245187538179,
+            0.3027653894268503,
+            -0.9257555925891257,
+            -0.360103753605421,
+            0.1643860258706158
+          ]
+        }
+      ],
+      "child_mean": [
+        0.6931967185213326,
+        -0.00011087100348095014
+      ],
+      "child_rms": [
+        0.38700598796415614,
+        0.8308865834313143
+      ],
+      "mix_weight": 0.37149429522293476,
+      "operator": "unit_rms_blend"
+    },
+    "waveform_id": "2060130580b01ade980376b79b106100b14b907d888d2a6d2d05810f466ae339",
+    "shape_group_id": "2060130580b01ade980376b79b106100b14b907d888d2a6d2d05810f466ae339",
+    "program_id": "013a1ad41ff52dbd918708a2d134a309794bda3ba2a77c7e08f7751b8e35c982",
+    "generation_seed": 191068,
+    "proposal_attempt": 1
+  },
+  {
+    "row": 18,
+    "grammar": "stages",
+    "family": "A3_polynomial_spline",
+    "complexity": 2,
+    "n_knots": 361,
+    "duration_s": 3386.1247289613675,
+    "variable_duration": true,
+    "is_common_reference": false,
+    "is_composition": false,
+    "mean_voltage_V": 3.6196533873024186,
+    "target_rms_V": 0.15818787643286042,
+    "raw_mean": 0.5118245630877915,
+    "raw_rms": 0.17630065988432372,
+    "mean_stratum": 1,
+    "rms_stratum": 2,
+    "requested_mean_stratum": 1,
+    "requested_rms_stratum": 2,
+    "coverage_reassigned": false,
+    "interpolation_relative_rms": 1.2245351174028329e-05,
+    "factor_count_without_duration": 3,
+    "factor_count": 4,
+    "nominal_gene_count": 6,
+    "factor_count_kind": "generic_continuous_parameter_upper_bound",
+    "discrete_choices": {
+      "family": "A3_polynomial_spline",
+      "basis": "bernstein",
+      "order": 2
+    },
+    "genome": {
+      "kind": "polynomial",
+      "basis": "bernstein",
+      "coefficients": [
+        1.0,
+        0.0,
+        0.5354677653908227
+      ]
+    },
+    "waveform_id": "71bdb11dafe9025d26ddef5310f00d8ce02aa29c33239810de5a2bc7b0f3b5a7",
+    "shape_group_id": "71bdb11dafe9025d26ddef5310f00d8ce02aa29c33239810de5a2bc7b0f3b5a7",
+    "program_id": "afa580b3981f9728436fd2acfb31f8766f510e0fab7b9b45e5ba6e6baf1d9f22",
+    "generation_seed": 191068,
+    "proposal_attempt": 2
+  },
+  {
+    "row": 16,
+    "grammar": "stages",
+    "family": "A3_polynomial_spline",
+    "complexity": 5,
+    "n_knots": 361,
+    "duration_s": 16506.952520942068,
+    "variable_duration": true,
+    "is_common_reference": false,
+    "is_composition": false,
+    "mean_voltage_V": 3.8504971767177696,
+    "target_rms_V": 0.10654073159325973,
+    "raw_mean": 0.44450712957257493,
+    "raw_rms": 0.20459087851830965,
+    "mean_stratum": 4,
+    "rms_stratum": 2,
+    "requested_mean_stratum": 4,
+    "requested_rms_stratum": 2,
+    "coverage_reassigned": false,
+    "interpolation_relative_rms": 2.5843832415801022e-05,
+    "factor_count_without_duration": 6,
+    "factor_count": 7,
+    "nominal_gene_count": 9,
+    "factor_count_kind": "generic_continuous_parameter_upper_bound",
+    "discrete_choices": {
+      "family": "A3_polynomial_spline",
+      "basis": "bernstein",
+      "order": 5
+    },
+    "genome": {
+      "kind": "polynomial",
+      "basis": "bernstein",
+      "coefficients": [
+        0.4824912099849605,
+        0.07441710344010546,
+        0.0,
+        0.4357152822394775,
+        1.0,
+        0.6744175904603161
+      ]
+    },
+    "waveform_id": "e2efae85d74670bee9c0df03082c11cc4841d48aa20320293c22e12bb6622056",
+    "shape_group_id": "e2efae85d74670bee9c0df03082c11cc4841d48aa20320293c22e12bb6622056",
+    "program_id": "7361120dd6d9bb44f8459d09310773576dc4c7b198c7d69c8e9d19e162e89c68",
+    "generation_seed": 191068,
+    "proposal_attempt": 1
+  },
+  {
+    "row": 9,
+    "grammar": "stages",
+    "family": "A1_nonlinear_ramp",
+    "complexity": 1,
+    "n_knots": 361,
+    "duration_s": 1857.5065000694137,
+    "variable_duration": true,
+    "is_common_reference": false,
+    "is_composition": false,
+    "mean_voltage_V": 4.3777905617779505,
+    "target_rms_V": 0.05793141223267417,
+    "raw_mean": 0.4403827660189803,
+    "raw_rms": 0.3999511723482189,
+    "mean_stratum": 9,
+    "rms_stratum": 1,
+    "requested_mean_stratum": 9,
+    "requested_rms_stratum": 1,
+    "coverage_reassigned": false,
+    "interpolation_relative_rms": 1.1543167523532824e-05,
+    "factor_count_without_duration": 5,
+    "factor_count": 6,
+    "nominal_gene_count": 6,
+    "factor_count_kind": "generic_continuous_parameter_upper_bound",
+    "discrete_choices": {
+      "family": "A1_nonlinear_ramp",
+      "curve": "power",
+      "direction": 1
+    },
+    "genome": {
+      "kind": "ramp",
+      "curve": "power",
+      "start": 0.25448182229596494,
+      "width": 0.7288979575038519,
+      "direction": 1,
+      "curvature": 0.6267788146566986
+    },
+    "waveform_id": "adb0157f86272548e7b1eb0b68c8c46a66e75753ecf796570176c945694cdefa",
+    "shape_group_id": "adb0157f86272548e7b1eb0b68c8c46a66e75753ecf796570176c945694cdefa",
+    "program_id": "88147c39815a47269336f3457ee45a699a4f1a141d65a44834d218d124aa65cf",
+    "generation_seed": 191068,
+    "proposal_attempt": 1
+  },
+  {
+    "row": 31,
+    "grammar": "stages",
+    "family": "A1_nonlinear_ramp",
+    "complexity": 1,
+    "n_knots": 361,
+    "duration_s": 2441.573797041685,
+    "variable_duration": true,
+    "is_common_reference": false,
+    "is_composition": false,
+    "mean_voltage_V": 4.273221203462305,
+    "target_rms_V": 0.1192217080587977,
+    "raw_mean": -0.5644598677507081,
+    "raw_rms": 0.46959449074783205,
+    "mean_stratum": 8,
+    "rms_stratum": 2,
+    "requested_mean_stratum": 8,
+    "requested_rms_stratum": 2,
+    "coverage_reassigned": false,
+    "interpolation_relative_rms": 7.067416705031407e-05,
+    "factor_count_without_duration": 6,
+    "factor_count": 7,
+    "nominal_gene_count": 7,
+    "factor_count_kind": "generic_continuous_parameter_upper_bound",
+    "discrete_choices": {
+      "family": "A1_nonlinear_ramp",
+      "curve": "sigmoid",
+      "direction": -1
+    },
+    "genome": {
+      "kind": "ramp",
+      "curve": "sigmoid",
+      "start": 0.20750932354266743,
+      "width": 0.6738881015811535,
+      "direction": -1,
+      "curvature": 17.443865990788744,
+      "midpoint": 0.22170645511366482
+    },
+    "waveform_id": "ca5eef7b080143887eea8eb9ea4f1ec9c242c5ea008508b4d503466051b52d92",
+    "shape_group_id": "ca5eef7b080143887eea8eb9ea4f1ec9c242c5ea008508b4d503466051b52d92",
+    "program_id": "46813c46a94a5a4333dcb5b0cf13cb78071244d7ee5001b7172b8e95f172f5b7",
+    "generation_seed": 191068,
+    "proposal_attempt": 1
+  },
+  {
+    "row": 46,
+    "grammar": "stages",
+    "family": "A3_polynomial_spline",
+    "complexity": 10,
+    "n_knots": 361,
+    "duration_s": 9181.453729382802,
+    "variable_duration": true,
+    "is_common_reference": false,
+    "is_composition": false,
+    "mean_voltage_V": 3.625947214331267,
+    "target_rms_V": 0.04044917398379608,
+    "raw_mean": 0.5932126770782682,
+    "raw_rms": 0.23366485910124027,
+    "mean_stratum": 2,
+    "rms_stratum": 0,
+    "requested_mean_stratum": 2,
+    "requested_rms_stratum": 0,
+    "coverage_reassigned": false,
+    "interpolation_relative_rms": 0.00033103744267248467,
+    "factor_count_without_duration": 10,
+    "factor_count": 11,
+    "nominal_gene_count": 13,
+    "factor_count_kind": "generic_continuous_parameter_upper_bound",
+    "discrete_choices": {
+      "family": "A3_polynomial_spline",
+      "basis": "pchip",
+      "order": 10
+    },
+    "genome": {
+      "kind": "spline",
+      "basis": "pchip",
+      "coefficients": [
+        0.6954698971625793,
+        0.8767822573957806,
+        0.45584811047748125,
+        0.699767884075954,
+        1.0,
+        0.36438658156889675,
+        0.8108453398230392,
+        0.19209035763137688,
+        0.4794252650297894,
+        0.0
+      ]
+    },
+    "waveform_id": "82d2eb2c486000080c32de0cec880e203d4dcded0a231ace6b734d7a7541666c",
+    "shape_group_id": "82d2eb2c486000080c32de0cec880e203d4dcded0a231ace6b734d7a7541666c",
+    "program_id": "cc340b96e7925df1d4180d2036c0aad3871ef2b93386cce57749479140c22df8",
+    "generation_seed": 191068,
+    "proposal_attempt": 1
+  },
+  {
+    "row": 17,
+    "grammar": "stages",
+    "family": "A2_multistage",
+    "complexity": 2,
+    "n_knots": 361,
+    "duration_s": 5335.807464508398,
+    "variable_duration": true,
+    "is_common_reference": false,
+    "is_composition": false,
+    "mean_voltage_V": 3.8284080307008725,
+    "target_rms_V": 0.13638754320574598,
+    "raw_mean": 0.6676729895460688,
+    "raw_rms": 0.4679199380601291,
+    "mean_stratum": 4,
+    "rms_stratum": 2,
+    "requested_mean_stratum": 4,
+    "requested_rms_stratum": 2,
+    "coverage_reassigned": false,
+    "interpolation_relative_rms": 0.001380764472101394,
+    "factor_count_without_duration": 4,
+    "factor_count": 5,
+    "nominal_gene_count": 8,
+    "factor_count_kind": "generic_continuous_parameter_upper_bound",
+    "discrete_choices": {
+      "family": "A2_multistage",
+      "stage_count": 2,
+      "ordering": "rising",
+      "min_anchor_index": 0,
+      "max_anchor_index": 1
+    },
+    "genome": {
+      "kind": "stages",
+      "levels": [
+        0.0,
+        1.0
+      ],
+      "fractions": [
+        0.332327190441562,
+        0.6676728095584381
+      ],
+      "edge_width": 0.027137351862057145,
+      "ordering": "rising"
+    },
+    "waveform_id": "1811ed69cd706d953fbd1983364b6314395cf4d9986b512c4ba4d73ab0e5a9c5",
+    "shape_group_id": "1811ed69cd706d953fbd1983364b6314395cf4d9986b512c4ba4d73ab0e5a9c5",
+    "program_id": "6d4b0b3c11d35eba8f3124fd49ef9bd579dea957a875c0f4044e0c054dce7e8a",
+    "generation_seed": 191068,
+    "proposal_attempt": 1
+  },
+  {
+    "row": 45,
+    "grammar": "stages",
+    "family": "A2_multistage",
+    "complexity": 4,
+    "n_knots": 361,
+    "duration_s": 2909.1564530801643,
+    "variable_duration": true,
+    "is_common_reference": false,
+    "is_composition": false,
+    "mean_voltage_V": 3.772898784909296,
+    "target_rms_V": 0.20084630003173898,
+    "raw_mean": 0.6134266667394548,
+    "raw_rms": 0.43799517212412836,
+    "mean_stratum": 3,
+    "rms_stratum": 3,
+    "requested_mean_stratum": 3,
+    "requested_rms_stratum": 3,
+    "coverage_reassigned": false,
+    "interpolation_relative_rms": 0.006734982962850588,
+    "factor_count_without_duration": 8,
+    "factor_count": 9,
+    "nominal_gene_count": 12,
+    "factor_count_kind": "generic_continuous_parameter_upper_bound",
+    "discrete_choices": {
+      "family": "A2_multistage",
+      "stage_count": 4,
+      "ordering": "alternating",
+      "min_anchor_index": 0,
+      "max_anchor_index": 1
+    },
+    "genome": {
+      "kind": "stages",
+      "levels": [
+        0.0,
+        1.0,
+        0.10031614697380542,
+        0.8262725313841147
+      ],
+      "fractions": [
+        0.06489934640316894,
+        0.5149559768288611,
+        0.3425697909719643,
+        0.07757488579600576
+      ],
+      "edge_width": 0.012816531283889127,
+      "ordering": "alternating"
+    },
+    "waveform_id": "2c423b297168b247f7607af24b5566f213612f13fff700c00e3031a0dac211a2",
+    "shape_group_id": "2c423b297168b247f7607af24b5566f213612f13fff700c00e3031a0dac211a2",
+    "program_id": "110f48eee44006c94f1ad4980af9915a58b47a4f90a9628730b8b7962ab153be",
+    "generation_seed": 191068,
+    "proposal_attempt": 1
+  }
+]
