@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-22",
+  "execution_route": "Every code cell executed in order in a fresh local IPython process. This host does not allow a Jupyter socket transport.",
+  "light_run": {
+    "run_id": "light_19d7fab76d91",
+    "mode": "light",
+    "operational_full_charge_SOC": 0.99,
+    "model": "SPMe",
+    "thermal": "lumped",
+    "new_simulations_this_execution": 286,
+    "cached_evaluations_this_execution": 0,
+    "execution_wall_s": 932.1597791060003,
+    "stages": {
+      "references": {
+        "attempts": 4,
+        "target_reached": 3,
+        "admissible": 1,
+        "unsuccessful_evaluations": 1
+      },
+      "grid": {
+        "attempts": 192,
+        "target_reached": 192,
+        "admissible": 33,
+        "unsuccessful_evaluations": 0
+      },
+      "paired": {
+        "attempts": 18,
+        "target_reached": 15,
+        "admissible": 1,
+        "unsuccessful_evaluations": 3
+      },
+      "benchmark": {
+        "attempts": 72,
+        "target_reached": 66,
+        "admissible": 18,
+        "unsuccessful_evaluations": 6
+      }
+    }
+  },
+  "resume_zero_new_simulations": true,
+  "resume_all_tables_unchanged": true,
+  "paired_and_equal_budget_accounting_passed": true,
+  "unresolved_outcomes_and_feasibility_invariants_passed": true,
+  "final_notebook_schema_syntax_clean_outputs_passed": true,
+  "full_study_executed": false,
+  "source_digest_executed": "96454877736fa54e63e9646646ab9ac1d84bd407e0c9b44dbb5ade8a89bc4b53",
+  "source_digest_delivered": "fb5aa5d72c91aba4a3c2b37d583fee66c568e5403f6677b7f9a7e73bc3c5b026",
+  "post_integration_changes": [
+    "For batches above 1000 attempts, write the growing CSV every progress interval and at completion; per-simulation persistence unchanged. Independently verified with 1101 attempts, 18 flushes, and 367 unresolved outcomes.",
+    "Add linked figures and tables to the generated run README.",
+    "Keep outcome status visible in every completed waveform-atlas panel. Regenerated from the unchanged saved results.",
+    "Set shared benchmark scatter-axis limits to the full feasible-data range plus padding, so the observed trade-offs are legible; no points are removed."
+  ],
+  "unchanged_scientific_components": "Dependency/configuration, generators, VAE training, battery evaluator, sampling/evaluation calls, and GitHub publisher match the fully executed source.",
+  "github_export_validation": "Nine offline checks passed; includes completed-run validation, destination fingerprint guard, tree preservation, non-forced update, conflict and lost-response handling. Real publication performed with the connected GitHub API, not a notebook token.",
+  "training_resume_validation": "Six small fits plus completed and deliberately interrupted checkpoint restoration passed; CPU resumed latents/reconstructions matched uninterrupted execution exactly."
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "study": "voltage_grammar_vae",
+  "mode": "light",
+  "settings": {
+    "n_library": 512,
+    "grid_side": 8,
+    "model_seeds": [
+      42
+    ],
+    "n_benchmark": 8,
+    "n_paired": 2,
+    "data_seed": 12021,
+    "sample_seed": 91023
+  },
+  "physics": {
+    "model": "SPMe",
+    "parameter_set": "OKane2022",
+    "thermal": "lumped",
+    "ambient_K": 298.15,
+    "initial_K": 298.15,
+    "soc0": 0.2,
+    "soc_target": 0.99,
+    "waveform_s": 10800.0,
+    "max_time_s": 21600.0,
+    "n_knots": 361,
+    "v_min": 3.4,
+    "v_max": 4.2,
+    "finish_policy": "cv",
+    "finish_voltage": 4.2,
+    "finish_ramp_s": 180.0,
+    "current_limit_A": 15.0,
+    "cell_temperature_limit_K": 323.15,
+    "rtol": 1e-05,
+    "atol": 1e-07,
+    "output_period_s": 10.0,
+    "mesh": {
+      "x_n": 8,
+      "x_s": 6,
+      "x_p": 8,
+      "r_n": 8,
+      "r_p": 8
+    }
+  },
+  "training": {
+    "epochs": 12,
+    "patience": 5,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "beta": 0.005,
+    "kl_warmup_epochs": 4,
+    "hidden_dims": [
+      128,
+      64
+    ],
+    "device": "auto"
+  },
+  "source_digest": "96454877736fa54e63e9646646ab9ac1d84bd407e0c9b44dbb5ade8a89bc4b53",
+  "packages": {
+    "pybamm": "25.12.2",
+    "pybammsolvers": "0.3.3",
+    "casadi": "3.6.7",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "3.1.2",
+    "torch": "2.5.1+cpu",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8"
+  },
+  "fingerprint": "19d7fab76d91980a8e4ce452c636d72afa9766edad8a7bd66691c302c144b8a2",
+  "run_id": "light_19d7fab76d91"
+}
