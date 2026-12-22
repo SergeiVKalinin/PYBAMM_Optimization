@@ -1,0 +1,2022 @@
+{
+  "specification": {
+    "grammar": "spectral",
+    "n": 2400,
+    "n_knots": 361,
+    "horizon_s": 10800.0,
+    "v_min": 3.4,
+    "v_max": 4.2,
+    "seed": 13030,
+    "duration_bounds_s": [
+      1800.0,
+      21600.0
+    ],
+    "variable_duration": true,
+    "generator_config": null,
+    "generator_version": "voltage-grammars-2.0.0"
+  },
+  "identity": "8651213b36eb3a657d8fe55f7d5469ae068336e12ab9866b5a2b98a24671412a",
+  "generation_report": {
+    "n_requested": 2400,
+    "n_unique": 2400,
+    "n_unique_programs": 2400,
+    "n_unique_shapes": 2397,
+    "total_proposals": 10301,
+    "resolution_rejections": 50,
+    "descriptor_target_rejections": 7851,
+    "no_feasible_rms_rejections": 0,
+    "duplicate_proposals_replaced": 0,
+    "invalid_or_unresolved_shape_rejections": 0,
+    "coverage_reassignments": 548,
+    "canonical_tolerance_V": 0.0001,
+    "n_common_references": 120,
+    "family_requested_counts": {
+      "B1_modulated_oscillation": 600,
+      "B2_chirp_beats": 600,
+      "B3_pulse_train": 600,
+      "spectral_composition": 480,
+      "reference": 120
+    },
+    "family_realized_counts": {
+      "B1_modulated_oscillation": 600,
+      "B2_chirp_beats": 600,
+      "B3_pulse_train": 600,
+      "spectral_composition": 480,
+      "reference_constant": 40,
+      "reference_ramp_up": 40,
+      "reference_ramp_down": 40
+    },
+    "split_sizes": {
+      "train": 1920,
+      "val": 239,
+      "test": 241
+    },
+    "mean_edges_V": [
+      3.42,
+      3.4833333333333334,
+      3.546666666666667,
+      3.6100000000000003,
+      3.6733333333333333,
+      3.736666666666667,
+      3.8000000000000003,
+      3.8633333333333337,
+      3.926666666666667,
+      3.99,
+      4.053333333333334,
+      4.116666666666667,
+      4.180000000000001
+    ],
+    "rms_edges_V": [
+      0.02,
+      0.05,
+      0.1,
+      0.16,
+      0.22,
+      0.32
+    ],
+    "joint_coverage": [
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 1,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 8,
+        "shortfall": 2
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 5,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 14,
+        "shortfall": 0
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 2,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 5,
+        "shortfall": 5
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 11,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 0,
+        "shortfall": 10
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 6,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 7,
+        "shortfall": 3
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 10,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 0,
+        "shortfall": 10
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 1,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 14,
+        "shortfall": 0
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 6,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 14,
+        "shortfall": 0
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 3,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 14,
+        "shortfall": 0
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 7,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 5,
+        "shortfall": 5
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 3,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 0,
+        "shortfall": 10
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 9,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 5,
+        "shortfall": 5
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 7,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 14,
+        "shortfall": 0
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 9,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 14,
+        "shortfall": 0
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 2,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 0,
+        "shortfall": 10
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 11,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 1,
+        "shortfall": 9
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 2,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 14,
+        "shortfall": 0
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 0,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 0,
+        "shortfall": 10
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 3,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 15,
+        "shortfall": 0
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 11,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 14,
+        "shortfall": 0
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 5,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 14,
+        "shortfall": 0
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 4,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 15,
+        "shortfall": 0
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 8,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 13,
+        "shortfall": 0
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 9,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 14,
+        "shortfall": 0
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 8,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 14,
+        "shortfall": 0
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 0,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 13,
+        "shortfall": 0
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 4,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 15,
+        "shortfall": 0
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 4,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 14,
+        "shortfall": 0
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 1,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 0,
+        "shortfall": 10
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 11,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 13,
+        "shortfall": 0
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 1,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 0,
+        "shortfall": 10
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 6,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 15,
+        "shortfall": 0
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 4,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 14,
+        "shortfall": 0
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 2,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 14,
+        "shortfall": 0
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 5,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 15,
+        "shortfall": 0
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 11,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 0,
+        "shortfall": 10
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 9,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 14,
+        "shortfall": 0
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 3,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 12,
+        "shortfall": 0
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 8,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 15,
+        "shortfall": 0
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 8,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 15,
+        "shortfall": 0
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 7,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 15,
+        "shortfall": 0
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 7,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 14,
+        "shortfall": 0
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 5,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 8,
+        "shortfall": 2
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 9,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 0,
+        "shortfall": 10
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 8,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 1,
+        "shortfall": 9
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 0,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 0,
+        "shortfall": 10
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 2,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 14,
+        "shortfall": 0
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 10,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 15,
+        "shortfall": 0
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 0,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 15,
+        "shortfall": 0
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 10,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 5,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 15,
+        "shortfall": 0
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 10,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 0,
+        "shortfall": 10
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 6,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 15,
+        "shortfall": 0
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 4,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 5,
+        "shortfall": 5
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 6,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 15,
+        "shortfall": 0
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 7,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 15,
+        "shortfall": 0
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 1,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 15,
+        "shortfall": 0
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 0,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 0,
+        "shortfall": 10
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 10,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 15,
+        "shortfall": 0
+      },
+      {
+        "family": "B1_modulated_oscillation",
+        "mean_stratum": 3,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 16,
+        "shortfall": 0
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 1,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 12,
+        "shortfall": 0
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 5,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 13,
+        "shortfall": 0
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 2,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 9,
+        "shortfall": 1
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 11,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 0,
+        "shortfall": 10
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 6,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 13,
+        "shortfall": 0
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 10,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 0,
+        "shortfall": 10
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 1,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 13,
+        "shortfall": 0
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 6,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 13,
+        "shortfall": 0
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 3,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 13,
+        "shortfall": 0
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 7,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 12,
+        "shortfall": 0
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 3,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 1,
+        "shortfall": 9
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 9,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 7,
+        "shortfall": 3
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 7,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 13,
+        "shortfall": 0
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 9,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 13,
+        "shortfall": 0
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 2,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 0,
+        "shortfall": 10
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 11,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 0,
+        "shortfall": 10
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 2,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 13,
+        "shortfall": 0
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 0,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 0,
+        "shortfall": 10
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 3,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 13,
+        "shortfall": 0
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 11,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 13,
+        "shortfall": 0
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 5,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 13,
+        "shortfall": 0
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 4,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 13,
+        "shortfall": 0
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 8,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 13,
+        "shortfall": 0
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 9,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 13,
+        "shortfall": 0
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 8,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 13,
+        "shortfall": 0
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 0,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 13,
+        "shortfall": 0
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 4,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 13,
+        "shortfall": 0
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 4,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 13,
+        "shortfall": 0
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 1,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 0,
+        "shortfall": 10
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 11,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 13,
+        "shortfall": 0
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 1,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 0,
+        "shortfall": 10
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 6,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 14,
+        "shortfall": 0
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 4,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 14,
+        "shortfall": 0
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 2,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 13,
+        "shortfall": 0
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 5,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 13,
+        "shortfall": 0
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 11,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 0,
+        "shortfall": 10
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 9,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 14,
+        "shortfall": 0
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 3,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 13,
+        "shortfall": 0
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 8,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 13,
+        "shortfall": 0
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 8,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 13,
+        "shortfall": 0
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 7,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 13,
+        "shortfall": 0
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 7,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 13,
+        "shortfall": 0
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 5,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 13,
+        "shortfall": 0
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 9,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 0,
+        "shortfall": 10
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 8,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 3,
+        "shortfall": 7
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 0,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 0,
+        "shortfall": 10
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 2,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 13,
+        "shortfall": 0
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 10,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 13,
+        "shortfall": 0
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 0,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 14,
+        "shortfall": 0
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 10,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 13,
+        "shortfall": 0
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 5,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 13,
+        "shortfall": 0
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 10,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 0,
+        "shortfall": 10
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 6,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 14,
+        "shortfall": 0
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 4,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 13,
+        "shortfall": 0
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 6,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 14,
+        "shortfall": 0
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 7,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 14,
+        "shortfall": 0
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 1,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 14,
+        "shortfall": 0
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 0,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 0,
+        "shortfall": 10
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 10,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 14,
+        "shortfall": 0
+      },
+      {
+        "family": "B2_chirp_beats",
+        "mean_stratum": 3,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 14,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 1,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 5,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 2,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 11,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 7,
+        "shortfall": 3
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 6,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 10,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 1,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 6,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 3,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 7,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 3,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 9,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 7,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 9,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 2,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 11,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 2,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 0,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 0,
+        "shortfall": 10
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 3,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 11,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 5,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 4,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 8,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 9,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 8,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 0,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 4,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 4,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 1,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 11,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 1,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 6,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 4,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 2,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 5,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 11,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 0,
+        "shortfall": 10
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 9,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 3,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 8,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 8,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 7,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 7,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 5,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 9,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 8,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 0,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 2,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 10,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 0,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 10,
+        "rms_stratum": 2,
+        "requested": 10,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 5,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 10,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 8,
+        "shortfall": 2
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 6,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 4,
+        "rms_stratum": 4,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 6,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 7,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 12,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 1,
+        "rms_stratum": 0,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 0,
+        "rms_stratum": 3,
+        "requested": 10,
+        "realized": 4,
+        "shortfall": 6
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 10,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "B3_pulse_train",
+        "mean_stratum": 3,
+        "rms_stratum": 1,
+        "requested": 10,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 1,
+        "rms_stratum": 2,
+        "requested": 8,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 5,
+        "rms_stratum": 2,
+        "requested": 8,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 2,
+        "rms_stratum": 3,
+        "requested": 8,
+        "realized": 5,
+        "shortfall": 3
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 11,
+        "rms_stratum": 3,
+        "requested": 8,
+        "realized": 0,
+        "shortfall": 8
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 6,
+        "rms_stratum": 4,
+        "requested": 8,
+        "realized": 8,
+        "shortfall": 0
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 10,
+        "rms_stratum": 3,
+        "requested": 8,
+        "realized": 0,
+        "shortfall": 8
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 1,
+        "rms_stratum": 1,
+        "requested": 8,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 6,
+        "rms_stratum": 3,
+        "requested": 8,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 3,
+        "rms_stratum": 2,
+        "requested": 8,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 7,
+        "rms_stratum": 4,
+        "requested": 8,
+        "realized": 7,
+        "shortfall": 1
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 3,
+        "rms_stratum": 4,
+        "requested": 8,
+        "realized": 1,
+        "shortfall": 7
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 9,
+        "rms_stratum": 3,
+        "requested": 8,
+        "realized": 7,
+        "shortfall": 1
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 7,
+        "rms_stratum": 2,
+        "requested": 8,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 9,
+        "rms_stratum": 0,
+        "requested": 8,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 2,
+        "rms_stratum": 4,
+        "requested": 8,
+        "realized": 0,
+        "shortfall": 8
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 11,
+        "rms_stratum": 2,
+        "requested": 8,
+        "realized": 2,
+        "shortfall": 6
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 2,
+        "rms_stratum": 1,
+        "requested": 8,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 0,
+        "rms_stratum": 4,
+        "requested": 8,
+        "realized": 0,
+        "shortfall": 8
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 3,
+        "rms_stratum": 0,
+        "requested": 8,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 11,
+        "rms_stratum": 0,
+        "requested": 8,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 5,
+        "rms_stratum": 0,
+        "requested": 8,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 4,
+        "rms_stratum": 2,
+        "requested": 8,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 8,
+        "rms_stratum": 3,
+        "requested": 8,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 9,
+        "rms_stratum": 1,
+        "requested": 8,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 8,
+        "rms_stratum": 2,
+        "requested": 8,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 0,
+        "rms_stratum": 1,
+        "requested": 8,
+        "realized": 10,
+        "shortfall": 0
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 4,
+        "rms_stratum": 1,
+        "requested": 8,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 4,
+        "rms_stratum": 0,
+        "requested": 8,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 1,
+        "rms_stratum": 3,
+        "requested": 8,
+        "realized": 1,
+        "shortfall": 7
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 11,
+        "rms_stratum": 1,
+        "requested": 8,
+        "realized": 9,
+        "shortfall": 0
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 1,
+        "rms_stratum": 4,
+        "requested": 8,
+        "realized": 0,
+        "shortfall": 8
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 6,
+        "rms_stratum": 2,
+        "requested": 8,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 4,
+        "rms_stratum": 3,
+        "requested": 8,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 2,
+        "rms_stratum": 0,
+        "requested": 8,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 5,
+        "rms_stratum": 1,
+        "requested": 8,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 11,
+        "rms_stratum": 4,
+        "requested": 8,
+        "realized": 0,
+        "shortfall": 8
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 9,
+        "rms_stratum": 2,
+        "requested": 8,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 3,
+        "rms_stratum": 3,
+        "requested": 8,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 8,
+        "rms_stratum": 1,
+        "requested": 8,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 8,
+        "rms_stratum": 0,
+        "requested": 8,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 7,
+        "rms_stratum": 1,
+        "requested": 8,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 7,
+        "rms_stratum": 3,
+        "requested": 8,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 5,
+        "rms_stratum": 4,
+        "requested": 8,
+        "realized": 7,
+        "shortfall": 1
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 9,
+        "rms_stratum": 4,
+        "requested": 8,
+        "realized": 0,
+        "shortfall": 8
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 8,
+        "rms_stratum": 4,
+        "requested": 8,
+        "realized": 1,
+        "shortfall": 7
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 0,
+        "rms_stratum": 2,
+        "requested": 8,
+        "realized": 0,
+        "shortfall": 8
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 2,
+        "rms_stratum": 2,
+        "requested": 8,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 10,
+        "rms_stratum": 0,
+        "requested": 8,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 0,
+        "rms_stratum": 0,
+        "requested": 8,
+        "realized": 12,
+        "shortfall": 0
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 10,
+        "rms_stratum": 2,
+        "requested": 8,
+        "realized": 6,
+        "shortfall": 2
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 5,
+        "rms_stratum": 3,
+        "requested": 8,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 10,
+        "rms_stratum": 4,
+        "requested": 8,
+        "realized": 0,
+        "shortfall": 8
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 6,
+        "rms_stratum": 0,
+        "requested": 8,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 4,
+        "rms_stratum": 4,
+        "requested": 8,
+        "realized": 7,
+        "shortfall": 1
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 6,
+        "rms_stratum": 1,
+        "requested": 8,
+        "realized": 11,
+        "shortfall": 0
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 7,
+        "rms_stratum": 0,
+        "requested": 8,
+        "realized": 12,
+        "shortfall": 0
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 1,
+        "rms_stratum": 0,
+        "requested": 8,
+        "realized": 12,
+        "shortfall": 0
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 0,
+        "rms_stratum": 3,
+        "requested": 8,
+        "realized": 0,
+        "shortfall": 8
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 10,
+        "rms_stratum": 1,
+        "requested": 8,
+        "realized": 12,
+        "shortfall": 0
+      },
+      {
+        "family": "spectral_composition",
+        "mean_stratum": 3,
+        "rms_stratum": 1,
+        "requested": 8,
+        "realized": 12,
+        "shortfall": 0
+      }
+    ],
+    "unfilled_joint_cells": 62,
+    "count_definition": "Continuous parameter upper bound conditional on discrete genome; not measured intrinsic dimension",
+    "normalization": "Time mean and dynamic RMS; asymmetric extrema bounded analytically; no voltage clipping",
+    "resolution_definition": "Minimum feature/edge intervals plus comparison with four-times-denser analytical rendering"
+  },
+  "generator_config": {
+    "mean_bins": 12,
+    "rms_edges_V": [
+      0.02,
+      0.05,
+      0.1,
+      0.16,
+      0.22,
+      0.32
+    ],
+    "target_attempts": 12,
+    "max_attempts": 100,
+    "edge_intervals": 4,
+    "feature_intervals": 8,
+    "resolution_rms_tolerance": 0.035,
+    "resolution_max_tolerance": 0.08,
+    "max_frequency_cycles": 12.0
+  }
+}

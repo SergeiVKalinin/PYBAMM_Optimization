@@ -1,0 +1,53 @@
+{
+  "run_id": "light_79a7b6f4b0af",
+  "mode": "light",
+  "operational_full_charge_SOC": 0.99,
+  "model": "SPMe",
+  "thermal": "lumped",
+  "variable_duration": true,
+  "duration_bounds_s": [
+    1800.0,
+    21600.0
+  ],
+  "new_simulations_this_execution": 286,
+  "cached_evaluations_this_execution": 0,
+  "execution_wall_s": 1274.9248274430001,
+  "stages": {
+    "references": {
+      "attempts": 4,
+      "target_reached": 3,
+      "unresolved": 1,
+      "unsuccessful_evaluations": 1,
+      "completed_in_program": 0,
+      "median_finish_time_min": 57.35363519889685,
+      "median_finish_damage_mAh": 21.729471535182768
+    },
+    "grid": {
+      "attempts": 192,
+      "target_reached": 171,
+      "unresolved": 21,
+      "unsuccessful_evaluations": 21,
+      "completed_in_program": 0,
+      "median_finish_time_min": 57.42720298779747,
+      "median_finish_damage_mAh": 31.87630210966485
+    },
+    "paired": {
+      "attempts": 18,
+      "target_reached": 15,
+      "unresolved": 3,
+      "unsuccessful_evaluations": 2,
+      "completed_in_program": 0,
+      "median_finish_time_min": 51.667698404719964,
+      "median_finish_damage_mAh": 21.867061010008584
+    },
+    "benchmark": {
+      "attempts": 72,
+      "target_reached": 68,
+      "unresolved": 4,
+      "unsuccessful_evaluations": 3,
+      "completed_in_program": 0,
+      "median_finish_time_min": 59.80667707925398,
+      "median_finish_damage_mAh": 32.003271199373486
+    }
+  }
+}

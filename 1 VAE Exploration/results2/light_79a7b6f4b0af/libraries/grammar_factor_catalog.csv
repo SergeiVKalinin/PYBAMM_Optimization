@@ -1,0 +1,13 @@
+grammar,family,min_factors,max_factors,formula,discrete_choices,accounting,duration_factor,count_kind
+stages,A1_nonlinear_ramp,6,7,5+T (exponential/power); 6+T (sigmoid),"curve type, direction","3 shape genes, or 4 for sigmoid; mean and RMS",1,generic_continuous_parameter_upper_bound
+stages,A2_multistage,5,17,2K+T; K=2..8,"stage count, level ordering",K-2 level ratios; K-1 duration fractions; one edge; mean and RMS,1,generic_continuous_parameter_upper_bound
+stages,A3_polynomial_spline,4,12,p+1+T (degree p=2..10); M+T (M=4..10 spline controls),"basis, order, coefficient prior",remove global affine level/scale redundancy; spline knots are fixed,1,generic_continuous_parameter_upper_bound
+spectral,B1_modulated_oscillation,6,22,"3K+2+b+T; K=1..6, b=0 or1","component count, constant/linear backbone",K frequencies; K phases; K-1 amplitude ratios; envelope; b drift; mean/RMS,1,generic_continuous_parameter_upper_bound
+spectral,B2_chirp_beats,6,9,"5+b+T (chirp); 7+b+T (beats), b=0 or1","linear/logarithmic/beat branch, backbone","chirp: f0,f1,phase; beats add second phase and amplitude ratio; mean/RMS",1,generic_continuous_parameter_upper_bound
+spectral,B3_pulse_train,7,8,6+T (triangular); 7+T (plateau),"edge profile, polarity, triangular/plateau","frequency,duty,phase,one/two edge fractions; mean/RMS",1,generic_continuous_parameter_upper_bound
+events,C1_localized_events,6,35,"3K+2+aK+T; K=1..8, a=0 or1","event count/types/signs, symmetric/asymmetric","K centers,widths; K-1 amplitude ratios; drift; optional K skew; mean/RMS",1,generic_continuous_parameter_upper_bound
+events,C2_packets,8,27,"5K+2+P+T; K=1..4, P=0..K","packet count, carrier types/signs","K centers,widths,cycles,phases; K-1 amplitude ratios; drift; P pulse duties; mean/RMS",1,generic_continuous_parameter_upper_bound
+events,C3_multiscale,9,39,3K+2+T; K=2..12,"atom count/signs, scale-band assignment",K centers/scales; K-1 amplitude ratios; drift; mean/RMS,1,generic_continuous_parameter_upper_bound
+stages,stages_composition,7,27,"d_shape,1+d_shape,2+3+T",two distinct families,"unit-RMS blend: one mix weight, mean/RMS, duration; generic upper bound",1,generic_continuous_parameter_upper_bound
+spectral,spectral_composition,10,29,"d_shape,1+d_shape,2+3+T",two distinct families,"unit-RMS blend: one mix weight, mean/RMS, duration; generic upper bound",1,generic_continuous_parameter_upper_bound
+events,events_composition,12,72,"d_shape,1+d_shape,2+3+T",two distinct families,"unit-RMS blend: one mix weight, mean/RMS, duration; generic upper bound",1,generic_continuous_parameter_upper_bound

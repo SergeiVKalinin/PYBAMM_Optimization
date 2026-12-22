@@ -1,0 +1,49 @@
+{
+  "architecture": {
+    "duration_bounds_s": [
+      1800.0,
+      21600.0
+    ],
+    "hidden_dims": [
+      128,
+      64
+    ],
+    "latent_dim": 10,
+    "n_knots": 361,
+    "reference_duration_s": 10800.0,
+    "v_max": 4.2,
+    "v_min": 3.4,
+    "variable_duration": true
+  },
+  "dataset_identity": "8651213b36eb3a657d8fe55f7d5469ae068336e12ab9866b5a2b98a24671412a",
+  "generator_version": "voltage-grammars-2.0.0",
+  "grammar": "spectral",
+  "resolved_device": "cpu",
+  "schema_version": "joint-voltage-duration-2.0.0",
+  "seed": 42,
+  "training": {
+    "batch_size": 128,
+    "beta": 0.001,
+    "device": "auto",
+    "difference_floor_V": 0.005,
+    "difference_weight": 0.05,
+    "duration_weight": 0.1,
+    "epochs": 80,
+    "hidden_dims": [
+      128,
+      64
+    ],
+    "kl_warmup_epochs": 20,
+    "learning_rate": 0.001,
+    "patience": 15,
+    "shape_floor_V": 0.02,
+    "shape_weight": 0.15,
+    "waveform_weight": 1.0
+  },
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "python": "3.13.18",
+    "torch": "2.14.1+cpu"
+  }
+}
