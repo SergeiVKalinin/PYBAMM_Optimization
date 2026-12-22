@@ -1,0 +1,624 @@
+{
+  "purpose": "Targeted FULL-fidelity numerical validation, not a FULL optimization campaign",
+  "pybamm_version": "26.3.0",
+  "full_settings": {
+    "model": "DFN",
+    "parameter_set": "OKane2022",
+    "initial_soc": 0.2,
+    "target_soc": 0.8,
+    "temperature_K": 298.15,
+    "period_s": 2.0,
+    "rtol": 1e-06,
+    "atol": 1e-08,
+    "mesh_points": 20,
+    "upper_voltage_cutoff_V": 4.21,
+    "lower_voltage_cutoff_V": 2.5,
+    "diagnostic_current_A": 15.0,
+    "diagnostic_voltage_V": [
+      3.4,
+      4.2
+    ]
+  },
+  "light_resolution": {
+    "mesh_points": 12,
+    "period_s": 5.0
+  },
+  "calibration": {
+    "initial_concentration_mol_m3": 6811.759164398791,
+    "initial_ocv_V": 3.4855099549524513,
+    "target_concentration_mol_m3": 24243.373668683118,
+    "target_ocv_V": 4.038731171503278,
+    "initial_soc": 0.2,
+    "target_soc": 0.8,
+    "soc_definition": "Linear calibrated negative-electrode volume-average concentration; fresh-cell references at initial_soc and target_soc.",
+    "wall_s": 1.6379354919999969,
+    "simulator_calls": 2
+  },
+  "protocols": {
+    "hold_mixed": {
+      "grammar": "hold",
+      "segments": [
+        {
+          "mode": "I",
+          "duration_s": 1800,
+          "coeff": [
+            -3
+          ]
+        },
+        {
+          "mode": "V",
+          "duration_s": 9000,
+          "coeff": [
+            4.1
+          ]
+        }
+      ]
+    },
+    "ramp_mixed": {
+      "grammar": "ramp",
+      "segments": [
+        {
+          "mode": "I",
+          "duration_s": 600,
+          "coeff": [
+            -3,
+            -4
+          ]
+        },
+        {
+          "mode": "V",
+          "duration_s": 9000,
+          "coeff": [
+            3.95,
+            4.2
+          ]
+        }
+      ]
+    },
+    "lagrange_mixed": {
+      "grammar": "lagrange",
+      "segments": [
+        {
+          "mode": "I",
+          "duration_s": 600,
+          "coeff": [
+            -3,
+            -2,
+            -4,
+            -3
+          ]
+        },
+        {
+          "mode": "V",
+          "duration_s": 9000,
+          "coeff": [
+            3.95,
+            4.0,
+            4.15,
+            4.2
+          ]
+        }
+      ]
+    },
+    "fourier_mixed": {
+      "grammar": "fourier",
+      "segments": [
+        {
+          "mode": "I",
+          "duration_s": 600,
+          "coeff": [
+            -3,
+            -4,
+            0.4,
+            0.1
+          ]
+        },
+        {
+          "mode": "V",
+          "duration_s": 9000,
+          "coeff": [
+            3.95,
+            4.2,
+            0.01,
+            0.005
+          ]
+        }
+      ]
+    }
+  },
+  "records": {
+    "hold_mixed": {
+      "candidate_id": "hold_mixed_full_validation",
+      "grammar": "hold",
+      "status": "target_reached",
+      "completed": true,
+      "target_reached": true,
+      "error": "",
+      "termination": "event: Target stored SOC [experiment]",
+      "segments_planned": 2,
+      "segments_used": 2,
+      "planned_duration_s": 10800.0,
+      "step_records": [
+        {
+          "segment_index": 0,
+          "mode": "I",
+          "planned_duration_s": 1800.0,
+          "observed_duration_s": 1800.0,
+          "termination": "final time"
+        },
+        {
+          "segment_index": 1,
+          "mode": "V",
+          "planned_duration_s": 9000.0,
+          "observed_duration_s": 2152.5881356389064,
+          "termination": "event: Target stored SOC [experiment]"
+        }
+      ],
+      "initial_soc": 0.2,
+      "target_soc": 0.8,
+      "t_target_s": 3952.5881356389064,
+      "time_to_target_s": 3952.5881356389064,
+      "time_min": 65.8764689273151,
+      "elapsed_s": 3952.5881356389064,
+      "final_soc": 0.8000000000000005,
+      "progress": 1.0000000000000009,
+      "gross_mAh": 23.202351213668948,
+      "peak_mAh": 22.590693680314896,
+      "dead_mAh": 0.04820619777769301,
+      "exposure_mAh_min": 803.436146413891,
+      "final_plated_mAh": 19.683225281217812,
+      "balance_residual_mAh": 0.0031508456676228036,
+      "max_A": 15.543718677332166,
+      "min_V": 3.578556417953717,
+      "max_V": 4.100000000000005,
+      "within_diagnostic_window": false,
+      "window_flags": [
+        "current_above_diagnostic_limit"
+      ],
+      "partial_metrics": false,
+      "model_profile": "DFN_OKane2022_isothermal_partially_reversible_plating",
+      "max_soc_boundary_jump": 0.0,
+      "max_plated_boundary_jump_mAh": 2.6645352591003757e-15,
+      "max_dead_boundary_jump_mAh": 1.734723475976807e-18,
+      "max_current_command_error_A": 0.0,
+      "max_voltage_command_error_V": 1.4210854715202004e-14,
+      "local_plating_peak_mol_m3": 227.72159799213276,
+      "charge_in_Ah": 3.085801525837088,
+      "charge_out_Ah": 0.0,
+      "energy_in_Wh": 12.165670927768815,
+      "voltage_control_fraction": 0.5446021851429144,
+      "min_negative_surface_potential_V": -0.046650267134872116,
+      "delta_sei_capacity_loss_mAh": 0.0,
+      "wall_s": 2.0738281379999535
+    },
+    "ramp_mixed": {
+      "candidate_id": "ramp_mixed_full_validation",
+      "grammar": "ramp",
+      "status": "target_reached",
+      "completed": true,
+      "target_reached": true,
+      "error": "",
+      "termination": "event: Target stored SOC [experiment]",
+      "segments_planned": 2,
+      "segments_used": 2,
+      "planned_duration_s": 9600.0,
+      "step_records": [
+        {
+          "segment_index": 0,
+          "mode": "I",
+          "planned_duration_s": 600.0,
+          "observed_duration_s": 600.0,
+          "termination": "final time"
+        },
+        {
+          "segment_index": 1,
+          "mode": "V",
+          "planned_duration_s": 9000.0,
+          "observed_duration_s": 4720.268667634092,
+          "termination": "event: Target stored SOC [experiment]"
+        }
+      ],
+      "initial_soc": 0.2,
+      "target_soc": 0.8,
+      "t_target_s": 5320.268667634092,
+      "time_to_target_s": 5320.268667634092,
+      "time_min": 88.6711444605682,
+      "elapsed_s": 5320.268667634092,
+      "final_soc": 0.8000000000000005,
+      "progress": 1.0000000000000009,
+      "gross_mAh": 14.221196646176939,
+      "peak_mAh": 12.752034965620567,
+      "dead_mAh": 0.054435335691917636,
+      "exposure_mAh_min": 907.255317759962,
+      "final_plated_mAh": 11.461848559193474,
+      "balance_residual_mAh": 0.0009405249827931783,
+      "max_A": 15.479820299926253,
+      "min_V": 3.578556417953717,
+      "max_V": 4.081118574100949,
+      "within_diagnostic_window": false,
+      "window_flags": [
+        "current_above_diagnostic_limit"
+      ],
+      "partial_metrics": false,
+      "model_profile": "DFN_OKane2022_isothermal_partially_reversible_plating",
+      "max_soc_boundary_jump": 1.1102230246251565e-16,
+      "max_plated_boundary_jump_mAh": 1.7763568394002505e-15,
+      "max_dead_boundary_jump_mAh": 0.0,
+      "max_current_command_error_A": 4.440892098500626e-16,
+      "max_voltage_command_error_V": 3.552713678800501e-15,
+      "local_plating_peak_mol_m3": 134.92251371739167,
+      "charge_in_Ah": 3.0775907913978156,
+      "charge_out_Ah": 0.0,
+      "energy_in_Wh": 12.108172824246033,
+      "voltage_control_fraction": 0.8872237404757196,
+      "min_negative_surface_potential_V": -0.035299356093334504,
+      "delta_sei_capacity_loss_mAh": 0.0,
+      "wall_s": 2.1918199789997743
+    },
+    "lagrange_mixed": {
+      "candidate_id": "lagrange_mixed_full_validation",
+      "grammar": "lagrange",
+      "status": "target_reached",
+      "completed": true,
+      "target_reached": true,
+      "error": "",
+      "termination": "event: Target stored SOC [experiment]",
+      "segments_planned": 2,
+      "segments_used": 2,
+      "planned_duration_s": 9600.0,
+      "step_records": [
+        {
+          "segment_index": 0,
+          "mode": "I",
+          "planned_duration_s": 600.0,
+          "observed_duration_s": 600.0,
+          "termination": "final time"
+        },
+        {
+          "segment_index": 1,
+          "mode": "V",
+          "planned_duration_s": 9000.0,
+          "observed_duration_s": 4845.464154310585,
+          "termination": "event: Target stored SOC [experiment]"
+        }
+      ],
+      "initial_soc": 0.2,
+      "target_soc": 0.8,
+      "t_target_s": 5445.464154310585,
+      "time_to_target_s": 5445.464154310585,
+      "time_min": 90.75773590517642,
+      "elapsed_s": 5445.464154310585,
+      "final_soc": 0.8000000000000005,
+      "progress": 1.0000000000000007,
+      "gross_mAh": 14.390070248537953,
+      "peak_mAh": 12.270747384748027,
+      "dead_mAh": 0.053449808991251686,
+      "exposure_mAh_min": 890.8298291157927,
+      "final_plated_mAh": 11.886496095823144,
+      "balance_residual_mAh": 0.0011723620400072576,
+      "max_A": 17.851401877337672,
+      "min_V": 3.578556417953717,
+      "max_V": 4.087140138548434,
+      "within_diagnostic_window": false,
+      "window_flags": [
+        "current_above_diagnostic_limit"
+      ],
+      "partial_metrics": false,
+      "model_profile": "DFN_OKane2022_isothermal_partially_reversible_plating",
+      "max_soc_boundary_jump": 0.0,
+      "max_plated_boundary_jump_mAh": 8.881784197001252e-16,
+      "max_dead_boundary_jump_mAh": 5.421010862427522e-20,
+      "max_current_command_error_A": 3.552713678800501e-15,
+      "max_voltage_command_error_V": 3.085531830038235e-12,
+      "local_plating_peak_mol_m3": 134.25135579177666,
+      "charge_in_Ah": 3.078033712703818,
+      "charge_out_Ah": 0.0,
+      "energy_in_Wh": 12.107183133624943,
+      "voltage_control_fraction": 0.8898165550268025,
+      "min_negative_surface_potential_V": -0.03797883133876367,
+      "delta_sei_capacity_loss_mAh": 0.0,
+      "wall_s": 2.01151627299987
+    },
+    "fourier_mixed": {
+      "candidate_id": "fourier_mixed_full_validation",
+      "grammar": "fourier",
+      "status": "target_reached",
+      "completed": true,
+      "target_reached": true,
+      "error": "",
+      "termination": "event: Target stored SOC [experiment]",
+      "segments_planned": 2,
+      "segments_used": 2,
+      "planned_duration_s": 9600.0,
+      "step_records": [
+        {
+          "segment_index": 0,
+          "mode": "I",
+          "planned_duration_s": 600.0,
+          "observed_duration_s": 600.0,
+          "termination": "final time"
+        },
+        {
+          "segment_index": 1,
+          "mode": "V",
+          "planned_duration_s": 9000.0,
+          "observed_duration_s": 4880.787650657336,
+          "termination": "event: Target stored SOC [experiment]"
+        }
+      ],
+      "initial_soc": 0.2,
+      "target_soc": 0.8,
+      "t_target_s": 5480.787650657336,
+      "time_to_target_s": 5480.787650657336,
+      "time_min": 91.34646084428893,
+      "elapsed_s": 5480.787650657336,
+      "final_soc": 0.8000000000000018,
+      "progress": 1.0000000000000029,
+      "gross_mAh": 14.227266671035958,
+      "peak_mAh": 13.140877514517012,
+      "dead_mAh": 0.056661010707959134,
+      "exposure_mAh_min": 944.349910573224,
+      "final_plated_mAh": 10.5441641763445,
+      "balance_residual_mAh": 0.0012283387477012297,
+      "max_A": 14.870120418896924,
+      "min_V": 3.578556417953717,
+      "max_V": 4.073125876005072,
+      "within_diagnostic_window": true,
+      "window_flags": [],
+      "partial_metrics": false,
+      "model_profile": "DFN_OKane2022_isothermal_partially_reversible_plating",
+      "max_soc_boundary_jump": 0.0,
+      "max_plated_boundary_jump_mAh": 4.440892098500626e-16,
+      "max_dead_boundary_jump_mAh": 0.0,
+      "max_current_command_error_A": 8.881784197001252e-16,
+      "max_voltage_command_error_V": 1.1244338793403585e-12,
+      "local_plating_peak_mol_m3": 138.16211097593592,
+      "charge_in_Ah": 3.076658577125856,
+      "charge_out_Ah": 0.0,
+      "energy_in_Wh": 12.109470504995667,
+      "voltage_control_fraction": 0.8905266837097695,
+      "min_negative_surface_potential_V": -0.03405779082679603,
+      "delta_sei_capacity_loss_mAh": 0.0,
+      "wall_s": 2.1034954560000187
+    }
+  },
+  "resolution_deltas": {
+    "hold_mixed": {
+      "time_to_target_s": {
+        "light": 3953.561421058314,
+        "full": 3952.5881356389064,
+        "full_minus_light": -0.9732854194076026,
+        "relative_change": -0.0002461794103472073
+      },
+      "time_min": {
+        "light": 65.8926903509719,
+        "full": 65.8764689273151,
+        "full_minus_light": -0.016221423656801903,
+        "relative_change": -0.00024617941034733664
+      },
+      "gross_mAh": {
+        "light": 23.190869300303298,
+        "full": 23.202351213668948,
+        "full_minus_light": 0.011481913365649632,
+        "relative_change": 0.0004951049146527452
+      },
+      "peak_mAh": {
+        "light": 22.55874858815853,
+        "full": 22.590693680314896,
+        "full_minus_light": 0.03194509215636643,
+        "relative_change": 0.001416084408739541
+      },
+      "dead_mAh": {
+        "light": 0.04821854955709551,
+        "full": 0.04820619777769301,
+        "full_minus_light": -1.2351779402494656e-05,
+        "relative_change": -0.00025616240048591536
+      },
+      "exposure_mAh_min": {
+        "light": 803.6394346859264,
+        "full": 803.436146413891,
+        "full_minus_light": -0.20328827203536548,
+        "relative_change": -0.0002529595528308207
+      },
+      "balance_residual_mAh": {
+        "light": 0.01751292579961472,
+        "full": 0.0031508456676228036,
+        "full_minus_light": -0.014362080131991917,
+        "relative_change": -0.8200845647566142
+      },
+      "balance_residual_relative_to_gross": {
+        "light": 0.0007551646974865957,
+        "full": 0.00013579855069888695
+      }
+    },
+    "ramp_mixed": {
+      "time_to_target_s": {
+        "light": 5318.634210303008,
+        "full": 5320.268667634092,
+        "full_minus_light": 1.6344573310834676,
+        "relative_change": 0.00030730771593904193
+      },
+      "time_min": {
+        "light": 88.64390350505013,
+        "full": 88.6711444605682,
+        "full_minus_light": 0.027240955518067267,
+        "relative_change": 0.00030730771593914883
+      },
+      "gross_mAh": {
+        "light": 14.22118991462781,
+        "full": 14.221196646176939,
+        "full_minus_light": 6.731549127891867e-06,
+        "relative_change": 4.7334640549085456e-07
+      },
+      "peak_mAh": {
+        "light": 12.741477632857759,
+        "full": 12.752034965620567,
+        "full_minus_light": 0.010557332762807903,
+        "relative_change": 0.0008285799392358248
+      },
+      "dead_mAh": {
+        "light": 0.054400138138713826,
+        "full": 0.054435335691917636,
+        "full_minus_light": 3.519755320380985e-05,
+        "relative_change": 0.0006470122026907416
+      },
+      "exposure_mAh_min": {
+        "light": 906.6672287033721,
+        "full": 907.255317759962,
+        "full_minus_light": 0.588089056589979,
+        "relative_change": 0.0006486272338650722
+      },
+      "balance_residual_mAh": {
+        "light": 0.006966228601088531,
+        "full": 0.0009405249827931783,
+        "full_minus_light": -0.006025703618295353,
+        "relative_change": -0.8649879243632325
+      },
+      "balance_residual_relative_to_gross": {
+        "light": 0.0004898485037404022,
+        "full": 6.613543193258763e-05
+      }
+    },
+    "lagrange_mixed": {
+      "time_to_target_s": {
+        "light": 5443.5585948459375,
+        "full": 5445.464154310585,
+        "full_minus_light": 1.9055594646479221,
+        "relative_change": 0.00035005767485485345
+      },
+      "time_min": {
+        "light": 90.72597658076562,
+        "full": 90.75773590517642,
+        "full_minus_light": 0.03175932441079965,
+        "relative_change": 0.0003500576748548639
+      },
+      "gross_mAh": {
+        "light": 14.394436730782626,
+        "full": 14.390070248537953,
+        "full_minus_light": -0.0043664822446736196,
+        "relative_change": -0.00030334512745023635
+      },
+      "peak_mAh": {
+        "light": 12.25985998768487,
+        "full": 12.270747384748027,
+        "full_minus_light": 0.010887397063157778,
+        "relative_change": 0.0008880523165920539
+      },
+      "dead_mAh": {
+        "light": 0.053415640965267096,
+        "full": 0.053449808991251686,
+        "full_minus_light": 3.4168025984590567e-05,
+        "relative_change": 0.000639663315222744
+      },
+      "exposure_mAh_min": {
+        "light": 890.258698188362,
+        "full": 890.8298291157927,
+        "full_minus_light": 0.5711309274306586,
+        "relative_change": 0.0006415336672282848
+      },
+      "balance_residual_mAh": {
+        "light": 0.00785066747395824,
+        "full": 0.0011723620400072576,
+        "full_minus_light": -0.006678305433950982,
+        "relative_change": -0.8506672147436959
+      },
+      "balance_residual_relative_to_gross": {
+        "light": 0.0005453959485034604,
+        "full": 8.147020964865483e-05
+      }
+    },
+    "fourier_mixed": {
+      "time_to_target_s": {
+        "light": 5479.390760745075,
+        "full": 5480.787650657336,
+        "full_minus_light": 1.396889912261031,
+        "relative_change": 0.00025493526073528023
+      },
+      "time_min": {
+        "light": 91.32317934575124,
+        "full": 91.34646084428893,
+        "full_minus_light": 0.023281498537684797,
+        "relative_change": 0.0002549352607352906
+      },
+      "gross_mAh": {
+        "light": 14.224070916635432,
+        "full": 14.227266671035958,
+        "full_minus_light": 0.0031957544005258853,
+        "relative_change": 0.0002246722769631558
+      },
+      "peak_mAh": {
+        "light": 13.127628795256859,
+        "full": 13.140877514517012,
+        "full_minus_light": 0.013248719260152697,
+        "relative_change": 0.0010092240926967396
+      },
+      "dead_mAh": {
+        "light": 0.05662360754664397,
+        "full": 0.056661010707959134,
+        "full_minus_light": 3.740316131516097e-05,
+        "relative_change": 0.0006605577238142224
+      },
+      "exposure_mAh_min": {
+        "light": 943.7250875936925,
+        "full": 944.349910573224,
+        "full_minus_light": 0.6248229795314728,
+        "relative_change": 0.0006620815614053926
+      },
+      "balance_residual_mAh": {
+        "light": 0.007095788578487472,
+        "full": 0.0012283387477012297,
+        "full_minus_light": -0.005867449830786242,
+        "relative_change": -0.8268918621074445
+      },
+      "balance_residual_relative_to_gross": {
+        "light": 0.000498857789733652,
+        "full": 8.63369455358489e-05
+      }
+    }
+  },
+  "checks": {
+    "hold_mixed": {
+      "target_reached": true,
+      "target_error": 4.440892098500626e-16,
+      "current_control_negative_A": true,
+      "current_command_error_A": 0.0,
+      "voltage_command_error_V": 1.4210854715202004e-14,
+      "soc_boundary_jump": 0.0,
+      "plated_boundary_jump_mAh": 2.6645352591003757e-15,
+      "dead_boundary_jump_mAh": 1.734723475976807e-18
+    },
+    "ramp_mixed": {
+      "target_reached": true,
+      "target_error": 4.440892098500626e-16,
+      "current_control_negative_A": true,
+      "current_command_error_A": 4.440892098500626e-16,
+      "voltage_command_error_V": 3.552713678800501e-15,
+      "soc_boundary_jump": 1.1102230246251565e-16,
+      "plated_boundary_jump_mAh": 1.7763568394002505e-15,
+      "dead_boundary_jump_mAh": 0.0
+    },
+    "lagrange_mixed": {
+      "target_reached": true,
+      "target_error": 4.440892098500626e-16,
+      "current_control_negative_A": true,
+      "current_command_error_A": 3.552713678800501e-15,
+      "voltage_command_error_V": 3.085531830038235e-12,
+      "soc_boundary_jump": 0.0,
+      "plated_boundary_jump_mAh": 8.881784197001252e-16,
+      "dead_boundary_jump_mAh": 5.421010862427522e-20
+    },
+    "fourier_mixed": {
+      "target_reached": true,
+      "target_error": 1.7763568394002505e-15,
+      "current_control_negative_A": true,
+      "current_command_error_A": 8.881784197001252e-16,
+      "voltage_command_error_V": 1.1244338793403585e-12,
+      "soc_boundary_jump": 0.0,
+      "plated_boundary_jump_mAh": 4.440892098500626e-16,
+      "dead_boundary_jump_mAh": 0.0
+    }
+  },
+  "passed": true,
+  "candidate_simulator_calls": 4,
+  "calibration_simulator_calls": 2
+}
