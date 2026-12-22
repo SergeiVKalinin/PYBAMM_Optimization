@@ -1,0 +1,136 @@
+{
+  "created_utc": "2026-12-22T20:18:41.102404+00:00",
+  "notebook": "../Active_Hypothesis_GA_DKL.ipynb",
+  "notebook_sha256": "2a230ed03df56e75d390615568bd617d4aa0ea469eb04f11c95826a68bff22ad",
+  "tests": {
+    "automated_unittest_cases": 23,
+    "passed": 23,
+    "failed": 0,
+    "categories": {
+      "inference": 7,
+      "github_export_fixtures": 10,
+      "search_and_orchestration": 6
+    },
+    "additional_analytic_checks": [
+      "four functional disagreement examples",
+      "global elapsed time",
+      "jumps and threshold crossings",
+      "segment duration normalization",
+      "polynomial and Fourier features",
+      "continuous admissibility",
+      "equivalent-command identity including floating-point jitter and split representations"
+    ],
+    "physical_smoke_checks": {
+      "light_cases": 8,
+      "description": "Current holds including physical-event termination, voltage hold, mixed hold, and nonconstant mixed current/voltage ramps, Lagrange and Fourier",
+      "full_profile_candidates": 1,
+      "full_profile_record": "full_profile_smoke.json"
+    }
+  },
+  "end_to_end_LIGHT": {
+    "run_id": "validation_light_final_b2074c12",
+    "method": "All 15 notebook code cells executed through in-process IPython; final expanded diagnostic display also executed against these saved results.",
+    "github_mode": "off",
+    "wall_time_s": 42.16449277599895,
+    "manifest": {
+      "schema_version": "active-hypotheses-1.0",
+      "run_id": "validation_light_final_b2074c12",
+      "created_utc": "2026-12-22T20:16:08.158563+00:00",
+      "status": "completed",
+      "updated_utc": "2026-12-22T20:16:48.141900+00:00",
+      "actual_simulator_calls": 20,
+      "eligible_damage_observations": 17,
+      "learning_observations": 14,
+      "heldout_observations": 4,
+      "observations": 20,
+      "proposals": 822,
+      "calibration_calls": 2,
+      "current_campaign": "hold_seed42",
+      "current_round": 4,
+      "last_completed_campaign": "hold_seed42",
+      "wall_seconds": 39.96780105999824,
+      "scientific_conclusion": "Relative model support only; consult held-out adequacy diagnostics"
+    },
+    "unique_physical_commands": 20,
+    "adaptive_selected": 4,
+    "adaptive_eligible": 4,
+    "summary": {
+      "campaigns": [
+        {
+          "campaign": "hold_seed42",
+          "evaluated": 20,
+          "eligible": 17,
+          "learning": 14,
+          "heldout": 4,
+          "leading_hypothesis": "linear",
+          "relative_model_probabilities": {
+            "peak": 0.06149073910744718,
+            "linear": 0.39115578651699845,
+            "threshold": 0.1740615277013446,
+            "time_weighted": 0.3732919466742097
+          },
+          "reused_deterministic_evaluations": 0,
+          "damage_range_mAh": [
+            6.083954232490453e-05,
+            0.003636501908998249
+          ],
+          "interpretation": "Relative support among four approximate waveform laws; assess held-out predictive adequacy before any scientific conclusion.",
+          "diagnostics": [
+            "fewer than four eligible held-out programs; predictive adequacy is weakly assessed",
+            "small held-out validity sample; probability calibration is not established",
+            "LIGHT verifies machinery; it does not establish a physical winner"
+          ]
+        }
+      ],
+      "damage_outcome": "incremental dead lithium [mAh]",
+      "transform": "log1p(dead_mAh / damage_scale_mAh)",
+      "physics": "DFN/OKane2022; isothermal; partially reversible plating; deterministic cell parameters",
+      "uncertainty": "Bayesian calibration/discrepancy and conditional DKL response uncertainty, not measured cell-population failure probability",
+      "heldout_eligible_rows": 3,
+      "unique_heldout_physical_programs": 3,
+      "heldout_adequacy_file": "adequacy.json",
+      "dkl_response_metrics_file": "dkl_response_metrics.csv",
+      "validity_metrics_file": "validity_metrics.json",
+      "replication_note": "Separate search seeds and cached deterministic programs are not independent cell-population replicates."
+    },
+    "all_embedded_scientific_modules_match_saved_source": true
+  },
+  "runtime": {
+    "python": "3.12.16",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "packages": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "pandas": "3.1.2",
+      "matplotlib": "3.10.8",
+      "torch": "2.7.1+cpu",
+      "pybamm": "26.3.0",
+      "pybammsolvers": "0.6.0",
+      "casadi": "3.7.2",
+      "nbformat": "5.11.1"
+    }
+  },
+  "source_hashes": {
+    "ah_github.py": "4d28ab6e6234d6560f2497a1566d186706661fcee6eaf2f8661607e15a4e5941",
+    "ah_grammar.py": "201fe7b883f6e50d0c01011ab41846db90cea410f16f40261cff3aed1a94caa4",
+    "ah_hypotheses.py": "eb70ccae7fd2f7e938a7b7d9b1f44f10ac16f5d425385f74f1759dc6e19e1c3b",
+    "ah_physics.py": "2992920268dbf26825928e6ff4a5629e106a61d0a3af59bb94c4921eb46e8ef8",
+    "ah_reporting.py": "109d56a302d3a9d901d8188f9f805ad13fc98cd126a45e4a330ccf08309061a4",
+    "ah_run.py": "4c82fd4408e19897e30e937260990cc5a32e158b22b1acebb5b8772f12eaa7c5",
+    "ah_search.py": "4f4f5c18975103e5cbdc46e4c4be88d4247eeff3308418d79e726dabd813d1a7"
+  },
+  "archive": {
+    "path": "LIGHT_validation_results.zip",
+    "bytes": 1105147,
+    "sha256": "c73a6ec8734a7d1c5afcb0a9c14506f8b7f6d471b3ef48ac1f8aeb043eb65a01"
+  },
+  "full_campaign_executed": false,
+  "authenticated_notebook_export_executed": false,
+  "limitations": [
+    "LIGHT verifies implementation and does not establish a physical winner.",
+    "Only three eligible held-out outcomes: predictive adequacy and probability calibration are weakly assessed.",
+    "The full 128-candidate campaign was not executed; one FULL-resolution mixed-control candidate and all grammar configurations were checked.",
+    "Authenticated Colab-secret publication was not exercised locally. Export logic was tested with an in-memory GitHub fixture, including branch races, retries and byte verification.",
+    "Deterministic PyBaMM damage and relative model probabilities are not measured battery-failure probabilities across a cell population."
+  ]
+}

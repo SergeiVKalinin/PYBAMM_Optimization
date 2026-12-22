@@ -1,0 +1,212 @@
+{
+  "validation": "single_FULL_profile_physical_smoke_and_all_grammar_budget_validation",
+  "created_utc": "2026-12-22T20:18:01.714537+00:00",
+  "scope": "One actual physical candidate plus two calibration solves; no FULL active campaign executed.",
+  "physics": {
+    "model": "DFN",
+    "parameter_set": "OKane2022",
+    "initial_soc": 0.2,
+    "target_soc": 0.8,
+    "temperature_K": 298.15,
+    "mesh_points": 20,
+    "period_s": 2.0,
+    "rtol": 1e-06,
+    "atol": 1e-08,
+    "upper_voltage_cutoff_V": 4.21,
+    "lower_voltage_cutoff_V": 2.5,
+    "diagnostic_current_A": 30.0,
+    "diagnostic_voltage_V": [
+      3.4,
+      4.2
+    ]
+  },
+  "experiment": {
+    "probe_duration_s": 600.0,
+    "current_ref_A": 5.0,
+    "time_ref_s": 600.0,
+    "threshold": 1.0,
+    "observation_rest_s": 0.0,
+    "enforce_response_limits": true
+  },
+  "per_grammar_config_checks": [
+    {
+      "grammar": "hold",
+      "budget": {
+        "campaigns": 1,
+        "initial_per_campaign": 32,
+        "adaptive_per_campaign": 80,
+        "heldout_per_campaign": 16,
+        "candidate_calls_upper_bound": 128,
+        "calibration_calls": 2,
+        "note": "Deterministic program cache may reduce physical calls. Held-out outcomes never update models. Search seeds are not cell-population replicates."
+      },
+      "admissible_unique_initial_programs": 32
+    },
+    {
+      "grammar": "ramp",
+      "budget": {
+        "campaigns": 1,
+        "initial_per_campaign": 32,
+        "adaptive_per_campaign": 80,
+        "heldout_per_campaign": 16,
+        "candidate_calls_upper_bound": 128,
+        "calibration_calls": 2,
+        "note": "Deterministic program cache may reduce physical calls. Held-out outcomes never update models. Search seeds are not cell-population replicates."
+      },
+      "admissible_unique_initial_programs": 32
+    },
+    {
+      "grammar": "lagrange",
+      "budget": {
+        "campaigns": 1,
+        "initial_per_campaign": 32,
+        "adaptive_per_campaign": 80,
+        "heldout_per_campaign": 16,
+        "candidate_calls_upper_bound": 128,
+        "calibration_calls": 2,
+        "note": "Deterministic program cache may reduce physical calls. Held-out outcomes never update models. Search seeds are not cell-population replicates."
+      },
+      "admissible_unique_initial_programs": 32
+    },
+    {
+      "grammar": "fourier",
+      "budget": {
+        "campaigns": 1,
+        "initial_per_campaign": 32,
+        "adaptive_per_campaign": 80,
+        "heldout_per_campaign": 16,
+        "candidate_calls_upper_bound": 128,
+        "calibration_calls": 2,
+        "note": "Deterministic program cache may reduce physical calls. Held-out outcomes never update models. Search seeds are not cell-population replicates."
+      },
+      "admissible_unique_initial_programs": 32
+    }
+  ],
+  "all_four_grammar_budget": {
+    "campaigns": 4,
+    "initial_per_campaign": 32,
+    "adaptive_per_campaign": 80,
+    "heldout_per_campaign": 16,
+    "candidate_calls_upper_bound": 512,
+    "calibration_calls": 2,
+    "note": "Deterministic program cache may reduce physical calls. Held-out outcomes never update models. Search seeds are not cell-population replicates."
+  },
+  "protocol": {
+    "grammar": "ramp",
+    "segments": [
+      {
+        "mode": "I",
+        "duration_s": 300.0,
+        "coeff": [
+          -2.0,
+          -5.0
+        ]
+      },
+      {
+        "mode": "V",
+        "duration_s": 300.0,
+        "coeff": [
+          3.85,
+          3.95
+        ]
+      }
+    ]
+  },
+  "record": {
+    "candidate_id": "full_profile_mixed_ramp",
+    "grammar": "ramp",
+    "status": "completed_probe",
+    "completed": true,
+    "target_reached": false,
+    "error": "",
+    "eligible_damage": true,
+    "validity": true,
+    "command_admissible": true,
+    "feature_names": [
+      "peak",
+      "linear",
+      "threshold",
+      "time"
+    ],
+    "features": [
+      2.209943706110943,
+      1.0401569235053891,
+      0.19015692350538946,
+      0.609610466130863
+    ],
+    "feature_interval": "executed probe, excludes observation rest",
+    "feature_method": "analytic current commands; piecewise-linear observed current during voltage control",
+    "observation_rest_s": 0.0,
+    "observation_duration_s": 600.0,
+    "termination": "final time",
+    "segments_planned": 2,
+    "segments_used": 2,
+    "planned_duration_s": 600.0,
+    "step_records": [
+      {
+        "segment_index": 0,
+        "mode": "I",
+        "planned_duration_s": 300.0,
+        "observed_duration_s": 300.0,
+        "termination": "final time"
+      },
+      {
+        "segment_index": 1,
+        "mode": "V",
+        "planned_duration_s": 300.0,
+        "observed_duration_s": 299.99999999999994,
+        "termination": "final time"
+      }
+    ],
+    "initial_soc": 0.2,
+    "target_soc": 0.8,
+    "t_target_s": null,
+    "time_to_target_s": null,
+    "time_min": null,
+    "elapsed_s": 600.0,
+    "final_soc": 0.3684530335262315,
+    "progress": 0.2807550558770524,
+    "gross_mAh": 5.964780130985676,
+    "peak_mAh": 5.963482366058587,
+    "dead_mAh": 0.0010758031289504729,
+    "exposure_mAh_min": 17.930066853370825,
+    "final_plated_mAh": 5.963482366058587,
+    "balance_residual_mAh": 0.00022196179813871453,
+    "max_A": 11.049718530554715,
+    "min_V": 3.552633417749761,
+    "max_V": 3.9499999999999997,
+    "within_diagnostic_window": true,
+    "window_flags": [],
+    "partial_metrics": false,
+    "model_profile": "DFN_OKane2022_isothermal_partially_reversible_plating",
+    "dead_delta_raw_mAh": 0.0010758031289504729,
+    "max_soc_boundary_jump": 0.0,
+    "max_plated_boundary_jump_mAh": 2.220446049250313e-16,
+    "max_dead_boundary_jump_mAh": 2.710505431213761e-20,
+    "max_current_command_error_A": 8.881784197001252e-16,
+    "max_voltage_command_error_V": 2.220446049250313e-15,
+    "local_plating_peak_mol_m3": 78.64459995218762,
+    "charge_in_Ah": 0.8667974362544912,
+    "charge_out_Ah": 0.0,
+    "energy_in_Wh": 3.3127674505338627,
+    "voltage_control_fraction": 0.4999999999999999,
+    "current_margin_A": 18.950281469445287,
+    "voltage_lower_margin_V": 0.15263341774976125,
+    "voltage_upper_margin_V": 0.25000000000000044,
+    "min_negative_surface_potential_V": 0.0028288320114343247,
+    "delta_sei_capacity_loss_mAh": 0.0,
+    "wall_s": 1.4515890319999016
+  },
+  "trace_samples": 302,
+  "actual_candidate_simulator_calls": 1,
+  "actual_calibration_simulator_calls": 2,
+  "checks": {
+    "completed_probe": true,
+    "eligible_damage": true,
+    "mixed_modes": true,
+    "state_continuity": true,
+    "command_tracking": true,
+    "all_grammar_configs_valid": true,
+    "all_initial_programs_admissible_unique": true
+  }
+}
