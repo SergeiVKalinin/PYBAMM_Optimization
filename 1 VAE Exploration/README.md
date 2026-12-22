@@ -6,7 +6,21 @@
 
 [Open the active notebook in Colab](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/1%20VAE%20Exploration/VAE_Voltage_Grammar_Landscapes_v1.ipynb)
 
-The notebook is self-contained. Run all cells in order with `MODE = "light"` to check the complete workflow; change to `MODE = "full"` for the research budget. Results are saved incrementally in [`results/`](results/). The earlier voltage/thermal/joint notebooks remain archived under `Exploratiory/` below.
+The notebook is self-contained. Run all cells in order with `MODE = "light"` to check the complete workflow; change to `MODE = "full"` for the research budget. A future execution creates `results/<run_id>/` and saves outputs incrementally. The previous results folder has been deleted, and this revised notebook has not been rerun. The earlier voltage/thermal/joint notebooks remain archived under `Exploratiory/` below.
+
+### Dependency setup and the JAX import error
+
+Use Python 3.10–3.13 with the notebook's pinned physical stack: PyBaMM 25.12.2, pybammsolvers 0.3.3, and CasADi 3.6.7. PyBaMM 25.12.2 can try to import JAX whenever it is installed, even though this notebook uses IDAKLU for battery simulations and Torch for VAE training. An incompatible preinstalled JAX can therefore raise `AttributeError: module 'jax.lib' has no attribute 'xla_bridge'`. The exact failure is documented in [PyBaMM issue #5381](https://github.com/pybamm-team/PyBaMM/issues/5381).
+
+The first code cell now checks installed distribution versions **before importing PyBaMM or JAX**. If JAX or JAXLIB is already present, it selects the matching pair `jax==0.6.2` and `jaxlib==0.6.2`; a clean environment without either package does not need them. This pair is within [PyBaMM 25.12.2's declared JAX range](https://github.com/pybamm-team/PyBaMM/blob/v25.12.2/pyproject.toml), and [JAX 0.6.2 still exposes the API used by that PyBaMM release](https://github.com/jax-ml/jax/blob/jax-v0.6.2/jax/lib/xla_bridge.py). Optional JAX backend initialization defaults to CPU; Torch device selection is independent.
+
+To repair a notebook session that has already shown this error, run this in a code cell:
+
+```python
+%pip install "jax==0.6.2" "jaxlib==0.6.2"
+```
+
+Then **restart the Colab session or Jupyter kernel** to remove the old modules from memory, and run the updated notebook from its first cell. The updated setup cell also installs needed versions and explicitly stops for a restart if it replaced an already loaded package. Repeating that cell without restarting does not bypass the stop. Package versions, including optional JAX/JAXLIB, are saved in the run manifest. This compatibility change has been checked against package metadata and source; the notebook has not been rerun after the change.
 
 ## Scientific question and fixed physical experiment
 
@@ -25,12 +39,13 @@ The model responds to the voltage command through current, internal concentratio
 | Ambient and initial temperature | 298.15 K, 25 °C | Ambient stays fixed; cell temperature is not held constant |
 | Initial nominal SOC | 20% | Fresh, identical initial model state for every candidate |
 | Operational full-charge target | 99% nominal SOC proxy | First attainment of a common stored-charge threshold |
-| Learned voltage interval | 3.4–4.2 V | Shared bounds; decoder outputs remain in this interval, up to float32 roundoff |
+| Learned voltage interval | 3.4–4.2 V | Shared waveform-generation domain; not a post-simulation exclusion rule |
 | Learned command duration | 180 min | 361 equally spaced knots, applied by piecewise-linear interpolation |
 | Common finishing stage | 3-min ramp to 4.2 V, then 4.2 V hold | Applied only if the target has not yet been attained |
 | Maximum experiment time | 360 min | A computational observation cap, not an imputed charging time |
-| Admissible absolute current | ≤15 A | Checked on the simulated response; current is not clamped |
-| Admissible peak cell temperature | ≤323.15 K, 50 °C | Checked on the simulated response |
+| Peak absolute current | Recorded in A | Diagnostic only; no current threshold excludes a completed protocol |
+| Peak cell temperature | Recorded in K | Diagnostic only; no temperature threshold excludes a completed protocol |
+| Returned voltage and tracking error | Recorded in V | Diagnostic only; no returned-voltage threshold excludes a completed protocol |
 
 These numerical defaults define an exploration experiment, not a validated protocol for a particular commercial cell. The thermal model and plating options follow PyBaMM's [thermal-model documentation](https://docs.pybamm.org/en/v25.12.1/source/examples/notebooks/models/thermal-models.html) and [lithium-plating example](https://docs.pybamm.org/en/v25.12.1/source/examples/notebooks/models/lithium-plating.html). The implementation pins the tested physical solver stack to PyBaMM 25.12.2, pybammsolvers 0.3.3, and CasADi 3.6.7.
 
@@ -52,19 +67,18 @@ This measure is preferable to equating total supplied ampere-hours with stored c
 
 The waveform and finishing stage form **one continuous voltage-controlled simulation**. The cell's electrochemical, thermal, and plating states are not restarted at 180 minutes. If the target is attained during the learned waveform, the experiment ends immediately. Otherwise the common finisher continues, and its elapsed time and plating both count. The scientific comparison is therefore between **learned waveform + shared completion policy** protocols. Setting `finish_policy="none"` instead tests completion within the waveform itself and changes the experiment; use a separate run.
 
-### Unresolved outcomes and admissibility
+### Completion and unresolved outcomes
 
 | Outcome | Target time and target plating | Retained information |
 |---|---|---|
-| Target reached, constraints satisfied | Finite; shown in response colors and feasible trade-offs | Full scalar metrics and selected traces |
-| Target reached, current/temperature/voltage constraint exceeded | Finite in the raw table; excluded from feasible fronts | Independent constraint flags and physical response |
+| Target reached with a numerically successful solution and finite objectives | Finite; shown in response maps and time–plating trade-offs | Full scalar metrics and selected traces, including current, temperature, and voltage diagnostics |
 | Time cap or waveform end reached before target | `NaN` / unresolved | Observed stop time, charge progress, partial plating, peaks |
 | Physical model event stops before target | `NaN` / unresolved | Event reason and partial metrics when available |
 | Numerical or metric failure | `NaN` / unresolved | Error/termination information and partial observations when available |
 
 Every attempted candidate stays in the denominator. The time cap is never substituted for a completed charge time. Partial plating observed before an incomplete stop is never substituted for plating at full charge. Numerical failures and physically incomplete charging use separate statuses. Incomplete outcomes are not all statistically interchangeable: timeouts, physical stops, and numerical failures are reported separately.
 
-Current/temperature limits are **admissibility checks**, not a hidden controller. The solver may continue through an inadmissible response to characterize it. This notebook is a simulation study, not live hardware-control software.
+There are **no post-hoc current, temperature, or voltage admissibility limits**. All numerically successful target-completed protocols with finite objectives enter the maps and trade-offs. Peak current, cell temperature, returned-voltage range, and command-tracking error remain available for interpretation without masking points. The model's intrinsic termination events and solver/metric failures remain distinct unresolved outcomes. The waveform-generation interval and maximum observation time continue to define the experiment.
 
 ### What the damage axis measures
 
@@ -73,7 +87,7 @@ The main damage proxy is accumulated **positive net plating charge** up to the c
 \[
 D_+(t_*)=\frac{A_{\mathrm{eff}}}{3.6}
 \int_0^{t_*}\int_0^{L_n}
-\max[-j_{\mathrm{pl,vol}}(x,t),0],dx,dt
+\max[-j_{\mathrm{pl,vol}}(x,t),0]\,dx\,dt
 \quad [\mathrm{mAh}].
 \]
 
@@ -83,7 +97,7 @@ The evaluator also saves peak plated inventory, final dead-lithium increase, pla
 
 ## How the initial waveforms are selected
 
-Training examples come from a **declared mathematical prior**, with no charge-time, plating, or feasibility selection. The VAE first learns the distribution of admissible command shapes in voltage bounds; PyBaMM is evaluated downstream. This prevents the response map from being preconditioned on already-good charging protocols.
+Training examples come from a **declared mathematical prior**, with no charge-time, plating, or response-based selection. The VAE first learns the waveform distribution in the chosen voltage domain; PyBaMM is evaluated downstream. This prevents the response map from being preconditioned on already-good charging protocols.
 
 | Grammar | Genetic elements | Default scope |
 |---|---|---|
@@ -106,7 +120,7 @@ The saved diagnostics include deterministic training/validation reconstruction c
 Three physical analyses answer different questions:
 
 1. **2D landscape:** the first predeclared seed defines one latent plane per grammar. The 8 × 8 or 40 × 40 grid spans marginal 5th–95th percentiles of training posterior means. Each point is actually simulated. Marginal rectangles can include poorly supported joint regions; density contours and nearest-training distances expose this. Axes are independent across grammars and seeds.
-2. **Paired fidelity:** mean-voltage-stratified held-out commands are simulated as originals and as posterior-mean reconstructions under both latent dimensions. Completion/admissibility flips are recorded alongside conditional time/plating errors.
+2. **Paired fidelity:** mean-voltage-stratified held-out commands are simulated as originals and as posterior-mean reconstructions under both latent dimensions. Charge-target completion flips are recorded alongside conditional time/plating errors.
 3. **Equal-budget generation:** 2D and 10D standard-normal priors receive the same number of fresh Sobol attempts, and fresh direct-grammar samples receive the same budget. Duplicates, incomplete cases, and failures consume attempts. Grid evaluations are not pooled into these sampled fronts. All ten coordinates vary in the 10D samples.
 
 Observed fronts are budget-dependent samples, not proven global optima. Neither a 2D projection of the 10D latent space nor a single best point is used as a substitute for this comparison. The sampling uses powers of two to retain the balance properties described in the [SciPy Sobol documentation](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.qmc.Sobol.html). The representation follows the [VAE framework of Kingma and Welling](https://arxiv.org/abs/1312.6114).
@@ -132,11 +146,9 @@ LIGHT runs all stages but has deliberately small training and sampling budgets. 
 
 Full mode is **not an automatic certification of publication readiness**. Establish mesh/time-output/tolerance convergence, endpoint sensitivity (for example 98%, 99%, and a separately defined voltage/taper endpoint), sensitivity to the finishing policy, training convergence, KL/beta dependence, and repeatability across seeds before final claims. SPMe and DFN are different physical approximations, so light/full performance should not be compared as if only the sample budget changed.
 
-## Included execution and verification
+## Revision status
 
-The repository includes an [executed LIGHT result set](results/light_19d7fab76d91/README.md): three 8 × 8 physical maps, all six small VAE fits, waveform atlases, paired reconstructions, and equal-budget generation. The analysis completed **286 evaluation attempts in 15.5 minutes** on the validation CPU. An identical resume reused every evaluation, performed **zero new simulations**, and regenerated the analysis outputs in **27.6 seconds**, plus Python/import startup. Results and failure accounting were unchanged.
-
-The [verification record](results/light_19d7fab76d91/validation/verification.json) identifies the exact executed source and the separately checked output/presentation refinements in the active notebook. Independent tests cover incomplete-charge handling, an exact FULL-configuration DFN reference, model checkpoint restoration, and GitHub export safeguards. The large FULL study has **not** been executed, and these checks do not establish numerical convergence or a scientific ranking of the grammars.
+The current revision removes the 15 A current threshold, 50 °C cell-temperature threshold, and returned-voltage exclusion filter. It uses charge-target completion and numerical validity to select response-map and trade-off points. The dependency cell handles incompatible preinstalled JAX packages as described above. The former results folder has been deleted. **This revision has not been executed**; checks are limited to notebook structure, static Python syntax, and dependency metadata/source inspection. The next manual execution will create a fresh results directory and manifest.
 
 ## Outputs and saving to GitHub
 
