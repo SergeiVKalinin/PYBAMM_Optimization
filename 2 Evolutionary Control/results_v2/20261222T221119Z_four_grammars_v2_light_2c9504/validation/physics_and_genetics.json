@@ -1,0 +1,81 @@
+{
+  "genetic_mutation_counts": {
+    "delete": 125,
+    "duration": 111,
+    "finish_voltage": 174,
+    "insert": 162,
+    "levels": 165,
+    "merge": 108,
+    "mode": 126,
+    "reorder": 104,
+    "split": 125
+  },
+  "passed": true,
+  "physics_cases": [
+    {
+      "candidate_id": "cv_only",
+      "clipped_voltage_samples": 0,
+      "elapsed_s": 1671.245361373552,
+      "error": "",
+      "finish_duration_executed_s": 1671.245361373552,
+      "finish_entered": true,
+      "max_V": 4.200000000000006,
+      "max_applied_voltage_command_V": 4.2,
+      "max_raw_voltage_command_V": 4.2,
+      "status": "target_reached",
+      "target_reached": true
+    },
+    {
+      "candidate_id": "mixed",
+      "clipped_voltage_samples": 0,
+      "elapsed_s": 3953.561421058314,
+      "error": "",
+      "finish_duration_executed_s": 2153.5614210583135,
+      "finish_entered": true,
+      "max_V": 4.100000000000001,
+      "max_applied_voltage_command_V": 4.1,
+      "max_raw_voltage_command_V": 4.1,
+      "status": "target_reached",
+      "target_reached": true
+    },
+    {
+      "candidate_id": "clipped",
+      "clipped_voltage_samples": 17,
+      "elapsed_s": 300.0,
+      "error": "SolverError: Could not find consistent states: Could not find acceptable solution: solver terminated unsuccessfully and maximum solution error (0.0781518) above tolerance (1e-06)",
+      "finish_duration_executed_s": 0.0,
+      "finish_entered": false,
+      "max_V": 5.000000000000002,
+      "max_applied_voltage_command_V": 5.0,
+      "max_raw_voltage_command_V": 5.5,
+      "status": "numerical_failure",
+      "target_reached": false
+    },
+    {
+      "candidate_id": "time_expiry",
+      "clipped_voltage_samples": 0,
+      "elapsed_s": 10800.0,
+      "error": "",
+      "finish_duration_executed_s": 10800.0,
+      "finish_entered": true,
+      "max_V": 3.7000000000000064,
+      "max_applied_voltage_command_V": 3.7,
+      "max_raw_voltage_command_V": 3.7,
+      "status": "horizon_exhausted",
+      "target_reached": false
+    },
+    {
+      "candidate_id": "current_ceiling",
+      "clipped_voltage_samples": 0,
+      "elapsed_s": 848.4988760421575,
+      "error": "",
+      "finish_duration_executed_s": 0.0,
+      "finish_entered": false,
+      "max_V": 5.0,
+      "max_applied_voltage_command_V": null,
+      "max_raw_voltage_command_V": null,
+      "status": "voltage_ceiling_reached",
+      "target_reached": false
+    }
+  ]
+}

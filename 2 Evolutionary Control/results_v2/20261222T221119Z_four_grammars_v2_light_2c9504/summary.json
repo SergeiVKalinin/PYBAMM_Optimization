@@ -1,0 +1,180 @@
+{
+  "actual_simulator_attempts": 156,
+  "additional_simulator_seconds": 215.37151350899876,
+  "cache_hits": 0,
+  "campaign_history_records": 288,
+  "campaigns": [
+    {
+      "evaluation_records": 24,
+      "grammar": "hold",
+      "method": "Random",
+      "minimum_gross_mAh": 20.893110427716145,
+      "minimum_time_min": 18.880988552721153,
+      "numerical_failures": 5,
+      "seed": 42,
+      "target_reached": 14
+    },
+    {
+      "evaluation_records": 24,
+      "grammar": "hold",
+      "method": "GA",
+      "minimum_gross_mAh": 20.893110427716145,
+      "minimum_time_min": 25.073865176671053,
+      "numerical_failures": 3,
+      "seed": 42,
+      "target_reached": 18
+    },
+    {
+      "evaluation_records": 24,
+      "grammar": "hold",
+      "method": "DKL-GA",
+      "minimum_gross_mAh": 20.345467942424786,
+      "minimum_time_min": 21.251195686914052,
+      "numerical_failures": 6,
+      "seed": 42,
+      "target_reached": 17
+    },
+    {
+      "evaluation_records": 24,
+      "grammar": "ramp",
+      "method": "Random",
+      "minimum_gross_mAh": 20.893110427716145,
+      "minimum_time_min": 17.22098809426138,
+      "numerical_failures": 4,
+      "seed": 42,
+      "target_reached": 18
+    },
+    {
+      "evaluation_records": 24,
+      "grammar": "ramp",
+      "method": "GA",
+      "minimum_gross_mAh": 20.24694848125549,
+      "minimum_time_min": 25.073865176671053,
+      "numerical_failures": 5,
+      "seed": 42,
+      "target_reached": 16
+    },
+    {
+      "evaluation_records": 24,
+      "grammar": "ramp",
+      "method": "DKL-GA",
+      "minimum_gross_mAh": 20.893110427716145,
+      "minimum_time_min": 21.057783879378096,
+      "numerical_failures": 3,
+      "seed": 42,
+      "target_reached": 18
+    },
+    {
+      "evaluation_records": 24,
+      "grammar": "lagrange",
+      "method": "Random",
+      "minimum_gross_mAh": 20.893110427716145,
+      "minimum_time_min": 18.378160374927106,
+      "numerical_failures": 4,
+      "seed": 42,
+      "target_reached": 18
+    },
+    {
+      "evaluation_records": 24,
+      "grammar": "lagrange",
+      "method": "GA",
+      "minimum_gross_mAh": 20.893110427716145,
+      "minimum_time_min": 17.409022652483728,
+      "numerical_failures": 8,
+      "seed": 42,
+      "target_reached": 15
+    },
+    {
+      "evaluation_records": 24,
+      "grammar": "lagrange",
+      "method": "DKL-GA",
+      "minimum_gross_mAh": 20.893110427716145,
+      "minimum_time_min": 21.34969724216928,
+      "numerical_failures": 6,
+      "seed": 42,
+      "target_reached": 16
+    },
+    {
+      "evaluation_records": 24,
+      "grammar": "fourier",
+      "method": "Random",
+      "minimum_gross_mAh": 20.893110427716145,
+      "minimum_time_min": 21.162765254112973,
+      "numerical_failures": 7,
+      "seed": 42,
+      "target_reached": 15
+    },
+    {
+      "evaluation_records": 24,
+      "grammar": "fourier",
+      "method": "GA",
+      "minimum_gross_mAh": 20.893110427716145,
+      "minimum_time_min": 22.08176877084454,
+      "numerical_failures": 3,
+      "seed": 42,
+      "target_reached": 19
+    },
+    {
+      "evaluation_records": 24,
+      "grammar": "fourier",
+      "method": "DKL-GA",
+      "minimum_gross_mAh": 20.893110427716145,
+      "minimum_time_min": 19.803822634532676,
+      "numerical_failures": 7,
+      "seed": 42,
+      "target_reached": 15
+    }
+  ],
+  "evaluation_records": 156,
+  "figures": [
+    "figures/pareto_fronts.png",
+    "figures/search_progress.png",
+    "figures/evaluation_outcomes.png",
+    "figures/candidate_distributions.png",
+    "figures/latent_space.png",
+    "figures/grammar_usage.png",
+    "figures/protocol_hold_Random_42_hold_Random_42_g002_p066.png",
+    "figures/protocol_hold_DKL-GA_42_hold_DKL-GA_42_g002_p007.png",
+    "figures/protocol_hold_Random_42_shared_seed42_initial003.png",
+    "figures/protocol_ramp_Random_42_ramp_Random_42_g001_p077.png",
+    "figures/protocol_ramp_GA_42_ramp_GA_42_g001_p015.png",
+    "figures/protocol_ramp_Random_42_ramp_Random_42_g002_p029.png",
+    "figures/protocol_lagrange_GA_42_lagrange_GA_42_g002_p035.png",
+    "figures/protocol_lagrange_Random_42_shared_seed42_initial009.png",
+    "figures/protocol_lagrange_GA_42_lagrange_GA_42_g001_p058.png",
+    "figures/protocol_fourier_DKL-GA_42_fourier_DKL-GA_42_g002_p052.png",
+    "figures/protocol_fourier_Random_42_shared_seed42_initial009.png",
+    "figures/protocol_fourier_Random_42_fourier_Random_42_g001_p082.png",
+    "figures/finish_diagnostics.png"
+  ],
+  "physical_scope": {
+    "atol": 1e-08,
+    "diagnostic_current_A": 15.0,
+    "diagnostic_voltage_V": [
+      3.4,
+      4.2
+    ],
+    "initial_soc": 0.2,
+    "lower_voltage_cutoff_V": 2.5,
+    "mesh_points": 12,
+    "model": "DFN",
+    "parameter_set": "OKane2022",
+    "period_s": 5.0,
+    "rtol": 1e-06,
+    "target_soc": 0.8,
+    "temperature_K": 298.15,
+    "upper_voltage_cutoff_V": 5.0
+  },
+  "proposal_records": 2304,
+  "selected_proposal_records": 144,
+  "selection_fraction": 0.0625,
+  "shared_initial_simulator_seconds": 14.776929270003166,
+  "status_counts": {
+    "horizon_exhausted": 14,
+    "numerical_failure": 39,
+    "target_reached": 100,
+    "voltage_ceiling_reached": 3
+  },
+  "target_reaching_records": 100,
+  "unique_candidate_ids": 156
+}
