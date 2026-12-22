@@ -1,0 +1,53 @@
+Executing code cell 1 (notebook cell 2)
+Executing code cell 2 (notebook cell 4)
+{'pybamm': '26.3.0', 'pybammsolvers': '0.6.0', 'casadi': '3.7.2', 'torch': '2.7.1+cpu', 'numpy': '2.3.5', 'scipy': '1.17.0', 'pandas': '3.1.2', 'matplotlib': '3.10.8'}
+Executing code cell 3 (notebook cell 6)
+Executing code cell 4 (notebook cell 8)
+Writing /tmp/battery_grammar_source_wsqlns4o/grammar.py
+Executing code cell 5 (notebook cell 9)
+Executing code cell 6 (notebook cell 11)
+Writing /tmp/battery_grammar_source_wsqlns4o/physics.py
+Executing code cell 7 (notebook cell 12)
+Executing code cell 8 (notebook cell 14)
+Writing /tmp/battery_grammar_source_wsqlns4o/search.py
+Executing code cell 9 (notebook cell 15)
+Executing code cell 10 (notebook cell 17)
+Writing /tmp/battery_grammar_source_wsqlns4o/reporting.py
+Executing code cell 11 (notebook cell 18)
+Executing code cell 12 (notebook cell 20)
+Writing /tmp/battery_grammar_source_wsqlns4o/github_export.py
+Executing code cell 13 (notebook cell 21)
+Executing code cell 14 (notebook cell 23)
+Writing /tmp/battery_grammar_source_wsqlns4o/orchestration.py
+Executing code cell 15 (notebook cell 24)
+Executing code cell 16 (notebook cell 26)
+Run: 20261222T222124Z_four_grammars_v2_full_a38f89
+Local destination: /workspace/scratch/7b0c17f1f093/grammar_search_v2/results_v2/20261222T222124Z_four_grammars_v2_full_a38f89
+Executing code cell 17 (notebook cell 28)
+FULL V2: retaining 24 common initial simulations and 20 completed hold/Random generations; dispatching 11 independent campaigns to 6 workers.
+Completed ('fourier', 'GA')
+Completed ('lagrange', 'GA')
+Completed ('lagrange', 'DKL-GA')
+Completed ('lagrange', 'Random')
+Completed ('ramp', 'GA')
+Completed ('hold', 'DKL-GA')
+Completed ('ramp', 'DKL-GA')
+Completed ('ramp', 'Random')
+Completed ('hold', 'GA')
+Completed ('fourier', 'Random')
+Completed ('fourier', 'DKL-GA')
+GitHub export is not configured in this runtime. Set a GITHUB_TOKEN secret with repository Contents write permission; local results remain available.
+GitHub export is not configured in this runtime. Set a GITHUB_TOKEN secret with repository Contents write permission; local results remain available.
+Scientific FULL execution complete: 1464 candidate simulator calls
+Result folder: /workspace/scratch/7b0c17f1f093/grammar_search_v2/results_v2/20261222T222124Z_four_grammars_v2_full_a38f89
+Portable archive: /workspace/scratch/7b0c17f1f093/grammar_search_v2/results_v2/20261222T222124Z_four_grammars_v2_full_a38f89.zip
+Executing code cell 18 (notebook cell 30)
+Executing code cell 19 (notebook cell 32)
+Executing code cell 20 (notebook cell 34)
+GitHub receipt: {
+  "status": "not_configured",
+  "stage": "completed",
+  "local_results": "/workspace/scratch/7b0c17f1f093/grammar_search_v2/results_v2/20261222T222124Z_four_grammars_v2_full_a38f89"
+}
+Executing code cell 21 (notebook cell 36)
+Executed notebook saved: /workspace/scratch/7b0c17f1f093/grammar_search_v2/Evolutionary_Grammar_Search_V2_executed_full.ipynb

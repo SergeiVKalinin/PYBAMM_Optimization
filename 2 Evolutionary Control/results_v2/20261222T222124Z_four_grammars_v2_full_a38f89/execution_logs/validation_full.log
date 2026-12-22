@@ -1,0 +1,7 @@
+Grammar tests passed; mutations: {'levels': 165, 'finish_voltage': 174, 'reorder': 104, 'split': 125, 'insert': 162, 'mode': 126, 'delete': 125, 'duration': 111, 'merge': 108}
+cv_only target_reached elapsed 1671.754833864264 CV 1671.754833864264 max V 4.200000000000009 clipped 0 
+mixed target_reached elapsed 3952.5881356389064 CV 2152.5881356389064 max V 4.100000000000005 clipped 0 
+2026-12-22 22:24:33.452 - [ERROR] callbacks.on_experiment_error(235): Simulation error: Could not find consistent states: Could not find acceptable solution: solver terminated unsuccessfully and maximum solution error (0.0787746) above tolerance (1e-06)
+clipped numerical_failure elapsed 300.0 CV 0.0 max V 5.000000000000002 clipped 42 SolverError: Could not find consistent states: Could not find acceptable solution: solver terminated unsuccessfully and maximum solution error (0.0787746) above tolerance (1e-06)
+time_expiry horizon_exhausted elapsed 10800.0 CV 10800.0 max V 3.700000000000004 clipped 0 
+current_ceiling voltage_ceiling_reached elapsed 849.5641665953063 CV 0.0 max V 5.000000000000005 clipped 0 

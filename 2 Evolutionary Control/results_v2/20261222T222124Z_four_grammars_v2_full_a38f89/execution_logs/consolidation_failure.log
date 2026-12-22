@@ -1,0 +1,101 @@
+Executing code cell 1 (notebook cell 2)
+Executing code cell 2 (notebook cell 4)
+{'pybamm': '26.3.0', 'pybammsolvers': '0.6.0', 'casadi': '3.7.2', 'torch': '2.7.1+cpu', 'numpy': '2.3.5', 'scipy': '1.17.0', 'pandas': '3.1.2', 'matplotlib': '3.10.8'}
+Executing code cell 3 (notebook cell 6)
+Executing code cell 4 (notebook cell 8)
+Writing /tmp/battery_grammar_source_gggqhit_/grammar.py
+Executing code cell 5 (notebook cell 9)
+Executing code cell 6 (notebook cell 11)
+Writing /tmp/battery_grammar_source_gggqhit_/physics.py
+Executing code cell 7 (notebook cell 12)
+Executing code cell 8 (notebook cell 14)
+Writing /tmp/battery_grammar_source_gggqhit_/search.py
+Executing code cell 9 (notebook cell 15)
+Executing code cell 10 (notebook cell 17)
+Writing /tmp/battery_grammar_source_gggqhit_/reporting.py
+Executing code cell 11 (notebook cell 18)
+Executing code cell 12 (notebook cell 20)
+Writing /tmp/battery_grammar_source_gggqhit_/github_export.py
+Executing code cell 13 (notebook cell 21)
+Executing code cell 14 (notebook cell 23)
+Writing /tmp/battery_grammar_source_gggqhit_/orchestration.py
+Executing code cell 15 (notebook cell 24)
+Executing code cell 16 (notebook cell 26)
+Run: 20261222T222124Z_four_grammars_v2_full_a38f89
+Local destination: /workspace/scratch/7b0c17f1f093/grammar_search_v2/results_v2/20261222T222124Z_four_grammars_v2_full_a38f89
+Executing code cell 17 (notebook cell 28)
+FULL V2: retaining 24 common initial simulations and 20 completed hold/Random generations; dispatching 11 independent campaigns to 6 workers.
+Completed ('hold', 'GA')
+Completed ('fourier', 'GA')
+Completed ('fourier', 'Random')
+Completed ('ramp', 'Random')
+Completed ('hold', 'DKL-GA')
+Completed ('lagrange', 'DKL-GA')
+Completed ('ramp', 'GA')
+Completed ('lagrange', 'GA')
+Completed ('ramp', 'DKL-GA')
+Completed ('fourier', 'DKL-GA')
+Completed ('lagrange', 'Random')
+GitHub export is not configured in this runtime. Set a GITHUB_TOKEN secret with repository Contents write permission; local results remain available.
+[31m---------------------------------------------------------------------------[39m
+[31mAssertionError[39m                            Traceback (most recent call last)
+[36mCell[39m[36m [39m[32mIn[1][39m[32m, line 3[39m
+[32m      1[39m [38;5;66;03m# Execution-only parallel scheduler; the embedded V2 grammar, physics and search sources are unchanged.[39;00m
+[32m      2[39m [38;5;28;01mfrom[39;00m[38;5;250m [39m[34;01mparallel_execute_full[39;00m[38;5;250m [39m[38;5;28;01mimport[39;00m execute_study_parallel
+[32m----> [39m[32m3[39m RESULT = [30;43mexecute_study_parallel[39;49m[30;43m([39;49m[30;43mCONFIG[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43mRUN_DIR[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43msource_dir[39;49m[30;43m=[39;49m[30;43mSOURCE_DIR[39;49m[30;43m,[39;49m
+[32m      4[39m [30;43m    [39;49m[30;43mserial_prefix[39;49m[30;43m=[39;49m[30;43mPath[39;49m[30;43m.[39;49m[30;43mcwd[39;49m[30;43m([39;49m[30;43m)[39;49m[30;43m/[39;49m[30;43m"[39;49m[30;43mparallel_work[39;49m[30;43m"[39;49m[30;43m/[39;49m[30;43mRUN_ID[39;49m[30;43m/[39;49m[30;43m"[39;49m[30;43mserial_prefix[39;49m[30;43m"[39;49m[30;43m,[39;49m
+[32m      5[39m [30;43m    [39;49m[30;43mworker_script[39;49m[30;43m=[39;49m[30;43mPath[39;49m[30;43m.[39;49m[30;43mcwd[39;49m[30;43m([39;49m[30;43m)[39;49m[30;43m/[39;49m[30;43m"[39;49m[30;43mparallel_campaign_worker.py[39;49m[30;43m"[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43mmax_workers[39;49m[30;43m=[39;49m[30;43m6[39;49m[30;43m)[39;49m
+[32m      6[39m display(pd.DataFrame(RESULT[[33m"[39m[33msummary[39m[33m"[39m][[33m"[39m[33mcampaigns[39m[33m"[39m]))
+[32m      7[39m [38;5;28mprint[39m([33m"[39m[33mResult folder:[39m[33m"[39m,RESULT[[33m"[39m[33mrun_dir[39m[33m"[39m])
+
+[36mFile [39m[32m/workspace/scratch/7b0c17f1f093/grammar_search_v2/parallel_execute_full.py:73[39m, in [36mexecute_study_parallel[39m[34m(cfg, run_dir, source_dir, serial_prefix, worker_script, max_workers)[39m
+[32m     71[39m         (run_dir/[33m"[39m[33mcheckpoint[39m[33m"[39m).mkdir(exist_ok=[38;5;28;01mTrue[39;00m);shutil.copyfile(ckpt,run_dir/[33m"[39m[33mcheckpoint[39m[33m"[39m/ckpt.name)
+[32m     72[39m         campaigns.append(result);all_history.extend(history)
+[32m---> [39m[32m73[39m [38;5;28;01massert[39;00m [38;5;28mlen[39m(journal.records)==[32m1464[39m [38;5;129;01mand[39;00m [38;5;28mlen[39m(journal.proposals)==[32m23040[39m [38;5;129;01mand[39;00m [38;5;28mlen[39m(journal.generations)==[32m240[39m
+[32m     74[39m save_json(run_dir/[33m"[39m[33mcampaigns.json[39m[33m"[39m,[{k:v [38;5;28;01mfor[39;00m k,v [38;5;129;01min[39;00m r.items() [38;5;28;01mif[39;00m k [38;5;129;01mnot[39;00m [38;5;129;01min[39;00m {[33m"[39m[33mhistory[39m[33m"[39m,[33m"[39m[33mproposals[39m[33m"[39m}} [38;5;28;01mfor[39;00m r [38;5;129;01min[39;00m campaigns])
+[32m     75[39m save_json(run_dir/[33m"[39m[33mparallel_execution.json[39m[33m"[39m,{[33m"[39m[33mexecution_backend[39m[33m"[39m:[33m"[39m[33m11 independent subprocess campaigns, exact original V2 run_campaign per task[39m[33m"[39m,[33m"[39m[33mmax_workers[39m[33m"[39m:max_workers,[33m"[39m[33mshared_initial_candidates[39m[33m"[39m:[32m24[39m,[33m"[39m[33mretained_serial_campaign[39m[33m"[39m:[33m"[39m[33mhold/Random[39m[33m"[39m,[33m"[39m[33mreplayed_existing_hold_GA_candidates[39m[33m"[39m:[38;5;28msum[39m(r[[33m"[39m[33mgrammar[39m[33m"[39m]==[33m"[39m[33mhold[39m[33m"[39m [38;5;129;01mand[39;00m r[[33m"[39m[33mmethod[39m[33m"[39m]==[33m"[39m[33mGA[39m[33m"[39m [38;5;28;01mfor[39;00m r [38;5;129;01min[39;00m original),[33m"[39m[33msource_notebook_unchanged[39m[33m"[39m:[38;5;28;01mTrue[39;00m,[33m"[39m[33mcross_campaign_cache_scope[39m[33m"[39m:[33m"[39m[33mSerial shared prefix plus per-campaign cache; some cross-worker duplicates may be physically re-evaluated; all actual calls reported.[39m[33m"[39m,[33m"[39m[33madditional_worker_calibration_calls[39m[33m"[39m:[32m2[39m*[38;5;28mlen[39m(tasks),[33m"[39m[33moriginal_fixed_full_configuration[39m[33m"[39m:[38;5;28;01mTrue[39;00m})
+
+[31mAssertionError[39m: 
+Executed notebook saved: /workspace/scratch/7b0c17f1f093/grammar_search_v2/Evolutionary_Grammar_Search_V2_executed_full.ipynb
+Traceback (most recent call last):
+  File "/workspace/scratch/7b0c17f1f093/grammar_search_v2/run_notebook.py", line 61, in <module>
+    raise failure
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/IPython/core/interactiveshell.py", line 3823, in run_code
+    exec(code_obj, self.user_global_ns, self.user_ns)
+  File "<ipython-input-1-f22b52190985>", line 3, in <module>
+  File "/workspace/scratch/7b0c17f1f093/grammar_search_v2/parallel_execute_full.py", line 73, in execute_study_parallel
+    assert len(journal.records)==1464 and len(journal.proposals)==23040 and len(journal.generations)==240
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+ob8xfpx/reporting.py:650[39m, in [36mreport_run[39m[34m(run_dir, records, proposals, protocols, cfg, campaign_history)[39m
+[32m    648[39m [38;5;28;01mfor[39;00m row [38;5;129;01min[39;00m representatives:
+[32m    649[39m     image_name = re.sub([33mr[39m[33m"[39m[33m[^A-Za-z0-9_.-][39m[33m"[39m, [33m"[39m[33m_[39m[33m"[39m, [33mf[39m[33m"[39m[33mprotocol_[39m[38;5;132;01m{[39;00mrow.get([33m'[39m[33mgrammar[39m[33m'[39m)[38;5;132;01m}[39;00m[33m_[39m[38;5;132;01m{[39;00mrow.get([33m'[39m[33mmethod[39m[33m'[39m)[38;5;132;01m}[39;00m[33m_[39m[38;5;132;01m{[39;00mrow.get([33m'[39m[33mseed[39m[33m'[39m)[38;5;132;01m}[39;00m[33m_[39m[38;5;132;01m{[39;00mrow[[33m'[39m[33mcandidate_id[39m[33m'[39m][38;5;132;01m}[39;00m[33m.png[39m[33m"[39m)
+[32m--> [39m[32m650[39m     image = [30;43mplot_protocol_trace[39;49m[30;43m([39;49m[30;43mrun_dir[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43mrow[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43mcfg[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43mfilename[39;49m[30;43m=[39;49m[30;43mimage_name[39;49m[30;43m)[39;49m
+[32m    651[39m     [38;5;28;01mif[39;00m image:
+[32m    652[39m         figures.append(image)
+
+[36mFile [39m[32m/tmp/battery_grammar_source_sob8xfpx/reporting.py:498[39m, in [36mplot_protocol_trace[39m[34m(run_dir, record, cfg, filename)[39m
+[32m    496[39m cid = [38;5;28mstr[39m(record[[33m"[39m[33mcandidate_id[39m[33m"[39m])
+[32m    497[39m relative = record.get([33m"[39m[33mtrace_path[39m[33m"[39m) [38;5;129;01mor[39;00m [33mf[39m[33m"[39m[33mtraces/[39m[38;5;132;01m{[39;00mcid[38;5;132;01m}[39;00m[33m.npz[39m[33m"[39m
+[32m--> [39m[32m498[39m source = [30;43mrun_dir[39;49m[30;43m [39;49m[30;43m/[39;49m[30;43m [39;49m[30;43mrelative[39;49m
+[32m    499[39m [38;5;28;01mif[39;00m [38;5;129;01mnot[39;00m source.exists():
+[32m    500[39m     [38;5;28;01mreturn[39;00m [38;5;28;01mNone[39;00m
+
+[31mTypeError[39m: unsupported operand type(s) for /: 'PosixPath' and 'float'
+Executed notebook saved: /workspace/scratch/7b0c17f1f093/grammar_search_v2/Evolutionary_Grammar_Search_V2_executed_full.ipynb
+Traceback (most recent call last):
+  File "/workspace/scratch/7b0c17f1f093/grammar_search_v2/run_notebook.py", line 61, in <module>
+    raise failure
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/IPython/core/interactiveshell.py", line 3823, in run_code
+    exec(code_obj, self.user_global_ns, self.user_ns)
+  File "<ipython-input-1-f22b52190985>", line 3, in <module>
+  File "/workspace/scratch/7b0c17f1f093/grammar_search_v2/parallel_execute_full.py", line 76, in execute_study_parallel
+    summary=report_run(run_dir,journal.records,journal.proposals,journal.protocols,cfg,campaign_history=all_history)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/battery_grammar_source_sob8xfpx/reporting.py", line 650, in report_run
+    image = plot_protocol_trace(run_dir, row, cfg, filename=image_name)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/battery_grammar_source_sob8xfpx/reporting.py", line 498, in plot_protocol_trace
+    source = run_dir / relative
+             ~~~~~~~~^~~~~~~~~~
+TypeError: unsupported operand type(s) for /: 'PosixPath' and 'float'

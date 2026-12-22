@@ -1,0 +1,181 @@
+{
+  "actual_simulator_attempts": 1464,
+  "additional_simulator_seconds": 3740.213948659013,
+  "cache_hits": 0,
+  "campaign_history_records": 1728,
+  "campaigns": [
+    {
+      "evaluation_records": 144,
+      "grammar": "hold",
+      "method": "Random",
+      "minimum_gross_mAh": 20.959488180817708,
+      "minimum_time_min": 17.00528577557985,
+      "numerical_failures": 44,
+      "seed": 42,
+      "target_reached": 80
+    },
+    {
+      "evaluation_records": 144,
+      "grammar": "hold",
+      "method": "GA",
+      "minimum_gross_mAh": 20.565848923130694,
+      "minimum_time_min": 17.56629312787129,
+      "numerical_failures": 27,
+      "seed": 42,
+      "target_reached": 107
+    },
+    {
+      "evaluation_records": 144,
+      "grammar": "hold",
+      "method": "DKL-GA",
+      "minimum_gross_mAh": 15.289549389379538,
+      "minimum_time_min": 17.556639565754857,
+      "numerical_failures": 27,
+      "seed": 42,
+      "target_reached": 106
+    },
+    {
+      "evaluation_records": 144,
+      "grammar": "ramp",
+      "method": "Random",
+      "minimum_gross_mAh": 14.273971776795022,
+      "minimum_time_min": 17.203109986005774,
+      "numerical_failures": 41,
+      "seed": 42,
+      "target_reached": 91
+    },
+    {
+      "evaluation_records": 144,
+      "grammar": "ramp",
+      "method": "GA",
+      "minimum_gross_mAh": 18.904061362941057,
+      "minimum_time_min": 17.46118450205997,
+      "numerical_failures": 26,
+      "seed": 42,
+      "target_reached": 101
+    },
+    {
+      "evaluation_records": 144,
+      "grammar": "ramp",
+      "method": "DKL-GA",
+      "minimum_gross_mAh": 20.959488180817708,
+      "minimum_time_min": 17.401514634800684,
+      "numerical_failures": 30,
+      "seed": 42,
+      "target_reached": 103
+    },
+    {
+      "evaluation_records": 144,
+      "grammar": "lagrange",
+      "method": "Random",
+      "minimum_gross_mAh": 20.959488180817708,
+      "minimum_time_min": 16.92314582261688,
+      "numerical_failures": 57,
+      "seed": 42,
+      "target_reached": 80
+    },
+    {
+      "evaluation_records": 144,
+      "grammar": "lagrange",
+      "method": "GA",
+      "minimum_gross_mAh": 20.745248321390825,
+      "minimum_time_min": 16.91983534759181,
+      "numerical_failures": 20,
+      "seed": 42,
+      "target_reached": 114
+    },
+    {
+      "evaluation_records": 144,
+      "grammar": "lagrange",
+      "method": "DKL-GA",
+      "minimum_gross_mAh": 20.514110204123416,
+      "minimum_time_min": 17.597250515813393,
+      "numerical_failures": 25,
+      "seed": 42,
+      "target_reached": 105
+    },
+    {
+      "evaluation_records": 144,
+      "grammar": "fourier",
+      "method": "Random",
+      "minimum_gross_mAh": 20.959488180817708,
+      "minimum_time_min": 16.958393599179743,
+      "numerical_failures": 49,
+      "seed": 42,
+      "target_reached": 79
+    },
+    {
+      "evaluation_records": 144,
+      "grammar": "fourier",
+      "method": "GA",
+      "minimum_gross_mAh": 20.959488180817708,
+      "minimum_time_min": 17.597250515813393,
+      "numerical_failures": 20,
+      "seed": 42,
+      "target_reached": 113
+    },
+    {
+      "evaluation_records": 144,
+      "grammar": "fourier",
+      "method": "DKL-GA",
+      "minimum_gross_mAh": 20.959488180817708,
+      "minimum_time_min": 17.37388075555683,
+      "numerical_failures": 33,
+      "seed": 42,
+      "target_reached": 94
+    }
+  ],
+  "evaluation_records": 1464,
+  "figures": [
+    "figures/pareto_fronts.png",
+    "figures/search_progress.png",
+    "figures/evaluation_outcomes.png",
+    "figures/candidate_distributions.png",
+    "figures/latent_space.png",
+    "figures/grammar_usage.png",
+    "figures/protocol_hold_Random_42_hold_Random_42_g010_p047.png",
+    "figures/protocol_hold_DKL-GA_42_hold_DKL-GA_42_g011_p056.png",
+    "figures/protocol_hold_DKL-GA_42_hold_DKL-GA_42_g003_p072.png",
+    "figures/protocol_ramp_Random_42_ramp_Random_42_g001_p077.png",
+    "figures/protocol_ramp_Random_42_ramp_Random_42_g015_p076.png",
+    "figures/protocol_ramp_Random_42_ramp_Random_42_g017_p028.png",
+    "figures/protocol_lagrange_GA_42_lagrange_GA_42_g011_p077.png",
+    "figures/protocol_lagrange_DKL-GA_42_lagrange_DKL-GA_42_g016_p079.png",
+    "figures/protocol_lagrange_DKL-GA_42_lagrange_DKL-GA_42_g008_p057.png",
+    "figures/protocol_fourier_Random_42_fourier_Random_42_g009_p008.png",
+    "figures/protocol_fourier_Random_42_shared_seed42_initial009.png",
+    "figures/protocol_fourier_Random_42_fourier_Random_42_g001_p082.png",
+    "figures/finish_diagnostics.png"
+  ],
+  "physical_scope": {
+    "atol": 1e-08,
+    "diagnostic_current_A": 15.0,
+    "diagnostic_voltage_V": [
+      3.4,
+      4.2
+    ],
+    "initial_soc": 0.2,
+    "lower_voltage_cutoff_V": 2.5,
+    "mesh_points": 20,
+    "model": "DFN",
+    "parameter_set": "OKane2022",
+    "period_s": 2.0,
+    "rtol": 1e-06,
+    "target_soc": 0.8,
+    "temperature_K": 298.15,
+    "upper_voltage_cutoff_V": 5.0
+  },
+  "proposal_records": 23040,
+  "selected_proposal_records": 1440,
+  "selection_fraction": 0.0625,
+  "shared_initial_simulator_seconds": 33.10009083199475,
+  "status_counts": {
+    "horizon_exhausted": 94,
+    "numerical_failure": 355,
+    "physical_event": 3,
+    "target_reached": 975,
+    "voltage_ceiling_reached": 37
+  },
+  "target_reaching_records": 975,
+  "unique_candidate_ids": 1464
+}

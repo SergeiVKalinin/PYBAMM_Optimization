@@ -1,0 +1,25 @@
+{
+  "branch": "main",
+  "compressed_ledger_substitutions": {
+    "proposals.csv": {
+      "compressed_bytes": 4715995,
+      "compressed_sha256": "3ec446586ca9f16d075ef865b8792b33b2dadc082cd894fab79e94f581ecadf3",
+      "encoding": "gzip",
+      "original_bytes": 16220087,
+      "original_sha256": "922958dee93dfc77ed40eea1472c02227945bb1f70a2dc6ffa47f8a368697c06",
+      "stored_as": "proposals.csv.gz"
+    },
+    "proposals.jsonl": {
+      "compressed_bytes": 5008290,
+      "compressed_sha256": "8bbcbdb017179b2ccc6032067b73c651294d8fa3e997dc570a44766ff2e3ecfb",
+      "encoding": "gzip",
+      "original_bytes": 24947776,
+      "original_sha256": "76e2c9d16661d29979e4ae2855c7b9c16284951a44ad83cc321a381ad310c03c",
+      "stored_as": "proposals.jsonl.gz"
+    }
+  },
+  "method": "Authenticated ChatGPT GitHub connector",
+  "note": "Notebook runtime had no GitHub secret; publication is through the connector. Both complete proposal ledgers are published as lossless verified gzip files.",
+  "path": "2 Evolutionary Control/results_v2/20261222T222124Z_four_grammars_v2_full_a38f89",
+  "repository": "SergeiVKalinin/PYBAMM_Optimization"
+}
