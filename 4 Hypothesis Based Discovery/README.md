@@ -1,6 +1,6 @@
 # 4 Hypothesis Based Discovery
 
-## Active notebook: version 2
+## Active notebook: version 2.0.1
 
 **[Open Active_Hypothesis_GA_DKL_v2.ipynb in Colab](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/4%20Hypothesis%20Based%20Discovery/Active_Hypothesis_GA_DKL_v2.ipynb)**
 
@@ -20,7 +20,42 @@ insertion/deletion, splitting/merging, and crossover remain available within the
 chosen fixed grammar. The GA also mutates the planned readout time. Every selected
 experiment is recorded before simulation or cached outcome access.
 
-## Run in Colab
+## Resume the interrupted FULL run
+
+**[Open the prepared FULL recovery notebook in Colab](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/4%20Hypothesis%20Based%20Discovery/Active_Hypothesis_GA_DKL_v2_Resume_FULL.ipynb)**
+
+For `20261224T211646Z_active_v2_full_42fbff`, choose **Runtime → Run all** in the
+recovery notebook. It restores the pinned GitHub checkpoint if the local folder
+is missing, retains all **34 completed evaluations**, loads the original FULL
+configuration, and executes the saved round-3 decision before continuing. Enable
+the recovery notebook's access to your existing `GITHUB_TOKEN` Colab secret for
+continued publication. The remaining budget is **78 adaptive experiments and
+16 held-out programs**, plus rebuilt SOC-reference calibration.
+
+The error came from a nominal 600 s waveform whose represented segment durations
+sum to `599.9999999999999` s. Version 2.0.1 tolerates that numerical endpoint
+difference while rejecting genuinely out-of-range readouts. It also replays a
+saved pending decision directly on resume and prints small information scores in
+scientific notation. The original source, settings, environment and failed state
+are archived before a narrowly checked source migration; observation journals and
+traces are preserved.
+
+The exact failing program completed at FULL resolution after the repair. The
+updated LIGHT notebook also completed all 17 code cells and 20 evaluations.
+See [repair validation and recovery details](repair_validation_v2/) for the
+72-test regression report, preserved-checkpoint checks and executable fixtures.
+
+## How C008 preference shaped the LIGHT path
+
+[Read the step-by-step hypothesis and acquisition audit](path_analysis_v2/).
+It provides posterior histories, waveform-path figures, complete candidate
+scores, and a comparison that rescores the same candidate pools under equal
+hypothesis weights. C008 already had 99.9961% relative support before adaptive
+selection began. Changing the acquisition weights changes the winning members
+of the recorded pools in rounds 1 and 3; this comparison is not an alternative
+full experiment or proof that C008 is an adequate physical law.
+
+## Run a new experiment in Colab
 
 1. Open the Colab link and keep `RUN_PROFILE = "LIGHT"` for the first run.
 2. Keep `SELECTION_POLICIES = ["information"]`, `GRAMMARS = ["hold"]`, and
@@ -231,9 +266,11 @@ figures, a manifest, and a local ZIP. Credentials are never written to the bundl
 Observations are journaled locally immediately. Remote checkpoints preserve the
 existing repository tree and use non-forced branch updates. Upload failure keeps
 local scientific results; the final retry cell publishes saved files without
-repeating simulations. A local resume requires the existing result directory and
-identical scientific settings and source. A new Colab runtime must have that local
-folder restored first; it is not downloaded automatically.
+repeating simulations. Set `RESUME_RUN_DIR` for an existing local run; the notebook
+loads its saved scientific settings. Source must match, except for the explicitly
+verified version-2.0.1 repair of the recorded FULL boundary failure. The dedicated
+recovery notebook can download that named checkpoint into a fresh runtime and
+preserves the original source and failure metadata before applying the repair.
 
 See [validation_v2](validation_v2/) for the new execution record and meaningful
 checks. The original validation record remains in [validation](validation/), and

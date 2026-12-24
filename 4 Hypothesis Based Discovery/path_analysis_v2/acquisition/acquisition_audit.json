@@ -1,0 +1,1523 @@
+{
+  "run": "../../validation_v2/LIGHT_validation_results",
+  "frozen_source": "../../validation_v2/LIGHT_validation_results/source_code",
+  "description": "Deterministic replay verified against all 822 logged candidate forecasts and scores.",
+  "scientific_status": "Retrospective acquisition audit; no new physical simulations or scientific observations.",
+  "counterfactual_scope": "Same recorded per-round candidate pool and same model-conditional posteriors, DKL forecast, validity and data prefix. Equal weights replace only acquisition belief weights; one-versus-rest focus changes attention only. These do not rerun GA evolution and do not establish better experiment performance.",
+  "numerical_scope": "Original LIGHT Monte Carlo settings: four response draws and approximately 48 mixture draws, with at least four draws per non-negligible model. Counterfactual scores are Monte Carlo estimates, not exact mutual information.",
+  "rounds": [
+    {
+      "round": 1,
+      "campaign": "hold_seed42_information",
+      "training_programs": 12,
+      "eligible_training_programs": 7,
+      "candidate_count": 204,
+      "eligible_candidate_count": 190,
+      "hypothesis_names": [
+        "c042",
+        "c008",
+        "charge_gated",
+        "memory"
+      ],
+      "hypothesis_weights_before": [
+        3.399900768333229e-05,
+        0.9999607485965873,
+        2.7547533818677633e-06,
+        2.4976423473897546e-06
+      ],
+      "score_seed": 500074,
+      "response_seed": 500091,
+      "dkl_fit_seed": 1051,
+      "response_draws": 4,
+      "information_samples": 48,
+      "replay_error": {
+        "hypothesis_weight_max_abs_error": 0.0,
+        "predicted_mean_max_abs_error": 0.0,
+        "predicted_std_max_abs_error": 0.0,
+        "predicted_validity_max_abs_error": 0.0,
+        "expected_information_max_abs_error": 0.0,
+        "acquisition_max_abs_error": 0.0
+      },
+      "selected": {
+        "candidate_id": "hold_seed42_r001_p00169",
+        "protocol": {
+          "grammar": "hold",
+          "segments": [
+            {
+              "mode": "I",
+              "duration_s": 215.9759691919517,
+              "coeff": [
+                -7.169596619310917
+              ]
+            },
+            {
+              "mode": "I",
+              "duration_s": 351.41983486219954,
+              "coeff": [
+                -2.999298853345607
+              ]
+            },
+            {
+              "mode": "V",
+              "duration_s": 32.60419594584879,
+              "coeff": [
+                3.7830945929874846
+              ]
+            }
+          ],
+          "observation_time_s": 600.0
+        },
+        "observation_time_s": 600.0,
+        "ga_generation": 3,
+        "operator": "delete+readout_mutation",
+        "parents": [
+          "c6d9f0620f1703ce5d214199f3f45d805ebcb1bff212b48d0f50d292a8230341"
+        ],
+        "acquisition": 0.0001974253119764565,
+        "expected_information_nats": 0.00025188055430032944,
+        "predicted_validity": 0.7838052942390173,
+        "predicted_features": [
+          0.09569313250683356,
+          3.8057409350009155,
+          0.0034917251752839625,
+          0.003274431319715751
+        ],
+        "predicted_feature_std": [
+          0.1377061573726197,
+          0.4663891506926952,
+          0.005004109830937905,
+          0.004734002073018597
+        ],
+        "novelty": 0.017665985203864275,
+        "selection_reason": "expected_hypothesis_information"
+      },
+      "selected_exact_rank": 1,
+      "selected_information_only_rank": 34,
+      "selected_validity_only_rank": 44,
+      "runner_up_acquisition": 0.00019557656662776493,
+      "acquisition_margin_to_runner_up": 1.84874534869158e-06,
+      "scenarios": {
+        "actual_global": {
+          "winner_candidate_id": "hold_seed42_r001_p00169",
+          "winner_protocol": {
+            "grammar": "hold",
+            "segments": [
+              {
+                "mode": "I",
+                "duration_s": 215.9759691919517,
+                "coeff": [
+                  -7.169596619310917
+                ]
+              },
+              {
+                "mode": "I",
+                "duration_s": 351.41983486219954,
+                "coeff": [
+                  -2.999298853345607
+                ]
+              },
+              {
+                "mode": "V",
+                "duration_s": 32.60419594584879,
+                "coeff": [
+                  3.7830945929874846
+                ]
+              }
+            ],
+            "observation_time_s": 600.0
+          },
+          "winner_readout_s": 600.0,
+          "winner_is_logged_selection": true,
+          "winner_actual_rank": 1,
+          "winner_expected_information_nats": 0.00025188055430032944,
+          "winner_acquisition": 0.0001974253119764565,
+          "winner_predicted_validity": 0.7838052942390173,
+          "actual_selection_scenario_rank": 1,
+          "actual_selection_expected_information_nats": 0.00025188055430032944,
+          "actual_selection_acquisition": 0.0001974253119764565,
+          "winner_forecast_feature_mean": [
+            0.09569313250683356,
+            3.8057409350009155,
+            0.0034917251752839625,
+            0.003274431319715751
+          ],
+          "winner_forecast_feature_std": [
+            0.1377061573726197,
+            0.4663891506926952,
+            0.005004109830937905,
+            0.004734002073018597
+          ]
+        },
+        "equal_weight_global": {
+          "winner_candidate_id": "hold_seed42_r001_p00201",
+          "winner_protocol": {
+            "grammar": "hold",
+            "segments": [
+              {
+                "mode": "I",
+                "duration_s": 425.73769866539106,
+                "coeff": [
+                  -6.1006362792879525
+                ]
+              },
+              {
+                "mode": "I",
+                "duration_s": 174.26230133460896,
+                "coeff": [
+                  -4.335318334940373
+                ]
+              }
+            ],
+            "observation_time_s": 450.0
+          },
+          "winner_readout_s": 450.0,
+          "winner_is_logged_selection": false,
+          "winner_actual_rank": 6,
+          "winner_expected_information_nats": 0.21414165485988956,
+          "winner_acquisition": 0.16370394735612712,
+          "winner_predicted_validity": 0.7644656872724587,
+          "actual_selection_scenario_rank": 5,
+          "actual_selection_expected_information_nats": 0.19940567713365348,
+          "actual_selection_acquisition": 0.15629522543867375,
+          "winner_forecast_feature_mean": [
+            0.08970943554055905,
+            3.6956815483560486,
+            0.0,
+            0.0031414441951467843
+          ],
+          "winner_forecast_feature_std": [
+            0.1306006837467023,
+            0.44091873396981535,
+            0.0,
+            0.004560794194910516
+          ]
+        },
+        "focus_c042": {
+          "winner_candidate_id": "hold_seed42_r001_p00169",
+          "winner_protocol": {
+            "grammar": "hold",
+            "segments": [
+              {
+                "mode": "I",
+                "duration_s": 215.9759691919517,
+                "coeff": [
+                  -7.169596619310917
+                ]
+              },
+              {
+                "mode": "I",
+                "duration_s": 351.41983486219954,
+                "coeff": [
+                  -2.999298853345607
+                ]
+              },
+              {
+                "mode": "V",
+                "duration_s": 32.60419594584879,
+                "coeff": [
+                  3.7830945929874846
+                ]
+              }
+            ],
+            "observation_time_s": 600.0
+          },
+          "winner_readout_s": 600.0,
+          "winner_is_logged_selection": true,
+          "winner_actual_rank": 1,
+          "winner_expected_information_nats": 0.00021675065362293072,
+          "winner_acquisition": 0.00016989030983942055,
+          "winner_predicted_validity": 0.7838052942390173,
+          "actual_selection_scenario_rank": 1,
+          "actual_selection_expected_information_nats": 0.00021675065362293072,
+          "actual_selection_acquisition": 0.00016989030983942055,
+          "winner_forecast_feature_mean": [
+            0.09569313250683356,
+            3.8057409350009155,
+            0.0034917251752839625,
+            0.003274431319715751
+          ],
+          "winner_forecast_feature_std": [
+            0.1377061573726197,
+            0.4663891506926952,
+            0.005004109830937905,
+            0.004734002073018597
+          ]
+        },
+        "focus_c008": {
+          "winner_candidate_id": "hold_seed42_r001_p00169",
+          "winner_protocol": {
+            "grammar": "hold",
+            "segments": [
+              {
+                "mode": "I",
+                "duration_s": 215.9759691919517,
+                "coeff": [
+                  -7.169596619310917
+                ]
+              },
+              {
+                "mode": "I",
+                "duration_s": 351.41983486219954,
+                "coeff": [
+                  -2.999298853345607
+                ]
+              },
+              {
+                "mode": "V",
+                "duration_s": 32.60419594584879,
+                "coeff": [
+                  3.7830945929874846
+                ]
+              }
+            ],
+            "observation_time_s": 600.0
+          },
+          "winner_readout_s": 600.0,
+          "winner_is_logged_selection": true,
+          "winner_actual_rank": 1,
+          "winner_expected_information_nats": 0.0002530407506112703,
+          "winner_acquisition": 0.00019833467998732853,
+          "winner_predicted_validity": 0.7838052942390173,
+          "actual_selection_scenario_rank": 1,
+          "actual_selection_expected_information_nats": 0.0002530407506112703,
+          "actual_selection_acquisition": 0.00019833467998732853,
+          "winner_forecast_feature_mean": [
+            0.09569313250683356,
+            3.8057409350009155,
+            0.0034917251752839625,
+            0.003274431319715751
+          ],
+          "winner_forecast_feature_std": [
+            0.1377061573726197,
+            0.4663891506926952,
+            0.005004109830937905,
+            0.004734002073018597
+          ]
+        },
+        "focus_charge_gated": {
+          "winner_candidate_id": "hold_seed42_r001_p00155",
+          "winner_protocol": {
+            "grammar": "hold",
+            "segments": [
+              {
+                "mode": "I",
+                "duration_s": 600.0,
+                "coeff": [
+                  -5.019600099338737
+                ]
+              }
+            ],
+            "observation_time_s": 600.0
+          },
+          "winner_readout_s": 600.0,
+          "winner_is_logged_selection": false,
+          "winner_actual_rank": 3,
+          "winner_expected_information_nats": 1.9055284460190124e-05,
+          "winner_acquisition": 1.5676589297495032e-05,
+          "winner_predicted_validity": 0.8226898596159093,
+          "actual_selection_scenario_rank": 23,
+          "actual_selection_expected_information_nats": 1.735477867006722e-05,
+          "actual_selection_acquisition": 1.360276740194506e-05,
+          "winner_forecast_feature_mean": [
+            0.07954542176534304,
+            3.264729774493845,
+            0.0,
+            0.002989201157814472
+          ],
+          "winner_forecast_feature_std": [
+            0.12140535272156415,
+            0.3932942769429502,
+            0.0,
+            0.004408668343224451
+          ]
+        },
+        "focus_memory": {
+          "winner_candidate_id": "hold_seed42_r001_p00094",
+          "winner_protocol": {
+            "grammar": "hold",
+            "segments": [
+              {
+                "mode": "I",
+                "duration_s": 170.2215337096077,
+                "coeff": [
+                  -5.189790236381372
+                ]
+              },
+              {
+                "mode": "V",
+                "duration_s": 429.77846629039226,
+                "coeff": [
+                  4.160791604248587
+                ]
+              }
+            ],
+            "observation_time_s": 600.0
+          },
+          "winner_readout_s": 600.0,
+          "winner_is_logged_selection": false,
+          "winner_actual_rank": 136,
+          "winner_expected_information_nats": 1.536955740153865e-05,
+          "winner_acquisition": 1.2590672101485445e-05,
+          "winner_predicted_validity": 0.8191954896648481,
+          "actual_selection_scenario_rank": 2,
+          "actual_selection_expected_information_nats": 1.5563890787592876e-05,
+          "actual_selection_acquisition": 1.2199059998273164e-05,
+          "winner_forecast_feature_mean": [
+            5.577542111558738,
+            8.665582925256441,
+            0.054289091833453616,
+            0.04264901122963508
+          ],
+          "winner_forecast_feature_std": [
+            5.969889993399517,
+            4.058800261927342,
+            0.03429228028689418,
+            0.03198186710896029
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "campaign": "hold_seed42_information",
+      "training_programs": 13,
+      "eligible_training_programs": 8,
+      "candidate_count": 205,
+      "eligible_candidate_count": 189,
+      "hypothesis_names": [
+        "c042",
+        "c008",
+        "charge_gated",
+        "memory"
+      ],
+      "hypothesis_weights_before": [
+        5.557527949068407e-06,
+        0.9999933242172473,
+        5.85049060925129e-07,
+        5.332057428858364e-07
+      ],
+      "score_seed": 1000077,
+      "response_seed": 1000094,
+      "dkl_fit_seed": 2060,
+      "response_draws": 4,
+      "information_samples": 48,
+      "replay_error": {
+        "hypothesis_weight_max_abs_error": 0.0,
+        "predicted_mean_max_abs_error": 5.329070518200751e-15,
+        "predicted_std_max_abs_error": 1.4099832412739488e-14,
+        "predicted_validity_max_abs_error": 2.220446049250313e-16,
+        "expected_information_max_abs_error": 3.3881317890172014e-20,
+        "acquisition_max_abs_error": 2.710505431213761e-20
+      },
+      "selected": {
+        "candidate_id": "hold_seed42_r002_p00198",
+        "protocol": {
+          "grammar": "hold",
+          "segments": [
+            {
+              "mode": "I",
+              "duration_s": 227.92639702817874,
+              "coeff": [
+                -7.354728977457695
+              ]
+            },
+            {
+              "mode": "I",
+              "duration_s": 372.07360297182123,
+              "coeff": [
+                -2.999298853345607
+              ]
+            }
+          ],
+          "observation_time_s": 300.0
+        },
+        "observation_time_s": 300.0,
+        "ga_generation": 3,
+        "operator": "crossover+levels",
+        "parents": [
+          "a9891ed18f6b78813505a352432388cc837fe811fea19cc054fa90754b8a3f1c",
+          "24cdf652063ea0cb285bbfcd9c97f99fd1651ccb7d4cb5a6ae0b9b5cff1a74f5"
+        ],
+        "acquisition": 4.554174022576487e-05,
+        "expected_information_nats": 5.692362903639961e-05,
+        "predicted_validity": 0.8000498386468538,
+        "predicted_features": [
+          0.07296133347067246,
+          4.10100181855508,
+          0.0,
+          0.0027081797741484656
+        ],
+        "predicted_feature_std": [
+          0.1058560969151668,
+          0.39550593113703236,
+          0.0,
+          0.003946101741754223
+        ],
+        "novelty": 0.10603237914219198,
+        "selection_reason": "expected_hypothesis_information"
+      },
+      "selected_exact_rank": 1,
+      "selected_information_only_rank": 50,
+      "selected_validity_only_rank": 32,
+      "runner_up_acquisition": 4.4853403530161935e-05,
+      "acquisition_margin_to_runner_up": 6.883366956029346e-07,
+      "scenarios": {
+        "actual_global": {
+          "winner_candidate_id": "hold_seed42_r002_p00198",
+          "winner_protocol": {
+            "grammar": "hold",
+            "segments": [
+              {
+                "mode": "I",
+                "duration_s": 227.92639702817874,
+                "coeff": [
+                  -7.354728977457695
+                ]
+              },
+              {
+                "mode": "I",
+                "duration_s": 372.07360297182123,
+                "coeff": [
+                  -2.999298853345607
+                ]
+              }
+            ],
+            "observation_time_s": 300.0
+          },
+          "winner_readout_s": 300.0,
+          "winner_is_logged_selection": true,
+          "winner_actual_rank": 1,
+          "winner_expected_information_nats": 5.692362903639961e-05,
+          "winner_acquisition": 4.554174022576487e-05,
+          "winner_predicted_validity": 0.8000498386468538,
+          "actual_selection_scenario_rank": 1,
+          "actual_selection_expected_information_nats": 5.692362903639961e-05,
+          "actual_selection_acquisition": 4.554174022576487e-05,
+          "winner_forecast_feature_mean": [
+            0.07296133347067246,
+            4.10100181855508,
+            0.0,
+            0.0027081797741484656
+          ],
+          "winner_forecast_feature_std": [
+            0.1058560969151668,
+            0.39550593113703236,
+            0.0,
+            0.003946101741754223
+          ]
+        },
+        "equal_weight_global": {
+          "winner_candidate_id": "hold_seed42_r002_p00198",
+          "winner_protocol": {
+            "grammar": "hold",
+            "segments": [
+              {
+                "mode": "I",
+                "duration_s": 227.92639702817874,
+                "coeff": [
+                  -7.354728977457695
+                ]
+              },
+              {
+                "mode": "I",
+                "duration_s": 372.07360297182123,
+                "coeff": [
+                  -2.999298853345607
+                ]
+              }
+            ],
+            "observation_time_s": 300.0
+          },
+          "winner_readout_s": 300.0,
+          "winner_is_logged_selection": true,
+          "winner_actual_rank": 1,
+          "winner_expected_information_nats": 0.24297073010438777,
+          "winner_acquisition": 0.19438869341592369,
+          "winner_predicted_validity": 0.8000498386468538,
+          "actual_selection_scenario_rank": 1,
+          "actual_selection_expected_information_nats": 0.24297073010438777,
+          "actual_selection_acquisition": 0.19438869341592369,
+          "winner_forecast_feature_mean": [
+            0.07296133347067246,
+            4.10100181855508,
+            0.0,
+            0.0027081797741484656
+          ],
+          "winner_forecast_feature_std": [
+            0.1058560969151668,
+            0.39550593113703236,
+            0.0,
+            0.003946101741754223
+          ]
+        },
+        "focus_c042": {
+          "winner_candidate_id": "hold_seed42_r002_p00198",
+          "winner_protocol": {
+            "grammar": "hold",
+            "segments": [
+              {
+                "mode": "I",
+                "duration_s": 227.92639702817874,
+                "coeff": [
+                  -7.354728977457695
+                ]
+              },
+              {
+                "mode": "I",
+                "duration_s": 372.07360297182123,
+                "coeff": [
+                  -2.999298853345607
+                ]
+              }
+            ],
+            "observation_time_s": 300.0
+          },
+          "winner_readout_s": 300.0,
+          "winner_is_logged_selection": true,
+          "winner_actual_rank": 1,
+          "winner_expected_information_nats": 5.123767293668035e-05,
+          "winner_acquisition": 4.099269196563138e-05,
+          "winner_predicted_validity": 0.8000498386468538,
+          "actual_selection_scenario_rank": 1,
+          "actual_selection_expected_information_nats": 5.123767293668035e-05,
+          "actual_selection_acquisition": 4.099269196563138e-05,
+          "winner_forecast_feature_mean": [
+            0.07296133347067246,
+            4.10100181855508,
+            0.0,
+            0.0027081797741484656
+          ],
+          "winner_forecast_feature_std": [
+            0.1058560969151668,
+            0.39550593113703236,
+            0.0,
+            0.003946101741754223
+          ]
+        },
+        "focus_c008": {
+          "winner_candidate_id": "hold_seed42_r002_p00198",
+          "winner_protocol": {
+            "grammar": "hold",
+            "segments": [
+              {
+                "mode": "I",
+                "duration_s": 227.92639702817874,
+                "coeff": [
+                  -7.354728977457695
+                ]
+              },
+              {
+                "mode": "I",
+                "duration_s": 372.07360297182123,
+                "coeff": [
+                  -2.999298853345607
+                ]
+              }
+            ],
+            "observation_time_s": 300.0
+          },
+          "winner_readout_s": 300.0,
+          "winner_is_logged_selection": true,
+          "winner_actual_rank": 1,
+          "winner_expected_information_nats": 5.703964048537579e-05,
+          "winner_acquisition": 4.5634555166799444e-05,
+          "winner_predicted_validity": 0.8000498386468538,
+          "actual_selection_scenario_rank": 1,
+          "actual_selection_expected_information_nats": 5.703964048537579e-05,
+          "actual_selection_acquisition": 4.5634555166799444e-05,
+          "winner_forecast_feature_mean": [
+            0.07296133347067246,
+            4.10100181855508,
+            0.0,
+            0.0027081797741484656
+          ],
+          "winner_forecast_feature_std": [
+            0.1058560969151668,
+            0.39550593113703236,
+            0.0,
+            0.003946101741754223
+          ]
+        },
+        "focus_charge_gated": {
+          "winner_candidate_id": "hold_seed42_r002_p00198",
+          "winner_protocol": {
+            "grammar": "hold",
+            "segments": [
+              {
+                "mode": "I",
+                "duration_s": 227.92639702817874,
+                "coeff": [
+                  -7.354728977457695
+                ]
+              },
+              {
+                "mode": "I",
+                "duration_s": 372.07360297182123,
+                "coeff": [
+                  -2.999298853345607
+                ]
+              }
+            ],
+            "observation_time_s": 300.0
+          },
+          "winner_readout_s": 300.0,
+          "winner_is_logged_selection": true,
+          "winner_actual_rank": 1,
+          "winner_expected_information_nats": 3.501461099901521e-06,
+          "winner_acquisition": 2.801343388004447e-06,
+          "winner_predicted_validity": 0.8000498386468538,
+          "actual_selection_scenario_rank": 1,
+          "actual_selection_expected_information_nats": 3.501461099901521e-06,
+          "actual_selection_acquisition": 2.801343388004447e-06,
+          "winner_forecast_feature_mean": [
+            0.07296133347067246,
+            4.10100181855508,
+            0.0,
+            0.0027081797741484656
+          ],
+          "winner_forecast_feature_std": [
+            0.1058560969151668,
+            0.39550593113703236,
+            0.0,
+            0.003946101741754223
+          ]
+        },
+        "focus_memory": {
+          "winner_candidate_id": "hold_seed42_r002_p00198",
+          "winner_protocol": {
+            "grammar": "hold",
+            "segments": [
+              {
+                "mode": "I",
+                "duration_s": 227.92639702817874,
+                "coeff": [
+                  -7.354728977457695
+                ]
+              },
+              {
+                "mode": "I",
+                "duration_s": 372.07360297182123,
+                "coeff": [
+                  -2.999298853345607
+                ]
+              }
+            ],
+            "observation_time_s": 300.0
+          },
+          "winner_readout_s": 300.0,
+          "winner_is_logged_selection": true,
+          "winner_actual_rank": 1,
+          "winner_expected_information_nats": 2.058141986663652e-06,
+          "winner_acquisition": 1.6466161643425698e-06,
+          "winner_predicted_validity": 0.8000498386468538,
+          "actual_selection_scenario_rank": 1,
+          "actual_selection_expected_information_nats": 2.058141986663652e-06,
+          "actual_selection_acquisition": 1.6466161643425698e-06,
+          "winner_forecast_feature_mean": [
+            0.07296133347067246,
+            4.10100181855508,
+            0.0,
+            0.0027081797741484656
+          ],
+          "winner_forecast_feature_std": [
+            0.1058560969151668,
+            0.39550593113703236,
+            0.0,
+            0.003946101741754223
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "campaign": "hold_seed42_information",
+      "training_programs": 14,
+      "eligible_training_programs": 9,
+      "candidate_count": 206,
+      "eligible_candidate_count": 189,
+      "hypothesis_names": [
+        "c042",
+        "c008",
+        "charge_gated",
+        "memory"
+      ],
+      "hypothesis_weights_before": [
+        1.227052109911601e-06,
+        0.9999985040988795,
+        1.4066523909086823e-07,
+        1.2818377215165916e-07
+      ],
+      "score_seed": 1500080,
+      "response_seed": 1500097,
+      "dkl_fit_seed": 3069,
+      "response_draws": 4,
+      "information_samples": 48,
+      "replay_error": {
+        "hypothesis_weight_max_abs_error": 0.0,
+        "predicted_mean_max_abs_error": 2.6645352591003757e-15,
+        "predicted_std_max_abs_error": 7.93809462606987e-15,
+        "predicted_validity_max_abs_error": 1.1102230246251565e-16,
+        "expected_information_max_abs_error": 6.776263578034403e-21,
+        "acquisition_max_abs_error": 5.929230630780102e-21
+      },
+      "selected": {
+        "candidate_id": "hold_seed42_r003_p00129",
+        "protocol": {
+          "grammar": "hold",
+          "segments": [
+            {
+              "mode": "I",
+              "duration_s": 211.91737464523484,
+              "coeff": [
+                -7.169596619310917
+              ]
+            },
+            {
+              "mode": "I",
+              "duration_s": 344.4054189962878,
+              "coeff": [
+                -2.999298853345607
+              ]
+            },
+            {
+              "mode": "V",
+              "duration_s": 43.67720635847739,
+              "coeff": [
+                3.7830945929874846
+              ]
+            }
+          ],
+          "observation_time_s": 600.0
+        },
+        "observation_time_s": 600.0,
+        "ga_generation": 2,
+        "operator": "duration",
+        "parents": [
+          "da122c8d5edb5aa2b00db495adbb68088dd1050134a9ab12e11113b8ff474474"
+        ],
+        "acquisition": 5.474511376188509e-06,
+        "expected_information_nats": 6.6535933127472554e-06,
+        "predicted_validity": 0.8227902005522628,
+        "predicted_features": [
+          0.06804256868752911,
+          3.847408075127005,
+          0.0028452417510613564,
+          0.0026836209052520437
+        ],
+        "predicted_feature_std": [
+          0.09950277306419723,
+          0.3519910893637011,
+          0.004164191243387284,
+          0.0039333977685839855
+        ],
+        "novelty": 0.02632319629267812,
+        "selection_reason": "expected_hypothesis_information"
+      },
+      "selected_exact_rank": 1,
+      "selected_information_only_rank": 68,
+      "selected_validity_only_rank": 37,
+      "runner_up_acquisition": 5.453613236033627e-06,
+      "acquisition_margin_to_runner_up": 2.089814015488221e-08,
+      "scenarios": {
+        "actual_global": {
+          "winner_candidate_id": "hold_seed42_r003_p00129",
+          "winner_protocol": {
+            "grammar": "hold",
+            "segments": [
+              {
+                "mode": "I",
+                "duration_s": 211.91737464523484,
+                "coeff": [
+                  -7.169596619310917
+                ]
+              },
+              {
+                "mode": "I",
+                "duration_s": 344.4054189962878,
+                "coeff": [
+                  -2.999298853345607
+                ]
+              },
+              {
+                "mode": "V",
+                "duration_s": 43.67720635847739,
+                "coeff": [
+                  3.7830945929874846
+                ]
+              }
+            ],
+            "observation_time_s": 600.0
+          },
+          "winner_readout_s": 600.0,
+          "winner_is_logged_selection": true,
+          "winner_actual_rank": 1,
+          "winner_expected_information_nats": 6.6535933127472554e-06,
+          "winner_acquisition": 5.474511376188509e-06,
+          "winner_predicted_validity": 0.8227902005522628,
+          "actual_selection_scenario_rank": 1,
+          "actual_selection_expected_information_nats": 6.6535933127472554e-06,
+          "actual_selection_acquisition": 5.474511376188509e-06,
+          "winner_forecast_feature_mean": [
+            0.06804256868752911,
+            3.847408075127005,
+            0.0028452417510613564,
+            0.0026836209052520437
+          ],
+          "winner_forecast_feature_std": [
+            0.09950277306419723,
+            0.3519910893637011,
+            0.004164191243387284,
+            0.0039333977685839855
+          ]
+        },
+        "equal_weight_global": {
+          "winner_candidate_id": "hold_seed42_r003_p00173",
+          "winner_protocol": {
+            "grammar": "hold",
+            "segments": [
+              {
+                "mode": "I",
+                "duration_s": 91.68958987726796,
+                "coeff": [
+                  -3.799002223989964
+                ]
+              },
+              {
+                "mode": "V",
+                "duration_s": 146.25903091152486,
+                "coeff": [
+                  3.75198775416167
+                ]
+              },
+              {
+                "mode": "I",
+                "duration_s": 38.68560300071357,
+                "coeff": [
+                  -4.449999430006798
+                ]
+              },
+              {
+                "mode": "I",
+                "duration_s": 140.76522537383389,
+                "coeff": [
+                  -5.028877699755348
+                ]
+              },
+              {
+                "mode": "I",
+                "duration_s": 120.0483794280606,
+                "coeff": [
+                  -5.710333914225064
+                ]
+              },
+              {
+                "mode": "I",
+                "duration_s": 62.5521714085992,
+                "coeff": [
+                  -0.5690316723055275
+                ]
+              }
+            ],
+            "observation_time_s": 150.0
+          },
+          "winner_readout_s": 150.0,
+          "winner_is_logged_selection": false,
+          "winner_actual_rank": 37,
+          "winner_expected_information_nats": 0.42523282532819073,
+          "winner_acquisition": 0.35452716563747944,
+          "winner_predicted_validity": 0.8337248314822795,
+          "actual_selection_scenario_rank": 3,
+          "actual_selection_expected_information_nats": 0.41265211586072137,
+          "actual_selection_acquisition": 0.33952611716735853,
+          "winner_forecast_feature_mean": [
+            6.2805790877713354,
+            3.920468586140801,
+            0.010955359631179907,
+            0.011476146387850501
+          ],
+          "winner_forecast_feature_std": [
+            4.162640408789501,
+            1.368553857677987,
+            0.016139531600300377,
+            0.016004056330242777
+          ]
+        },
+        "focus_c042": {
+          "winner_candidate_id": "hold_seed42_r003_p00129",
+          "winner_protocol": {
+            "grammar": "hold",
+            "segments": [
+              {
+                "mode": "I",
+                "duration_s": 211.91737464523484,
+                "coeff": [
+                  -7.169596619310917
+                ]
+              },
+              {
+                "mode": "I",
+                "duration_s": 344.4054189962878,
+                "coeff": [
+                  -2.999298853345607
+                ]
+              },
+              {
+                "mode": "V",
+                "duration_s": 43.67720635847739,
+                "coeff": [
+                  3.7830945929874846
+                ]
+              }
+            ],
+            "observation_time_s": 600.0
+          },
+          "winner_readout_s": 600.0,
+          "winner_is_logged_selection": true,
+          "winner_actual_rank": 1,
+          "winner_expected_information_nats": 5.419258734523452e-06,
+          "winner_acquisition": 4.458912981023153e-06,
+          "winner_predicted_validity": 0.8227902005522628,
+          "actual_selection_scenario_rank": 1,
+          "actual_selection_expected_information_nats": 5.419258734523452e-06,
+          "actual_selection_acquisition": 4.458912981023153e-06,
+          "winner_forecast_feature_mean": [
+            0.06804256868752911,
+            3.847408075127005,
+            0.0028452417510613564,
+            0.0026836209052520437
+          ],
+          "winner_forecast_feature_std": [
+            0.09950277306419723,
+            0.3519910893637011,
+            0.004164191243387284,
+            0.0039333977685839855
+          ]
+        },
+        "focus_c008": {
+          "winner_candidate_id": "hold_seed42_r003_p00129",
+          "winner_protocol": {
+            "grammar": "hold",
+            "segments": [
+              {
+                "mode": "I",
+                "duration_s": 211.91737464523484,
+                "coeff": [
+                  -7.169596619310917
+                ]
+              },
+              {
+                "mode": "I",
+                "duration_s": 344.4054189962878,
+                "coeff": [
+                  -2.999298853345607
+                ]
+              },
+              {
+                "mode": "V",
+                "duration_s": 43.67720635847739,
+                "coeff": [
+                  3.7830945929874846
+                ]
+              }
+            ],
+            "observation_time_s": 600.0
+          },
+          "winner_readout_s": 600.0,
+          "winner_is_logged_selection": true,
+          "winner_actual_rank": 1,
+          "winner_expected_information_nats": 6.661178852568994e-06,
+          "winner_acquisition": 5.480752684019735e-06,
+          "winner_predicted_validity": 0.8227902005522628,
+          "actual_selection_scenario_rank": 1,
+          "actual_selection_expected_information_nats": 6.661178852568994e-06,
+          "actual_selection_acquisition": 5.480752684019735e-06,
+          "winner_forecast_feature_mean": [
+            0.06804256868752911,
+            3.847408075127005,
+            0.0028452417510613564,
+            0.0026836209052520437
+          ],
+          "winner_forecast_feature_std": [
+            0.09950277306419723,
+            0.3519910893637011,
+            0.004164191243387284,
+            0.0039333977685839855
+          ]
+        },
+        "focus_charge_gated": {
+          "winner_candidate_id": "hold_seed42_r003_p00169",
+          "winner_protocol": {
+            "grammar": "hold",
+            "segments": [
+              {
+                "mode": "I",
+                "duration_s": 449.7224499010795,
+                "coeff": [
+                  -6.330795604159569
+                ]
+              },
+              {
+                "mode": "I",
+                "duration_s": 96.30759021608343,
+                "coeff": [
+                  -5.710333914225064
+                ]
+              },
+              {
+                "mode": "I",
+                "duration_s": 53.969959882837074,
+                "coeff": [
+                  -0.5690316723055275
+                ]
+              }
+            ],
+            "observation_time_s": 300.0
+          },
+          "winner_readout_s": 300.0,
+          "winner_is_logged_selection": false,
+          "winner_actual_rank": 3,
+          "winner_expected_information_nats": 4.664167183493047e-07,
+          "winner_acquisition": 3.791859762836177e-07,
+          "winner_predicted_validity": 0.8129768110062493,
+          "actual_selection_scenario_rank": 2,
+          "actual_selection_expected_information_nats": 4.4397801424301373e-07,
+          "actual_selection_acquisition": 3.6530075937980467e-07,
+          "winner_forecast_feature_mean": [
+            0.06722949450278963,
+            3.8238545762096967,
+            0.0,
+            0.002661835041603298
+          ],
+          "winner_forecast_feature_std": [
+            0.09850202125306169,
+            0.3479124378816456,
+            0.0,
+            0.0039040312682576067
+          ]
+        },
+        "focus_memory": {
+          "winner_candidate_id": "hold_seed42_r003_p00129",
+          "winner_protocol": {
+            "grammar": "hold",
+            "segments": [
+              {
+                "mode": "I",
+                "duration_s": 211.91737464523484,
+                "coeff": [
+                  -7.169596619310917
+                ]
+              },
+              {
+                "mode": "I",
+                "duration_s": 344.4054189962878,
+                "coeff": [
+                  -2.999298853345607
+                ]
+              },
+              {
+                "mode": "V",
+                "duration_s": 43.67720635847739,
+                "coeff": [
+                  3.7830945929874846
+                ]
+              }
+            ],
+            "observation_time_s": 600.0
+          },
+          "winner_readout_s": 600.0,
+          "winner_is_logged_selection": true,
+          "winner_actual_rank": 1,
+          "winner_expected_information_nats": 7.89360183740849e-07,
+          "winner_acquisition": 6.494778238881042e-07,
+          "winner_predicted_validity": 0.8227902005522628,
+          "actual_selection_scenario_rank": 1,
+          "actual_selection_expected_information_nats": 7.89360183740849e-07,
+          "actual_selection_acquisition": 6.494778238881042e-07,
+          "winner_forecast_feature_mean": [
+            0.06804256868752911,
+            3.847408075127005,
+            0.0028452417510613564,
+            0.0026836209052520437
+          ],
+          "winner_forecast_feature_std": [
+            0.09950277306419723,
+            0.3519910893637011,
+            0.004164191243387284,
+            0.0039333977685839855
+          ]
+        }
+      }
+    },
+    {
+      "round": 4,
+      "campaign": "hold_seed42_information",
+      "training_programs": 15,
+      "eligible_training_programs": 10,
+      "candidate_count": 207,
+      "eligible_candidate_count": 187,
+      "hypothesis_names": [
+        "c042",
+        "c008",
+        "charge_gated",
+        "memory"
+      ],
+      "hypothesis_weights_before": [
+        1.987220126792338e-07,
+        0.999999749907871,
+        2.682884877256211e-08,
+        2.4541267325539955e-08
+      ],
+      "score_seed": 2000083,
+      "response_seed": 2000100,
+      "dkl_fit_seed": 4078,
+      "response_draws": 4,
+      "information_samples": 48,
+      "replay_error": {
+        "hypothesis_weight_max_abs_error": 0.0,
+        "predicted_mean_max_abs_error": 6.217248937900877e-15,
+        "predicted_std_max_abs_error": 5.162537064506978e-15,
+        "predicted_validity_max_abs_error": 1.1102230246251565e-16,
+        "expected_information_max_abs_error": 3.8116482626443515e-21,
+        "acquisition_max_abs_error": 2.752857078576476e-21
+      },
+      "selected": {
+        "candidate_id": "hold_seed42_r004_p00170",
+        "protocol": {
+          "grammar": "hold",
+          "segments": [
+            {
+              "mode": "I",
+              "duration_s": 547.4883189087157,
+              "coeff": [
+                -2.999298853345607
+              ]
+            },
+            {
+              "mode": "V",
+              "duration_s": 52.511681091284345,
+              "coeff": [
+                3.7830945929874846
+              ]
+            }
+          ],
+          "observation_time_s": 600.0
+        },
+        "observation_time_s": 600.0,
+        "ga_generation": 3,
+        "operator": "delete",
+        "parents": [
+          "4e5fd663879ee8a4a6c3f51b5e1fbcf34344d9bbd8198e28c5cd5821e737aa18"
+        ],
+        "acquisition": 1.6157083179396374e-06,
+        "expected_information_nats": 1.738301606963315e-06,
+        "predicted_validity": 0.9294752484076461,
+        "predicted_features": [
+          0.04574628212883915,
+          3.3254250891952064,
+          0.002168627807921312,
+          0.002060563567509982
+        ],
+        "predicted_feature_std": [
+          0.0695534100554057,
+          0.23684366345446942,
+          0.003231818544674577,
+          0.0030463551789275383
+        ],
+        "novelty": 0.1221122921780203,
+        "selection_reason": "expected_hypothesis_information"
+      },
+      "selected_exact_rank": 1,
+      "selected_information_only_rank": 43,
+      "selected_validity_only_rank": 10,
+      "runner_up_acquisition": 1.613326020231906e-06,
+      "acquisition_margin_to_runner_up": 2.3822977077314107e-09,
+      "scenarios": {
+        "actual_global": {
+          "winner_candidate_id": "hold_seed42_r004_p00170",
+          "winner_protocol": {
+            "grammar": "hold",
+            "segments": [
+              {
+                "mode": "I",
+                "duration_s": 547.4883189087157,
+                "coeff": [
+                  -2.999298853345607
+                ]
+              },
+              {
+                "mode": "V",
+                "duration_s": 52.511681091284345,
+                "coeff": [
+                  3.7830945929874846
+                ]
+              }
+            ],
+            "observation_time_s": 600.0
+          },
+          "winner_readout_s": 600.0,
+          "winner_is_logged_selection": true,
+          "winner_actual_rank": 1,
+          "winner_expected_information_nats": 1.738301606963315e-06,
+          "winner_acquisition": 1.6157083179396374e-06,
+          "winner_predicted_validity": 0.9294752484076461,
+          "actual_selection_scenario_rank": 1,
+          "actual_selection_expected_information_nats": 1.738301606963315e-06,
+          "actual_selection_acquisition": 1.6157083179396374e-06,
+          "winner_forecast_feature_mean": [
+            0.04574628212883915,
+            3.3254250891952064,
+            0.002168627807921312,
+            0.002060563567509982
+          ],
+          "winner_forecast_feature_std": [
+            0.0695534100554057,
+            0.23684366345446942,
+            0.003231818544674577,
+            0.0030463551789275383
+          ]
+        },
+        "equal_weight_global": {
+          "winner_candidate_id": "hold_seed42_r004_p00170",
+          "winner_protocol": {
+            "grammar": "hold",
+            "segments": [
+              {
+                "mode": "I",
+                "duration_s": 547.4883189087157,
+                "coeff": [
+                  -2.999298853345607
+                ]
+              },
+              {
+                "mode": "V",
+                "duration_s": 52.511681091284345,
+                "coeff": [
+                  3.7830945929874846
+                ]
+              }
+            ],
+            "observation_time_s": 600.0
+          },
+          "winner_readout_s": 600.0,
+          "winner_is_logged_selection": true,
+          "winner_actual_rank": 1,
+          "winner_expected_information_nats": 0.30634973303062313,
+          "winner_acquisition": 0.2847444942082545,
+          "winner_predicted_validity": 0.9294752484076461,
+          "actual_selection_scenario_rank": 1,
+          "actual_selection_expected_information_nats": 0.30634973303062313,
+          "actual_selection_acquisition": 0.2847444942082545,
+          "winner_forecast_feature_mean": [
+            0.04574628212883915,
+            3.3254250891952064,
+            0.002168627807921312,
+            0.002060563567509982
+          ],
+          "winner_forecast_feature_std": [
+            0.0695534100554057,
+            0.23684366345446942,
+            0.003231818544674577,
+            0.0030463551789275383
+          ]
+        },
+        "focus_c042": {
+          "winner_candidate_id": "hold_seed42_r004_p00170",
+          "winner_protocol": {
+            "grammar": "hold",
+            "segments": [
+              {
+                "mode": "I",
+                "duration_s": 547.4883189087157,
+                "coeff": [
+                  -2.999298853345607
+                ]
+              },
+              {
+                "mode": "V",
+                "duration_s": 52.511681091284345,
+                "coeff": [
+                  3.7830945929874846
+                ]
+              }
+            ],
+            "observation_time_s": 600.0
+          },
+          "winner_readout_s": 600.0,
+          "winner_is_logged_selection": true,
+          "winner_actual_rank": 1,
+          "winner_expected_information_nats": 1.5237308044843142e-06,
+          "winner_acquisition": 1.4162700680044403e-06,
+          "winner_predicted_validity": 0.9294752484076461,
+          "actual_selection_scenario_rank": 1,
+          "actual_selection_expected_information_nats": 1.5237308044843142e-06,
+          "actual_selection_acquisition": 1.4162700680044403e-06,
+          "winner_forecast_feature_mean": [
+            0.04574628212883915,
+            3.3254250891952064,
+            0.002168627807921312,
+            0.002060563567509982
+          ],
+          "winner_forecast_feature_std": [
+            0.0695534100554057,
+            0.23684366345446942,
+            0.003231818544674577,
+            0.0030463551789275383
+          ]
+        },
+        "focus_c008": {
+          "winner_candidate_id": "hold_seed42_r004_p00170",
+          "winner_protocol": {
+            "grammar": "hold",
+            "segments": [
+              {
+                "mode": "I",
+                "duration_s": 547.4883189087157,
+                "coeff": [
+                  -2.999298853345607
+                ]
+              },
+              {
+                "mode": "V",
+                "duration_s": 52.511681091284345,
+                "coeff": [
+                  3.7830945929874846
+                ]
+              }
+            ],
+            "observation_time_s": 600.0
+          },
+          "winner_readout_s": 600.0,
+          "winner_is_logged_selection": true,
+          "winner_actual_rank": 1,
+          "winner_expected_information_nats": 1.7390645726626087e-06,
+          "winner_acquisition": 1.616417475672515e-06,
+          "winner_predicted_validity": 0.9294752484076461,
+          "actual_selection_scenario_rank": 1,
+          "actual_selection_expected_information_nats": 1.7390645726626087e-06,
+          "actual_selection_acquisition": 1.616417475672515e-06,
+          "winner_forecast_feature_mean": [
+            0.04574628212883915,
+            3.3254250891952064,
+            0.002168627807921312,
+            0.002060563567509982
+          ],
+          "winner_forecast_feature_std": [
+            0.0695534100554057,
+            0.23684366345446942,
+            0.003231818544674577,
+            0.0030463551789275383
+          ]
+        },
+        "focus_charge_gated": {
+          "winner_candidate_id": "hold_seed42_r004_p00053",
+          "winner_protocol": {
+            "grammar": "hold",
+            "segments": [
+              {
+                "mode": "I",
+                "duration_s": 113.53952910724206,
+                "coeff": [
+                  -0.9134377891953864
+                ]
+              },
+              {
+                "mode": "V",
+                "duration_s": 110.04608044436594,
+                "coeff": [
+                  3.515849432978221
+                ]
+              },
+              {
+                "mode": "I",
+                "duration_s": 155.27093497440165,
+                "coeff": [
+                  -2.661268179607431
+                ]
+              },
+              {
+                "mode": "V",
+                "duration_s": 59.50229278156364,
+                "coeff": [
+                  3.5326722938149318
+                ]
+              },
+              {
+                "mode": "V",
+                "duration_s": 161.64116269242672,
+                "coeff": [
+                  3.8487560570449495
+                ]
+              }
+            ],
+            "observation_time_s": 600.0
+          },
+          "winner_readout_s": 600.0,
+          "winner_is_logged_selection": false,
+          "winner_actual_rank": 148,
+          "winner_expected_information_nats": 1.0445247293932815e-07,
+          "winner_acquisition": 7.87073440025037e-08,
+          "winner_predicted_validity": 0.7535230309790879,
+          "actual_selection_scenario_rank": 37,
+          "actual_selection_expected_information_nats": 9.697953395981503e-08,
+          "actual_selection_acquisition": 9.014007641775682e-08,
+          "winner_forecast_feature_mean": [
+            4.334148643038146,
+            6.795169078898932,
+            0.03982582647362878,
+            0.03267037825002742
+          ],
+          "winner_forecast_feature_std": [
+            5.130410052237674,
+            3.2383195720617324,
+            0.03603841037275205,
+            0.033335641441473295
+          ]
+        },
+        "focus_memory": {
+          "winner_candidate_id": "hold_seed42_r004_p00170",
+          "winner_protocol": {
+            "grammar": "hold",
+            "segments": [
+              {
+                "mode": "I",
+                "duration_s": 547.4883189087157,
+                "coeff": [
+                  -2.999298853345607
+                ]
+              },
+              {
+                "mode": "V",
+                "duration_s": 52.511681091284345,
+                "coeff": [
+                  3.7830945929874846
+                ]
+              }
+            ],
+            "observation_time_s": 600.0
+          },
+          "winner_readout_s": 600.0,
+          "winner_is_logged_selection": true,
+          "winner_actual_rank": 1,
+          "winner_expected_information_nats": 1.1466172602477711e-07,
+          "winner_acquisition": 1.0657523627972916e-07,
+          "winner_predicted_validity": 0.9294752484076461,
+          "actual_selection_scenario_rank": 1,
+          "actual_selection_expected_information_nats": 1.1466172602477711e-07,
+          "actual_selection_acquisition": 1.0657523627972916e-07,
+          "winner_forecast_feature_mean": [
+            0.04574628212883915,
+            3.3254250891952064,
+            0.002168627807921312,
+            0.002060563567509982
+          ],
+          "winner_forecast_feature_std": [
+            0.0695534100554057,
+            0.23684366345446942,
+            0.003231818544674577,
+            0.0030463551789275383
+          ]
+        }
+      }
+    }
+  ]
+}

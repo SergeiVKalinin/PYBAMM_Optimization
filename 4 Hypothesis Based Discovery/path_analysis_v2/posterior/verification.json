@@ -1,0 +1,303 @@
+{
+  "run": "../../validation_v2/LIGHT_validation_results",
+  "source": "frozen_source_code_and_saved_journals",
+  "no_new_physics": true,
+  "n_evaluations": 20,
+  "n_initial": 12,
+  "n_eligible_initial": 7,
+  "n_active": 4,
+  "n_learning": 11,
+  "n_heldout_excluded": 4,
+  "initial_plans_have_no_hypothesis_state": true,
+  "source_hash_checks": {
+    "ah_actions.py": true,
+    "ah_features.py": true,
+    "ah_github.py": true,
+    "ah_grammar.py": true,
+    "ah_hypotheses.py": true,
+    "ah_physics.py": true,
+    "ah_reporting.py": true,
+    "ah_run.py": true,
+    "ah_search.py": true
+  },
+  "batch_snapshot_checks": [
+    {
+      "round": -1,
+      "n_learning": 0,
+      "max_weight_error": 0.0,
+      "max_log_evidence_error": 0.0,
+      "entropy_error": 0.0,
+      "n_observation_error": 0,
+      "run_snapshot_entropy_error": 0.0,
+      "weights_and_log_evidence_exactly_match": true,
+      "all_saved_history_numeric_fields_exact_via_ah_run_snapshot_formula": true,
+      "all_primary_snapshot_numbers_match_exactly_using_bank_snapshot_entropy": true
+    },
+    {
+      "round": 0,
+      "n_learning": 7,
+      "max_weight_error": 0.0,
+      "max_log_evidence_error": 0.0,
+      "entropy_error": 4.808436634973212e-17,
+      "n_observation_error": 0,
+      "run_snapshot_entropy_error": 0.0,
+      "weights_and_log_evidence_exactly_match": true,
+      "all_saved_history_numeric_fields_exact_via_ah_run_snapshot_formula": true,
+      "all_primary_snapshot_numbers_match_exactly_using_bank_snapshot_entropy": false
+    },
+    {
+      "round": 1,
+      "n_learning": 8,
+      "max_weight_error": 0.0,
+      "max_log_evidence_error": 0.0,
+      "entropy_error": 3.84485195417672e-17,
+      "n_observation_error": 0,
+      "run_snapshot_entropy_error": 0.0,
+      "weights_and_log_evidence_exactly_match": true,
+      "all_saved_history_numeric_fields_exact_via_ah_run_snapshot_formula": true,
+      "all_primary_snapshot_numbers_match_exactly_using_bank_snapshot_entropy": false
+    },
+    {
+      "round": 2,
+      "n_learning": 9,
+      "max_weight_error": 0.0,
+      "max_log_evidence_error": 0.0,
+      "entropy_error": 2.1568846968883504e-17,
+      "n_observation_error": 0,
+      "run_snapshot_entropy_error": 0.0,
+      "weights_and_log_evidence_exactly_match": true,
+      "all_saved_history_numeric_fields_exact_via_ah_run_snapshot_formula": true,
+      "all_primary_snapshot_numbers_match_exactly_using_bank_snapshot_entropy": false
+    },
+    {
+      "round": 3,
+      "n_learning": 10,
+      "max_weight_error": 0.0,
+      "max_log_evidence_error": 0.0,
+      "entropy_error": 3.52475820340932e-17,
+      "n_observation_error": 0,
+      "run_snapshot_entropy_error": 0.0,
+      "weights_and_log_evidence_exactly_match": true,
+      "all_saved_history_numeric_fields_exact_via_ah_run_snapshot_formula": true,
+      "all_primary_snapshot_numbers_match_exactly_using_bank_snapshot_entropy": false
+    },
+    {
+      "round": 4,
+      "n_learning": 11,
+      "max_weight_error": 0.0,
+      "max_log_evidence_error": 0.0,
+      "entropy_error": 1.5252734039445e-17,
+      "n_observation_error": 0,
+      "run_snapshot_entropy_error": 0.0,
+      "weights_and_log_evidence_exactly_match": true,
+      "all_saved_history_numeric_fields_exact_via_ah_run_snapshot_formula": true,
+      "all_primary_snapshot_numbers_match_exactly_using_bank_snapshot_entropy": false
+    }
+  ],
+  "plan_before_state_checks": [
+    {
+      "candidate_id": "hold_seed42_information_round001",
+      "stage": "active",
+      "max_weight_error": 0.0,
+      "max_log_evidence_error": 0.0,
+      "entropy_error": 0.0,
+      "n_observation_error": 0
+    },
+    {
+      "candidate_id": "hold_seed42_information_round002",
+      "stage": "active",
+      "max_weight_error": 0.0,
+      "max_log_evidence_error": 0.0,
+      "entropy_error": 0.0,
+      "n_observation_error": 0
+    },
+    {
+      "candidate_id": "hold_seed42_information_round003",
+      "stage": "active",
+      "max_weight_error": 0.0,
+      "max_log_evidence_error": 0.0,
+      "entropy_error": 0.0,
+      "n_observation_error": 0
+    },
+    {
+      "candidate_id": "hold_seed42_information_round004",
+      "stage": "active",
+      "max_weight_error": 0.0,
+      "max_log_evidence_error": 0.0,
+      "entropy_error": 0.0,
+      "n_observation_error": 0
+    },
+    {
+      "candidate_id": "hold_seed42_information_heldout000",
+      "stage": "heldout",
+      "max_weight_error": 0.0,
+      "max_log_evidence_error": 0.0,
+      "entropy_error": 0.0,
+      "n_observation_error": 0
+    },
+    {
+      "candidate_id": "hold_seed42_information_heldout001",
+      "stage": "heldout",
+      "max_weight_error": 0.0,
+      "max_log_evidence_error": 0.0,
+      "entropy_error": 0.0,
+      "n_observation_error": 0
+    },
+    {
+      "candidate_id": "hold_seed42_information_heldout002",
+      "stage": "heldout",
+      "max_weight_error": 0.0,
+      "max_log_evidence_error": 0.0,
+      "entropy_error": 0.0,
+      "n_observation_error": 0
+    },
+    {
+      "candidate_id": "hold_seed42_information_heldout003",
+      "stage": "heldout",
+      "max_weight_error": 0.0,
+      "max_log_evidence_error": 0.0,
+      "entropy_error": 0.0,
+      "n_observation_error": 0
+    }
+  ],
+  "logged_active_numeric_checks": [
+    {
+      "candidate_id": "hold_seed42_information_round001",
+      "realized_KL_error": 1.1101891433072664e-16,
+      "log_predictive_error": 0.0,
+      "prediction_mean_error": 0.0,
+      "prediction_std_error": 0.0,
+      "acquisition_equals_validity_times_expected_information_error": 0.0
+    },
+    {
+      "candidate_id": "hold_seed42_information_round002",
+      "realized_KL_error": 6.10627322225046e-16,
+      "log_predictive_error": 0.0,
+      "prediction_mean_error": 0.0,
+      "prediction_std_error": 0.0,
+      "acquisition_equals_validity_times_expected_information_error": 0.0
+    },
+    {
+      "candidate_id": "hold_seed42_information_round003",
+      "realized_KL_error": 2.775563914309996e-16,
+      "log_predictive_error": 0.0,
+      "prediction_mean_error": 0.0,
+      "prediction_std_error": 0.0,
+      "acquisition_equals_validity_times_expected_information_error": 0.0
+    },
+    {
+      "candidate_id": "hold_seed42_information_round004",
+      "realized_KL_error": 8.049118913765855e-16,
+      "log_predictive_error": 0.0,
+      "prediction_mean_error": 0.0,
+      "prediction_std_error": 0.0,
+      "acquisition_equals_validity_times_expected_information_error": 0.0
+    }
+  ],
+  "sequential_evidence_checks": [
+    {
+      "candidate_id": "hold_seed42_information_initial000",
+      "max_predictive_equals_evidence_increment_error": 4.440892098500626e-16
+    },
+    {
+      "candidate_id": "hold_seed42_information_initial001",
+      "max_predictive_equals_evidence_increment_error": 1.7763568394002505e-15
+    },
+    {
+      "candidate_id": "hold_seed42_information_initial002",
+      "max_predictive_equals_evidence_increment_error": 3.1086244689504383e-15
+    },
+    {
+      "candidate_id": "hold_seed42_information_initial003",
+      "max_predictive_equals_evidence_increment_error": 3.552713678800501e-15
+    },
+    {
+      "candidate_id": "hold_seed42_information_initial004",
+      "max_predictive_equals_evidence_increment_error": 3.9968028886505635e-15
+    },
+    {
+      "candidate_id": "hold_seed42_information_initial006",
+      "max_predictive_equals_evidence_increment_error": 6.8833827526759706e-15
+    },
+    {
+      "candidate_id": "hold_seed42_information_initial007",
+      "max_predictive_equals_evidence_increment_error": 7.105427357601002e-15
+    },
+    {
+      "candidate_id": "hold_seed42_information_round001",
+      "max_predictive_equals_evidence_increment_error": 4.6629367034256575e-15
+    },
+    {
+      "candidate_id": "hold_seed42_information_round002",
+      "max_predictive_equals_evidence_increment_error": 6.661338147750939e-15
+    },
+    {
+      "candidate_id": "hold_seed42_information_round003",
+      "max_predictive_equals_evidence_increment_error": 1.1324274851176597e-14
+    },
+    {
+      "candidate_id": "hold_seed42_information_round004",
+      "max_predictive_equals_evidence_increment_error": 4.884981308350689e-15
+    }
+  ],
+  "c008_threshold_crossings": {
+    "0.5": {
+      "candidate_id": "hold_seed42_information_initial001",
+      "stage": "initial",
+      "n_learning": 2,
+      "weight_c008": 0.981350075322042
+    },
+    "0.9": {
+      "candidate_id": "hold_seed42_information_initial001",
+      "stage": "initial",
+      "n_learning": 2,
+      "weight_c008": 0.981350075322042
+    },
+    "0.95": {
+      "candidate_id": "hold_seed42_information_initial001",
+      "stage": "initial",
+      "n_learning": 2,
+      "weight_c008": 0.981350075322042
+    },
+    "0.99": {
+      "candidate_id": "hold_seed42_information_initial002",
+      "stage": "initial",
+      "n_learning": 3,
+      "weight_c008": 0.9968179416728468
+    },
+    "0.999": {
+      "candidate_id": "hold_seed42_information_initial006",
+      "stage": "initial",
+      "n_learning": 6,
+      "weight_c008": 0.9995792877460856
+    },
+    "0.9999": {
+      "candidate_id": "hold_seed42_information_initial007",
+      "stage": "initial",
+      "n_learning": 7,
+      "weight_c008": 0.9999607485965873
+    },
+    "0.99999": {
+      "candidate_id": "hold_seed42_information_round001",
+      "stage": "active",
+      "n_learning": 8,
+      "weight_c008": 0.9999933242172473
+    },
+    "0.999999": {
+      "candidate_id": "hold_seed42_information_round003",
+      "stage": "active",
+      "n_learning": 10,
+      "weight_c008": 0.999999749907871
+    }
+  },
+  "c008_first_leading": {
+    "candidate_id": "hold_seed42_information_initial000",
+    "stage": "initial",
+    "n_learning": 1,
+    "weight_c008": 0.369689544621919
+  },
+  "initial_replay_semantics": "The intermediate initial states are a retrospective decomposition of the prespecified initial batch in journal order. The actual campaign fitted the bank after that batch; these states did not select the initial programs.",
+  "information_semantics": "Expected information is the pre-simulation Monte Carlo estimate; realized_model_KL is KL(posterior_after || posterior_before). Entropy drop is different for an individual observation.",
+  "inference_scope": "Relative support within four recalibrated causal cumulative candidates, conditional on model set, priors and discrepancy; not truth probabilities for frozen manuscript coefficients.",
+  "entropy_roundoff_note": "ah_run stores entropy using log(weights); HypothesisBank.snapshot uses normalized log_weights. The values differ by at most 4.81e-17. Recomputing ah_run formula exactly reproduces all saved history entropies."
+}

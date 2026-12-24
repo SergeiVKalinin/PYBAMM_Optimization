@@ -1,0 +1,251 @@
+{
+  "schema_version": "light-path-review-1",
+  "scope": "Final completed LIGHT run; descriptive reconstruction, not a causal replay of a different whole campaign.",
+  "selected_probes": [
+    {
+      "round": 1,
+      "observation_time_s": 600.0,
+      "voltage_min_V": 3.656982610050494,
+      "voltage_max_V": 3.872055394897762,
+      "charging_current_peak_A": 7.169596619310916,
+      "current_min_A": -7.169596619310916,
+      "current_max_A": -2.999298853345607,
+      "net_charge_Ah": 0.7510353466015809,
+      "positive_charge_Ah": 0.7510353466015809,
+      "gross_mAh": 3.517137926500693,
+      "features": [
+        0.0,
+        3.504351083511265,
+        0.0,
+        0.0
+      ],
+      "expected_information_nats": 0.00025188055430032944,
+      "feasibility_weighted_score_nats": 0.0001974253119764565,
+      "predicted_validity": 0.7838052942390173,
+      "realized_information_nats": 2.078063780675631e-05,
+      "hypothesis_means_transformed_y": [
+        0.0,
+        1.8155411711190999,
+        0.0,
+        0.0
+      ],
+      "hypothesis_stds_transformed_y": [
+        1.015759789239163,
+        0.450154987820598,
+        1.4011869960970018,
+        1.4231970069412891
+      ],
+      "program": {
+        "grammar": "hold",
+        "segments": [
+          {
+            "mode": "I",
+            "duration_s": 215.9759691919517,
+            "coeff": [
+              -7.169596619310917
+            ]
+          },
+          {
+            "mode": "I",
+            "duration_s": 351.41983486219954,
+            "coeff": [
+              -2.999298853345607
+            ]
+          },
+          {
+            "mode": "V",
+            "duration_s": 32.60419594584879,
+            "coeff": [
+              3.7830945929874846
+            ]
+          }
+        ],
+        "observation_time_s": 600.0
+      }
+    },
+    {
+      "round": 2,
+      "observation_time_s": 300.0,
+      "voltage_min_V": 3.659874540099193,
+      "voltage_max_V": 3.8870981326283496,
+      "charging_current_peak_A": 7.354728977457695,
+      "current_min_A": -7.354728977457695,
+      "current_max_A": -2.999298853345607,
+      "net_charge_Ah": 0.5256964310279288,
+      "positive_charge_Ah": 0.5256964310279288,
+      "gross_mAh": 2.670189765457086,
+      "features": [
+        0.0,
+        2.828680556535008,
+        0.0,
+        0.0
+      ],
+      "expected_information_nats": 5.692362903639961e-05,
+      "feasibility_weighted_score_nats": 4.554174022576487e-05,
+      "predicted_validity": 0.8000498386468538,
+      "realized_information_nats": 2.9431747178736477e-06,
+      "hypothesis_means_transformed_y": [
+        0.0,
+        1.5887745540291112,
+        0.0,
+        0.0
+      ],
+      "hypothesis_stds_transformed_y": [
+        1.0697971596644766,
+        0.43184754294933375,
+        1.4110648914985928,
+        1.4309715052441143
+      ],
+      "program": {
+        "grammar": "hold",
+        "segments": [
+          {
+            "mode": "I",
+            "duration_s": 227.92639702817874,
+            "coeff": [
+              -7.354728977457695
+            ]
+          },
+          {
+            "mode": "I",
+            "duration_s": 372.07360297182123,
+            "coeff": [
+              -2.999298853345607
+            ]
+          }
+        ],
+        "observation_time_s": 300.0
+      }
+    },
+    {
+      "round": 3,
+      "observation_time_s": 600.0,
+      "voltage_min_V": 3.656982610050494,
+      "voltage_max_V": 3.8696943410770928,
+      "charging_current_peak_A": 7.169596619310916,
+      "current_min_A": -7.169596619310916,
+      "current_max_A": -2.999298853345607,
+      "net_charge_Ah": 0.7472459067444087,
+      "positive_charge_Ah": 0.7472459067444087,
+      "gross_mAh": 3.4768888859311566,
+      "features": [
+        0.0,
+        3.494818922116794,
+        0.0,
+        0.0
+      ],
+      "expected_information_nats": 6.6535933127472554e-06,
+      "feasibility_weighted_score_nats": 5.474511376188509e-06,
+      "predicted_validity": 0.8227902005522628,
+      "realized_information_nats": 7.990214554677821e-07,
+      "hypothesis_means_transformed_y": [
+        0.0,
+        1.7521909623416387,
+        0.0,
+        0.0
+      ],
+      "hypothesis_stds_transformed_y": [
+        1.0908445411075292,
+        0.4243603734965148,
+        1.4024316217100858,
+        1.4208441514508858
+      ],
+      "program": {
+        "grammar": "hold",
+        "segments": [
+          {
+            "mode": "I",
+            "duration_s": 211.91737464523484,
+            "coeff": [
+              -7.169596619310917
+            ]
+          },
+          {
+            "mode": "I",
+            "duration_s": 344.4054189962878,
+            "coeff": [
+              -2.999298853345607
+            ]
+          },
+          {
+            "mode": "V",
+            "duration_s": 43.67720635847739,
+            "coeff": [
+              3.7830945929874846
+            ]
+          }
+        ],
+        "observation_time_s": 600.0
+      }
+    },
+    {
+      "round": 4,
+      "observation_time_s": 600.0,
+      "voltage_min_V": 3.578215488215795,
+      "voltage_max_V": 3.7830945929874855,
+      "charging_current_peak_A": 6.00866948200351,
+      "current_min_A": -6.00866948200351,
+      "current_max_A": -2.999298853345607,
+      "net_charge_Ah": 0.5255834489816308,
+      "positive_charge_Ah": 0.5255834489816308,
+      "gross_mAh": 1.7513964336368189,
+      "features": [
+        0.0,
+        1.9109787275668042,
+        0.0,
+        0.0
+      ],
+      "expected_information_nats": 1.738301606963315e-06,
+      "feasibility_weighted_score_nats": 1.6157083179396374e-06,
+      "predicted_validity": 0.9294752484076461,
+      "realized_information_nats": 9.727285373648977e-08,
+      "hypothesis_means_transformed_y": [
+        0.0,
+        1.2289662314276335,
+        0.0,
+        0.0
+      ],
+      "hypothesis_stds_transformed_y": [
+        1.1274272517968937,
+        0.40317189910878554,
+        1.4099872607678472,
+        1.4269141341651548
+      ],
+      "program": {
+        "grammar": "hold",
+        "segments": [
+          {
+            "mode": "I",
+            "duration_s": 547.4883189087157,
+            "coeff": [
+              -2.999298853345607
+            ]
+          },
+          {
+            "mode": "V",
+            "duration_s": 52.511681091284345,
+            "coeff": [
+              3.7830945929874846
+            ]
+          }
+        ],
+        "observation_time_s": 600.0
+      }
+    }
+  ],
+  "visual_recommendation": [
+    "Panel A: posterior weights on log10 scale after each eligible observation; visibly separate prior, prespecified initialization, and four adaptive observations. Show C008 residual alternatives or odds in an inset so saturation remains legible.",
+    "Panel B: four selected actual I/V histories with vertical readout markers, same axes across rounds; distinguish current-command and voltage-command segments with modest shading; include physical-response Vmax and deliveredQ labels.",
+    "Panel C: realized hypothesis feature or frozen structural-score matrix with four adaptive rows; show that C042,charge_gate,memory are exactlyzero for all4 whileC008 ispositive. Use eachdescriptorownunits ratherthancomparingrawheatmapmagnitudes.",
+    "Panel D: expected information, validity-weighted selectionscore, and realizedposteriorKL on logscale; labelthemseparately, do notcallrealizedKL entropyreduction.",
+    "Optional candidatepool scatter expectedinfo vsvaliditywithchosenmarked, coloredreadout, toshowphysicsfeasibilitytradeoff. Counterfactual rescoring mustretainpoolandDKL explicitly."
+  ],
+  "framing": [
+    "Initialization already made C008 dominant; adaptive rounds reinforced existing preference rather than discovering a new leadingmodel.",
+    "Every selected observedprefix has Vmax belowC042 onset~3.9845V, charge below1.5Ah, and no positivevoltageexcessabove4V. Otherthree structuralmeans arezero, but theirGaussian discrepancy distributionsare notpointmassesatzero.",
+    "Acquisitionoptimizesinformationaboutmodelidentity weightedbycompletion, not C008predictionmagnitude. Modelprobabilityisbelief, not directalgorithmquota or utility.",
+    "No changingHYPOTHESIS_FOCUS occurred; campaignfocusglobalallrounds. Claimsaboutwhichhypothesiscausedspecificgene changes requirecounterfactualreplays, not onlycorrelatedtimehistory.",
+    "Small absolute information and nearrepeatedwaveforms showconcentrated exploration inthispilot; theydonotprove efficiency overrandomorperformance-drivenpolicies.",
+    "A globalmodelposteriorcanbeconfidentwithinmisspecifiedbank; heldoutadequacyremainsinsufficient andleadingC008errorfailsconfiguredscreen."
+  ]
+}
