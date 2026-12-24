@@ -1,0 +1,22 @@
+{
+  "split_artifacts": [
+    {
+      "original_path": "proposals.jsonl",
+      "original_bytes": 49021555,
+      "sha256": "e2a56bb57230f996687e94fb947042e91a3fc4fb086e7d7b0ef1f472e7628571",
+      "reconstruction": "Concatenate the listed parts in order as binary bytes, then verify sha256.",
+      "parts": [
+        {
+          "path": "proposals.jsonl.part0000",
+          "bytes": 41943040,
+          "sha256": "71984cdc2b816440cebbdab16f498b00b430f99d0ec331cb916f58dd9356549e"
+        },
+        {
+          "path": "proposals.jsonl.part0001",
+          "bytes": 7078515,
+          "sha256": "f3131a00769b3b4f029e9875376f13bda94ebec0ef4b75c35690855bfe9d1c19"
+        }
+      ]
+    }
+  ]
+}
