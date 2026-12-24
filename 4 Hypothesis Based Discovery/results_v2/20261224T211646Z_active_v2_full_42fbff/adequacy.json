@@ -1,0 +1,65 @@
+{
+  "scope": "Held out from each campaign's fitted hypotheses; not independent cell-population replicates",
+  "outcome_units": "y = log1p(gross deposition at planned readout [mAh] / damage_scale_mAh)",
+  "conditioning": "Measured waveform features; hypothesis parameters frozen at the end of adaptive learning",
+  "predictive_interval_level": 0.9,
+  "predictive_interval_method": "Central quantiles of draws from the integrated positive-slope predictive law",
+  "predictive_draws_per_model": 2048,
+  "likelihood_support_note": "The Gaussian working discrepancy on transformed damage permits negative predictive values; below-zero probability is reported as a model-adequacy diagnostic.",
+  "campaigns": {
+    "hold_seed42_information": {
+      "n_unique_training_programs": 82,
+      "n_unique_eligible_heldout_programs": 16,
+      "excluded_training_overlap": 0,
+      "relative_model_probabilities": {
+        "c042": 4.263184092105554e-30,
+        "c008": 1.0,
+        "charge_gated": 1.8933261546932803e-41,
+        "memory": 8.93446448823116e-41
+      },
+      "model_checks": {
+        "c042": {
+          "n": 16,
+          "mean_log_predictive_density": -1.46068936790931,
+          "rmse_transformed_damage": 1.021870735648455,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 0.875,
+          "mean_predictive_probability_below_zero": 0.23187255859375,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        },
+        "c008": {
+          "n": 16,
+          "mean_log_predictive_density": -0.695881331827463,
+          "rmse_transformed_damage": 0.48525637119080944,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 0.875,
+          "mean_predictive_probability_below_zero": 0.010162353515625,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        },
+        "charge_gated": {
+          "n": 16,
+          "mean_log_predictive_density": -2.0463148447776804,
+          "rmse_transformed_damage": 1.7660344536712393,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 1.0,
+          "mean_predictive_probability_below_zero": 0.406402587890625,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        },
+        "memory": {
+          "n": 16,
+          "mean_log_predictive_density": -2.0124855729451006,
+          "rmse_transformed_damage": 1.7104603876522435,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 0.9375,
+          "mean_predictive_probability_below_zero": 0.416351318359375,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        }
+      },
+      "interpretation": "Relative posterior concentration is not a predictive-adequacy test.",
+      "predictive_sampling_seed": 3060405990,
+      "max_abs_difference_from_logged_predictive_mean": 0.0
+    }
+  },
+  "eligible_heldout_rows_across_campaigns": 16,
+  "unique_heldout_physical_programs_across_campaigns": 16
+}

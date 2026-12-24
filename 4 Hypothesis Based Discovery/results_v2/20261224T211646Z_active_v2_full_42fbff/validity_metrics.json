@@ -1,0 +1,29 @@
+{
+  "scope": "Unique held-out programs within each campaign; model frozen before held-out outcomes",
+  "target": "Valid completed probe with an eligible damage observation",
+  "forecast_model": "Regularized Bayesian logistic validity model using command summaries and DKL latent features; Laplace predictive approximation",
+  "calibrated": false,
+  "interpretation": "Descriptive held-out checks, not a calibrated cell-population failure probability. Small held-out samples cannot establish calibration.",
+  "log_score_clip_epsilon": 1e-12,
+  "response_interval": "q05 to q95 of the conditional completed-response forecast",
+  "response_interval_roundoff_tolerance": "1e-9 * max(1, abs(observed feature))",
+  "campaigns": {
+    "hold_seed42_information": {
+      "n_unique_heldout_programs": 16,
+      "n_validity_scored": 16,
+      "n_missing_or_invalid_validity_forecasts": 0,
+      "n_completed_response_scored": 16,
+      "n_missing_or_malformed_eligible_response_forecasts": 0,
+      "excluded_training_overlap": 0,
+      "small_sample": true,
+      "calibrated": false,
+      "brier_score": 0.0564138538061863,
+      "mean_log_predictive_density": -0.2545370495259547,
+      "log_loss": 0.2545370495259547,
+      "mean_predicted_validity": 0.7810002338187839,
+      "observed_valid_fraction": 1.0,
+      "n_actual_valid": 16,
+      "n_actual_invalid": 0
+    }
+  }
+}

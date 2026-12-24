@@ -1,0 +1,149 @@
+{
+  "hold_seed42_information": {
+    "scope": "Separate F2-memory versus F1-instantaneous scalar-dose diagnostic; not part of acquisition or the four-model posterior",
+    "calibration": "Identical zero-intercept positive-slope NIG law and feature scale for both alternatives",
+    "n_unique_training_programs": 82,
+    "n_unique_eligible_heldout_programs": 16,
+    "excluded_training": {
+      "ineligible_or_nonfinite": 0,
+      "duplicate": 0,
+      "wrong_stage": 0
+    },
+    "excluded_heldout": {
+      "ineligible_or_nonfinite": 0,
+      "duplicate": 0,
+      "wrong_stage": 0
+    },
+    "excluded_training_overlap": 0,
+    "mean_log_predictive_density_memory_minus_instantaneous": -0.11179639213856948,
+    "model_checks": {
+      "memory_F2": {
+        "n": 16,
+        "mean_log_predictive_density": -2.0124855729451006,
+        "rmse_transformed_damage": 1.7104603876522435,
+        "predictive_interval_level": 0.9,
+        "predictive_interval_coverage": 0.875,
+        "mean_predictive_probability_below_zero": 0.40380859375,
+        "interpretation": "Descriptive predictive checks, not proof that a model is physically true.",
+        "coefficient": {
+          "hypothesis": "memory",
+          "untruncated_location": [
+            4.835610485100212
+          ],
+          "untruncated_covariance_factor": [
+            [
+              1.7271052468400345
+            ]
+          ],
+          "inverse_gamma_shape": 43.5,
+          "inverse_gamma_scale": 82.06801159845764,
+          "log_positive_slope_probability_untruncated": -0.004426039582565294,
+          "mean_intercept": 0.0,
+          "mean_positive_slope": 4.85976228778609,
+          "positive_slope_95pct_interval": [
+            1.3765132375929094,
+            8.42698801731274
+          ]
+        }
+      },
+      "instantaneous_F1": {
+        "n": 16,
+        "mean_log_predictive_density": -1.9006891808065312,
+        "rmse_transformed_damage": 1.5345620693940203,
+        "predictive_interval_level": 0.9,
+        "predictive_interval_coverage": 0.8125,
+        "mean_predictive_probability_below_zero": 0.38232421875,
+        "interpretation": "Descriptive predictive checks, not proof that a model is physically true.",
+        "coefficient": {
+          "hypothesis": "memory",
+          "untruncated_location": [
+            4.97269191966576
+          ],
+          "untruncated_covariance_factor": [
+            [
+              1.0076528580574693
+            ]
+          ],
+          "inverse_gamma_shape": 43.5,
+          "inverse_gamma_scale": 76.56753599968475,
+          "log_positive_slope_probability_untruncated": -0.00016802573511507407,
+          "mean_intercept": 0.0,
+          "mean_positive_slope": 4.973590329421539,
+          "positive_slope_95pct_interval": [
+            2.3294899855806985,
+            7.619852315041453
+          ]
+        }
+      }
+    },
+    "paired_heldout_log_predictive_differences": [
+      {
+        "physical_program_key": "04b303344cd3e5ebfc5d463df8ff85f221f52f1784d3a0f9b495022a7207ef3b",
+        "memory_minus_instantaneous": -0.0062335203708037135
+      },
+      {
+        "physical_program_key": "de8b6255f3016f95111730fffa2efa753eb2e5e42e4f895f403557d4fcb3141a",
+        "memory_minus_instantaneous": 0.012195457326002135
+      },
+      {
+        "physical_program_key": "0e4db66d2e801b7832ae95fbcaa14871dd18bb78bebd385a056c2fb681b311d1",
+        "memory_minus_instantaneous": 0.0406415821408137
+      },
+      {
+        "physical_program_key": "4241602c2e3ab31da90f83eebf6c252e221df0825135c8b674aac9c1fd412997",
+        "memory_minus_instantaneous": -0.5095783611571347
+      },
+      {
+        "physical_program_key": "3c8306f630ee741d9fe8e41254da8a8d24e767687234e48ac1333da8503bc316",
+        "memory_minus_instantaneous": -0.03240334586636351
+      },
+      {
+        "physical_program_key": "dfc501faa92eb94dac852b61003cf81879dc0f9bd2794a90641ca1ef6020c4f8",
+        "memory_minus_instantaneous": -0.11926998525181487
+      },
+      {
+        "physical_program_key": "39cf96e12e77b19ce695dcc3abff8dc7d4f7fa95a28204ea5d6c42d262656d64",
+        "memory_minus_instantaneous": 0.05364165559159817
+      },
+      {
+        "physical_program_key": "8650faaf99a6e0ce622672840e870ce0ba685ac0e3325b8834e0236478eb0f64",
+        "memory_minus_instantaneous": -0.40993086864061823
+      },
+      {
+        "physical_program_key": "1afa135b104ae11b506141ce6697842658e67be5bb6f6e03f691d116144f1da1",
+        "memory_minus_instantaneous": -0.030600753248623658
+      },
+      {
+        "physical_program_key": "5713b6ad8121c7365a77fc57bfbf0cc0a26f6ebb9b1424ab49a2299c160792cd",
+        "memory_minus_instantaneous": -0.006740987828426803
+      },
+      {
+        "physical_program_key": "acd223650837a9c128e53100ad2a4e72ef169fb339f6353fcfa3248495dc27be",
+        "memory_minus_instantaneous": 0.051927071125016155
+      },
+      {
+        "physical_program_key": "d59998134bf51f3d6fbecdb14b83485afcf0111d3757c361d34d0ca07db1293a",
+        "memory_minus_instantaneous": -0.3540267124782026
+      },
+      {
+        "physical_program_key": "357d1f7990063b9f5fc3497533c00bf4f2f01d03402f5f1e30b814d0a990e6da",
+        "memory_minus_instantaneous": -0.01972651407961057
+      },
+      {
+        "physical_program_key": "9b386fe11317302d068e7862211bf2f03bdfe5c2e503fc07a294dd1928e9e528",
+        "memory_minus_instantaneous": -0.0163070842676194
+      },
+      {
+        "physical_program_key": "910009455215a8c764f49c5e4f99dc7b18626d8b89b7ceb8ec7827a068da5928",
+        "memory_minus_instantaneous": 0.041959124614911136
+      },
+      {
+        "physical_program_key": "f959740b5dc97f3abb0f872da35e30ca3ecab172672f2fc0da20d62577be1c0d",
+        "memory_minus_instantaneous": -0.48428903182623495
+      }
+    ],
+    "interpretation": "No independent memory-effect claim follows from the primary four-model winner alone.",
+    "F1_F2_correlation_all_scored_programs": 0.9982962226353304,
+    "status": "scored_on_heldout_programs"
+  }
+}
