@@ -236,6 +236,11 @@ def _extract_chunk(sol, sim, segment, grammar, index, context):
     return chunk
 
 
+def _readout_tolerance_s(duration):
+    """Numerical endpoint tolerance; never a physical extension of a probe."""
+    return max(1e-9, 32 * np.finfo(float).eps * max(1., abs(float(duration))))
+
+
 def evaluate_protocol(protocol, context, candidate_id=""):
     """Simulate one candidate and return (outcome record, full/partial traces)."""
     began = time.perf_counter()
@@ -251,7 +256,10 @@ def evaluate_protocol(protocol, context, candidate_id=""):
     if observation_rest<0: raise ValueError("observation_rest_s must be nonnegative")
     probe_duration = float(sum(s["duration_s"] for s in protocol["segments"]))
     observation_time = float(protocol.get("observation_time_s", probe_duration))
-    if not np.isfinite(observation_time) or not 0 < observation_time <= probe_duration:
+    readout_tolerance = _readout_tolerance_s(probe_duration)
+    if (not np.isfinite(probe_duration) or probe_duration <= 0
+            or not np.isfinite(observation_time) or observation_time <= 0
+            or observation_time > probe_duration + readout_tolerance):
         raise ValueError("A prescheduled observation_time_s must lie in (0, probe duration].")
     diagnostic_times = context.experiment.get(
         "diagnostic_readout_times_s",
@@ -261,7 +269,7 @@ def evaluate_protocol(protocol, context, candidate_id=""):
         observation_time,
         *context.experiment.get("readout_times_s", []),
         *diagnostic_times,
-    ] if np.isfinite(value) and 0 <= float(value) <= probe_duration))
+    ] if np.isfinite(value) and 0 <= float(value) <= probe_duration + readout_tolerance))
     segments=copy.deepcopy(protocol["segments"])
     if observation_rest>0:
         segments.append(constant_segment("I",observation_rest,0.,grammar,context.config))
@@ -310,7 +318,12 @@ def evaluate_protocol(protocol, context, candidate_id=""):
             # interprets t_interp as local step time and adds the carried clock.
             step_start = 0. if previous is None else float(previous.t[-1])
             local_readouts = np.asarray(requested_readouts, float) - step_start
-            local_readouts = local_readouts[(local_readouts >= 0.) & (local_readouts <= duration)]
+            local_readouts = local_readouts[(local_readouts >= -readout_tolerance)
+                                           & (local_readouts <= duration + readout_tolerance)]
+            # A 600 s plan can sum to 599.9999999999999 s in binary arithmetic.
+            # Map only that numerical endpoint onto the solver interval; keep
+            # the original waveform, readout and prospective action unchanged.
+            local_readouts = np.clip(local_readouts, 0., duration)
             output_times = np.unique(np.concatenate([
                 step.default_time_vector(sim.solver, duration), local_readouts,
             ]))
@@ -370,6 +383,7 @@ def evaluate_protocol(protocol, context, candidate_id=""):
         "feature_interval":"realized electrical trajectory through the prescheduled observation time",
         "feature_method":"causal voltage-current functionals; sampled realized response",
         "observation_time_s":observation_time,
+        "readout_boundary_tolerance_s":readout_tolerance,
         "requested_solver_readout_times_s":requested_readouts,
         "readout_sampling":"explicit IDAKLU output times added to each segment's regular grid",
         "gross_observation_mAh":np.nan,

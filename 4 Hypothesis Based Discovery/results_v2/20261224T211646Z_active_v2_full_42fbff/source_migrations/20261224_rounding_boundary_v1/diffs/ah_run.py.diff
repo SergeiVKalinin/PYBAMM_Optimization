@@ -1,0 +1,127 @@
+--- original/ah_run.py
++++ repaired/ah_run.py
+@@ -28,7 +28,7 @@
+     inference = default_inference_config()
+     inference.update(damage_scale_mAh=1., feature_scales=[1., 1., .1, .1])
+     return {
+-        "schema_version": "active-hypotheses-2.0", "notebook_version": "2.0.0",
++        "schema_version": "active-hypotheses-2.0", "notebook_version": "2.0.1",
+         "profile": profile, "run_id": run_id, "grammars": ["hold"], "seeds": [42],
+         "policies": ["information"],
+         "method": "GA+DKL expected hypothesis information",
+@@ -256,6 +256,33 @@
+     if dkl is not None:
+         value["dkl_diagnostics"] = dkl.diagnostics
+     return value
++
++
++def _replay_pending_action(plan, cid, campaign, round_index, bank, cfg, blocked):
++    """Reuse a durable prospective decision, never re-optimize it on resume."""
++    if (plan.get("candidate_id") != cid or plan.get("campaign") != campaign
++            or plan.get("stage") != "active" or int(plan.get("round", -1)) != round_index):
++        raise ValueError("Pending plan does not match the resumed campaign and round")
++    program = copy.deepcopy(plan["protocol"])
++    identities = {"action_key": action_key(program, cfg),
++                  "physical_program_key": physical_program_key(program),
++                  "observation_key": observation_key(program, cfg)}
++    if any(plan.get(key) != value for key, value in identities.items()):
++        raise ValueError("Pending plan identity does not match its saved waveform/readout")
++    if not admissible_program(program, cfg):
++        raise ValueError("Pending plan is outside the unchanged scientific configuration")
++    if {identities["physical_program_key"], identities["observation_key"]}.intersection(blocked):
++        raise ValueError("Pending plan duplicates an observation or a reserved held-out program")
++    old = plan.get("hypothesis_state_before_simulation") or {}
++    if (old.get("names") != list(bank.names)
++            or old.get("n_observations") != int(bank.n_observations)
++            or not np.allclose(old.get("log_evidence", []), bank.log_evidence, rtol=0., atol=1e-9)
++            or not np.allclose(old.get("weights", []), bank.weights, rtol=1e-9, atol=1e-14)):
++        raise ValueError("Pending plan's presimulation hypothesis state does not match the saved observations")
++    selection = copy.deepcopy(plan.get("selection") or {})
++    if selection.get("action_key") != identities["action_key"] or not selection.get("selected"):
++        raise ValueError("Pending plan has no matching prospective selection record")
++    return program, selection
+ 
+ 
+ def execute_study(cfg, run_dir, source_dir=None, resume=False):
+@@ -419,13 +446,20 @@
+         for family in cfg["grammars"]:
+             for seed, policy in itertools.product(cfg["seeds"], cfg["policies"]):
+                 campaign = f"{family}_seed{int(seed)}_{policy}"
+-                initial = seed_programs(family, cfg, seed, cfg["search"]["initial_size"])
++                design_path = run_dir / "campaign_designs" / f"{family}_seed{int(seed)}.json"
++                design = json.loads(design_path.read_text()) if resume and design_path.exists() else None
++                initial = (copy.deepcopy(design["initial"]) if design else
++                           seed_programs(family, cfg, seed, cfg["search"]["initial_size"]))
+                 initial_keys = {key for p in initial for key in (physical_program_key(p), observation_key(p, cfg))}
+-                holdout = seed_programs(family, cfg, seed, cfg["search"]["heldout_size"], excluded=initial_keys, heldout=True)
++                holdout = (copy.deepcopy(design["heldout"]) if design else
++                           seed_programs(family, cfg, seed, cfg["search"]["heldout_size"], excluded=initial_keys, heldout=True))
++                if len(initial) != int(cfg["search"]["initial_size"]) or len(holdout) != int(cfg["search"]["heldout_size"]):
++                    raise ValueError("Saved campaign design does not match the configured budget")
+                 reserved = {key for p in holdout for key in (physical_program_key(p), observation_key(p, cfg))}
+-                save_json(run_dir / "campaign_designs" / f"{family}_seed{int(seed)}.json",
+-                    {"initial": initial, "heldout": holdout, "heldout_reserved_before_learning": True,
+-                     "shared_between_selection_policies": True})
++                if design is None:
++                    save_json(design_path,
++                        {"initial": initial, "heldout": holdout, "heldout_reserved_before_learning": True,
++                         "shared_between_selection_policies": True})
+                 journal.save_posterior(_snapshot(HypothesisBank(cfg), campaign, -1))
+                 for index, program in enumerate(initial):
+                     observe(program, f"{campaign}_initial{index:03d}", campaign, "initial", 0)
+@@ -449,27 +483,40 @@
+                         continue
+                     training = _learning_records(journal, campaign)
+                     bank = _fit_bank(journal, campaign, cfg)
+-                    dkl = fit_response_dkl(training, cfg, int(seed)+1009*round_index)
+-                    save_json(run_dir / "posteriors" / f"{campaign}_dkl_round{round_index:03d}.json", dkl.diagnostics)
+-                    archive = [r["protocol"] for r in training]
+                     observed = {key for r in journal.records if r["campaign"] == campaign
+                                 for key in (r["physical_program_key"], r.get("observation_key", r["physical_program_key"]))}
+                     blocked = observed | reserved
+-                    if policy == "information":
+-                        selected, proposal_rows = propose_informative(archive, blocked, dkl, bank, family, cfg, int(seed), round_index)
++                    dkl_path = run_dir / "posteriors" / f"{campaign}_dkl_round{round_index:03d}.json"
++                    dkl = None
++                    if cid in planned:
++                        program, selection = _replay_pending_action(
++                            planned[cid], cid, campaign, round_index, bank, cfg, blocked)
++                        selected = [program]
++                        print(f"Replaying saved prospective plan: {cid}", flush=True)
+                     else:
+-                        selected, proposal_rows = propose_random(blocked, dkl, bank, family, cfg, int(seed), round_index)
+-                    if len(selected) != 1:
+-                        raise RuntimeError("The sequential campaign requires exactly one selected experiment")
+-                    for row in proposal_rows: row.update(campaign=campaign, round=round_index, policy=policy)
+-                    previous = {(r.get("campaign"), r.get("round"), r.get("action_key", r.get("physical_program_key"))) for r in journal.proposals}
+-                    journal.save_proposals([r for r in proposal_rows if (campaign, round_index, r.get("action_key", r.get("physical_program_key"))) not in previous])
+-                    selection = next(r for r in proposal_rows if r.get("selected"))
+-                    print(f"{campaign} round {round_index}/{cfg['search']['rounds']}: acquisition={selection.get('acquisition',0):.5f}, reason={selection.get('selection_reason')}", flush=True)
++                        dkl = fit_response_dkl(training, cfg, int(seed)+1009*round_index)
++                        save_json(dkl_path, dkl.diagnostics)
++                        archive = [r["protocol"] for r in training]
++                        if policy == "information":
++                            selected, proposal_rows = propose_informative(archive, blocked, dkl, bank, family, cfg, int(seed), round_index)
++                        else:
++                            selected, proposal_rows = propose_random(blocked, dkl, bank, family, cfg, int(seed), round_index)
++                        if len(selected) != 1:
++                            raise RuntimeError("The sequential campaign requires exactly one selected experiment")
++                        for row in proposal_rows: row.update(campaign=campaign, round=round_index, policy=policy)
++                        previous = {(r.get("campaign"), r.get("round"), r.get("action_key", r.get("physical_program_key"))) for r in journal.proposals}
++                        journal.save_proposals([r for r in proposal_rows if (campaign, round_index, r.get("action_key", r.get("physical_program_key"))) not in previous])
++                        selection = next(r for r in proposal_rows if r.get("selected"))
++                    print(f"{campaign} round {round_index}/{cfg['search']['rounds']}: acquisition={selection.get('acquisition',0):.6e}, reason={selection.get('selection_reason')}", flush=True)
+                     observe(selected[0], cid, campaign, "active", round_index, bank, selection)
+                     bank = _fit_bank(journal, campaign, cfg)
+-                    journal.save_posterior(_snapshot(bank, campaign, round_index, dkl))
+-                    print("Model probabilities:", ", ".join(f"{name}={weight:.3f}" for name, weight in zip(bank.names, bank.weights)), flush=True)
++                    snap = _snapshot(bank, campaign, round_index, dkl)
++                    if dkl is None:
++                        snap["replayed_saved_prospective_plan"] = True
++                        if dkl_path.exists():
++                            snap["dkl_diagnostics"] = json.loads(dkl_path.read_text())
++                    journal.save_posterior(snap)
++                    print("Model probabilities:", ", ".join(f"{name}={weight:.10g}" for name, weight in zip(bank.names, bank.weights)), flush=True)
+                     journal.checkpoint("running", current_campaign=campaign, current_round=round_index)
+                 bank = _fit_bank(journal, campaign, cfg)
+                 final_dkl = fit_response_dkl(_learning_records(journal, campaign), cfg,

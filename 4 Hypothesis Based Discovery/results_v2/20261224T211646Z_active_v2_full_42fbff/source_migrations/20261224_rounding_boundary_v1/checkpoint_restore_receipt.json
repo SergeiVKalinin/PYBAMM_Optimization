@@ -1,0 +1,396 @@
+{
+  "status": "restored",
+  "restored_utc": "2026-12-24T21:36:45.630159+00:00",
+  "repository": "SergeiVKalinin/PYBAMM_Optimization",
+  "commit_sha": "3900f4995b7b2bdac15b388e1ccaa6682220825d",
+  "repository_path": "4 Hypothesis Based Discovery/results_v2/20261224T211646Z_active_v2_full_42fbff",
+  "checkpoint_tree_sha": "bb0d1c7b314430283c4ddec9acc79041b53b1206",
+  "destination": "/content/active_hypothesis_results_v2/20261224T211646Z_active_v2_full_42fbff",
+  "downloaded_blobs": [
+    {
+      "path": "budget.json",
+      "git_blob_sha": "cef32e91142db12e41de18a6affb48a71ff94711",
+      "sha256": "bfbd37e141399500e83d77dbc72331d5dc7d16ff010171f97cde38e460b67814",
+      "bytes": 332
+    },
+    {
+      "path": "calibration.json",
+      "git_blob_sha": "e9b1f885c168b6fd785dcbc844feee7c4fa20707",
+      "sha256": "3de0b59e208ce1c57ddf034c9e1672bf2508e0ddd505987411efbc5c8c5e3a81",
+      "bytes": 426
+    },
+    {
+      "path": "campaign_designs/hold_seed42.json",
+      "git_blob_sha": "0553c41d858134cc1ec9e078aa95655d92ee08ed",
+      "sha256": "4d21487a340bfe54fccf3dff329e994bb1fc74075e80e49f54988e567a5a26e2",
+      "bytes": 30952
+    },
+    {
+      "path": "config.json",
+      "git_blob_sha": "4dcac265131d8e560ae44ac559a520dbfb7aaaa6",
+      "sha256": "f46858cbde8761eb4382c56766fd9f494740c4cbf72812b1246b81ff1e795dc9",
+      "bytes": 3367
+    },
+    {
+      "path": "environment.json",
+      "git_blob_sha": "7ea3e983f602d1b408105e29d47a5adc359362c3",
+      "sha256": "528f0494939872b2a25e82e221c707ae08f340feb1eddfd136226d8f4352e379",
+      "bytes": 326
+    },
+    {
+      "path": "evaluations.jsonl",
+      "git_blob_sha": "9b71c46149b09f157454faa87ab1c3acaa6eff1d",
+      "sha256": "8a6b4136460841f19ce5a461fa68d1f3e8bb52dc2d6eaa12d94c4e1467296781",
+      "bytes": 292347
+    },
+    {
+      "path": "failure.json",
+      "git_blob_sha": "1d1fc798c2fae9d13d2fcf0c926fb04f59e723b9",
+      "sha256": "e35c764091e4e1e593c63a9ab3e1e980f6115d8a22dc3f73ebe45fa061548448",
+      "bytes": 132
+    },
+    {
+      "path": "manifest.json",
+      "git_blob_sha": "b47c2c0453b031cf4ae67be287236a1383ea80b7",
+      "sha256": "1d4aa7503546459c489009693b08364a0e65f2022f4718cbf17e520dbe755ab3",
+      "bytes": 538
+    },
+    {
+      "path": "mechanisms.json",
+      "git_blob_sha": "65d92a04a5119a206f1f72b0bac0726cfb31a20d",
+      "sha256": "2e5308896ed1220120023f45e8800924d594b840e3624f34770e6c0043489b7e",
+      "bytes": 2307
+    },
+    {
+      "path": "planned_experiments.jsonl",
+      "git_blob_sha": "10ba6bfda5307d27d9cfec806f5c8d3ab28500df",
+      "sha256": "aa5f99297ecb6844d37d023a02127bdadab43bfd1881419c6b53f42b3a707c05",
+      "bytes": 48145
+    },
+    {
+      "path": "posterior_history.jsonl",
+      "git_blob_sha": "fa4a8155de55accafafce267f0d078f32b57f922",
+      "sha256": "7a6d349ce2317e9fed6656ed4539fab40e6c92b3377b9039cb525c33c4d86bf4",
+      "bytes": 18082
+    },
+    {
+      "path": "posteriors/hold_seed42_information.json",
+      "git_blob_sha": "94908409ba45d6836f4389a523bd5d905c6d1640",
+      "sha256": "499ad0e0731c9d56b47da822a5d6432b6724f973fdfa10a72a44a0eb4c9a642c",
+      "bytes": 8292
+    },
+    {
+      "path": "posteriors/hold_seed42_information_dkl_round001.json",
+      "git_blob_sha": "df24163e875f2b792344277017f1102d506b1384",
+      "sha256": "50da3b118cca4dd2f517453f968a5f7821abe71439ca5f5018f98c4932b9118c",
+      "bytes": 4478
+    },
+    {
+      "path": "posteriors/hold_seed42_information_dkl_round002.json",
+      "git_blob_sha": "3c2541cdc424d3ed10147d9f7dffb3a590429b1a",
+      "sha256": "a128ef501aeb62bc58c3cab46fdfce3cc794171746a2a485c49de32fa1972b43",
+      "bytes": 4522
+    },
+    {
+      "path": "posteriors/hold_seed42_information_dkl_round003.json",
+      "git_blob_sha": "b590db5572d70a7b6424848e33ac0806347e749a",
+      "sha256": "b811ecc487c228efd6dbb8ff1cd3816366ea59b8e216f3fa8802499364cc5696",
+      "bytes": 4524
+    },
+    {
+      "path": "proposals.jsonl",
+      "git_blob_sha": "6aa6e32858a3a9efc8b03f9956c9b2a20f83f090",
+      "sha256": "d856d7c1d24736fa4db309e665cf69c870ed24ad881e0ad51347f3a21a6ddea8",
+      "bytes": 4489156
+    },
+    {
+      "path": "source_code/ah_actions.py",
+      "git_blob_sha": "8ab88017d12a3c0f5e563cf120eaae024a1af856",
+      "sha256": "74e6b8985703dc9df651c18b44b2133fc260077cc8dffbfa0a76b56347252b97",
+      "bytes": 2984
+    },
+    {
+      "path": "source_code/ah_features.py",
+      "git_blob_sha": "acb3ed36f6e9e915dc11eb15608ab7cd53107b6c",
+      "sha256": "d428104cba8efe79b192aca9bd41af7e5963794487f5eebd19ad74f2774b7341",
+      "bytes": 14940
+    },
+    {
+      "path": "source_code/ah_github.py",
+      "git_blob_sha": "111edc8db48bb76802cbffd5e40c12b1044415cd",
+      "sha256": "4d28ab6e6234d6560f2497a1566d186706661fcee6eaf2f8661607e15a4e5941",
+      "bytes": 14193
+    },
+    {
+      "path": "source_code/ah_grammar.py",
+      "git_blob_sha": "06749169677633191bff425ad130818bf9232946",
+      "sha256": "c4d1a817833e8974a54d493303bec4b7ab02acbbc8167441d03ce1d833027b19",
+      "bytes": 28136
+    },
+    {
+      "path": "source_code/ah_hypotheses.py",
+      "git_blob_sha": "394c49d5458eb04d47adbf4655d2a0ffd81584e3",
+      "sha256": "5d3df91d999ed79b0c8d21d45b994373648add58136d7ff08b1f92a3e43448da",
+      "bytes": 26883
+    },
+    {
+      "path": "source_code/ah_physics.py",
+      "git_blob_sha": "7599ee417d97ee7e86639ca4f7ff78beeaceb6b6",
+      "sha256": "4dc304ec82cba6485f7b999480858b69773f17e453e2c8e86acc6277d4eb5846",
+      "bytes": 29364
+    },
+    {
+      "path": "source_code/ah_reporting.py",
+      "git_blob_sha": "595736999ceb153a20a665c98d0b5cbfbaee2caa",
+      "sha256": "ed7e665205d23fc79a9561b64f1c5d4c6c47405eb6c184134eedfdfd7acdc578",
+      "bytes": 36348
+    },
+    {
+      "path": "source_code/ah_run.py",
+      "git_blob_sha": "d02e51acdf2c2fcbf5419bf4a6da2a1ed425031a",
+      "sha256": "11a43a91522dbf1b03935660d7ed705e09ba64c5d50f143f9b7d53e2a7ac4203",
+      "bytes": 32699
+    },
+    {
+      "path": "source_code/ah_search.py",
+      "git_blob_sha": "c87f4077d73f1634f28f596fcc520a7b395e7089",
+      "sha256": "1f8481abe2c62a3867c79b084681516043e53ad7492cac8b4a076e5349cde7cf",
+      "bytes": 35886
+    },
+    {
+      "path": "source_hashes.json",
+      "git_blob_sha": "cfc58e8e41bd759d054172d2f4d91103a2e9f03e",
+      "sha256": "5524eae7934add2fea1f820d7dbd27e24825f63a34143f65f2071ea45bf317f2",
+      "bytes": 786
+    },
+    {
+      "path": "traces/hold_seed42_information_initial000.npz",
+      "git_blob_sha": "bdd928051fce8f54305be4a538209c9306f5551c",
+      "sha256": "6c714b866f1dfa1f738d018083af059dfc5caef7779748422b159d08bdc25ca2",
+      "bytes": 31519
+    },
+    {
+      "path": "traces/hold_seed42_information_initial001.npz",
+      "git_blob_sha": "0d1a77009c296856372e5eace7ef2dde39992b34",
+      "sha256": "6329891f29464c983c9e53ed62ffc7b483b4ffbf9853cfd6dd5349c6dad2af3b",
+      "bytes": 31821
+    },
+    {
+      "path": "traces/hold_seed42_information_initial002.npz",
+      "git_blob_sha": "a2470740aac6aadd6dcf5357740e49401a402004",
+      "sha256": "907b67c3d55e9d0b0b9907c67cc65ad2496aad2677d4ea5120446ee862b83fe2",
+      "bytes": 32190
+    },
+    {
+      "path": "traces/hold_seed42_information_initial003.npz",
+      "git_blob_sha": "9fc30ef6c04960e0ffab44d6c9283c648b0e30e2",
+      "sha256": "78e45e07f3ed152340646b0eab5b85c1490a79a3ec64e3c874ca3f63198e0f2e",
+      "bytes": 32098
+    },
+    {
+      "path": "traces/hold_seed42_information_initial004.npz",
+      "git_blob_sha": "b925618978358a86e549e4abc7931dcb7fde617c",
+      "sha256": "4e7c94a93f193c5b81201d6ad311b741e4c09f2089114493163c062ffc8d48ad",
+      "bytes": 31261
+    },
+    {
+      "path": "traces/hold_seed42_information_initial005.npz",
+      "git_blob_sha": "619f919976ec7e4515ad3510d34625df239e54c8",
+      "sha256": "d41ad6a3dd4cee33feaca0162bc8cf3c25e5bdbcdd061634c0ec13cf6fb19900",
+      "bytes": 17308
+    },
+    {
+      "path": "traces/hold_seed42_information_initial006.npz",
+      "git_blob_sha": "54874c98a17226ff4079c78e990c3db2d746e4c2",
+      "sha256": "b8286b94e7c9e67905f088b9eb76149f8879c344fe1c4a31cfa12db9bc426826",
+      "bytes": 32017
+    },
+    {
+      "path": "traces/hold_seed42_information_initial007.npz",
+      "git_blob_sha": "beeeea9ba820ff5facdca745bf2823fb10406dd9",
+      "sha256": "9581d18e995c81315a36490ef4bcc3df969db5cbd95dd7bf71bb5dbc59bea3f0",
+      "bytes": 31435
+    },
+    {
+      "path": "traces/hold_seed42_information_initial008.npz",
+      "git_blob_sha": "0be61caf12bfe1e5dfbf31b1b471489c8f2531e0",
+      "sha256": "f363ad4d65181b1b95a51632c01630110328c7842401aa3886c6908e058876ff",
+      "bytes": 24423
+    },
+    {
+      "path": "traces/hold_seed42_information_initial009.npz",
+      "git_blob_sha": "93714cbb044d4244c209dde6ca3bba7a6699e4e7",
+      "sha256": "435ebf018cd12d048f14f1a86db85a8eb3e5bf8e9dcbb909ff2a25bbf0dd8339",
+      "bytes": 17314
+    },
+    {
+      "path": "traces/hold_seed42_information_initial010.npz",
+      "git_blob_sha": "a3e301a4a72780c5bace79001f60a33295aaa8d9",
+      "sha256": "79db88b25bffe1a7e0875a21772e7a5bf1279d8ce3cbabb7611f57e61a211ea0",
+      "bytes": 27841
+    },
+    {
+      "path": "traces/hold_seed42_information_initial011.npz",
+      "git_blob_sha": "94773d09f0f2cff1f37955f52b7e5af148c0b38e",
+      "sha256": "9642344ae3bf0e563cbed7b6decc2dc4ae9d1a25eb62e70fea176fa5526c91ef",
+      "bytes": 17475
+    },
+    {
+      "path": "traces/hold_seed42_information_initial012.npz",
+      "git_blob_sha": "e6d8077af3fe58596031154fbdd6c746ad1404a6",
+      "sha256": "fde54f762430e4b945eacd26884f185dd035bba2233a6554ce70a1164c5c78f1",
+      "bytes": 33019
+    },
+    {
+      "path": "traces/hold_seed42_information_initial013.npz",
+      "git_blob_sha": "13b499b53e581a1c912c7b3b81a49304cf922951",
+      "sha256": "78e4acbd42afdfa07a2486672dd584c44f7997df02a035c487385ab09dd1e22e",
+      "bytes": 33726
+    },
+    {
+      "path": "traces/hold_seed42_information_initial014.npz",
+      "git_blob_sha": "f9fc456174fc279b5c431032f6da1d57dd6efd18",
+      "sha256": "31a0ae4ca132c1dd8739fa85db5417423ae0c7d463451fe03547e74d4ebc29f9",
+      "bytes": 30785
+    },
+    {
+      "path": "traces/hold_seed42_information_initial015.npz",
+      "git_blob_sha": "d314c33066db329c2c646f424224dc3274bdadf9",
+      "sha256": "92b80cf0667ffd6d83fcc6940e88bfe3146832f796e0f174cbb7d396189e6c4d",
+      "bytes": 26140
+    },
+    {
+      "path": "traces/hold_seed42_information_initial018.npz",
+      "git_blob_sha": "67d7e2d2109e90e8d20b15552b83c2d372691626",
+      "sha256": "3f72b1eac69a53dc51fbbd1a38f081709c5e4f97a8e1d157f72060ebfdd03455",
+      "bytes": 34097
+    },
+    {
+      "path": "traces/hold_seed42_information_initial019.npz",
+      "git_blob_sha": "a8da9065b8d5ac54b71cadaf1419dd680347ce18",
+      "sha256": "75bf530208d352ec52d4bf14f04eb687ec73758d3ae9ac6ac5b0c9ff8a64e2fd",
+      "bytes": 33945
+    },
+    {
+      "path": "traces/hold_seed42_information_initial020.npz",
+      "git_blob_sha": "4065affda892b7039052db06fbb68484891c623b",
+      "sha256": "195f70e7ecff1283aff74b77fc5f9bd1283b56fc9e400192e38be29919e2b860",
+      "bytes": 17087
+    },
+    {
+      "path": "traces/hold_seed42_information_initial021.npz",
+      "git_blob_sha": "c0b8f8291144eec8df95654c2ec0c37149abcc36",
+      "sha256": "2dae73e2c2fe74302beee8eb8232f197d679e15f9c63522be0458e32ab40cabd",
+      "bytes": 18112
+    },
+    {
+      "path": "traces/hold_seed42_information_initial022.npz",
+      "git_blob_sha": "80ea251deccb7c6c66a5dc333ee8c9092c115ebe",
+      "sha256": "24b12c5bde83783de7940d51730f1e00af08edea28e70cd26c05b9fe1ccaaeef",
+      "bytes": 33648
+    },
+    {
+      "path": "traces/hold_seed42_information_initial024.npz",
+      "git_blob_sha": "2f397f52b3426b388c05620c66b8ec622e80e252",
+      "sha256": "55edbc3581390f5f9ca6d951a0555cb34986cad6c93fee20f876c2bab914055a",
+      "bytes": 31373
+    },
+    {
+      "path": "traces/hold_seed42_information_initial025.npz",
+      "git_blob_sha": "c13d99f674af160aa3f9e8346f2fabbefc39c3d8",
+      "sha256": "d1123ce85c7b901fd6b86b71cfa9aef5cdf9e7bf135da225290bad9c1b970dcb",
+      "bytes": 33416
+    },
+    {
+      "path": "traces/hold_seed42_information_initial026.npz",
+      "git_blob_sha": "f2e25ef77bc13d9267fcf262280f70cf833d2649",
+      "sha256": "1db17f87bf0180bc587a67a03e41f61525bf89f0988bdde0ad689e99587d86ac",
+      "bytes": 16786
+    },
+    {
+      "path": "traces/hold_seed42_information_initial027.npz",
+      "git_blob_sha": "cb18769e82473b405f9831e7f696e9c70ae718f2",
+      "sha256": "a2fe9d918b9d80b17a034c69d5948fbe3bad02a156b70a74f041d685f0215be2",
+      "bytes": 32892
+    },
+    {
+      "path": "traces/hold_seed42_information_initial028.npz",
+      "git_blob_sha": "7f6074834cef016e7e4c38d6005d13b240591833",
+      "sha256": "922e55be6dc9c8a4bbc85929da0629544940ddd9b399d2bce3ed142be3888f69",
+      "bytes": 31320
+    },
+    {
+      "path": "traces/hold_seed42_information_initial029.npz",
+      "git_blob_sha": "03706eef04f4cb7d45df5b4fd39ee1e427742b12",
+      "sha256": "1a62824d6fc5c3c83a1cc283241ac2f6de7daaf5e62934ff0952caa2930ed959",
+      "bytes": 34072
+    },
+    {
+      "path": "traces/hold_seed42_information_initial030.npz",
+      "git_blob_sha": "1e946f97eebd2cd4144de1567f85ccf3b48df5d8",
+      "sha256": "8f71c9be19b03f8c422316cfd9fe6aede4431f5a6aa516fbb38d935dd203752d",
+      "bytes": 25650
+    },
+    {
+      "path": "traces/hold_seed42_information_initial031.npz",
+      "git_blob_sha": "e891a186b32237debdbd7ccbedff0d8b866a4860",
+      "sha256": "5920bc1f93fb728c0c964e5ea2fd1bc04d0b10b4ff1f36672a2d0ed3c99d0dc6",
+      "bytes": 34010
+    },
+    {
+      "path": "traces/hold_seed42_information_round001.npz",
+      "git_blob_sha": "508f2de952bc549aea91c065d333f881ddfd5f3d",
+      "sha256": "7ef55195573e80c4c5964a4c907cc8c6ece85c3a79095bd607cbb0a97cef07fa",
+      "bytes": 33962
+    },
+    {
+      "path": "traces/hold_seed42_information_round002.npz",
+      "git_blob_sha": "96bd984b323ed314f2bf776bcfddc4bfec43e132",
+      "sha256": "5a1d5e0cc06639aa7e232b60db40700014a13d937c5c31d82c985de231977d28",
+      "bytes": 33929
+    }
+  ],
+  "reconstructed_split_files": [],
+  "observations_preserved": 34,
+  "preserved_evidence_sha256": {
+    "evaluations.jsonl": "8a6b4136460841f19ce5a461fa68d1f3e8bb52dc2d6eaa12d94c4e1467296781",
+    "planned_experiments.jsonl": "aa5f99297ecb6844d37d023a02127bdadab43bfd1881419c6b53f42b3a707c05",
+    "posterior_history.jsonl": "7a6d349ce2317e9fed6656ed4539fab40e6c92b3377b9039cb525c33c4d86bf4",
+    "proposals.jsonl": "d856d7c1d24736fa4db309e665cf69c870ed24ad881e0ad51347f3a21a6ddea8",
+    "traces/hold_seed42_information_initial000.npz": "6c714b866f1dfa1f738d018083af059dfc5caef7779748422b159d08bdc25ca2",
+    "traces/hold_seed42_information_initial001.npz": "6329891f29464c983c9e53ed62ffc7b483b4ffbf9853cfd6dd5349c6dad2af3b",
+    "traces/hold_seed42_information_initial002.npz": "907b67c3d55e9d0b0b9907c67cc65ad2496aad2677d4ea5120446ee862b83fe2",
+    "traces/hold_seed42_information_initial003.npz": "78e45e07f3ed152340646b0eab5b85c1490a79a3ec64e3c874ca3f63198e0f2e",
+    "traces/hold_seed42_information_initial004.npz": "4e7c94a93f193c5b81201d6ad311b741e4c09f2089114493163c062ffc8d48ad",
+    "traces/hold_seed42_information_initial005.npz": "d41ad6a3dd4cee33feaca0162bc8cf3c25e5bdbcdd061634c0ec13cf6fb19900",
+    "traces/hold_seed42_information_initial006.npz": "b8286b94e7c9e67905f088b9eb76149f8879c344fe1c4a31cfa12db9bc426826",
+    "traces/hold_seed42_information_initial007.npz": "9581d18e995c81315a36490ef4bcc3df969db5cbd95dd7bf71bb5dbc59bea3f0",
+    "traces/hold_seed42_information_initial008.npz": "f363ad4d65181b1b95a51632c01630110328c7842401aa3886c6908e058876ff",
+    "traces/hold_seed42_information_initial009.npz": "435ebf018cd12d048f14f1a86db85a8eb3e5bf8e9dcbb909ff2a25bbf0dd8339",
+    "traces/hold_seed42_information_initial010.npz": "79db88b25bffe1a7e0875a21772e7a5bf1279d8ce3cbabb7611f57e61a211ea0",
+    "traces/hold_seed42_information_initial011.npz": "9642344ae3bf0e563cbed7b6decc2dc4ae9d1a25eb62e70fea176fa5526c91ef",
+    "traces/hold_seed42_information_initial012.npz": "fde54f762430e4b945eacd26884f185dd035bba2233a6554ce70a1164c5c78f1",
+    "traces/hold_seed42_information_initial013.npz": "78e4acbd42afdfa07a2486672dd584c44f7997df02a035c487385ab09dd1e22e",
+    "traces/hold_seed42_information_initial014.npz": "31a0ae4ca132c1dd8739fa85db5417423ae0c7d463451fe03547e74d4ebc29f9",
+    "traces/hold_seed42_information_initial015.npz": "92b80cf0667ffd6d83fcc6940e88bfe3146832f796e0f174cbb7d396189e6c4d",
+    "traces/hold_seed42_information_initial018.npz": "3f72b1eac69a53dc51fbbd1a38f081709c5e4f97a8e1d157f72060ebfdd03455",
+    "traces/hold_seed42_information_initial019.npz": "75bf530208d352ec52d4bf14f04eb687ec73758d3ae9ac6ac5b0c9ff8a64e2fd",
+    "traces/hold_seed42_information_initial020.npz": "195f70e7ecff1283aff74b77fc5f9bd1283b56fc9e400192e38be29919e2b860",
+    "traces/hold_seed42_information_initial021.npz": "2dae73e2c2fe74302beee8eb8232f197d679e15f9c63522be0458e32ab40cabd",
+    "traces/hold_seed42_information_initial022.npz": "24b12c5bde83783de7940d51730f1e00af08edea28e70cd26c05b9fe1ccaaeef",
+    "traces/hold_seed42_information_initial024.npz": "55edbc3581390f5f9ca6d951a0555cb34986cad6c93fee20f876c2bab914055a",
+    "traces/hold_seed42_information_initial025.npz": "d1123ce85c7b901fd6b86b71cfa9aef5cdf9e7bf135da225290bad9c1b970dcb",
+    "traces/hold_seed42_information_initial026.npz": "1db17f87bf0180bc587a67a03e41f61525bf89f0988bdde0ad689e99587d86ac",
+    "traces/hold_seed42_information_initial027.npz": "a2fe9d918b9d80b17a034c69d5948fbe3bad02a156b70a74f041d685f0215be2",
+    "traces/hold_seed42_information_initial028.npz": "922e55be6dc9c8a4bbc85929da0629544940ddd9b399d2bce3ed142be3888f69",
+    "traces/hold_seed42_information_initial029.npz": "1a62824d6fc5c3c83a1cc283241ac2f6de7daaf5e62934ff0952caa2930ed959",
+    "traces/hold_seed42_information_initial030.npz": "8f71c9be19b03f8c422316cfd9fe6aede4431f5a6aa516fbb38d935dd203752d",
+    "traces/hold_seed42_information_initial031.npz": "5920bc1f93fb728c0c964e5ea2fd1bc04d0b10b4ff1f36672a2d0ed3c99d0dc6",
+    "traces/hold_seed42_information_round001.npz": "7ef55195573e80c4c5964a4c907cc8c6ece85c3a79095bd607cbb0a97cef07fa",
+    "traces/hold_seed42_information_round002.npz": "5a1d5e0cc06639aa7e232b60db40700014a13d937c5c31d82c985de231977d28"
+  },
+  "pending_candidate_ids": [
+    "hold_seed42_information_round003"
+  ],
+  "remote_writes": false
+}
