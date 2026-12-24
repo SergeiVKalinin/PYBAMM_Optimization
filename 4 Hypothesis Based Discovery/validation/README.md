@@ -1,3 +1,5 @@
+> **Archived version 1 validation.** This record applies to the original current-functional/dead-lithium notebook, now in [Exploratiory](../Exploratiory/Active_Hypothesis_GA_DKL.ipynb). [Open archived v1 in Colab](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/4%20Hypothesis%20Based%20Discovery/Exploratiory/Active_Hypothesis_GA_DKL.ipynb). The reproduction runner follows that archive. For the new gross-deposition study, see [version 2 validation](../validation_v2/).
+
 # Validation of Active_Hypothesis_GA_DKL
 
 The notebook was checked on 22 December 2026 with PyBaMM 26.3.0. The machine-readable [report.json](report.json) records package versions, source hashes, counts and limits. These are implementation checks, not a completed physical-law discovery study.

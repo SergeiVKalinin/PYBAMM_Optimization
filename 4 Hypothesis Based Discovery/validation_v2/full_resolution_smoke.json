@@ -1,0 +1,553 @@
+{
+  "scope": "One FULL-resolution physical anchor, no adaptive FULL campaign",
+  "config": {
+    "schema_version": "active-hypotheses-2.0",
+    "notebook_version": "2.0.0",
+    "profile": "FULL",
+    "run_id": "full_resolution_smoke",
+    "grammars": [
+      "hold"
+    ],
+    "seeds": [
+      42
+    ],
+    "policies": [
+      "information"
+    ],
+    "method": "GA+DKL expected hypothesis information",
+    "source_baseline": "SergeiVKalinin/PYBAMM_Optimization@34d2235158ffc249ff7856e877fd95625b64b4b2",
+    "physics": {
+      "model": "DFN",
+      "parameter_set": "OKane2022",
+      "initial_soc": 0.2,
+      "target_soc": 0.8,
+      "temperature_K": 298.15,
+      "mesh_points": 20,
+      "period_s": 2.0,
+      "rtol": 1e-06,
+      "atol": 1e-08,
+      "upper_voltage_cutoff_V": 4.21,
+      "lower_voltage_cutoff_V": 2.5,
+      "diagnostic_current_A": 30.0,
+      "diagnostic_voltage_V": [
+        3.4,
+        4.2
+      ]
+    },
+    "experiment": {
+      "probe_duration_s": 600.0,
+      "current_ref_A": 5.0,
+      "time_ref_s": 600.0,
+      "threshold": 1.0,
+      "observation_rest_s": 0.0,
+      "enforce_response_limits": true,
+      "readout_times_s": [
+        150.0,
+        300.0,
+        450.0,
+        600.0
+      ],
+      "charge_gate_Ah": 1.5,
+      "memory_tau_s": 240.0,
+      "primary_outcome": "gross_observation_mAh"
+    },
+    "grammar": {
+      "max_segments": 8,
+      "min_duration_s": 30.0,
+      "max_duration_s": 600.0,
+      "max_horizon_s": 600.0,
+      "current_bounds_A": [
+        -15.0,
+        0.0
+      ],
+      "voltage_bounds_V": [
+        3.4,
+        4.2
+      ],
+      "allowed_modes": [
+        "I",
+        "V"
+      ],
+      "lagrange_degree": 3,
+      "fourier_harmonics": 2,
+      "fourier_amplitude_fraction": 0.12,
+      "parameter_mutation_fraction": 0.1,
+      "operator_regime": "structural"
+    },
+    "search": {
+      "initial_size": 32,
+      "rounds": 80,
+      "heldout_size": 16,
+      "batch_size": 1,
+      "population_size": 128,
+      "ga_generations": 5,
+      "dkl_steps": 80,
+      "dkl_hidden": 32,
+      "dkl_latent": 4,
+      "dkl_lr": 0.015,
+      "response_draws": 8,
+      "info_samples": 96,
+      "focus": "global",
+      "dkl_min_train": 4,
+      "immigrant_fraction": 0.15,
+      "encoder_samples": 128,
+      "crossover_probability": 0.35,
+      "tournament_size": 3
+    },
+    "inference": {
+      "damage_scale_mAh": 1.0,
+      "feature_scales": [
+        1.0,
+        1.0,
+        0.1,
+        0.1
+      ],
+      "feature_transform": "log1p",
+      "zero_intercept": true,
+      "model_prior": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "prior_mean": [
+        0.0
+      ],
+      "prior_covariance": [
+        [
+          4.0
+        ]
+      ],
+      "prior_shape": 2.5,
+      "prior_scale": 0.25,
+      "information_samples": 64,
+      "likelihood": "Gaussian working discrepancy on log1p(gross_mAh / damage_scale_mAh)",
+      "positive_slope": true
+    },
+    "adequacy": {
+      "minimum_eligible_heldout": 8,
+      "minimum_90pct_coverage": 0.75,
+      "maximum_log_rmse": 0.5,
+      "minimum_model_probability": 0.95
+    },
+    "github": {
+      "mode": "off",
+      "repository": "SergeiVKalinin/PYBAMM_Optimization",
+      "branch": "main",
+      "results_path": "4 Hypothesis Based Discovery/results_v2",
+      "checkpoint_every": 10,
+      "max_blob_mib": 40,
+      "max_commit_retries": 4
+    }
+  },
+  "program": {
+    "grammar": "hold",
+    "segments": [
+      {
+        "mode": "I",
+        "duration_s": 60.0,
+        "coeff": [
+          -15.0
+        ]
+      },
+      {
+        "mode": "V",
+        "duration_s": 540.0,
+        "coeff": [
+          4.18
+        ]
+      }
+    ],
+    "observation_time_s": 600.0
+  },
+  "record": {
+    "candidate_id": "full_resolution_anchor",
+    "grammar": "hold",
+    "status": "completed_probe",
+    "completed": true,
+    "target_reached": false,
+    "error": "",
+    "eligible_damage": true,
+    "validity": true,
+    "command_admissible": true,
+    "feature_names": [
+      "c042",
+      "c008",
+      "charge_gated",
+      "memory"
+    ],
+    "features": [
+      13.944097693418579,
+      15.983902234959443,
+      0.09128731796433152,
+      0.07373414342557987
+    ],
+    "feature_interval": "realized electrical trajectory from 0 to prescheduled observation time",
+    "feature_method": "observed voltage/current; numerical rate quadrature, exact piecewise-linear charge-gate integration, causal exponential memory",
+    "observation_time_s": 600.0,
+    "gross_observation_mAh": 34.09550609561078,
+    "response_name": "gross_observation_mAh",
+    "observation_rest_s": 0.0,
+    "observation_duration_s": 600.0,
+    "termination": "final time",
+    "segments_planned": 2,
+    "segments_used": 2,
+    "planned_duration_s": 600.0,
+    "step_records": [
+      {
+        "segment_index": 0,
+        "mode": "I",
+        "planned_duration_s": 60.0,
+        "observed_duration_s": 60.0,
+        "termination": "final time"
+      },
+      {
+        "segment_index": 1,
+        "mode": "V",
+        "planned_duration_s": 540.0,
+        "observed_duration_s": 540.0,
+        "termination": "final time"
+      }
+    ],
+    "initial_soc": 0.2,
+    "target_soc": 0.8,
+    "t_target_s": null,
+    "time_to_target_s": null,
+    "time_min": null,
+    "elapsed_s": 600.0,
+    "final_soc": 0.5470015996746793,
+    "progress": 0.5783359994577989,
+    "gross_mAh": 34.09550609561078,
+    "peak_mAh": 34.0732304067559,
+    "dead_mAh": 0.010992420261028,
+    "exposure_mAh_min": 183.2067606333493,
+    "final_plated_mAh": 34.0732304067559,
+    "balance_residual_mAh": 0.010703581186767508,
+    "max_A": 27.78891303351299,
+    "min_V": 3.7612714994193963,
+    "max_V": 4.180000000000004,
+    "within_diagnostic_window": true,
+    "window_flags": [],
+    "partial_metrics": false,
+    "model_profile": "DFN_OKane2022_isothermal_partially_reversible_plating",
+    "dead_delta_raw_mAh": 0.010992420261028,
+    "max_soc_boundary_jump": 0.0,
+    "max_plated_boundary_jump_mAh": 0.0,
+    "max_dead_boundary_jump_mAh": 0.0,
+    "max_current_command_error_A": 0.0,
+    "max_voltage_command_error_V": 4.440892098500626e-15,
+    "local_plating_peak_mol_m3": 885.7812052313483,
+    "charge_in_Ah": 1.8075403586268006,
+    "charge_out_Ah": 0.0,
+    "energy_in_Wh": 7.494497406721063,
+    "voltage_control_fraction": 0.9,
+    "full_probe_legacy_current_features": [
+      5.557782606702598,
+      2.1690484303521615,
+      1.1690484303521604,
+      0.9093810070933969
+    ],
+    "feature_units": [
+      "mAh",
+      "mAh",
+      "normalized-current-squared hours",
+      "normalized-voltage-squared hours"
+    ],
+    "baseline_feature_names": [
+      "peak",
+      "linear",
+      "threshold",
+      "time_weighted"
+    ],
+    "baseline_features": [
+      5.557782606702598,
+      2.16904843035216,
+      1.1690484303521602,
+      0.909381007093397
+    ],
+    "instantaneous_voltage_dose": 0.12162129507619314,
+    "memory_voltage_dose": 0.07373414342557987,
+    "memory_state_at_observation": 0.8061993150699677,
+    "memory_tau_s": 240.0,
+    "net_charge_Ah": 1.8075403586268006,
+    "frozen_predictions_mAh": {
+      "c042": 13.944097693418579,
+      "c008": 15.983902234959443,
+      "charge_gated": 16.360978370705304,
+      "memory": 29.96060773778363,
+      "net_charge": 0.0
+    },
+    "frozen_endpoint_scope": "Printed charge-gate, memory and net-charge endpoint equations are transfer diagnostics, not the primary causal models; nonzero zero-exposure intercepts are retained intentionally.",
+    "prefix_diagnostics": [
+      {
+        "feature_names": [
+          "c042",
+          "c008",
+          "charge_gated",
+          "memory"
+        ],
+        "features": [
+          4.1023681904067795,
+          6.507899453624599,
+          0.0,
+          0.003555540317286795
+        ],
+        "feature_units": [
+          "mAh",
+          "mAh",
+          "normalized-current-squared hours",
+          "normalized-voltage-squared hours"
+        ],
+        "observation_time_s": 150.0,
+        "feature_interval": "realized electrical trajectory from 0 to prescheduled observation time",
+        "feature_method": "observed voltage/current; numerical rate quadrature, exact piecewise-linear charge-gate integration, causal exponential memory",
+        "gross_observation_mAh": 9.512605289894886,
+        "baseline_feature_names": [
+          "peak",
+          "linear",
+          "threshold",
+          "time_weighted"
+        ],
+        "baseline_features": [
+          5.557782606702598,
+          0.7751519075113845,
+          0.5251519075113845,
+          0.09534937249708973
+        ],
+        "instantaneous_voltage_dose": 0.020371295076193837,
+        "memory_voltage_dose": 0.003555540317286795,
+        "memory_state_at_observation": 0.2883427002081894,
+        "memory_tau_s": 240.0,
+        "net_charge_Ah": 0.6459599229261539,
+        "frozen_predictions_mAh": {
+          "c042": 4.1023681904067795,
+          "c008": 6.507899453624599,
+          "charge_gated": 10.25812398456574,
+          "memory": 21.700691819243477,
+          "net_charge": 0.0
+        },
+        "frozen_endpoint_scope": "Printed charge-gate, memory and net-charge endpoint equations are transfer diagnostics, not the primary causal models; nonzero zero-exposure intercepts are retained intentionally.",
+        "role": "diagnostic_only_not_an_independent_evidence_update"
+      },
+      {
+        "feature_names": [
+          "c042",
+          "c008",
+          "charge_gated",
+          "memory"
+        ],
+        "features": [
+          8.139003071703165,
+          11.149627702230948,
+          0.0,
+          0.020249895932816078
+        ],
+        "feature_units": [
+          "mAh",
+          "mAh",
+          "normalized-current-squared hours",
+          "normalized-voltage-squared hours"
+        ],
+        "observation_time_s": 300.0,
+        "feature_interval": "realized electrical trajectory from 0 to prescheduled observation time",
+        "feature_method": "observed voltage/current; numerical rate quadrature, exact piecewise-linear charge-gate integration, causal exponential memory",
+        "gross_observation_mAh": 19.640513072641134,
+        "baseline_feature_names": [
+          "peak",
+          "linear",
+          "threshold",
+          "time_weighted"
+        ],
+        "baseline_features": [
+          5.557782606702598,
+          1.3468655807326337,
+          0.8468655807326342,
+          0.3064893094042668
+        ],
+        "instantaneous_voltage_dose": 0.054121295076193725,
+        "memory_voltage_dose": 0.020249895932816078,
+        "memory_state_at_observation": 0.5726034399493671,
+        "memory_tau_s": 240.0,
+        "net_charge_Ah": 1.1223879839438622,
+        "frozen_predictions_mAh": {
+          "c042": 8.139003071703165,
+          "c008": 11.149627702230948,
+          "charge_gated": 10.25812398456574,
+          "memory": 24.92583354850851,
+          "net_charge": 0.0
+        },
+        "frozen_endpoint_scope": "Printed charge-gate, memory and net-charge endpoint equations are transfer diagnostics, not the primary causal models; nonzero zero-exposure intercepts are retained intentionally.",
+        "role": "diagnostic_only_not_an_independent_evidence_update"
+      },
+      {
+        "feature_names": [
+          "c042",
+          "c008",
+          "charge_gated",
+          "memory"
+        ],
+        "features": [
+          11.331839320655,
+          14.046124791552153,
+          0.0,
+          0.044870667355272356
+        ],
+        "feature_units": [
+          "mAh",
+          "mAh",
+          "normalized-current-squared hours",
+          "normalized-voltage-squared hours"
+        ],
+        "observation_time_s": 450.0,
+        "feature_interval": "realized electrical trajectory from 0 to prescheduled observation time",
+        "feature_method": "observed voltage/current; numerical rate quadrature, exact piecewise-linear charge-gate integration, causal exponential memory",
+        "gross_observation_mAh": 27.66115651273826,
+        "baseline_feature_names": [
+          "peak",
+          "linear",
+          "threshold",
+          "time_weighted"
+        ],
+        "baseline_features": [
+          5.557782606702598,
+          1.7990709928049735,
+          1.0490709928049742,
+          0.5871391977632681
+        ],
+        "instantaneous_voltage_dose": 0.08787129507619346,
+        "memory_voltage_dose": 0.044870667355272356,
+        "memory_state_at_observation": 0.7247572495750946,
+        "memory_tau_s": 240.0,
+        "net_charge_Ah": 1.499225827337479,
+        "frozen_predictions_mAh": {
+          "c042": 11.331839320655,
+          "c008": 14.046124791552153,
+          "charge_gated": 10.25812398456574,
+          "memory": 27.601805524548872,
+          "net_charge": 0.0
+        },
+        "frozen_endpoint_scope": "Printed charge-gate, memory and net-charge endpoint equations are transfer diagnostics, not the primary causal models; nonzero zero-exposure intercepts are retained intentionally.",
+        "role": "diagnostic_only_not_an_independent_evidence_update"
+      },
+      {
+        "feature_names": [
+          "c042",
+          "c008",
+          "charge_gated",
+          "memory"
+        ],
+        "features": [
+          13.944097693418579,
+          15.983902234959443,
+          0.09128731796433152,
+          0.07373414342557987
+        ],
+        "feature_units": [
+          "mAh",
+          "mAh",
+          "normalized-current-squared hours",
+          "normalized-voltage-squared hours"
+        ],
+        "observation_time_s": 600.0,
+        "feature_interval": "realized electrical trajectory from 0 to prescheduled observation time",
+        "feature_method": "observed voltage/current; numerical rate quadrature, exact piecewise-linear charge-gate integration, causal exponential memory",
+        "gross_observation_mAh": 34.09550609561078,
+        "baseline_feature_names": [
+          "peak",
+          "linear",
+          "threshold",
+          "time_weighted"
+        ],
+        "baseline_features": [
+          5.557782606702598,
+          2.16904843035216,
+          1.1690484303521602,
+          0.909381007093397
+        ],
+        "instantaneous_voltage_dose": 0.12162129507619314,
+        "memory_voltage_dose": 0.07373414342557987,
+        "memory_state_at_observation": 0.8061993150699677,
+        "memory_tau_s": 240.0,
+        "net_charge_Ah": 1.8075403586268006,
+        "frozen_predictions_mAh": {
+          "c042": 13.944097693418579,
+          "c008": 15.983902234959443,
+          "charge_gated": 16.360978370705304,
+          "memory": 29.96060773778363,
+          "net_charge": 0.0
+        },
+        "frozen_endpoint_scope": "Printed charge-gate, memory and net-charge endpoint equations are transfer diagnostics, not the primary causal models; nonzero zero-exposure intercepts are retained intentionally.",
+        "role": "diagnostic_only_not_an_independent_evidence_update"
+      }
+    ],
+    "current_margin_A": 2.2110869664870094,
+    "voltage_lower_margin_V": 0.3612714994193964,
+    "voltage_upper_margin_V": 0.01999999999999602,
+    "min_negative_surface_potential_V": -0.15916956319310815,
+    "delta_sei_capacity_loss_mAh": 0.0,
+    "wall_s": 1.948029762999795
+  },
+  "comparisons": {
+    "gross_mAh": {
+      "LIGHT": 34.43017380271194,
+      "FULL": 34.09550609561078,
+      "relative_change_percent": -0.9720186398675706
+    },
+    "gross_observation_mAh": {
+      "LIGHT": 34.43017380271194,
+      "FULL": 34.09550609561078,
+      "relative_change_percent": -0.9720186398675706
+    },
+    "charge_in_Ah": {
+      "LIGHT": 1.8149211609125417,
+      "FULL": 1.8075403586268006,
+      "relative_change_percent": -0.4066734382021339
+    },
+    "dead_mAh": {
+      "LIGHT": 0.011193972955239072,
+      "FULL": 0.010992420261028,
+      "relative_change_percent": -1.8005465531944074
+    },
+    "max_A": {
+      "LIGHT": 29.366784282003312,
+      "FULL": 27.78891303351299,
+      "relative_change_percent": -5.3729793270463055
+    },
+    "wall_s": {
+      "LIGHT": 1.89787096299915,
+      "FULL": 1.948029762999795,
+      "relative_change_percent": 2.6428983307369065
+    },
+    "c042": {
+      "LIGHT": 13.77722612688705,
+      "FULL": 13.944097693418579,
+      "relative_change_percent": 1.2112130917693833
+    },
+    "c008": {
+      "LIGHT": 16.435068082830778,
+      "FULL": 15.983902234959443,
+      "relative_change_percent": -2.745141338006715
+    },
+    "charge_gated": {
+      "LIGHT": 0.09330050161734513,
+      "FULL": 0.09128731796433152,
+      "relative_change_percent": -2.157741510619424
+    },
+    "memory": {
+      "LIGHT": 0.07349070382992441,
+      "FULL": 0.07373414342557987,
+      "relative_change_percent": 0.3312522305118111
+    }
+  },
+  "checks": {
+    "completed": true,
+    "eligible": true,
+    "full_trace_finite": true,
+    "gross_nondecreasing": true,
+    "gross_readout_matches_endpoint": true,
+    "soc_boundary_continuity": true,
+    "metal_boundary_continuity": true,
+    "dead_boundary_continuity": true,
+    "charge_gate_excited": true
+  }
+}

@@ -1,105 +1,252 @@
 # 4 Hypothesis Based Discovery
 
-## Active notebook
+## Active notebook: version 2
 
-**[Open Active_Hypothesis_GA_DKL.ipynb in Colab](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/4%20Hypothesis%20Based%20Discovery/Active_Hypothesis_GA_DKL.ipynb)**
+**[Open Active_Hypothesis_GA_DKL_v2.ipynb in Colab](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/4%20Hypothesis%20Based%20Discovery/Active_Hypothesis_GA_DKL_v2.ipynb)**
 
-[View the notebook on GitHub](Active_Hypothesis_GA_DKL.ipynb)
+[View the notebook on GitHub](Active_Hypothesis_GA_DKL_v2.ipynb)
 
-The genetic algorithm generates waveforms freely within the chosen fixed grammar. A shared deep-kernel-learning model forecasts physical response and validity. Candidates are selected by expected information about which of four waveform–damage hypotheses predicts adequately. No other waveform functional is required to remain constant, and charging time or low damage is not the evolutionary reward.
+The goal is to select experiments that identify which electrical description of
+lithium deposition predicts new observations adequately. A genetic algorithm creates
+waveforms within a declared grammar. A shared, jointly trained deep-kernel-learning
+model forecasts the relevant response descriptors. Expected information about the
+competing hypotheses, weighted by predicted valid completion, selects the next
+physical simulation. Its outcome updates every hypothesis before another waveform
+is selected. The default search reward is hypothesis discrimination.
 
-### Run it
+The GA can change all waveform genes simultaneously. No other functional has to be
+held constant. Voltage/current control, segment parameters, durations, ordering,
+insertion/deletion, splitting/merging, and crossover remain available within the
+chosen fixed grammar. The GA also mutates the planned readout time. Every selected
+experiment is recorded before simulation or cached outcome access.
 
-1. Open the Colab link and edit the first configuration cell.
-2. Start with `RUN_PROFILE = "LIGHT"`, `GRAMMARS = ["hold"]`, and `HYPOTHESIS_FOCUS = "global"`.
-3. For automatic GitHub saving, add a Colab secret named `GITHUB_TOKEN`. Give the token access to this repository with **Contents: read and write**, and enable notebook access to the secret.
-4. Select **Runtime → Run all**. The notebook embeds its implementation and installs missing compatible dependencies; it does not fetch earlier notebooks or data.
-5. Inspect the printed publication status and results link. Change only `RUN_PROFILE` to `"FULL"` for the larger campaign, or select additional grammars/seeds explicitly.
+## Run in Colab
 
-If setup upgrades a numerical package already imported in the runtime, restart once and Run all again. PyBaMM is pinned to the tested **26.3.0** version. The remaining package versions are recorded in `environment.json`.
+1. Open the Colab link and keep `RUN_PROFILE = "LIGHT"` for the first run.
+2. Keep `SELECTION_POLICIES = ["information"]`, `GRAMMARS = ["hold"]`, and
+   `SEEDS = [42]` for the default active campaign.
+3. To save directly to GitHub, add a Colab secret named `GITHUB_TOKEN`, grant access
+   to this repository with **Contents: read and write**, and enable notebook access
+   to the secret.
+4. Choose **Runtime → Run all**. All implementation source is embedded; the notebook
+   does not fetch an earlier notebook or historical dataset.
+5. Inspect the scientific status, hypothesis and predictive checks, and publication
+   receipt. `auto` publishes when a token is available; `required` checks a small
+   authenticated write before expensive simulation; `off` keeps files local.
+6. For the larger experiment, change `RUN_PROFILE` to `"FULL"` and start a fresh run.
+   Select additional grammars, policies, or search seeds explicitly when desired.
 
-### LIGHT and FULL
+If setup upgrades an already imported numerical package, restart the runtime once
+and Run all again. PyBaMM is pinned to **26.3.0**. The actual package versions and
+exact embedded source are saved with every run. A CPU runtime is supported.
 
-The budgets below are **per grammar and search seed**. The default is one hold-grammar campaign and seed 42.
+## LIGHT and FULL
+
+Both profiles perform real PyBaMM simulations, joint DKL training, GA selection,
+Bayesian evidence updates, held-out prediction, and persistence. LIGHT checks that
+the connected workflow works; it is too small to establish a deposition law.
 
 | Setting | LIGHT | FULL |
 |---|---:|---:|
-| Initial physical programs | 12 | 32 |
+| Initial programs per campaign | 12 | 32 |
 | Sequential adaptive selections | 4 | 80 |
 | Held-out programs | 4 | 16 |
-| Candidate evaluations, upper bound | **20** | **128** |
-| Separate SOC-reference calibration solves | 2 per execution | 2 per execution |
+| Candidate evaluations per campaign, upper bound | **20** | **128** |
 | GA population | 48 | 128 |
-| GA generations per selection | 3 | 5 |
+| GA generations per adaptive selection | 3 | 5 |
 | DKL optimization steps per fit | 40 | 80 |
-| Response forecast draws per candidate | 4 | 8 |
+| Correlated response draws per candidate | 4 | 8 |
 | Information Monte Carlo samples | 48 | 96 |
 | Physical mesh points | 10 | 20 |
 | Saved solver sampling period | 5 s | 2 s |
 | GitHub checkpoint interval | 4 observations | 10 observations |
 
-Both profiles perform real PyBaMM simulations and actual DKL training. LIGHT verifies the connected inference/search/persistence workflow; its sample is too small to establish a physical law. FULL uses the same algorithm. Selecting all four grammars multiplies the candidate budget by four; additional seeds multiply it again. Equivalent-command caching can reduce physical calls. Search seeds are not independent draws from a cell population.
+A campaign is one grammar, one selection policy, and one search seed. The default
+runs only the hold grammar and information policy. Extra choices multiply the
+budget. Deterministic-command caching can reduce physical calls. Separate
+SOC-reference calibration solves are recorded. Search seeds measure algorithmic
+sensitivity, not variability across a battery population.
 
 ## Scientific setup
 
-The default diagnostic probe has a scheduled duration of **600 seconds**, starts at **SOC 0.20**, and uses an isothermal DFN with OKane2022 parameters, partially reversible lithium plating and constant SEI. State carries continuously between segments. Current is negative for charging. The default command domain is −15 to 0 A and 3.4–4.2 V; physical response guards include a 30 A current-magnitude limit. Unresolved or interrupted episodes are retained with their status and partial traces, but are excluded from completed-probe damage inference.
+The default physical program lasts 600 seconds and starts from SOC 0.20 in an
+isothermal DFN/OKane2022 cell with partially reversible plating and constant SEI.
+Physical state carries continuously between segments. Current is negative for
+charging. Command bounds are −15 to 0 A and 3.4–4.2 V; the response includes explicit
+completion and current/voltage guards. The 80% target SOC is recorded diagnostically
+and does not terminate a scheduled probe.
 
-These identification probes finish at their scheduled endpoint, rather than stopping at target SOC. Target crossing is recorded diagnostically. A common optional post-probe rest is configurable and included in the damage endpoint. Variable delivered exposure is necessary to identify the linear-current-dose hypothesis: fixing supplied charge would make that descriptor constant.
+The experiment selects one readout from `[150, 300, 450, 600]` seconds before seeing
+the physical outcome. Only that observation supplies a likelihood contribution for
+the waveform; the full trace is saved for separate trajectory checks. Repeating an
+identical deterministic program cannot add independent evidence. Two programs with
+an identical observed command prefix and different future suffixes cannot supply
+independent evidence either. Observation times
+are part of the declared design and do not use a fraction of an unknown future
+charging time.
 
-For stress `s=max(-I,0)/I_ref`, the four functionals are:
+This version retains the conservative full-probe completion contract: an observation
+enters inference only if the entire scheduled probe completes admissibly. A failure
+after an early readout still excludes the probe from the likelihood. Partial traces
+and diagnostics are retained. The inferred relationship is therefore conditioned
+on completion under the declared limits.
 
-| Hypothesis | Functional |
-|---|---|
-| Peak | Maximum stress |
-| Linear | Integral of stress divided by common reference time |
-| Threshold | Integral of excess stress above a fixed threshold, divided by reference time |
-| Time-weighted | Integral of stress times global elapsed time/reference time, divided by reference time |
+The primary response is **gross deposited lithium capacity in mAh at the selected
+readout**, saved as `gross_observation_mAh`; `gross_mAh` retains the full-probe
+endpoint. The evaluator takes the positive depositing part of the local plating
+flux before spatial integration. Gross deposition differs from signed net plating,
+final active plated lithium, and dead-lithium inventory. Those quantities and
+charging performance remain available as secondary outcomes.
 
-Defaults are `I_ref=5 A`, `t_ref=600 s`, and stress threshold 1. Reference scales are common to the campaign; splitting segments does not reset the clock. Threshold exposure is integrated excess, not threshold dwell time.
+### Four priority hypotheses
 
-The observed damage is incremental dead-lithium capacity in mAh. Each hypothesis has an intercept and positive slope on its nominated functional, with a common prior and Gaussian working-discrepancy likelihood on `log1p(dead_mAh / 0.005)`. Parameter uncertainty is integrated analytically using a normal–inverse-gamma prior conditioned on positive slope. Model probabilities use marginal evidence, not Softmax of fitting errors.
+All descriptors use realized voltage and current trajectories and their causal
+history. Grammar, optimizer, generation, and simulator internal state are not
+scientific predictors. Internal plating variables supply the response labels only.
 
-The four models are approximate alternatives. Their relative probabilities do not establish that the leading model is adequate or identify a unique microscopic mechanism. The simulator uses deterministic cell parameters; no synthetic measurement noise is added. Model probabilities and conditional predictive uncertainty are not measured battery-failure probabilities across a cell population. Held-out checks report predictive density, interval coverage, and predictive mass below the nonnegative transformed-damage domain.
+| Key | Candidate descriptor | Scientific contrast |
+|---|---|---|
+| `c042` | Integrated frozen C042 rate, linear in current magnitude with a specified voltage multiplier | Instantaneous voltage–current response |
+| `c008` | Integrated frozen C008 rate, quadratic in current with a different voltage multiplier | Alternative current scaling and voltage response |
+| `charge_gated` | Integral of normalized charging-current squared after net supplied charge exceeds 1.5 Ah | Dependence on accumulated charge history |
+| `memory` | Integral of voltage excess times its causal 240 s exponential memory | Dependence on recent electrical history |
 
-## Waveforms and selection
+For the memory candidate, `x=max((V−4 V)/(0.2 V),0)` and the filter follows
+`240 s * dM/dt = x−M`, initialized at zero. Integration is in numerical hours. The
+charge-gated feature uses `J=max(−I,0)/(5 A)` and net supplied charge calculated from
+the current history.
 
-Set `GRAMMARS` to any subset of `hold`, `ramp`, `lagrange`, and `fourier`. Adjacent endpoints are independent. The GA changes levels/endpoints/coefficients and durations, inserts/deletes segments, splits/merges, reorders, changes control mode, and performs crossover. The grammar does not expand during a run. All programs are normalized to the declared probe duration.
+The charge-gated and memory descriptors are **new causal cumulative candidates
+inspired by the manuscript**. The published signed two-term memory endpoint fit is
+not silently treated as a rate law. Its frozen predictions, the printed charge
+equation, and the frozen C042/C008 equations are retained as transfer diagnostics.
+An instantaneous voltage-dose comparator is assessed separately from the primary
+four-hypothesis acquisition bank; a win for `memory` alone does not identify a
+memory mechanism or a physical relaxation time.
 
-The shared DKL model jointly trains a neural encoder, GP kernel and response covariance. It forecasts the four physical response functionals. Known all-current functionals are calculated directly instead of approximated. Correlated response draws satisfy necessary feature-consistency constraints; these constraints do not guarantee complete trajectory realizability.
+The primary inference uses `y=log1p(gross_observation_mAh / 1 mAh)` and
+`x_h=log1p(feature_h / scale_h)`, with fixed scales `[1 mAh, 1 mAh, 0.1, 0.1]`.
+Each hypothesis has zero intercept and one positive slope. A common
+normal–inverse-gamma prior, conditioned on positive slope, is integrated for
+marginal evidence and predictive densities. The fitted latent mean starts at zero
+and is nondecreasing with its cumulative score. The Gaussian working discrepancy
+can place predictive mass below zero transformed deposition; that limitation is
+reported rather than hidden by clipping the likelihood.
 
-Validity is estimated from observed completion/failure labels using command summaries and the shared learned representation. It remains a predictive proxy requiring validation; the physical solver and event guards determine actual eligibility. GP uncertainty is conditional on fitted encoder/kernel parameters. Conservative Fourier bounds can reject some admissible shapes.
+Model probabilities compare these four alternatives under that calibration. They
+do not validate the frozen equation coefficients or prove a unique microscopic
+mechanism. All four can fail prospective predictive checks. The simulator is
+deterministic, no synthetic cell-population noise is added, and these probabilities
+are not battery-failure probabilities.
 
-Every evolutionary parent and offspring is rescored under the current hypothesis posterior. Expected information, weighted by predicted valid completion, chooses one new physical observation per round. Actual traces and damage update all four hypotheses. `HYPOTHESIS_FOCUS` can be `global`, `peak`, `linear`, `threshold`, or `time_weighted`. Focus changes the acquisition question, not the scientific model priors or evidence updates.
+## Acquisition and comparison policies
 
-Repeated deterministic commands cannot add independent evidence. Their identity is calculated analytically in global normalized time, across equivalent segment splits and polynomial representations. Canonical function coefficients/frequencies are rounded to 8 decimal places and merged durations to 9 decimal places in seconds; near-constant detection uses 12 decimals. This declared numerical precision removes floating-point representation artifacts without using a sampled waveform or the four hypothesis features as an identity test.
+`SELECTION_POLICIES = ["information"]` is the default active experiment. Optional
+`["information", "random"]` runs an equal-budget random-selection comparison in
+addition to the information-directed campaign. The policies share initial programs
+and a held-out set reserved before learning; each policy has its own learning
+history. Held-out observations never update the models. The random policy is a
+sampling baseline, not a second optimization algorithm.
 
-## Saving, interruption and recovery
+The default held-out design uses prespecified current, mixed-control, charge-gate,
+and memory-oriented strata with continuous parameter draws. Those programs are
+reserved before learning and are not selected by simulated outcomes. This evaluates
+prediction on that declared design distribution, rather than uniform sampling over
+the entire grammar. Physical eligibility is still checked for every program.
 
-The default destination is:
+`HYPOTHESIS_FOCUS` can be `global`, `c042`, `c008`, `charge_gated`, or `memory`.
+Focus changes which disagreement drives selection; it does not change scientific
+priors or evidence updates. DKL forecasts the joint electrical descriptors, with
+uncertainty conditional on its fitted encoder and kernel. Its response encoder uses
+128 command-prefix samples, control-mode channels, and the planned readout duration.
+The future command suffix does not enter that response representation. The sampling
+grid is used only by the surrogate; continuous command admissibility and duplicate
+prefix identity are checked analytically.
+
+For admissible all-current charging programs, the charge-gated descriptor is
+calculated from the known current command instead of predicted. This override
+affects only `charge_gated`. C042, C008, and memory still need the voltage response
+and retain forecast uncertainty. Actual physical simulation and event guards
+determine validity.
+
+The selected program, planned readout, model state, acquisition metadata, and available
+forecasts are written to `planned_experiments.jsonl` before the physical simulation
+or a cached outcome is accessed. Thus, the experiment sequence and its prospective
+selection decisions can be reconstructed independently of the final fitted models.
+
+The wider comparison with performance-directed optimization remains a separate
+study using the project's evolutionary-control workflow. This notebook does not
+claim that active discovery learns faster merely because a posterior concentrates.
+Fresh held-out prediction, adequacy, failed evaluations, and actual simulation cost
+must be considered alongside model weights.
+
+## Reading the conclusion
+
+The default report applies a declared engineering screen:
+
+| Requirement | Default |
+|---|---:|
+| Eligible held-out programs | At least 8 |
+| Coverage by central 90% predictive intervals | At least 75% |
+| RMSE of transformed gross deposition | At most 0.5 |
+| Posterior probability of the leading candidate | At least 0.95 |
+| Range of transformed responses in the learning sample | At least 0.01 |
+
+The predictive conditions must hold for the leading candidate, with sufficient
+held-out evidence and learning-response variation, for support to be reported
+within the declared bank. Other report outcomes include insufficient
+held-out evidence, no adequate candidate under the predictive screen, and unresolved
+relative support. These thresholds are explicit engineering choices, not a formal
+statistical proof or a test of microscopic causality. They are saved in the run
+configuration.
+
+**LIGHT always reports insufficient evidence for a scientific conclusion**, even
+when one model has a high posterior probability. A memory-candidate win also needs
+the separate instantaneous-dose comparison in `memory_ablation.json`.
+
+## Saved results and recovery
+
+The default GitHub destination is:
 
 ```text
-4 Hypothesis Based Discovery/results/<UTC_timestamp>_active_<profile>_<unique_id>/
+4 Hypothesis Based Discovery/results_v2/<UTC_timestamp>_active_v2_<profile>_<unique_id>/
 ```
 
-`GITHUB_MODE="auto"` publishes when a notebook-runtime secret is available, otherwise clearly reports local-only execution. `"required"` verifies a small authenticated write before expensive work. `"off"` disables remote export.
+The bundle includes programs and identities, actual and partial traces, primary and
+secondary responses, acquisition scores and genetic operators, predictions saved
+before observation, evidence histories, frozen-equation diagnostics, held-out
+checks, DKL/validity diagnostics, source/configuration/environment provenance,
+figures, a manifest, and a local ZIP. Credentials are never written to the bundle.
 
-Each observation is journaled locally immediately. Remote checkpoints and final publication preserve the current repository tree and use non-forced branch updates. Concurrent writes from the evolutionary-control run are retained. Unchanged blobs are reused during later checkpoints. The committed manifest is verified against local bytes.
+| File | Purpose |
+|---|---|
+| `planned_experiments.jsonl` | Program, readout, hypothesis state, and selection metadata saved before outcome access |
+| `prequential_scores.csv` | Predictive density with parameters frozen before each response update |
+| `frozen_equation_metrics.csv` | Unchanged manuscript equations evaluated on held-out readouts |
+| `prefix_transfer_metrics.csv` | Held-out trajectory-prefix checks, treated as correlated diagnostics |
+| `memory_ablation.json` | Instantaneous voltage-dose versus memory-dose prediction |
+| `adequacy.json`, `summary.json` | Predictive checks and the declared conclusion screen |
+| `figures/gross_deposition_trajectories.png` | Selected deposition curves and frozen-equation transfer through time |
 
-An upload failure preserves local scientific results. The final notebook cell can retry publication without running simulations. A ZIP is also available for download. To resume an interrupted **local** result folder, set `RESUME_RUN_DIR` and keep identical scientific settings and embedded source. The run reconstructs models from unique recorded observations and skips completed evaluations. A new Colab runtime must first have that result directory restored locally; it is not automatically downloaded.
+Observations are journaled locally immediately. Remote checkpoints preserve the
+existing repository tree and use non-forced branch updates. Upload failure keeps
+local scientific results; the final retry cell publishes saved files without
+repeating simulations. A local resume requires the existing result directory and
+identical scientific settings and source. A new Colab runtime must have that local
+folder restored first; it is not downloaded automatically.
 
-The data bundle includes configuration, environment/source provenance, full programs, actual and partial traces, all proposal scores/operators, posterior trajectories, frozen held-out predictions, adequacy and DKL/validity checks, figures, summary, and publication status. Credentials are neither printed nor included in the bundle.
+See [validation_v2](validation_v2/) for the new execution record and meaningful
+checks. The original validation record remains in [validation](validation/), and
+does not by itself validate the new scientific setup. A FULL campaign is intended
+to generate the substantive prospective results after LIGHT verification.
 
-## Validation
+## Archived notebooks
 
-See [validation/README.md](validation/README.md) and [validation/report.json](validation/report.json) for what was executed, its limits, and reproducible checks. The full physical campaign has not been run as part of notebook creation. Synthetic known-truth tests verify inference wiring; they are not battery measurements.
+- [Active_Hypothesis_GA_DKL.ipynb](Exploratiory/Active_Hypothesis_GA_DKL.ipynb):
+  original current-functional bank with dead lithium as response.
+- [Competing_Hypotheses_Charging_and_Plating.ipynb](Exploratiory/Competing_Hypotheses_Charging_and_Plating.ipynb).
+- [Selected_Hypotheses_Disagreement_Demo.ipynb](Exploratiory/Selected_Hypotheses_Disagreement_Demo.ipynb).
 
-## Earlier notebooks
-
-Earlier work is retained in the existing `Exploratiory/` archive:
-
-- [Competing_Hypotheses_Charging_and_Plating.ipynb](Exploratiory/Competing_Hypotheses_Charging_and_Plating.ipynb)
-- [Selected_Hypotheses_Disagreement_Demo.ipynb](Exploratiory/Selected_Hypotheses_Disagreement_Demo.ipynb)
-
-The second is the analytical disagreement demonstration, preserved with its calculated tables and figures. Neither archived notebook is a runtime dependency of the new active notebook.
+The new notebook does not depend on these archived files at runtime.
 
 [Return to the project overview](../README.md)

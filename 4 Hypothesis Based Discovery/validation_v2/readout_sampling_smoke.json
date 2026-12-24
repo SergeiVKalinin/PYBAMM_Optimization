@@ -1,0 +1,44 @@
+{
+  "scope": "One real non-round-segment causal readout sampling check",
+  "program": {
+    "grammar": "hold",
+    "segments": [
+      {
+        "mode": "I",
+        "duration_s": 299.3,
+        "coeff": [
+          -6.0
+        ]
+      },
+      {
+        "mode": "V",
+        "duration_s": 300.7,
+        "coeff": [
+          4.1
+        ]
+      }
+    ],
+    "observation_time_s": 450.0
+  },
+  "status": "completed_probe",
+  "eligible_damage": true,
+  "sample_distances_s": {
+    "150.0": 0.0,
+    "300.0": 0.0,
+    "333.7": 0.0,
+    "450.0": 0.0,
+    "600.0": 0.0
+  },
+  "features_unchanged_after_suffix_modification": true,
+  "gross_readout_unchanged_after_suffix_modification": true,
+  "gross_observation_mAh": 9.333412649394887,
+  "features": [
+    7.801881581611204,
+    3.8069236288492196,
+    0.0,
+    0.0026936531754482404
+  ],
+  "max_soc_boundary_jump": 0.0,
+  "max_plated_boundary_jump_mAh": 4.440892098500626e-16,
+  "max_dead_boundary_jump_mAh": 0.0
+}

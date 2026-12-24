@@ -20,7 +20,7 @@ os.environ["PYBAMM_DISABLE_TELEMETRY"] = "true"
 os.environ.setdefault("OMP_NUM_THREADS", "1")
 os.environ.setdefault("MKL_NUM_THREADS", "1")
 here = Path(__file__).resolve().parent
-notebook_path = here.parent / "Active_Hypothesis_GA_DKL.ipynb"
+notebook_path = here.parent / "Exploratiory" / "Active_Hypothesis_GA_DKL.ipynb"
 notebook = json.loads(notebook_path.read_text())
 with tempfile.TemporaryDirectory(prefix="active_hypothesis_checks_") as folder:
     modules = Path(folder)
