@@ -1,0 +1,145 @@
+{
+  "schema_version": "active-hypotheses-2.0",
+  "notebook_version": "2.0.0",
+  "profile": "FULL",
+  "run_id": "20261224T211646Z_active_v2_full_42fbff",
+  "grammars": [
+    "hold"
+  ],
+  "seeds": [
+    42
+  ],
+  "policies": [
+    "information"
+  ],
+  "method": "GA+DKL expected hypothesis information",
+  "source_baseline": "SergeiVKalinin/PYBAMM_Optimization@34d2235158ffc249ff7856e877fd95625b64b4b2",
+  "physics": {
+    "model": "DFN",
+    "parameter_set": "OKane2022",
+    "initial_soc": 0.2,
+    "target_soc": 0.8,
+    "temperature_K": 298.15,
+    "mesh_points": 20,
+    "period_s": 2.0,
+    "rtol": 1e-06,
+    "atol": 1e-08,
+    "upper_voltage_cutoff_V": 4.21,
+    "lower_voltage_cutoff_V": 2.5,
+    "diagnostic_current_A": 30.0,
+    "diagnostic_voltage_V": [
+      3.4,
+      4.2
+    ]
+  },
+  "experiment": {
+    "probe_duration_s": 600.0,
+    "current_ref_A": 5.0,
+    "time_ref_s": 600.0,
+    "threshold": 1.0,
+    "observation_rest_s": 0.0,
+    "enforce_response_limits": true,
+    "readout_times_s": [
+      150.0,
+      300.0,
+      450.0,
+      600.0
+    ],
+    "charge_gate_Ah": 1.5,
+    "memory_tau_s": 240.0,
+    "primary_outcome": "gross_observation_mAh"
+  },
+  "validation_design": {
+    "heldout_distribution": "prespecified_stratified",
+    "scope": "continuous draws in current-only, mixed-control, pulse/rest and charge-gated regimes; reserved before learning; not uniform over the entire grammar"
+  },
+  "grammar": {
+    "max_segments": 8,
+    "min_duration_s": 30.0,
+    "max_duration_s": 600.0,
+    "max_horizon_s": 600.0,
+    "current_bounds_A": [
+      -15.0,
+      0.0
+    ],
+    "voltage_bounds_V": [
+      3.4,
+      4.2
+    ],
+    "allowed_modes": [
+      "I",
+      "V"
+    ],
+    "lagrange_degree": 3,
+    "fourier_harmonics": 2,
+    "fourier_amplitude_fraction": 0.12,
+    "parameter_mutation_fraction": 0.1,
+    "operator_regime": "structural"
+  },
+  "search": {
+    "initial_size": 32,
+    "rounds": 80,
+    "heldout_size": 16,
+    "batch_size": 1,
+    "population_size": 128,
+    "ga_generations": 5,
+    "dkl_steps": 80,
+    "dkl_hidden": 32,
+    "dkl_latent": 4,
+    "dkl_lr": 0.015,
+    "response_draws": 8,
+    "info_samples": 96,
+    "focus": "global",
+    "dkl_min_train": 4,
+    "immigrant_fraction": 0.15,
+    "encoder_samples": 128,
+    "crossover_probability": 0.35,
+    "tournament_size": 3
+  },
+  "inference": {
+    "damage_scale_mAh": 1.0,
+    "feature_scales": [
+      1.0,
+      1.0,
+      0.1,
+      0.1
+    ],
+    "feature_transform": "log1p",
+    "zero_intercept": true,
+    "model_prior": [
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ],
+    "prior_mean": [
+      0.0
+    ],
+    "prior_covariance": [
+      [
+        4.0
+      ]
+    ],
+    "prior_shape": 2.5,
+    "prior_scale": 0.25,
+    "information_samples": 64,
+    "likelihood": "Gaussian working discrepancy on log1p(gross_mAh / damage_scale_mAh)",
+    "positive_slope": true
+  },
+  "adequacy": {
+    "minimum_eligible_heldout": 8,
+    "minimum_90pct_coverage": 0.75,
+    "maximum_log_rmse": 0.5,
+    "minimum_model_probability": 0.95,
+    "minimum_transformed_response_range": 0.01
+  },
+  "github": {
+    "mode": "auto",
+    "repository": "SergeiVKalinin/PYBAMM_Optimization",
+    "branch": "main",
+    "results_path": "4 Hypothesis Based Discovery/results_v2",
+    "checkpoint_every": 10,
+    "max_blob_mib": 40,
+    "max_commit_retries": 4
+  }
+}

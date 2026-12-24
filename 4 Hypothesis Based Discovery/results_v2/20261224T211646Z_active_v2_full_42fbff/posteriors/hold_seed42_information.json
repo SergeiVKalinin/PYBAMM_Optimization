@@ -1,0 +1,128 @@
+{
+  "names": [
+    "c042",
+    "c008",
+    "charge_gated",
+    "memory"
+  ],
+  "n_observations": 0,
+  "weights": [
+    0.25,
+    0.25,
+    0.25,
+    0.25
+  ],
+  "log_evidence": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "model_prior": [
+    0.25,
+    0.25,
+    0.25,
+    0.25
+  ],
+  "feature_scales": [
+    1.0,
+    1.0,
+    0.1,
+    0.1
+  ],
+  "entropy_nats": 1.3862943611198906,
+  "positive_slope": true,
+  "zero_intercept": true,
+  "feature_transform": "log1p",
+  "response": "gross_observation_mAh",
+  "calibration": "Recalibrated structural laws; frozen manuscript predictions are separate diagnostics",
+  "likelihood": "Gaussian working discrepancy on log1p(gross_mAh / damage_scale_mAh)",
+  "inference": "Exact NIG evidence and predictive densities conditioned on positive slope",
+  "models": [
+    {
+      "hypothesis": "c042",
+      "untruncated_location": [
+        0.0
+      ],
+      "untruncated_covariance_factor": [
+        [
+          4.0
+        ]
+      ],
+      "inverse_gamma_shape": 2.5,
+      "inverse_gamma_scale": 0.25,
+      "log_positive_slope_probability_untruncated": -0.6931471805599453,
+      "mean_intercept": 0.0,
+      "mean_positive_slope": 0.6002108774380707,
+      "positive_slope_95pct_interval": [
+        0.02083053189541371,
+        2.000698097826224
+      ]
+    },
+    {
+      "hypothesis": "c008",
+      "untruncated_location": [
+        0.0
+      ],
+      "untruncated_covariance_factor": [
+        [
+          4.0
+        ]
+      ],
+      "inverse_gamma_shape": 2.5,
+      "inverse_gamma_scale": 0.25,
+      "log_positive_slope_probability_untruncated": -0.6931471805599453,
+      "mean_intercept": 0.0,
+      "mean_positive_slope": 0.6002108774380707,
+      "positive_slope_95pct_interval": [
+        0.02083053189541371,
+        2.000698097826224
+      ]
+    },
+    {
+      "hypothesis": "charge_gated",
+      "untruncated_location": [
+        0.0
+      ],
+      "untruncated_covariance_factor": [
+        [
+          4.0
+        ]
+      ],
+      "inverse_gamma_shape": 2.5,
+      "inverse_gamma_scale": 0.25,
+      "log_positive_slope_probability_untruncated": -0.6931471805599453,
+      "mean_intercept": 0.0,
+      "mean_positive_slope": 0.6002108774380707,
+      "positive_slope_95pct_interval": [
+        0.02083053189541371,
+        2.000698097826224
+      ]
+    },
+    {
+      "hypothesis": "memory",
+      "untruncated_location": [
+        0.0
+      ],
+      "untruncated_covariance_factor": [
+        [
+          4.0
+        ]
+      ],
+      "inverse_gamma_shape": 2.5,
+      "inverse_gamma_scale": 0.25,
+      "log_positive_slope_probability_untruncated": -0.6931471805599453,
+      "mean_intercept": 0.0,
+      "mean_positive_slope": 0.6002108774380707,
+      "positive_slope_95pct_interval": [
+        0.02083053189541371,
+        2.000698097826224
+      ]
+    }
+  ],
+  "outcome_variation_resolved": false,
+  "scientific_conclusion": "Unresolved: insufficient observed outcome variation.",
+  "campaign": "hold_seed42_information",
+  "round": -1,
+  "n_learning": 0
+}
