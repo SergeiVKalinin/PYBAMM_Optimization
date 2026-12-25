@@ -1,0 +1,27 @@
+{
+  "algebra": {
+    "status": "passed",
+    "cases": 192,
+    "orders_tested": [
+      [
+        3,
+        2
+      ],
+      [
+        5,
+        4
+      ]
+    ],
+    "maximum_restriction_error": 1.4210854715202004e-14,
+    "physical_and_prefix_identity": true
+  },
+  "inference": {
+    "status": "passed",
+    "zero_information_for_identical_predictions": true,
+    "design_does_not_mutate_scientific_posterior": true,
+    "epsilon_zero_equivalence": true,
+    "planted_c008_probability": 0.9999999999999999,
+    "minimum_design_weight": 0.05,
+    "largest_design_information": 0.3857280186767662
+  }
+}

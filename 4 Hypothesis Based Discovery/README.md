@@ -1,6 +1,47 @@
 # 4 Hypothesis Based Discovery
 
-## Active notebook: version 2.0.1
+## Active notebook: version 3.0.0 — epsilon-mixture GA + joint DKL
+
+**[Open Active_Hypothesis_GA_DKL_v3.ipynb in Colab](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/4%20Hypothesis%20Based%20Discovery/Active_Hypothesis_GA_DKL_v3.ipynb)**
+
+[Notebook on GitHub](Active_Hypothesis_GA_DKL_v3.ipynb) · [V3 run guide and architecture](README_Active_Hypothesis_V3.md) · [Implementation validation](validation_v3/)
+
+V3 adopts the exact waveform algebra from Evolutionary Control and defaults to
+**epsilon = 0.20** in the design weights: `q = 0.8 p + 0.05` for each of four
+hypotheses. Scientific probabilities `p` are updated from accepted observations;
+the distinct design weights `q` guide global hypothesis-information selection.
+
+| Default profile | LIGHT | FULL |
+| --- | ---: | ---: |
+| Search seeds | 1 | 3 |
+| Grammar families | 4 | 4 |
+| Policies | 3 | 3 |
+| Shared initial probes per seed | 16 | 32 |
+| Adaptive experimental rounds per campaign | 8 | **160** |
+| Shared reserved probes per seed | 16 | 48 |
+| Total physical candidate attempts | **128** | **6,000** |
+
+FULL doubles the adaptive rounds from 80 to 160; its inner GA retains five
+offspring generations. Calibration and validation calls are additional. Set
+`RUN_PROFILE = "LIGHT"` first, then `"FULL"` (`"HEAVY"` is an alias). Add the
+Colab secret `GITHUB_TOKEN` with repository Contents read/write access and choose
+**Runtime → Run all**. Required GitHub preflight precedes expensive execution.
+
+The notebook saves scientific/design histories, hypothesis contributions,
+same-pool weight comparisons, selected-waveform paths, physical fronts,
+reserved predictive checks, all compressed candidate populations, exact source,
+and integrity-verified recovery checkpoints under `results_v3`.
+There is no pairwise scheduler or charging-optimization control campaign.
+
+---
+
+## Historical V2 documentation
+
+The material below applies to the prior V2 notebooks and result folders. Use the
+V3 link above for the new epsilon-mixture experiment. Existing V2 runs retain
+their original settings and recovery workflow.
+
+### Previous notebook: version 2.0.1
 
 **[Open Active_Hypothesis_GA_DKL_v2.ipynb in Colab](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/4%20Hypothesis%20Based%20Discovery/Active_Hypothesis_GA_DKL_v2.ipynb)**
 
@@ -287,3 +328,4 @@ to generate the substantive prospective results after LIGHT verification.
 The new notebook does not depend on these archived files at runtime.
 
 [Return to the project overview](../README.md)
+

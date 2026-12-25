@@ -1,0 +1,54 @@
+{
+  "status": "passed",
+  "scope": "Complete LIGHT implementation validation; not a FULL scientific study",
+  "unit_tests_passed": 42,
+  "code_cells_executed": 21,
+  "run_id": "20261225T171655Z_active_v3_light_f03f1e",
+  "physical_candidate_attempts": 128,
+  "logical_observations": 480,
+  "shared_initial": 16,
+  "adaptive": 96,
+  "shared_reserved": 16,
+  "candidate_pool_files": 96,
+  "candidate_rows": 12320,
+  "physical_validation_probes": 5,
+  "physical_validation_calibration_calls": 2,
+  "study_calibration_calls": 2,
+  "total_candidate_and_calibration_calls": 137,
+  "unique_physical_statuses": {
+    "completed_probe": 102,
+    "segment_initial_model_event": 8,
+    "physical_event": 11,
+    "numerical_failure": 2,
+    "initial_model_event": 5
+  },
+  "policy_diagnostics": {
+    "epsilon_mixture": {
+      "attempts": 32,
+      "eligible": 30,
+      "selected_for_information": 32,
+      "coverage_fallbacks": 0
+    },
+    "posterior_information": {
+      "attempts": 32,
+      "eligible": 25,
+      "selected_for_information": 20,
+      "coverage_fallbacks": 12
+    },
+    "random": {
+      "attempts": 32,
+      "eligible": 21,
+      "selected_for_information": 0,
+      "coverage_fallbacks": 0
+    }
+  },
+  "scientific_conclusions": {
+    "insufficient_heldout_evidence": 12
+  },
+  "physical_failures_retained": true,
+  "source_files_verified": 12,
+  "full_numerical_smoke": "Passed actual FULL-size DKL + one full GA on synthetic nonphysical records; no 6000-attempt run performed",
+  "completed_real_run_resume": "Passed with zero physical calls, zero model fits, zero selections, and unchanged evidence journals",
+  "notebook_code_sha256": "b505147ba967071f212c0c141e6799b0f8affe5c9b5cfabf9cc6a49a503aae1c",
+  "light_run_relative_path": "../results_v3/20261225T171655Z_active_v3_light_f03f1e"
+}

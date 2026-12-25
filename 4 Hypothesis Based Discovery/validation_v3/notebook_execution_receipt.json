@@ -1,0 +1,566 @@
+{
+  "status": "completed",
+  "notebook": "Active_Hypothesis_GA_DKL_v3.ipynb",
+  "network_override": "GITHUB_MODE=off for local validation; published default remains required",
+  "profile": "LIGHT",
+  "run_dir": "/workspace/scratch/c03d85d11c8a/active_v3/validation_runs/results_v3/20261225T171655Z_active_v3_light_f03f1e",
+  "wall_s": 551.289520151,
+  "cells": [
+    {
+      "cell": 1,
+      "status": "completed",
+      "wall_s": 0.004682576000050176,
+      "error": null
+    },
+    {
+      "cell": 3,
+      "status": "completed",
+      "wall_s": 1.242562616000214,
+      "error": null
+    },
+    {
+      "cell": 6,
+      "status": "completed",
+      "wall_s": 0.0008202179997169878,
+      "error": null
+    },
+    {
+      "cell": 8,
+      "status": "completed",
+      "wall_s": 0.005944941000052495,
+      "error": null
+    },
+    {
+      "cell": 10,
+      "status": "completed",
+      "wall_s": 0.000682941001286963,
+      "error": null
+    },
+    {
+      "cell": 12,
+      "status": "completed",
+      "wall_s": 0.0014377690004039323,
+      "error": null
+    },
+    {
+      "cell": 14,
+      "status": "completed",
+      "wall_s": 0.002535957000873168,
+      "error": null
+    },
+    {
+      "cell": 16,
+      "status": "completed",
+      "wall_s": 0.00290821899943694,
+      "error": null
+    },
+    {
+      "cell": 18,
+      "status": "completed",
+      "wall_s": 0.004180529000223032,
+      "error": null
+    },
+    {
+      "cell": 20,
+      "status": "completed",
+      "wall_s": 0.0013979600007587578,
+      "error": null
+    },
+    {
+      "cell": 22,
+      "status": "completed",
+      "wall_s": 0.0031906049989629537,
+      "error": null
+    },
+    {
+      "cell": 24,
+      "status": "completed",
+      "wall_s": 0.0014079949996812502,
+      "error": null
+    },
+    {
+      "cell": 26,
+      "status": "completed",
+      "wall_s": 0.0014098470001044916,
+      "error": null
+    },
+    {
+      "cell": 28,
+      "status": "completed",
+      "wall_s": 0.0010141000002477085,
+      "error": null
+    },
+    {
+      "cell": 30,
+      "status": "completed",
+      "wall_s": 0.0040127449992724,
+      "error": null
+    },
+    {
+      "cell": 32,
+      "status": "completed",
+      "wall_s": 0.5905867809997289,
+      "error": null
+    },
+    {
+      "cell": 34,
+      "status": "completed",
+      "wall_s": 5.803851790000408,
+      "error": null
+    },
+    {
+      "cell": 36,
+      "status": "completed",
+      "wall_s": 543.003156367,
+      "error": null
+    },
+    {
+      "cell": 38,
+      "status": "completed",
+      "wall_s": 0.01988277499913238,
+      "error": null
+    },
+    {
+      "cell": 40,
+      "status": "completed",
+      "wall_s": 0.5913698800013663,
+      "error": null
+    },
+    {
+      "cell": 41,
+      "status": "completed",
+      "wall_s": 0.0007189049993030494,
+      "error": null
+    }
+  ],
+  "manifest": {
+    "schema_version": "active-hypotheses-3.0",
+    "run_id": "20261225T171655Z_active_v3_light_f03f1e",
+    "created_utc": "2026-12-25T17:16:55.710407+00:00",
+    "status": "completed",
+    "updated_utc": "2026-12-25T17:26:03.922323+00:00",
+    "actual_simulator_calls": 128,
+    "eligible_damage_observations": 388,
+    "learning_observations": 196,
+    "heldout_observations": 192,
+    "observations": 480,
+    "proposals": 12320,
+    "selected_proposal_rows": 96,
+    "candidate_pool_files": 96,
+    "science_signature": "a2843fc2c169f179fab747a5c8806eca9a69e09b5e0e959b3553f4be09bd5831",
+    "physical_attempts_total": 128,
+    "physical_outcomes_durable": 128,
+    "attempts_without_durable_outcome": 0,
+    "calibration_calls": 2,
+    "last_publication_attempt_physical_count": 128,
+    "last_verified_publication_physical_count": null,
+    "current_campaign": "fourier_seed42_random",
+    "current_round": 8,
+    "last_trained_campaign": "fourier_seed42_random",
+    "last_completed_seed": 42,
+    "wall_seconds": 542.3135143719992,
+    "scientific_conclusion": "Relative posterior and design weights are separate; consult independent held-out adequacy"
+  },
+  "validation": {
+    "algebra": {
+      "status": "passed",
+      "cases": 192,
+      "orders_tested": [
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "maximum_restriction_error": 1.4210854715202004e-14,
+      "physical_and_prefix_identity": true
+    },
+    "inference": {
+      "status": "passed",
+      "zero_information_for_identical_predictions": true,
+      "design_does_not_mutate_scientific_posterior": true,
+      "epsilon_zero_equivalence": true,
+      "planted_c008_probability": 0.9999999999999999,
+      "minimum_design_weight": 0.05,
+      "largest_design_information": 0.3857280186767662
+    },
+    "synthetic": {
+      "scope": "Synthetic descriptor-oracle diagnostic; features are not claimed physically realizable; no DKL or PyBaMM used.",
+      "seeds": 1,
+      "rounds": 8,
+      "wall_s": 0.6057960969992564,
+      "cases": [
+        {
+          "seed": 0,
+          "truth": "c042",
+          "policy": "epsilon_mixture",
+          "rounds": 8,
+          "leader": "c042",
+          "scientific_probabilities": [
+            0.9999999999999983,
+            4.356594933954158e-16,
+            3.2256687346353937e-16,
+            8.763174949246746e-16
+          ],
+          "rmse_log_response": [
+            0.022620845263377154,
+            1.1650177981994356,
+            1.2245093912940754,
+            1.050735898783231
+          ],
+          "correct_leader": true,
+          "none_adequate": false
+        },
+        {
+          "seed": 0,
+          "truth": "c042",
+          "policy": "posterior_information",
+          "rounds": 8,
+          "leader": "c042",
+          "scientific_probabilities": [
+            0.9999999999999982,
+            2.370516191198182e-16,
+            1.1583630057729616e-15,
+            3.462288638867869e-16
+          ],
+          "rmse_log_response": [
+            0.02042350301119774,
+            1.1756151247961724,
+            1.2298632035071604,
+            1.0684697497294153
+          ],
+          "correct_leader": true,
+          "none_adequate": false
+        },
+        {
+          "seed": 0,
+          "truth": "c042",
+          "policy": "random",
+          "rounds": 8,
+          "leader": "c042",
+          "scientific_probabilities": [
+            0.9999999999516324,
+            4.8222928001714235e-11,
+            2.5499001001029046e-14,
+            1.191993911674364e-13
+          ],
+          "rmse_log_response": [
+            0.024465105273050253,
+            1.1558092105627524,
+            1.1973055317406456,
+            1.0618895793527094
+          ],
+          "correct_leader": true,
+          "none_adequate": false
+        },
+        {
+          "seed": 0,
+          "truth": "c008",
+          "policy": "epsilon_mixture",
+          "rounds": 8,
+          "leader": "c008",
+          "scientific_probabilities": [
+            8.308332871900467e-16,
+            0.9999999999999976,
+            1.4512988200528844e-15,
+            1.839475480028408e-16
+          ],
+          "rmse_log_response": [
+            1.0688050146739505,
+            0.023663057525733805,
+            1.1138853408256997,
+            1.1304266852287643
+          ],
+          "correct_leader": true,
+          "none_adequate": false
+        },
+        {
+          "seed": 0,
+          "truth": "c008",
+          "policy": "posterior_information",
+          "rounds": 8,
+          "leader": "c008",
+          "scientific_probabilities": [
+            5.720570452945353e-16,
+            0.999999999999998,
+            7.040432300293809e-16,
+            7.36945078847118e-16
+          ],
+          "rmse_log_response": [
+            1.0288282006826803,
+            0.02147884945621228,
+            1.128432679102119,
+            1.127041598860857
+          ],
+          "correct_leader": true,
+          "none_adequate": false
+        },
+        {
+          "seed": 0,
+          "truth": "c008",
+          "policy": "random",
+          "rounds": 8,
+          "leader": "c008",
+          "scientific_probabilities": [
+            6.175043309419483e-11,
+            0.9999999999379819,
+            1.7734466768711026e-14,
+            2.498263635034457e-13
+          ],
+          "rmse_log_response": [
+            1.0809400252232617,
+            0.024659543913716497,
+            1.111942902785174,
+            1.130850084778358
+          ],
+          "correct_leader": true,
+          "none_adequate": false
+        },
+        {
+          "seed": 0,
+          "truth": "charge_gated",
+          "policy": "epsilon_mixture",
+          "rounds": 8,
+          "leader": "charge_gated",
+          "scientific_probabilities": [
+            2.4999145993498535e-17,
+            3.833644892079161e-17,
+            0.9999999999999999,
+            3.483558241414927e-17
+          ],
+          "rmse_log_response": [
+            1.2239571507652451,
+            1.1463495514362179,
+            0.01916104856347951,
+            1.0219376248771903
+          ],
+          "correct_leader": true,
+          "none_adequate": false
+        },
+        {
+          "seed": 0,
+          "truth": "charge_gated",
+          "policy": "posterior_information",
+          "rounds": 8,
+          "leader": "charge_gated",
+          "scientific_probabilities": [
+            2.1342761391204417e-17,
+            3.1984148318923597e-16,
+            0.9999999999999996,
+            1.140653368891005e-16
+          ],
+          "rmse_log_response": [
+            1.0657181329159353,
+            1.11736445768537,
+            0.01954977736184001,
+            1.0153529899101952
+          ],
+          "correct_leader": true,
+          "none_adequate": false
+        },
+        {
+          "seed": 0,
+          "truth": "charge_gated",
+          "policy": "random",
+          "rounds": 8,
+          "leader": "charge_gated",
+          "scientific_probabilities": [
+            2.069692967257105e-14,
+            9.518136116471909e-15,
+            0.9999999999993618,
+            6.079733503834064e-13
+          ],
+          "rmse_log_response": [
+            1.0441236059606687,
+            1.0913234992073948,
+            0.022237676896359523,
+            1.0111091200418196
+          ],
+          "correct_leader": true,
+          "none_adequate": false
+        },
+        {
+          "seed": 0,
+          "truth": "memory",
+          "policy": "epsilon_mixture",
+          "rounds": 8,
+          "leader": "memory",
+          "scientific_probabilities": [
+            1.763508141754787e-16,
+            3.393580406899721e-15,
+            8.889115638902263e-16,
+            0.9999999999999956
+          ],
+          "rmse_log_response": [
+            0.9395804781222431,
+            1.1045048985339194,
+            0.9950462543608144,
+            0.020489663342987834
+          ],
+          "correct_leader": true,
+          "none_adequate": false
+        },
+        {
+          "seed": 0,
+          "truth": "memory",
+          "policy": "posterior_information",
+          "rounds": 8,
+          "leader": "memory",
+          "scientific_probabilities": [
+            1.2029199307238497e-15,
+            2.0553142333149334e-15,
+            6.866240770425697e-16,
+            0.999999999999996
+          ],
+          "rmse_log_response": [
+            0.8805872677842772,
+            1.0799370076125692,
+            1.0169121191185975,
+            0.020185391501180844
+          ],
+          "correct_leader": true,
+          "none_adequate": false
+        },
+        {
+          "seed": 0,
+          "truth": "memory",
+          "policy": "random",
+          "rounds": 8,
+          "leader": "memory",
+          "scientific_probabilities": [
+            1.6685427150176808e-13,
+            2.295867092317737e-13,
+            1.1099142021686762e-12,
+            0.9999999999984936
+          ],
+          "rmse_log_response": [
+            0.9004833925299965,
+            1.1056719154169545,
+            1.0012189077162166,
+            0.022843129991778906
+          ],
+          "correct_leader": true,
+          "none_adequate": false
+        },
+        {
+          "seed": 0,
+          "truth": "none",
+          "policy": "epsilon_mixture",
+          "rounds": 8,
+          "leader": "memory",
+          "scientific_probabilities": [
+            0.00023363163543460038,
+            0.004832840275898861,
+            0.0023826139057397688,
+            0.9925509141829267
+          ],
+          "rmse_log_response": [
+            1.3116825200030713,
+            0.8821574486507329,
+            1.1646940227692966,
+            1.2007511909449107
+          ],
+          "correct_leader": null,
+          "none_adequate": true
+        },
+        {
+          "seed": 0,
+          "truth": "none",
+          "policy": "posterior_information",
+          "rounds": 8,
+          "leader": "memory",
+          "scientific_probabilities": [
+            0.06264719922024493,
+            0.2375892998844217,
+            0.11612874932585,
+            0.5836347515694833
+          ],
+          "rmse_log_response": [
+            1.6290780523524244,
+            0.8702399235368611,
+            1.1651751992711155,
+            1.2688045700307027
+          ],
+          "correct_leader": null,
+          "none_adequate": true
+        },
+        {
+          "seed": 0,
+          "truth": "none",
+          "policy": "random",
+          "rounds": 8,
+          "leader": "charge_gated",
+          "scientific_probabilities": [
+            0.025186215119940018,
+            0.024832475914458457,
+            0.9251108922802641,
+            0.024870416685337415
+          ],
+          "rmse_log_response": [
+            1.2403742892533884,
+            0.8710421677470188,
+            1.1702018534140113,
+            1.1976204936582722
+          ],
+          "correct_leader": null,
+          "none_adequate": true
+        }
+      ]
+    },
+    "physical": {
+      "status": "passed",
+      "candidate_calls": 5,
+      "calibration_calls": 2,
+      "full_orders_tested": true,
+      "cases": [
+        {
+          "name": "hold",
+          "status": "completed_probe",
+          "eligible": true,
+          "readout_s": 150.0,
+          "gross_mAh": 0.3763833922096919,
+          "command_error_A": 0.0
+        },
+        {
+          "name": "ramp",
+          "status": "completed_probe",
+          "eligible": true,
+          "readout_s": 300.0,
+          "gross_mAh": 0.7446460802849828,
+          "command_error_A": 8.881784197001252e-16
+        },
+        {
+          "name": "lagrange",
+          "status": "completed_probe",
+          "eligible": true,
+          "readout_s": 450.0,
+          "gross_mAh": 1.8906024246913007,
+          "command_error_A": 3.9968028886505635e-15
+        },
+        {
+          "name": "fourier",
+          "status": "completed_probe",
+          "eligible": true,
+          "readout_s": 600.0,
+          "gross_mAh": 2.983976038082066,
+          "command_error_A": 1.7763568394002505e-15
+        },
+        {
+          "name": "mixed_control",
+          "status": "completed_probe",
+          "eligible": true,
+          "readout_s": 450.0,
+          "gross_mAh": 4.698127087895858
+        }
+      ]
+    }
+  },
+  "executed_notebook_sha256": "46524e57cb58204a3f28f28b812093af8d4961f71bc55a8e8e2f4e10fcf5af2f",
+  "delivered_notebook_sha256": "41699da79c7e411feec3c3f052a8a575dffe233a8d50e8c661f8b330145de0ca",
+  "executable_cells_sha256": "b505147ba967071f212c0c141e6799b0f8affe5c9b5cfabf9cc6a49a503aae1c",
+  "code_cells_unchanged_after_documentation_edits": true,
+  "publication_method": "Local notebook execution with GITHUB_MODE=off; artifacts published afterward using the authorized GitHub connector."
+}

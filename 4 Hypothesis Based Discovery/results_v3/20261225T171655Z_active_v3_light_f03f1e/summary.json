@@ -1,0 +1,507 @@
+{
+  "campaigns": [
+    {
+      "campaign": "fourier_seed42_epsilon_mixture",
+      "evaluated": 40,
+      "eligible": 33,
+      "learning": 17,
+      "heldout": 16,
+      "leading_hypothesis": "c008",
+      "relative_model_probabilities": {
+        "c042": 3.542571413805608e-10,
+        "c008": 0.9999999996113084,
+        "charge_gated": 1.8219540492052723e-11,
+        "memory": 1.6214964828286302e-11
+      },
+      "adequacy_screen": {
+        "minimum_eligible_heldout": 8,
+        "minimum_eligible_per_stratum": 1,
+        "minimum_eligible_per_family": 1,
+        "minimum_90pct_coverage": 0.75,
+        "maximum_log_rmse": 0.5,
+        "minimum_model_probability": 0.95,
+        "minimum_transformed_response_range": 0.01
+      },
+      "models_passing_predictive_screen": [],
+      "conclusion_status": "insufficient_heldout_evidence",
+      "screen_note": "Declared engineering adequacy screen, not a formal truth or microscopic-causality test. Memory requires its separate F1 comparison.",
+      "reused_deterministic_evaluations": 32,
+      "damage_range_mAh": [
+        0.08164488392959394,
+        34.09550609561078
+      ],
+      "interpretation": "Relative support among four approximate waveform laws; assess held-out predictive adequacy before any scientific conclusion.",
+      "diagnostics": [
+        "small held-out validity sample; probability calibration is not established",
+        "LIGHT verifies machinery; it does not establish a physical winner"
+      ]
+    },
+    {
+      "campaign": "fourier_seed42_posterior_information",
+      "evaluated": 40,
+      "eligible": 32,
+      "learning": 16,
+      "heldout": 16,
+      "leading_hypothesis": "c008",
+      "relative_model_probabilities": {
+        "c042": 8.53811200290108e-10,
+        "c008": 0.9999999990464327,
+        "charge_gated": 5.257179938215515e-11,
+        "memory": 4.71843468085567e-11
+      },
+      "adequacy_screen": {
+        "minimum_eligible_heldout": 8,
+        "minimum_eligible_per_stratum": 1,
+        "minimum_eligible_per_family": 1,
+        "minimum_90pct_coverage": 0.75,
+        "maximum_log_rmse": 0.5,
+        "minimum_model_probability": 0.95,
+        "minimum_transformed_response_range": 0.01
+      },
+      "models_passing_predictive_screen": [],
+      "conclusion_status": "insufficient_heldout_evidence",
+      "screen_note": "Declared engineering adequacy screen, not a formal truth or microscopic-causality test. Memory requires its separate F1 comparison.",
+      "reused_deterministic_evaluations": 32,
+      "damage_range_mAh": [
+        0.08164488392959394,
+        34.09550609561078
+      ],
+      "interpretation": "Relative support among four approximate waveform laws; assess held-out predictive adequacy before any scientific conclusion.",
+      "diagnostics": [
+        "small held-out validity sample; probability calibration is not established",
+        "some selections had negligible estimated model information",
+        "LIGHT verifies machinery; it does not establish a physical winner"
+      ]
+    },
+    {
+      "campaign": "fourier_seed42_random",
+      "evaluated": 40,
+      "eligible": 31,
+      "learning": 15,
+      "heldout": 16,
+      "leading_hypothesis": "c008",
+      "relative_model_probabilities": {
+        "c042": 9.230247620876844e-09,
+        "c008": 0.9999999902820261,
+        "charge_gated": 2.5494624688611604e-10,
+        "memory": 2.3277996099680175e-10
+      },
+      "adequacy_screen": {
+        "minimum_eligible_heldout": 8,
+        "minimum_eligible_per_stratum": 1,
+        "minimum_eligible_per_family": 1,
+        "minimum_90pct_coverage": 0.75,
+        "maximum_log_rmse": 0.5,
+        "minimum_model_probability": 0.95,
+        "minimum_transformed_response_range": 0.01
+      },
+      "models_passing_predictive_screen": [
+        "c008"
+      ],
+      "conclusion_status": "insufficient_heldout_evidence",
+      "screen_note": "Declared engineering adequacy screen, not a formal truth or microscopic-causality test. Memory requires its separate F1 comparison.",
+      "reused_deterministic_evaluations": 32,
+      "damage_range_mAh": [
+        0.08164488392959394,
+        34.09550609561078
+      ],
+      "interpretation": "Relative support among four approximate waveform laws; assess held-out predictive adequacy before any scientific conclusion.",
+      "diagnostics": [
+        "small held-out validity sample; probability calibration is not established",
+        "LIGHT verifies machinery; it does not establish a physical winner"
+      ]
+    },
+    {
+      "campaign": "hold_seed42_epsilon_mixture",
+      "evaluated": 40,
+      "eligible": 34,
+      "learning": 18,
+      "heldout": 16,
+      "leading_hypothesis": "c008",
+      "relative_model_probabilities": {
+        "c042": 1.2260030313433312e-12,
+        "c008": 0.9999999999983652,
+        "charge_gated": 2.1152805534003915e-13,
+        "memory": 1.9724033622654557e-13
+      },
+      "adequacy_screen": {
+        "minimum_eligible_heldout": 8,
+        "minimum_eligible_per_stratum": 1,
+        "minimum_eligible_per_family": 1,
+        "minimum_90pct_coverage": 0.75,
+        "maximum_log_rmse": 0.5,
+        "minimum_model_probability": 0.95,
+        "minimum_transformed_response_range": 0.01
+      },
+      "models_passing_predictive_screen": [
+        "c008"
+      ],
+      "conclusion_status": "insufficient_heldout_evidence",
+      "screen_note": "Declared engineering adequacy screen, not a formal truth or microscopic-causality test. Memory requires its separate F1 comparison.",
+      "reused_deterministic_evaluations": 0,
+      "damage_range_mAh": [
+        0.08164488392959394,
+        34.09550609561078
+      ],
+      "interpretation": "Relative support among four approximate waveform laws; assess held-out predictive adequacy before any scientific conclusion.",
+      "diagnostics": [
+        "small held-out validity sample; probability calibration is not established",
+        "LIGHT verifies machinery; it does not establish a physical winner"
+      ]
+    },
+    {
+      "campaign": "hold_seed42_posterior_information",
+      "evaluated": 40,
+      "eligible": 33,
+      "learning": 17,
+      "heldout": 16,
+      "leading_hypothesis": "c008",
+      "relative_model_probabilities": {
+        "c042": 6.253889773500921e-11,
+        "c008": 0.9999999999311364,
+        "charge_gated": 3.2870564942436702e-12,
+        "memory": 3.0375811892959003e-12
+      },
+      "adequacy_screen": {
+        "minimum_eligible_heldout": 8,
+        "minimum_eligible_per_stratum": 1,
+        "minimum_eligible_per_family": 1,
+        "minimum_90pct_coverage": 0.75,
+        "maximum_log_rmse": 0.5,
+        "minimum_model_probability": 0.95,
+        "minimum_transformed_response_range": 0.01
+      },
+      "models_passing_predictive_screen": [],
+      "conclusion_status": "insufficient_heldout_evidence",
+      "screen_note": "Declared engineering adequacy screen, not a formal truth or microscopic-causality test. Memory requires its separate F1 comparison.",
+      "reused_deterministic_evaluations": 32,
+      "damage_range_mAh": [
+        0.08164488392959394,
+        34.09550609561078
+      ],
+      "interpretation": "Relative support among four approximate waveform laws; assess held-out predictive adequacy before any scientific conclusion.",
+      "diagnostics": [
+        "small held-out validity sample; probability calibration is not established",
+        "some selections had negligible estimated model information",
+        "LIGHT verifies machinery; it does not establish a physical winner"
+      ]
+    },
+    {
+      "campaign": "hold_seed42_random",
+      "evaluated": 40,
+      "eligible": 32,
+      "learning": 16,
+      "heldout": 16,
+      "leading_hypothesis": "c008",
+      "relative_model_probabilities": {
+        "c042": 8.145276420395868e-10,
+        "c008": 0.9999999991473624,
+        "charge_gated": 1.991558594418598e-11,
+        "memory": 1.8194355795249154e-11
+      },
+      "adequacy_screen": {
+        "minimum_eligible_heldout": 8,
+        "minimum_eligible_per_stratum": 1,
+        "minimum_eligible_per_family": 1,
+        "minimum_90pct_coverage": 0.75,
+        "maximum_log_rmse": 0.5,
+        "minimum_model_probability": 0.95,
+        "minimum_transformed_response_range": 0.01
+      },
+      "models_passing_predictive_screen": [
+        "c008"
+      ],
+      "conclusion_status": "insufficient_heldout_evidence",
+      "screen_note": "Declared engineering adequacy screen, not a formal truth or microscopic-causality test. Memory requires its separate F1 comparison.",
+      "reused_deterministic_evaluations": 32,
+      "damage_range_mAh": [
+        0.08164488392959394,
+        34.09550609561078
+      ],
+      "interpretation": "Relative support among four approximate waveform laws; assess held-out predictive adequacy before any scientific conclusion.",
+      "diagnostics": [
+        "small held-out validity sample; probability calibration is not established",
+        "LIGHT verifies machinery; it does not establish a physical winner"
+      ]
+    },
+    {
+      "campaign": "lagrange_seed42_epsilon_mixture",
+      "evaluated": 40,
+      "eligible": 33,
+      "learning": 17,
+      "heldout": 16,
+      "leading_hypothesis": "c008",
+      "relative_model_probabilities": {
+        "c042": 3.375066900200394e-08,
+        "c008": 0.9999999662332719,
+        "charge_gated": 7.97212648277655e-12,
+        "memory": 8.08689205117608e-12
+      },
+      "adequacy_screen": {
+        "minimum_eligible_heldout": 8,
+        "minimum_eligible_per_stratum": 1,
+        "minimum_eligible_per_family": 1,
+        "minimum_90pct_coverage": 0.75,
+        "maximum_log_rmse": 0.5,
+        "minimum_model_probability": 0.95,
+        "minimum_transformed_response_range": 0.01
+      },
+      "models_passing_predictive_screen": [
+        "c008"
+      ],
+      "conclusion_status": "insufficient_heldout_evidence",
+      "screen_note": "Declared engineering adequacy screen, not a formal truth or microscopic-causality test. Memory requires its separate F1 comparison.",
+      "reused_deterministic_evaluations": 32,
+      "damage_range_mAh": [
+        0.08164488392959394,
+        34.09550609561078
+      ],
+      "interpretation": "Relative support among four approximate waveform laws; assess held-out predictive adequacy before any scientific conclusion.",
+      "diagnostics": [
+        "small held-out validity sample; probability calibration is not established",
+        "LIGHT verifies machinery; it does not establish a physical winner"
+      ]
+    },
+    {
+      "campaign": "lagrange_seed42_posterior_information",
+      "evaluated": 40,
+      "eligible": 31,
+      "learning": 15,
+      "heldout": 16,
+      "leading_hypothesis": "c008",
+      "relative_model_probabilities": {
+        "c042": 1.0737027445376674e-08,
+        "c008": 0.99999998852428,
+        "charge_gated": 3.923511077328245e-10,
+        "memory": 3.4634150805690287e-10
+      },
+      "adequacy_screen": {
+        "minimum_eligible_heldout": 8,
+        "minimum_eligible_per_stratum": 1,
+        "minimum_eligible_per_family": 1,
+        "minimum_90pct_coverage": 0.75,
+        "maximum_log_rmse": 0.5,
+        "minimum_model_probability": 0.95,
+        "minimum_transformed_response_range": 0.01
+      },
+      "models_passing_predictive_screen": [],
+      "conclusion_status": "insufficient_heldout_evidence",
+      "screen_note": "Declared engineering adequacy screen, not a formal truth or microscopic-causality test. Memory requires its separate F1 comparison.",
+      "reused_deterministic_evaluations": 32,
+      "damage_range_mAh": [
+        0.08164488392959394,
+        34.09550609561078
+      ],
+      "interpretation": "Relative support among four approximate waveform laws; assess held-out predictive adequacy before any scientific conclusion.",
+      "diagnostics": [
+        "small held-out validity sample; probability calibration is not established",
+        "some selections had negligible estimated model information",
+        "LIGHT verifies machinery; it does not establish a physical winner"
+      ]
+    },
+    {
+      "campaign": "lagrange_seed42_random",
+      "evaluated": 40,
+      "eligible": 31,
+      "learning": 15,
+      "heldout": 16,
+      "leading_hypothesis": "c008",
+      "relative_model_probabilities": {
+        "c042": 2.4541341669994375e-07,
+        "c008": 0.999999752990684,
+        "charge_gated": 8.254383142799625e-10,
+        "memory": 7.704609877429595e-10
+      },
+      "adequacy_screen": {
+        "minimum_eligible_heldout": 8,
+        "minimum_eligible_per_stratum": 1,
+        "minimum_eligible_per_family": 1,
+        "minimum_90pct_coverage": 0.75,
+        "maximum_log_rmse": 0.5,
+        "minimum_model_probability": 0.95,
+        "minimum_transformed_response_range": 0.01
+      },
+      "models_passing_predictive_screen": [
+        "c008"
+      ],
+      "conclusion_status": "insufficient_heldout_evidence",
+      "screen_note": "Declared engineering adequacy screen, not a formal truth or microscopic-causality test. Memory requires its separate F1 comparison.",
+      "reused_deterministic_evaluations": 32,
+      "damage_range_mAh": [
+        0.08164488392959394,
+        34.09550609561078
+      ],
+      "interpretation": "Relative support among four approximate waveform laws; assess held-out predictive adequacy before any scientific conclusion.",
+      "diagnostics": [
+        "small held-out validity sample; probability calibration is not established",
+        "LIGHT verifies machinery; it does not establish a physical winner"
+      ]
+    },
+    {
+      "campaign": "ramp_seed42_epsilon_mixture",
+      "evaluated": 40,
+      "eligible": 34,
+      "learning": 18,
+      "heldout": 16,
+      "leading_hypothesis": "c008",
+      "relative_model_probabilities": {
+        "c042": 9.521275410914899e-13,
+        "c008": 0.9999999999988191,
+        "charge_gated": 1.1897474964252193e-13,
+        "memory": 1.0988618584672529e-13
+      },
+      "adequacy_screen": {
+        "minimum_eligible_heldout": 8,
+        "minimum_eligible_per_stratum": 1,
+        "minimum_eligible_per_family": 1,
+        "minimum_90pct_coverage": 0.75,
+        "maximum_log_rmse": 0.5,
+        "minimum_model_probability": 0.95,
+        "minimum_transformed_response_range": 0.01
+      },
+      "models_passing_predictive_screen": [],
+      "conclusion_status": "insufficient_heldout_evidence",
+      "screen_note": "Declared engineering adequacy screen, not a formal truth or microscopic-causality test. Memory requires its separate F1 comparison.",
+      "reused_deterministic_evaluations": 32,
+      "damage_range_mAh": [
+        0.08164488392959394,
+        34.09550609561078
+      ],
+      "interpretation": "Relative support among four approximate waveform laws; assess held-out predictive adequacy before any scientific conclusion.",
+      "diagnostics": [
+        "small held-out validity sample; probability calibration is not established",
+        "LIGHT verifies machinery; it does not establish a physical winner"
+      ]
+    },
+    {
+      "campaign": "ramp_seed42_posterior_information",
+      "evaluated": 40,
+      "eligible": 33,
+      "learning": 17,
+      "heldout": 16,
+      "leading_hypothesis": "c008",
+      "relative_model_probabilities": {
+        "c042": 3.253393446987658e-09,
+        "c008": 0.9999999966931354,
+        "charge_gated": 2.776875504582522e-11,
+        "memory": 2.5702395659605393e-11
+      },
+      "adequacy_screen": {
+        "minimum_eligible_heldout": 8,
+        "minimum_eligible_per_stratum": 1,
+        "minimum_eligible_per_family": 1,
+        "minimum_90pct_coverage": 0.75,
+        "maximum_log_rmse": 0.5,
+        "minimum_model_probability": 0.95,
+        "minimum_transformed_response_range": 0.01
+      },
+      "models_passing_predictive_screen": [
+        "c008"
+      ],
+      "conclusion_status": "insufficient_heldout_evidence",
+      "screen_note": "Declared engineering adequacy screen, not a formal truth or microscopic-causality test. Memory requires its separate F1 comparison.",
+      "reused_deterministic_evaluations": 32,
+      "damage_range_mAh": [
+        0.08164488392959394,
+        34.09550609561078
+      ],
+      "interpretation": "Relative support among four approximate waveform laws; assess held-out predictive adequacy before any scientific conclusion.",
+      "diagnostics": [
+        "small held-out validity sample; probability calibration is not established",
+        "some selections had negligible estimated model information",
+        "LIGHT verifies machinery; it does not establish a physical winner"
+      ]
+    },
+    {
+      "campaign": "ramp_seed42_random",
+      "evaluated": 40,
+      "eligible": 31,
+      "learning": 15,
+      "heldout": 16,
+      "leading_hypothesis": "c008",
+      "relative_model_probabilities": {
+        "c042": 5.749507778110737e-10,
+        "c008": 0.999999999333196,
+        "charge_gated": 4.8105948089871334e-11,
+        "memory": 4.3747158455482977e-11
+      },
+      "adequacy_screen": {
+        "minimum_eligible_heldout": 8,
+        "minimum_eligible_per_stratum": 1,
+        "minimum_eligible_per_family": 1,
+        "minimum_90pct_coverage": 0.75,
+        "maximum_log_rmse": 0.5,
+        "minimum_model_probability": 0.95,
+        "minimum_transformed_response_range": 0.01
+      },
+      "models_passing_predictive_screen": [],
+      "conclusion_status": "insufficient_heldout_evidence",
+      "screen_note": "Declared engineering adequacy screen, not a formal truth or microscopic-causality test. Memory requires its separate F1 comparison.",
+      "reused_deterministic_evaluations": 32,
+      "damage_range_mAh": [
+        0.08164488392959394,
+        34.09550609561078
+      ],
+      "interpretation": "Relative support among four approximate waveform laws; assess held-out predictive adequacy before any scientific conclusion.",
+      "diagnostics": [
+        "small held-out validity sample; probability calibration is not established",
+        "LIGHT verifies machinery; it does not establish a physical winner"
+      ]
+    }
+  ],
+  "damage_outcome": "gross deposition at prescheduled observation time [mAh]",
+  "transform": "log1p(gross_observation_mAh / damage_scale_mAh)",
+  "physics": "DFN/OKane2022; isothermal; partially reversible plating; deterministic cell parameters",
+  "uncertainty": "Bayesian calibration/discrepancy and conditional DKL response uncertainty, not measured cell-population failure probability",
+  "heldout_eligible_rows": 192,
+  "unique_heldout_physical_programs": 16,
+  "heldout_adequacy_file": "adequacy.json",
+  "dkl_response_metrics_file": "dkl_response_metrics.csv",
+  "validity_metrics_file": "validity_metrics.json",
+  "frozen_transfer_metrics_file": "frozen_equation_metrics.csv",
+  "memory_ablation_file": "memory_ablation.json",
+  "planned_observations_file": "planned_experiments.jsonl",
+  "scientific_contract": "Four recalibrated causal cumulative scores; printed manuscript equations are separately frozen diagnostics. All models may be inadequate.",
+  "replication_note": "Separate search seeds and cached deterministic programs are not independent cell-population replicates.",
+  "v3_diagnostics": {
+    "default_design_epsilon": 0.2,
+    "planned_budget": {
+      "campaigns": 12,
+      "initial_per_campaign": 16,
+      "adaptive_per_campaign": 8,
+      "heldout_per_campaign": 16,
+      "shared_initial_physical_calls": 16,
+      "adaptive_physical_attempts": 96,
+      "shared_heldout_physical_calls": 16,
+      "candidate_calls_upper_bound": 128,
+      "planned_candidate_attempts": 128,
+      "logical_campaign_observations": 480,
+      "calibration_calls_per_session": 2,
+      "validation_calls": "Separate smoke/convergence fixtures, not included above",
+      "note": "Initial and reserved programs are physically shared once per seed. Adaptive calls are not reused across policies. Failed attempts consume budget. Recovery retries are counted separately. Seeds are not independent battery cells."
+    },
+    "candidate_populations": "candidate_pools/*.jsonl.gz; indexed by candidate_pool_index.jsonl",
+    "scientific_vs_design": "scientific_and_design_history.csv",
+    "decisions": "discovery_decisions.csv",
+    "policy_comparison": "policy_comparison.csv",
+    "figure_folder": "figures/discovery_v3",
+    "figures": [
+      "hold_scientific_vs_design.png",
+      "hold_exploration_path.png",
+      "hold_hypothesis_influence.png",
+      "ramp_scientific_vs_design.png",
+      "ramp_exploration_path.png",
+      "ramp_hypothesis_influence.png",
+      "lagrange_scientific_vs_design.png",
+      "lagrange_exploration_path.png",
+      "lagrange_hypothesis_influence.png",
+      "fourier_scientific_vs_design.png",
+      "fourier_exploration_path.png",
+      "fourier_hypothesis_influence.png",
+      "physical_fronts_600s.png"
+    ],
+    "observations_are": "Deterministic simulator observations; search seeds are algorithmic replicates.",
+    "information_note": "Design information and realized scientific KL use different probability states.",
+    "complexity_note": "Orders are fixed within each campaign; complexity metrics are diagnostics, not rewards."
+  }
+}

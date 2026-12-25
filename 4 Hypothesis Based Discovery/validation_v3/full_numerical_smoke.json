@@ -1,0 +1,249 @@
+{
+  "status": "PASSED",
+  "validation_kind": "synthetic_nonphysical_FULL_numerical_pipeline_smoke",
+  "scope": "One actual joint DKL fit and one actual FULL inner GA. No PyBaMM calls, no scientific outcomes, no remote writes.",
+  "physical_simulation_calls": 0,
+  "synthetic_data": true,
+  "seed": 38472,
+  "started_utc": "2026-12-25T17:16:17.595295+00:00",
+  "encoder": {
+    "segment_samples": 64,
+    "max_segments": 8,
+    "segment_width": 68,
+    "input_dimension": 545,
+    "fields": "presence,I-mode,V-mode,duration/probe_duration,normalized command samples",
+    "suffix_feature": "prescheduled readout/probe_duration",
+    "scope": "exact retained causal segments only; zero padding; no family one-hot"
+  },
+  "settings": {
+    "population_size": 128,
+    "ga_generations": 5,
+    "dkl_steps": 80,
+    "dkl_hidden": 32,
+    "dkl_latent": 4,
+    "dkl_lr": 0.015,
+    "response_draws": 8,
+    "info_samples": 96,
+    "finalist_count": 5,
+    "finalist_info_samples": 384,
+    "encoder_segment_samples": 64,
+    "design_epsilon": 0.2
+  },
+  "grammar_settings": {
+    "max_segments": 8,
+    "min_duration_s": 60.0,
+    "max_duration_s": 600.0,
+    "max_horizon_s": 600.0,
+    "current_bounds_A": [
+      -15.0,
+      0.0
+    ],
+    "voltage_bounds_V": [
+      3.4,
+      4.2
+    ],
+    "allowed_modes": [
+      "I",
+      "V"
+    ],
+    "lagrange_degree": 5,
+    "fourier_harmonics": 4,
+    "fourier_amplitude_fraction": 0.12,
+    "parameter_mutation_fraction": 0.1,
+    "operator_regime": "structural",
+    "enable_global_duration": false
+  },
+  "source_sha256": {
+    "ah_actions.py": "af2f3c31279d0d8f39d5732fd351cd2820cf4e6832d055fd111499aeb215a319",
+    "ah_features.py": "e81761ad43f3cb22423f5dce6b7573a2006487d68b1deac1ddaeb003c4c193da",
+    "ah_github.py": "a675a39ecc20332998a4765184bcdd5a12cd4ff087fc99ac4db881e822a4dd49",
+    "ah_grammar.py": "5c35ca6677ce6527fd75be6931f60011f423b7689aba08f50a99ce3150d2622b",
+    "ah_hypotheses.py": "bef98f859fd220a7e1627b8949909ef76e4db0acef3773826f02307504eb97ad",
+    "ah_physics.py": "e68b3f9e6cf76eb6a613a910c7a26e816a5b4e5547797ae0cef54f13b2fcb82b",
+    "ah_reporting.py": "89ff0ea87452536fd54d0ae84178723b17eec85382747e1da7afb0d3c909bd36",
+    "ah_restore.py": "3e641aec77ba062cdc26daf44d9922913701ea52db447b08e15ebfecc4c01e1a",
+    "ah_run.py": "8f581e48503dbac05d74df2bab8a321ca44022222c9ee4a63ff9dfb5e3449215",
+    "ah_search.py": "b4c942ffb5f98ceccee05674e9a7edf2e0c65f2eb8e69d9f1332cb3f3571f896",
+    "ah_v3_reports.py": "2bd0800701576c0929acca26caec246b84c9b7bfa21e8c1907166363482e29a5",
+    "ah_validation.py": "21f227cf674af208e13864515e07165a2dad2ff30858bcb857198c1b4ec0c281"
+  },
+  "synthetic_training": {
+    "n_records": 32,
+    "n_unique_programs": 32,
+    "families": {
+      "lagrange": 16,
+      "fourier": 16
+    },
+    "coefficient_counts": {
+      "lagrange": 6,
+      "fourier": 10
+    },
+    "encoder_matrix_shape": [
+      32,
+      545
+    ],
+    "feature_shape": [
+      32,
+      4
+    ],
+    "all_statuses": "synthetic_eligible",
+    "response_definition": "Arbitrary smooth mapping of causal encoder moments plus seeded Gaussian noise on transformed damage; not a physical surrogate benchmark.",
+    "fourier_partial_phase_segments": 17
+  },
+  "dkl_fit_seconds": 3.4797335869989183,
+  "dkl": {
+    "method": "joint_neural_matrix_normal_exact_RBF_GP",
+    "input_dimension": 545,
+    "latent_dimension": 4,
+    "training_count": 32,
+    "status_training_count": 32,
+    "best_nll": -64.42785697176743,
+    "encoder_parameter_change_l2": 12.09540701620359,
+    "output_correlation": [
+      [
+        1.0,
+        0.14462498155061906,
+        0.18917097945908248,
+        0.18774577009018578
+      ],
+      [
+        0.14462498155061906,
+        0.9999999999999998,
+        0.754000949508713,
+        0.6659142055894136
+      ],
+      [
+        0.18917097945908248,
+        0.754000949508713,
+        1.0000000000000002,
+        0.899389939944233
+      ],
+      [
+        0.18774577009018578,
+        0.6659142055894136,
+        0.899389939944233,
+        1.0
+      ]
+    ],
+    "raw_response_training_rmse": [
+      0.005185842490671128,
+      0.0050378049149320675,
+      0.0005135372014280567,
+      0.000580048904560168
+    ],
+    "validity_training_brier": 0.015914201194462803,
+    "optimizer_steps": 80,
+    "first_nll": 2246.9863747017635,
+    "last_logged_nll": -64.42785697176743,
+    "output_correlation_min_eigenvalue": 0.0896275897416951
+  },
+  "forecast_check": {
+    "mean_shape": [
+      6,
+      4
+    ],
+    "std_shape": [
+      6,
+      4
+    ],
+    "joint_draw_shape": [
+      6,
+      8,
+      4
+    ],
+    "all_finite": true,
+    "all_nonnegative_features": true,
+    "validity_range": [
+      0.821105602101148,
+      0.9311829757186276
+    ]
+  },
+  "full_inner_ga_seconds": 25.414232655000887,
+  "ga": {
+    "grammar": "fourier",
+    "distinct_scored_candidates": 768,
+    "by_generation": {
+      "0": 128,
+      "1": 128,
+      "2": 128,
+      "3": 128,
+      "4": 128,
+      "5": 128
+    },
+    "finalists": 5,
+    "all_candidate_forecasts_and_scores_finite": true,
+    "all_candidates_admissible": true,
+    "all_candidates_new": true,
+    "scientific_bank_unchanged_by_search": true,
+    "proposal_records_json_serializable": true,
+    "selected": {
+      "candidate_id": "fourier_seed38472_r001_p00506",
+      "acquisition": 0.26917021051025786,
+      "expected_design_information_nats": 0.3063685918372352,
+      "predicted_validity": 0.878582915096141,
+      "design_epsilon": 0.2,
+      "scientific_entropy_nats": 0.0003441276995667266,
+      "design_entropy_nats": 0.5875692791938676,
+      "information_samples_requested": 384,
+      "information_samples_used": 384,
+      "information_sample_counts": [
+        22,
+        317,
+        22,
+        23
+      ],
+      "information_mc_seed": 900538511,
+      "response_mc_seed": 900538532,
+      "response_feature_draws": 8,
+      "screening_pool_rank": 4,
+      "finalist_rank": 1,
+      "selection_reason": "expected_design_hypothesis_information",
+      "counterfactual_pool_ranks": {
+        "epsilon0": 599,
+        "epsilon02": 4,
+        "uniform": 2
+      },
+      "counterfactual_finalist_ranks": {
+        "epsilon0": 4,
+        "epsilon02": 1,
+        "uniform": 1
+      },
+      "candidate_pool_size": 768,
+      "archive_seed_count": 32,
+      "rejected_inadmissible_proposals": 131
+    },
+    "selected_program": {
+      "grammar": "fourier",
+      "segments": [
+        {
+          "mode": "I",
+          "duration_s": 600.0,
+          "coeff": [
+            -5.505506052937976,
+            -10.026529243435796,
+            -0.1540130027908452,
+            -0.9060540919760863,
+            0.7655146864778752,
+            1.020773873020477,
+            0.47060625703241427,
+            -0.10415126661874846,
+            1.0191975768295258,
+            -0.04995930358991585
+          ],
+          "phase": [
+            0.0,
+            1.0
+          ],
+          "parameter_sampling_scale": 0.8089391145820143
+        }
+      ],
+      "observation_time_s": 600.0
+    }
+  },
+  "total_seconds": 30.045262971001648,
+  "limitations": [
+    "Synthetic descriptors/outcomes and synthetic eligibility only; no physical accuracy or recovery claim.",
+    "One seed, one FULL joint fit, one full Fourier inner GA; this does not execute the full multi-campaign physical study.",
+    "Joint DKL uncertainty remains conditional on fitted neural/kernel hyperparameters."
+  ]
+}

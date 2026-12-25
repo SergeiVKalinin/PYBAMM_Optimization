@@ -1,0 +1,24 @@
+{
+  "scope": "Orchestration, source/environment compatibility, local integrity, mocked GitHub restore and publication pacing",
+  "test_file": "tests/test_run_contract.py",
+  "runner": "python -m unittest discover -s active_v3/tests -p test_run_contract.py -v",
+  "tests_passed": 9,
+  "tests_failed": 0,
+  "elapsed_seconds": 2.608,
+  "physical_simulations": "None; deterministic physical/DKL stubs",
+  "remote_mutations": "None; GitHub disabled or mocked",
+  "source_sha256": {
+    "ah_actions.py": "af2f3c31279d0d8f39d5732fd351cd2820cf4e6832d055fd111499aeb215a319",
+    "ah_features.py": "e81761ad43f3cb22423f5dce6b7573a2006487d68b1deac1ddaeb003c4c193da",
+    "ah_github.py": "a675a39ecc20332998a4765184bcdd5a12cd4ff087fc99ac4db881e822a4dd49",
+    "ah_grammar.py": "5c35ca6677ce6527fd75be6931f60011f423b7689aba08f50a99ce3150d2622b",
+    "ah_hypotheses.py": "bef98f859fd220a7e1627b8949909ef76e4db0acef3773826f02307504eb97ad",
+    "ah_physics.py": "e68b3f9e6cf76eb6a613a910c7a26e816a5b4e5547797ae0cef54f13b2fcb82b",
+    "ah_reporting.py": "89ff0ea87452536fd54d0ae84178723b17eec85382747e1da7afb0d3c909bd36",
+    "ah_restore.py": "3e641aec77ba062cdc26daf44d9922913701ea52db447b08e15ebfecc4c01e1a",
+    "ah_run.py": "8f581e48503dbac05d74df2bab8a321ca44022222c9ee4a63ff9dfb5e3449215",
+    "ah_search.py": "b4c942ffb5f98ceccee05674e9a7edf2e0c65f2eb8e69d9f1332cb3f3571f896",
+    "ah_v3_reports.py": "2bd0800701576c0929acca26caec246b84c9b7bfa21e8c1907166363482e29a5",
+    "ah_validation.py": "21f227cf674af208e13864515e07165a2dad2ff30858bcb857198c1b4ec0c281"
+  }
+}

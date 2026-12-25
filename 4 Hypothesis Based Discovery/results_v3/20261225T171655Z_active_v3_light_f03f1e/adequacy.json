@@ -1,0 +1,781 @@
+{
+  "scope": "Held out from each campaign's fitted hypotheses; not independent cell-population replicates",
+  "outcome_units": "y = log1p(gross deposition at planned readout [mAh] / damage_scale_mAh)",
+  "conditioning": "Measured waveform features; hypothesis parameters frozen at the end of adaptive learning",
+  "predictive_interval_level": 0.9,
+  "predictive_interval_method": "Central quantiles of draws from the integrated positive-slope predictive law",
+  "predictive_draws_per_model": 1024,
+  "likelihood_support_note": "The Gaussian working discrepancy on transformed damage permits negative predictive values; below-zero probability is reported as a model-adequacy diagnostic.",
+  "campaigns": {
+    "fourier_seed42_epsilon_mixture": {
+      "n_unique_training_programs": 17,
+      "n_unique_eligible_heldout_programs": 16,
+      "excluded_training_overlap": 0,
+      "relative_model_probabilities": {
+        "c042": 3.542571413805608e-10,
+        "c008": 0.9999999996113084,
+        "charge_gated": 1.8219540492052723e-11,
+        "memory": 1.6214964828286302e-11
+      },
+      "model_checks": {
+        "c042": {
+          "n": 16,
+          "mean_log_predictive_density": -1.6426923309376462,
+          "rmse_transformed_damage": 1.1226849762707143,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 0.75,
+          "mean_predictive_probability_below_zero": 0.25006103515625,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        },
+        "c008": {
+          "n": 16,
+          "mean_log_predictive_density": -1.138013013133314,
+          "rmse_transformed_damage": 0.5894219038373818,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 0.625,
+          "mean_predictive_probability_below_zero": 0.012451171875,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        },
+        "charge_gated": {
+          "n": 16,
+          "mean_log_predictive_density": -2.2103418883681454,
+          "rmse_transformed_damage": 1.7727463175468414,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 1.0,
+          "mean_predictive_probability_below_zero": 0.417236328125,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        },
+        "memory": {
+          "n": 16,
+          "mean_log_predictive_density": -2.2470023786169904,
+          "rmse_transformed_damage": 1.8153052494389972,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 0.5,
+          "mean_predictive_probability_below_zero": 0.41448974609375,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        }
+      },
+      "interpretation": "Relative posterior concentration is not a predictive-adequacy test.",
+      "eligible_by_waveform_family": {
+        "hold": 4,
+        "ramp": 4,
+        "lagrange": 4,
+        "fourier": 4
+      },
+      "eligible_by_physical_regime": {
+        "0": 4,
+        "1": 4,
+        "2": 4,
+        "3": 4
+      },
+      "predictive_sampling_seed": 2878095543,
+      "max_abs_difference_from_logged_predictive_mean": 0.0
+    },
+    "fourier_seed42_posterior_information": {
+      "n_unique_training_programs": 16,
+      "n_unique_eligible_heldout_programs": 16,
+      "excluded_training_overlap": 0,
+      "relative_model_probabilities": {
+        "c042": 8.53811200290108e-10,
+        "c008": 0.9999999990464327,
+        "charge_gated": 5.257179938215515e-11,
+        "memory": 4.71843468085567e-11
+      },
+      "model_checks": {
+        "c042": {
+          "n": 16,
+          "mean_log_predictive_density": -1.6376001023939768,
+          "rmse_transformed_damage": 1.1226949017697438,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 0.75,
+          "mean_predictive_probability_below_zero": 0.27532958984375,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        },
+        "c008": {
+          "n": 16,
+          "mean_log_predictive_density": -1.0030530972283305,
+          "rmse_transformed_damage": 0.5586402049066526,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 0.8125,
+          "mean_predictive_probability_below_zero": 0.01129150390625,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        },
+        "charge_gated": {
+          "n": 16,
+          "mean_log_predictive_density": -2.1874099847488235,
+          "rmse_transformed_damage": 1.7719864462038486,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 0.5,
+          "mean_predictive_probability_below_zero": 0.3834228515625,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        },
+        "memory": {
+          "n": 16,
+          "mean_log_predictive_density": -2.2226520659393687,
+          "rmse_transformed_damage": 1.8144286279018127,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 0.75,
+          "mean_predictive_probability_below_zero": 0.4161376953125,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        }
+      },
+      "interpretation": "Relative posterior concentration is not a predictive-adequacy test.",
+      "eligible_by_waveform_family": {
+        "hold": 4,
+        "ramp": 4,
+        "lagrange": 4,
+        "fourier": 4
+      },
+      "eligible_by_physical_regime": {
+        "0": 4,
+        "1": 4,
+        "2": 4,
+        "3": 4
+      },
+      "predictive_sampling_seed": 926325931,
+      "max_abs_difference_from_logged_predictive_mean": 0.0
+    },
+    "fourier_seed42_random": {
+      "n_unique_training_programs": 15,
+      "n_unique_eligible_heldout_programs": 16,
+      "excluded_training_overlap": 0,
+      "relative_model_probabilities": {
+        "c042": 9.230247620876844e-09,
+        "c008": 0.9999999902820261,
+        "charge_gated": 2.5494624688611604e-10,
+        "memory": 2.3277996099680175e-10
+      },
+      "model_checks": {
+        "c042": {
+          "n": 16,
+          "mean_log_predictive_density": -1.6517741121463776,
+          "rmse_transformed_damage": 1.143047605499042,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 0.75,
+          "mean_predictive_probability_below_zero": 0.26385498046875,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        },
+        "c008": {
+          "n": 16,
+          "mean_log_predictive_density": -0.6728636918468037,
+          "rmse_transformed_damage": 0.46711906261321456,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 0.8125,
+          "mean_predictive_probability_below_zero": 0.01202392578125,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        },
+        "charge_gated": {
+          "n": 16,
+          "mean_log_predictive_density": -2.1434917766370387,
+          "rmse_transformed_damage": 1.77020621391692,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 0.625,
+          "mean_predictive_probability_below_zero": 0.39361572265625,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        },
+        "memory": {
+          "n": 16,
+          "mean_log_predictive_density": -2.176299409954764,
+          "rmse_transformed_damage": 1.812408238309851,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 0.9375,
+          "mean_predictive_probability_below_zero": 0.40997314453125,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        }
+      },
+      "interpretation": "Relative posterior concentration is not a predictive-adequacy test.",
+      "eligible_by_waveform_family": {
+        "hold": 4,
+        "ramp": 4,
+        "lagrange": 4,
+        "fourier": 4
+      },
+      "eligible_by_physical_regime": {
+        "0": 4,
+        "1": 4,
+        "2": 4,
+        "3": 4
+      },
+      "predictive_sampling_seed": 1246317725,
+      "max_abs_difference_from_logged_predictive_mean": 0.0
+    },
+    "hold_seed42_epsilon_mixture": {
+      "n_unique_training_programs": 18,
+      "n_unique_eligible_heldout_programs": 16,
+      "excluded_training_overlap": 0,
+      "relative_model_probabilities": {
+        "c042": 1.2260030313433312e-12,
+        "c008": 0.9999999999983652,
+        "charge_gated": 2.1152805534003915e-13,
+        "memory": 1.9724033622654557e-13
+      },
+      "model_checks": {
+        "c042": {
+          "n": 16,
+          "mean_log_predictive_density": -1.6314977034652403,
+          "rmse_transformed_damage": 1.1228329511917865,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 0.8125,
+          "mean_predictive_probability_below_zero": 0.27032470703125,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        },
+        "c008": {
+          "n": 16,
+          "mean_log_predictive_density": -0.6913023196052115,
+          "rmse_transformed_damage": 0.45843348966966674,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 0.8125,
+          "mean_predictive_probability_below_zero": 0.01068115234375,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        },
+        "charge_gated": {
+          "n": 16,
+          "mean_log_predictive_density": -2.093238777748658,
+          "rmse_transformed_damage": 1.767863419722655,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 1.0,
+          "mean_predictive_probability_below_zero": 0.403076171875,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        },
+        "memory": {
+          "n": 16,
+          "mean_log_predictive_density": -2.124006630735053,
+          "rmse_transformed_damage": 1.809837983145566,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 1.0,
+          "mean_predictive_probability_below_zero": 0.3934326171875,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        }
+      },
+      "interpretation": "Relative posterior concentration is not a predictive-adequacy test.",
+      "eligible_by_waveform_family": {
+        "hold": 4,
+        "ramp": 4,
+        "lagrange": 4,
+        "fourier": 4
+      },
+      "eligible_by_physical_regime": {
+        "0": 4,
+        "1": 4,
+        "2": 4,
+        "3": 4
+      },
+      "predictive_sampling_seed": 348294989,
+      "max_abs_difference_from_logged_predictive_mean": 0.0
+    },
+    "hold_seed42_posterior_information": {
+      "n_unique_training_programs": 17,
+      "n_unique_eligible_heldout_programs": 16,
+      "excluded_training_overlap": 0,
+      "relative_model_probabilities": {
+        "c042": 6.253889773500921e-11,
+        "c008": 0.9999999999311364,
+        "charge_gated": 3.2870564942436702e-12,
+        "memory": 3.0375811892959003e-12
+      },
+      "model_checks": {
+        "c042": {
+          "n": 16,
+          "mean_log_predictive_density": -1.6361293684323757,
+          "rmse_transformed_damage": 1.1383251623899286,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 0.75,
+          "mean_predictive_probability_below_zero": 0.27471923828125,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        },
+        "c008": {
+          "n": 16,
+          "mean_log_predictive_density": -0.8710856233101162,
+          "rmse_transformed_damage": 0.5199943978044771,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 0.8125,
+          "mean_predictive_probability_below_zero": 0.01202392578125,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        },
+        "charge_gated": {
+          "n": 16,
+          "mean_log_predictive_density": -2.114313484500019,
+          "rmse_transformed_damage": 1.7690465717084223,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 1.0,
+          "mean_predictive_probability_below_zero": 0.403564453125,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        },
+        "memory": {
+          "n": 16,
+          "mean_log_predictive_density": -2.146228135276067,
+          "rmse_transformed_damage": 1.8111287725477876,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 1.0,
+          "mean_predictive_probability_below_zero": 0.43377685546875,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        }
+      },
+      "interpretation": "Relative posterior concentration is not a predictive-adequacy test.",
+      "eligible_by_waveform_family": {
+        "hold": 4,
+        "ramp": 4,
+        "lagrange": 4,
+        "fourier": 4
+      },
+      "eligible_by_physical_regime": {
+        "0": 4,
+        "1": 4,
+        "2": 4,
+        "3": 4
+      },
+      "predictive_sampling_seed": 391141142,
+      "max_abs_difference_from_logged_predictive_mean": 0.0
+    },
+    "hold_seed42_random": {
+      "n_unique_training_programs": 16,
+      "n_unique_eligible_heldout_programs": 16,
+      "excluded_training_overlap": 0,
+      "relative_model_probabilities": {
+        "c042": 8.145276420395868e-10,
+        "c008": 0.9999999991473624,
+        "charge_gated": 1.991558594418598e-11,
+        "memory": 1.8194355795249154e-11
+      },
+      "model_checks": {
+        "c042": {
+          "n": 16,
+          "mean_log_predictive_density": -1.6523699994227998,
+          "rmse_transformed_damage": 1.1460125093893176,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 0.75,
+          "mean_predictive_probability_below_zero": 0.26605224609375,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        },
+        "c008": {
+          "n": 16,
+          "mean_log_predictive_density": -0.7432769325315213,
+          "rmse_transformed_damage": 0.48151408611703184,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 0.8125,
+          "mean_predictive_probability_below_zero": 0.01123046875,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        },
+        "charge_gated": {
+          "n": 16,
+          "mean_log_predictive_density": -2.1419338241976345,
+          "rmse_transformed_damage": 1.7702915650213609,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 1.0,
+          "mean_predictive_probability_below_zero": 0.430908203125,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        },
+        "memory": {
+          "n": 16,
+          "mean_log_predictive_density": -2.1750781437942845,
+          "rmse_transformed_damage": 1.812513661529222,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 1.0,
+          "mean_predictive_probability_below_zero": 0.42315673828125,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        }
+      },
+      "interpretation": "Relative posterior concentration is not a predictive-adequacy test.",
+      "eligible_by_waveform_family": {
+        "hold": 4,
+        "ramp": 4,
+        "lagrange": 4,
+        "fourier": 4
+      },
+      "eligible_by_physical_regime": {
+        "0": 4,
+        "1": 4,
+        "2": 4,
+        "3": 4
+      },
+      "predictive_sampling_seed": 3087549967,
+      "max_abs_difference_from_logged_predictive_mean": 0.0
+    },
+    "lagrange_seed42_epsilon_mixture": {
+      "n_unique_training_programs": 17,
+      "n_unique_eligible_heldout_programs": 16,
+      "excluded_training_overlap": 0,
+      "relative_model_probabilities": {
+        "c042": 3.375066900200394e-08,
+        "c008": 0.9999999662332719,
+        "charge_gated": 7.97212648277655e-12,
+        "memory": 8.08689205117608e-12
+      },
+      "model_checks": {
+        "c042": {
+          "n": 16,
+          "mean_log_predictive_density": -1.6228704583124316,
+          "rmse_transformed_damage": 1.1221719629961229,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 0.75,
+          "mean_predictive_probability_below_zero": 0.253662109375,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        },
+        "c008": {
+          "n": 16,
+          "mean_log_predictive_density": -0.4286429645624768,
+          "rmse_transformed_damage": 0.3594921271374147,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 1.0,
+          "mean_predictive_probability_below_zero": 0.01348876953125,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        },
+        "charge_gated": {
+          "n": 16,
+          "mean_log_predictive_density": -2.057463749102397,
+          "rmse_transformed_damage": 1.764409439894684,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 1.0,
+          "mean_predictive_probability_below_zero": 0.38897705078125,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        },
+        "memory": {
+          "n": 16,
+          "mean_log_predictive_density": -2.0825007353570264,
+          "rmse_transformed_damage": 1.800921706423482,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 1.0,
+          "mean_predictive_probability_below_zero": 0.401123046875,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        }
+      },
+      "interpretation": "Relative posterior concentration is not a predictive-adequacy test.",
+      "eligible_by_waveform_family": {
+        "hold": 4,
+        "ramp": 4,
+        "lagrange": 4,
+        "fourier": 4
+      },
+      "eligible_by_physical_regime": {
+        "0": 4,
+        "1": 4,
+        "2": 4,
+        "3": 4
+      },
+      "predictive_sampling_seed": 2610230071,
+      "max_abs_difference_from_logged_predictive_mean": 0.0
+    },
+    "lagrange_seed42_posterior_information": {
+      "n_unique_training_programs": 15,
+      "n_unique_eligible_heldout_programs": 16,
+      "excluded_training_overlap": 0,
+      "relative_model_probabilities": {
+        "c042": 1.0737027445376674e-08,
+        "c008": 0.99999998852428,
+        "charge_gated": 3.923511077328245e-10,
+        "memory": 3.4634150805690287e-10
+      },
+      "model_checks": {
+        "c042": {
+          "n": 16,
+          "mean_log_predictive_density": -1.6577720430658807,
+          "rmse_transformed_damage": 1.1226760768778346,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 0.75,
+          "mean_predictive_probability_below_zero": 0.25335693359375,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        },
+        "c008": {
+          "n": 16,
+          "mean_log_predictive_density": -0.9774930396534237,
+          "rmse_transformed_damage": 0.5542331826428951,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 0.75,
+          "mean_predictive_probability_below_zero": 0.01312255859375,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        },
+        "charge_gated": {
+          "n": 16,
+          "mean_log_predictive_density": -2.2326069899620657,
+          "rmse_transformed_damage": 1.7730819109656168,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 0.5,
+          "mean_predictive_probability_below_zero": 0.385986328125,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        },
+        "memory": {
+          "n": 16,
+          "mean_log_predictive_density": -2.2688674058491474,
+          "rmse_transformed_damage": 1.8156707129217315,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 0.5625,
+          "mean_predictive_probability_below_zero": 0.410888671875,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        }
+      },
+      "interpretation": "Relative posterior concentration is not a predictive-adequacy test.",
+      "eligible_by_waveform_family": {
+        "hold": 4,
+        "ramp": 4,
+        "lagrange": 4,
+        "fourier": 4
+      },
+      "eligible_by_physical_regime": {
+        "0": 4,
+        "1": 4,
+        "2": 4,
+        "3": 4
+      },
+      "predictive_sampling_seed": 2754668072,
+      "max_abs_difference_from_logged_predictive_mean": 0.0
+    },
+    "lagrange_seed42_random": {
+      "n_unique_training_programs": 15,
+      "n_unique_eligible_heldout_programs": 16,
+      "excluded_training_overlap": 0,
+      "relative_model_probabilities": {
+        "c042": 2.4541341669994375e-07,
+        "c008": 0.999999752990684,
+        "charge_gated": 8.254383142799625e-10,
+        "memory": 7.704609877429595e-10
+      },
+      "model_checks": {
+        "c042": {
+          "n": 16,
+          "mean_log_predictive_density": -1.6598168193705578,
+          "rmse_transformed_damage": 1.1278549955809245,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 0.75,
+          "mean_predictive_probability_below_zero": 0.25738525390625,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        },
+        "c008": {
+          "n": 16,
+          "mean_log_predictive_density": -0.6600921771134609,
+          "rmse_transformed_damage": 0.46726642849713784,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 0.875,
+          "mean_predictive_probability_below_zero": 0.013427734375,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        },
+        "charge_gated": {
+          "n": 16,
+          "mean_log_predictive_density": -2.1434414891112556,
+          "rmse_transformed_damage": 1.7702039561545353,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 1.0,
+          "mean_predictive_probability_below_zero": 0.41015625,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        },
+        "memory": {
+          "n": 16,
+          "mean_log_predictive_density": -2.1758029046450424,
+          "rmse_transformed_damage": 1.81096893602212,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 0.5625,
+          "mean_predictive_probability_below_zero": 0.421630859375,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        }
+      },
+      "interpretation": "Relative posterior concentration is not a predictive-adequacy test.",
+      "eligible_by_waveform_family": {
+        "hold": 4,
+        "ramp": 4,
+        "lagrange": 4,
+        "fourier": 4
+      },
+      "eligible_by_physical_regime": {
+        "0": 4,
+        "1": 4,
+        "2": 4,
+        "3": 4
+      },
+      "predictive_sampling_seed": 1146559265,
+      "max_abs_difference_from_logged_predictive_mean": 0.0
+    },
+    "ramp_seed42_epsilon_mixture": {
+      "n_unique_training_programs": 18,
+      "n_unique_eligible_heldout_programs": 16,
+      "excluded_training_overlap": 0,
+      "relative_model_probabilities": {
+        "c042": 9.521275410914899e-13,
+        "c008": 0.9999999999988191,
+        "charge_gated": 1.1897474964252193e-13,
+        "memory": 1.0988618584672529e-13
+      },
+      "model_checks": {
+        "c042": {
+          "n": 16,
+          "mean_log_predictive_density": -1.629109556857506,
+          "rmse_transformed_damage": 1.1243726806769025,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 0.75,
+          "mean_predictive_probability_below_zero": 0.259765625,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        },
+        "c008": {
+          "n": 16,
+          "mean_log_predictive_density": -0.9186569291557914,
+          "rmse_transformed_damage": 0.510417681772302,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 0.6875,
+          "mean_predictive_probability_below_zero": 0.01055908203125,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        },
+        "charge_gated": {
+          "n": 16,
+          "mean_log_predictive_density": -2.1149421772433175,
+          "rmse_transformed_damage": 1.7692284995769842,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 0.6875,
+          "mean_predictive_probability_below_zero": 0.394287109375,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        },
+        "memory": {
+          "n": 16,
+          "mean_log_predictive_density": -2.147203186088695,
+          "rmse_transformed_damage": 1.8113505278388051,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 1.0,
+          "mean_predictive_probability_below_zero": 0.41644287109375,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        }
+      },
+      "interpretation": "Relative posterior concentration is not a predictive-adequacy test.",
+      "eligible_by_waveform_family": {
+        "hold": 4,
+        "ramp": 4,
+        "lagrange": 4,
+        "fourier": 4
+      },
+      "eligible_by_physical_regime": {
+        "0": 4,
+        "1": 4,
+        "2": 4,
+        "3": 4
+      },
+      "predictive_sampling_seed": 2601207407,
+      "max_abs_difference_from_logged_predictive_mean": 0.0
+    },
+    "ramp_seed42_posterior_information": {
+      "n_unique_training_programs": 17,
+      "n_unique_eligible_heldout_programs": 16,
+      "excluded_training_overlap": 0,
+      "relative_model_probabilities": {
+        "c042": 3.253393446987658e-09,
+        "c008": 0.9999999966931354,
+        "charge_gated": 2.776875504582522e-11,
+        "memory": 2.5702395659605393e-11
+      },
+      "model_checks": {
+        "c042": {
+          "n": 16,
+          "mean_log_predictive_density": -1.6476950407140376,
+          "rmse_transformed_damage": 1.1477717460690826,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 0.75,
+          "mean_predictive_probability_below_zero": 0.27081298828125,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        },
+        "c008": {
+          "n": 16,
+          "mean_log_predictive_density": -0.7445481804758316,
+          "rmse_transformed_damage": 0.49635368837556393,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 0.8125,
+          "mean_predictive_probability_below_zero": 0.014892578125,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        },
+        "charge_gated": {
+          "n": 16,
+          "mean_log_predictive_density": -2.116173443948411,
+          "rmse_transformed_damage": 1.769151861524162,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 0.625,
+          "mean_predictive_probability_below_zero": 0.41851806640625,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        },
+        "memory": {
+          "n": 16,
+          "mean_log_predictive_density": -2.148135919378577,
+          "rmse_transformed_damage": 1.8110802598652629,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 1.0,
+          "mean_predictive_probability_below_zero": 0.40484619140625,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        }
+      },
+      "interpretation": "Relative posterior concentration is not a predictive-adequacy test.",
+      "eligible_by_waveform_family": {
+        "hold": 4,
+        "ramp": 4,
+        "lagrange": 4,
+        "fourier": 4
+      },
+      "eligible_by_physical_regime": {
+        "0": 4,
+        "1": 4,
+        "2": 4,
+        "3": 4
+      },
+      "predictive_sampling_seed": 3183103657,
+      "max_abs_difference_from_logged_predictive_mean": 0.0
+    },
+    "ramp_seed42_random": {
+      "n_unique_training_programs": 15,
+      "n_unique_eligible_heldout_programs": 16,
+      "excluded_training_overlap": 0,
+      "relative_model_probabilities": {
+        "c042": 5.749507778110737e-10,
+        "c008": 0.999999999333196,
+        "charge_gated": 4.8105948089871334e-11,
+        "memory": 4.3747158455482977e-11
+      },
+      "model_checks": {
+        "c042": {
+          "n": 16,
+          "mean_log_predictive_density": -1.6309877863373534,
+          "rmse_transformed_damage": 1.1227193721660222,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 0.75,
+          "mean_predictive_probability_below_zero": 0.24322509765625,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        },
+        "c008": {
+          "n": 16,
+          "mean_log_predictive_density": -0.8619578422168228,
+          "rmse_transformed_damage": 0.5118356351787771,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 0.8125,
+          "mean_predictive_probability_below_zero": 0.01025390625,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        },
+        "charge_gated": {
+          "n": 16,
+          "mean_log_predictive_density": -2.153478035545804,
+          "rmse_transformed_damage": 1.7706356975923052,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 1.0,
+          "mean_predictive_probability_below_zero": 0.39361572265625,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        },
+        "memory": {
+          "n": 16,
+          "mean_log_predictive_density": -2.1867630643462173,
+          "rmse_transformed_damage": 1.8128907954060534,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 0.6875,
+          "mean_predictive_probability_below_zero": 0.39544677734375,
+          "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
+        }
+      },
+      "interpretation": "Relative posterior concentration is not a predictive-adequacy test.",
+      "eligible_by_waveform_family": {
+        "hold": 4,
+        "ramp": 4,
+        "lagrange": 4,
+        "fourier": 4
+      },
+      "eligible_by_physical_regime": {
+        "0": 4,
+        "1": 4,
+        "2": 4,
+        "3": 4
+      },
+      "predictive_sampling_seed": 3890960213,
+      "max_abs_difference_from_logged_predictive_mean": 0.0
+    }
+  },
+  "eligible_heldout_rows_across_campaigns": 192,
+  "unique_heldout_physical_programs_across_campaigns": 16
+}
