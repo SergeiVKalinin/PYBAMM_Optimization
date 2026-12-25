@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-12-25T18:16:52.296812+00:00",
+  "created_utc": "2026-12-25T18:17:14.492989+00:00",
   "files": {
     "budget.json": {
       "bytes": 701,
@@ -417,6 +417,10 @@
       "bytes": 23214,
       "sha256": "612031fadb32a0392bfbe26257ab0637e66695dd6da4bcda6465f22330041e2f"
     },
+    "frozen_forecasts/fourier_seed42_random.json": {
+      "bytes": 22960,
+      "sha256": "7e92bbbc22eefc1c8aab7ffafbea02b2c5da380705b0b008b50285a71741e8b5"
+    },
     "frozen_forecasts/hold_seed42_epsilon_mixture.json": {
       "bytes": 23095,
       "sha256": "6f47a02f9a7951d7a0ba6395895e3e3359fb82fa6f93cef76bafd75147c4b240"
@@ -453,13 +457,17 @@
       "bytes": 22786,
       "sha256": "26642cbcdf4373d4966b124ed0783e923df237c435819ba383d21575dfb05199"
     },
+    "frozen_forecasts/seed42_complete.json": {
+      "bytes": 1822,
+      "sha256": "894c8f4b6918144e65ab989a2540ba050a840df2114906079127a54657f7aca7"
+    },
     "latest_verified_publication.json": {
       "bytes": 663,
-      "sha256": "1632f0debf2c2be311be607fe8f78cbf0ad1008f2ca6546fc559ad7788a20998"
+      "sha256": "bfc17d1762b40a062912aa268cea012dab6f8dac44c3364824906ec9eb12a78d"
     },
     "manifest.json": {
-      "bytes": 937,
-      "sha256": "e01c7479f08801423fd0e41a9cfe324507117bdbeec01c1ae5ed9c44f0988452"
+      "bytes": 922,
+      "sha256": "0329e01c31ea794562339bd33453fa6ce3d446d084bea519c95b51b0d6c7c6f4"
     },
     "mechanisms.json": {
       "bytes": 2307,
@@ -474,8 +482,8 @@
       "sha256": "a6132aebe2bc7c60417b9e7bdfaf5e83ecff8b52b4cf7ed394c1b65c5e32f79e"
     },
     "posterior_history.jsonl": {
-      "bytes": 661385,
-      "sha256": "9e82835bceaa8d35e1f5544098a57f42ad77bb09a33ce76158bed6cf08bfc894"
+      "bytes": 667598,
+      "sha256": "f3498449d1425afe7c9b5efd49cc85fe41a8520c390c5646a5594e6668446629"
     },
     "posteriors/fourier_seed42_epsilon_mixture.json": {
       "bytes": 7760,
@@ -558,8 +566,12 @@
       "sha256": "92e751f059ca4f15734d6978a1cc42ea354afd20875dde08c6925677df8a06d5"
     },
     "posteriors/fourier_seed42_random.json": {
-      "bytes": 7763,
-      "sha256": "6c412d2665e702a7e77271630956b6cb433acb2725a0c6cd35580bb9f366eca5"
+      "bytes": 7765,
+      "sha256": "036d4711408656eb67667a0adcb1a92bc91c8ac945aa2e91f16b6bf752c53df7"
+    },
+    "posteriors/fourier_seed42_random_dkl_final.json": {
+      "bytes": 3521,
+      "sha256": "e8c406ff73f92fa8396745d53a9a6721343670eae198a5d61bdf0e82f1d85bfe"
     },
     "posteriors/fourier_seed42_random_dkl_round001.json": {
       "bytes": 3522,
