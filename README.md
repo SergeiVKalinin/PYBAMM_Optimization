@@ -8,7 +8,7 @@ The project is organized into six research sections. Existing notebooks are pres
 |---|---|---:|
 | [0 Initial Experiments](0%20Initial%20Experiments/) | Early voltage-controlled charging prototypes, baseline protocols and initial GA–DKL comparisons. | 2 |
 | [1 VAE Exploration](1%20VAE%20Exploration/) | VAE representations of voltage, thermal and joint trajectories, with physical response maps over latent space. | 2 |
-| [2 Evolutionary Control](2%20Evolutionary%20Control/) | Evolutionary generation of mixed current/voltage protocols, DKL-assisted selection and Pareto comparisons at fixed ambient temperature. | 2 |
+| [2 Evolutionary Control](2%20Evolutionary%20Control/) | [Active V3 notebook](2%20Evolutionary%20Control/Evolutionary_Grammar_Search_V3.ipynb): four typed waveform grammars, exact target-event truncation, Random/GA/GFlowNet with and without DKL, and four observed Pareto fronts. | 4 |
 | [3 Post hoc Hypothesis Learning](3%20Post%20hoc%20Hypothesis%20Learning/) | Retrospective learning of waveform hypotheses through declared functionals (A), scalar equations (B) and temporal functionals (C). | 3 |
 | [4 Hypothesis Based Discovery](4%20Hypothesis%20Based%20Discovery/) | [Active GA + DKL v2 notebook](4%20Hypothesis%20Based%20Discovery/Active_Hypothesis_GA_DKL_v2.ipynb): prospective information-guided waveform selection, manuscript-informed gross-deposition hypotheses, LIGHT/FULL and GitHub result saving. | 3 |
 | [5 Electrothermal Control](5%20Electrothermal%20Control/) | Joint optimization of electrical waveforms and imposed thermal boundary conditions. | 4 |
