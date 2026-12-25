@@ -1,7 +1,7 @@
 {
   "repair_id": "20261224_rounding_boundary_v1",
   "status": "completed",
-  "prepared_utc": "2026-12-24T21:36:45.800534+00:00",
+  "prepared_utc": "2026-12-25T15:08:25.048588+00:00",
   "purpose": "Tolerate a sub-nanosecond representation error at the planned probe boundary and replay the already saved pending action",
   "archive_relative_path": "source_migrations/20261224_rounding_boundary_v1",
   "old_source_hashes": {
@@ -59,7 +59,7 @@
     "calibration.json": "3de0b59e208ce1c57ddf034c9e1672bf2508e0ddd505987411efbc5c8c5e3a81",
     "mechanisms.json": "2e5308896ed1220120023f45e8800924d594b840e3624f34770e6c0043489b7e",
     "budget.json": "bfbd37e141399500e83d77dbc72331d5dc7d16ff010171f97cde38e460b67814",
-    "checkpoint_restore_receipt.json": "4f88eaeca17239a7a55c93408846cdfa4567b7767d130a0b61e4dd76e6329038"
+    "checkpoint_restore_receipt.json": "36601da5411d8c4711abc4bfe05f1a8c77665cd29a00dc3d52e7d317557b2d21"
   },
   "preserved_evidence_sha256": {
     "evaluations.jsonl": "8a6b4136460841f19ce5a461fa68d1f3e8bb52dc2d6eaa12d94c4e1467296781",
@@ -141,5 +141,5 @@
   "scientific_settings_changed": false,
   "observations_rewritten": false,
   "remote_writes": false,
-  "completed_utc": "2026-12-24T21:36:45.971678+00:00"
+  "completed_utc": "2026-12-25T15:08:25.198474+00:00"
 }
