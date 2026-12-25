@@ -1,0 +1,73 @@
+{
+  "scope": "Synthetic numerical integration only; no PyBaMM evaluation",
+  "profile": "LIGHT",
+  "prior_nodes_per_hypothesis": 256,
+  "design_nodes_per_hypothesis": 8,
+  "training_observations": 10,
+  "population": 48,
+  "generations": 3,
+  "dkl_steps": 40,
+  "bank_fit_s": 0.005150803001015447,
+  "dkl_fit_s": 2.17494845499823,
+  "ga_search_s": 2.774794345998089,
+  "random_diagnostic_s": 0.02630139399843756,
+  "candidate_pool": 192,
+  "scientific_weights": [
+    0.33299985738435756,
+    0.6624525313283316,
+    0.001143406692120902,
+    0.0034042045951900267
+  ],
+  "selected_acquisition": 0.16757124882165594,
+  "selected_expected_information": 0.24716662400599984,
+  "selected_parameter_indices": [
+    [
+      17,
+      75,
+      98,
+      105,
+      182,
+      215,
+      225,
+      235
+    ],
+    [
+      19,
+      48,
+      81,
+      105,
+      137,
+      184,
+      221,
+      234
+    ],
+    [
+      29,
+      61,
+      93,
+      98,
+      157,
+      162,
+      202,
+      226
+    ],
+    [
+      19,
+      48,
+      91,
+      112,
+      144,
+      180,
+      208,
+      236
+    ]
+  ],
+  "selected_counterfactual_ranks": {
+    "epsilon0": 2,
+    "epsilon02": 1,
+    "uniform": 18
+  },
+  "finalist_samples": 96,
+  "unique_dkl_output_channels": 36,
+  "encoder_parameter_change_l2": 3.7124969384056468
+}

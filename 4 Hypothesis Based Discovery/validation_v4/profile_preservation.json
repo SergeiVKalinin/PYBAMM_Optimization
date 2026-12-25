@@ -1,0 +1,73 @@
+{
+  "LIGHT": [
+    {
+      "path": "functional_parameters",
+      "change": "added"
+    },
+    {
+      "path": "github.results_path",
+      "before": "4 Hypothesis Based Discovery/results_v3",
+      "after": "4 Hypothesis Based Discovery/results_v4"
+    },
+    {
+      "path": "method",
+      "before": "Exact waveform algebra + GA + joint DKL, global epsilon-mixture hypothesis design",
+      "after": "Exact waveform algebra + GA + joint DKL, epsilon-mixture family design with learned functional parameters"
+    },
+    {
+      "path": "notebook_version",
+      "before": "3.0.0",
+      "after": "4.0.0"
+    },
+    {
+      "path": "schema_version",
+      "before": "active-hypotheses-3.0",
+      "after": "active-hypotheses-4.0"
+    },
+    {
+      "path": "source_baseline",
+      "before": "active-hypotheses-2.0.1 + evolutionary-waveform-v3",
+      "after": "active-hypotheses-3.0.0 + evolutionary-waveform-v3"
+    }
+  ],
+  "FULL": [
+    {
+      "path": "functional_parameters",
+      "change": "added"
+    },
+    {
+      "path": "github.results_path",
+      "before": "4 Hypothesis Based Discovery/results_v3",
+      "after": "4 Hypothesis Based Discovery/results_v4"
+    },
+    {
+      "path": "method",
+      "before": "Exact waveform algebra + GA + joint DKL, global epsilon-mixture hypothesis design",
+      "after": "Exact waveform algebra + GA + joint DKL, epsilon-mixture family design with learned functional parameters"
+    },
+    {
+      "path": "notebook_version",
+      "before": "3.0.0",
+      "after": "4.0.0"
+    },
+    {
+      "path": "schema_version",
+      "before": "active-hypotheses-3.0",
+      "after": "active-hypotheses-4.0"
+    },
+    {
+      "path": "source_baseline",
+      "before": "active-hypotheses-2.0.1 + evolutionary-waveform-v3",
+      "after": "active-hypotheses-3.0.0 + evolutionary-waveform-v3"
+    }
+  ],
+  "unchanged_modules": {
+    "ah_grammar.py": true,
+    "ah_actions.py": true,
+    "ah_features.py": true,
+    "ah_physics.py": true,
+    "ah_hypotheses.py": true,
+    "ah_validation.py": true,
+    "ah_github.py": true
+  }
+}

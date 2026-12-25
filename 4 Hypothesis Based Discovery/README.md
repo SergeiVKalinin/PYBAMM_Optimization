@@ -1,15 +1,25 @@
 # 4 Hypothesis Based Discovery
 
-## Active notebook: version 3.0.0 — epsilon-mixture GA + joint DKL
+## Active notebook: version 4.0.0 — learning parameters within each hypothesis
 
-**[Open Active_Hypothesis_GA_DKL_v3.ipynb in Colab](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/4%20Hypothesis%20Based%20Discovery/Active_Hypothesis_GA_DKL_v3.ipynb)**
+**[Open Active_Hypothesis_GA_DKL_v4.ipynb in Colab](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/4%20Hypothesis%20Based%20Discovery/Active_Hypothesis_GA_DKL_v4.ipynb)**
 
-[Notebook on GitHub](Active_Hypothesis_GA_DKL_v3.ipynb) · [V3 run guide and architecture](README_Active_Hypothesis_V3.md) · [Implementation validation](validation_v3/)
+[Notebook on GitHub](Active_Hypothesis_GA_DKL_v4.ipynb) · [V4 run guide, priors and architecture](README_Active_Hypothesis_V4.md) · [Implementation validation](validation_v4/)
 
-V3 adopts the exact waveform algebra from Evolutionary Control and defaults to
-**epsilon = 0.20** in the design weights: `q = 0.8 p + 0.05` for each of four
-hypotheses. Scientific probabilities `p` are updated from accepted observations;
-the distinct design weights `q` guide global hypothesis-information selection.
+V4 learns the numerical parameters inside all four damage functionals during the
+sequential experiment: C042 rate scale, onset and secondary voltage zero; C008
+rate scale and three polynomial zeros; charge activation threshold; and memory
+onset voltage and relaxation time. Each observation updates these within-family
+posteriors together with the calibration slope, discrepancy variance, and four
+scientific model probabilities. The next waveform is selected using predictions
+marginalized over the current parameter uncertainty.
+
+The waveform algebra, physical model, GA controls, joint DKL architecture,
+comparison policies, physical budgets, epsilon mixture, and GitHub workflow are
+retained. DKL has parameter-dependent response channels so variable thresholds
+and memory times participate in prospective selection, not only retrospective
+fitting. The default design weights remain `q = 0.8 p + 0.05` for each of four
+families. They guide acquisition without altering scientific posterior weights.
 
 | Default profile | LIGHT | FULL |
 | --- | ---: | ---: |
@@ -17,28 +27,55 @@ the distinct design weights `q` guide global hypothesis-information selection.
 | Grammar families | 4 | 4 |
 | Policies | 3 | 3 |
 | Shared initial probes per seed | 16 | 32 |
-| Adaptive experimental rounds per campaign | 8 | **160** |
+| Adaptive experimental generations per campaign | 8 | **160** |
 | Shared reserved probes per seed | 16 | 48 |
+| Inner GA population | 48 | 128 |
+| Inner GA offspring generations per experiment | 3 | 5 |
 | Total physical candidate attempts | **128** | **6,000** |
+| Prior quadrature nodes per functional family | 256 | 1,024 |
+| Posterior representatives per family for acquisition | 8 | 16 |
 
-FULL doubles the adaptive rounds from 80 to 160; its inner GA retains five
-offspring generations. Calibration and validation calls are additional. Set
-`RUN_PROFILE = "LIGHT"` first, then `"FULL"` (`"HEAVY"` is an alias). Add the
-Colab secret `GITHUB_TOKEN` with repository Contents read/write access and choose
-**Runtime → Run all**. Required GitHub preflight precedes expensive execution.
+The extra numerical integration settings are computational inference settings,
+not extra physical experiments. The fixed Sobol support approximates the
+continuous-parameter posterior; the notebook reports effective sample size and
+boundary mass so sparse support is visible. Unit references and functional
+structure (for example squared current) remain fixed. Calibration and physical
+validation calls are additional and separately recorded.
 
-The notebook saves scientific/design histories, hypothesis contributions,
-same-pool weight comparisons, selected-waveform paths, physical fronts,
-reserved predictive checks, all compressed candidate populations, exact source,
-and integrity-verified recovery checkpoints under `results_v3`.
-There is no pairwise scheduler or charging-optimization control campaign.
+Choose `RUN_PROFILE = "LIGHT"` first, then `"FULL"` (`"HEAVY"` is an alias).
+Set the Colab secret `GITHUB_TOKEN` with repository Contents read/write access,
+leave `GITHUB_MODE = "required"`, and choose **Runtime → Run all**. Priors are
+printed before any scientific observations and can be edited in the explicit
+functional-parameter override cell. Resume requires the same scientific settings
+and source revision; publication retries do not repeat experiments.
+
+### Parameter evolution and saved outputs
+
+The notebook displays posterior means and 95% credible intervals for every
+internal functional parameter versus **experimental generation**. One such
+generation evaluates one waveform and updates all four hypotheses. Parameters
+remain fixed during the inner GA offspring generations. All individual campaign
+plots, grouped comparisons, calibration/noise histories, prior specifications,
+posterior node weights, and CSV data are saved under `results_v4`, alongside the
+existing scientific/design probabilities, hypothesis contributions, counterfactual
+pool rankings, physical fronts, held-out checks, candidate populations, realized
+traces, exact source snapshots, and verified recovery checkpoints.
+
+### Archived V3 notebook and results
+
+[Browse the intact V3 archive](Exploratiory/v3_fixed_functional_parameters/).
+It contains the V3 notebook, implementation source, validation artifacts, and
+both V3 LIGHT result directories. V3 inferred an external calibration slope and
+discrepancy variance while keeping internal functional coefficients fixed. Those
+runs therefore answer a different, narrower model-comparison question. Their
+files are preserved without rewriting their recorded scientific settings.
 
 ---
 
 ## Historical V2 documentation
 
 The material below applies to the prior V2 notebooks and result folders. Use the
-V3 link above for the new epsilon-mixture experiment. Existing V2 runs retain
+V4 link above for the parameter-learning epsilon-mixture experiment. Existing V2 runs retain
 their original settings and recovery workflow.
 
 ### Previous notebook: version 2.0.1
@@ -328,4 +365,5 @@ to generate the substantive prospective results after LIGHT verification.
 The new notebook does not depend on these archived files at runtime.
 
 [Return to the project overview](../README.md)
+
 

@@ -1,0 +1,41 @@
+{
+  "default_design_epsilon": 0.2,
+  "planned_budget": {
+    "campaigns": 12,
+    "initial_per_campaign": 16,
+    "adaptive_per_campaign": 8,
+    "heldout_per_campaign": 16,
+    "shared_initial_physical_calls": 16,
+    "adaptive_physical_attempts": 96,
+    "shared_heldout_physical_calls": 16,
+    "candidate_calls_upper_bound": 128,
+    "planned_candidate_attempts": 128,
+    "logical_campaign_observations": 480,
+    "calibration_calls_per_session": 2,
+    "validation_calls": "Separate smoke/convergence fixtures, not included above",
+    "note": "Initial and reserved programs are physically shared once per seed. Adaptive calls are not reused across policies. Failed attempts consume budget. Recovery retries are counted separately. Seeds are not independent battery cells."
+  },
+  "candidate_populations": "candidate_pools/*.jsonl.gz; indexed by candidate_pool_index.jsonl",
+  "scientific_vs_design": "scientific_and_design_history.csv",
+  "decisions": "discovery_decisions.csv",
+  "policy_comparison": "policy_comparison.csv",
+  "figure_folder": "figures/discovery_v4",
+  "figures": [
+    "hold_scientific_vs_design.png",
+    "hold_exploration_path.png",
+    "hold_hypothesis_influence.png",
+    "ramp_scientific_vs_design.png",
+    "ramp_exploration_path.png",
+    "ramp_hypothesis_influence.png",
+    "lagrange_scientific_vs_design.png",
+    "lagrange_exploration_path.png",
+    "lagrange_hypothesis_influence.png",
+    "fourier_scientific_vs_design.png",
+    "fourier_exploration_path.png",
+    "fourier_hypothesis_influence.png",
+    "physical_fronts_600s.png"
+  ],
+  "observations_are": "Deterministic simulator observations; search seeds are algorithmic replicates.",
+  "information_note": "Design information and realized scientific KL use different probability states.",
+  "complexity_note": "Orders are fixed within each campaign; complexity metrics are diagnostics, not rewards."
+}

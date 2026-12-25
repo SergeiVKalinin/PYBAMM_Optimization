@@ -1,0 +1,37 @@
+{
+  "run_directory": "/workspace/scratch/c03d85d11c8a/active_v4/validation_runs/results_v4/20261225T191337Z_active_v4_light_6f22bd",
+  "status": "passed",
+  "physical_run_status": "completed",
+  "physical_simulator_calls": 128,
+  "parameter_png_count": 39,
+  "csv_rows": {
+    "functional_parameter_history.csv": 1200,
+    "calibration_parameter_history.csv": 480,
+    "parameter_resolution_history.csv": 480
+  },
+  "checks": {
+    "functional_parameter_history.csv_generation_mapping": "pass: all 12 campaigns, prior -1, shared initialization 0, generations 1\u20138; generation equals round",
+    "structural_parameters": "pass: all 10 expected internal parameters, no duplicate keys, finite summaries, credible bounds ordered and within priors",
+    "grouped_figure_data": "pass: all four grammars, both Memory parameters and all four C008 parameters at each generation 0\u20138",
+    "calibration_parameter_history.csv_generation_mapping": "pass: all 12 campaigns, prior -1, shared initialization 0, generations 1\u20138; generation equals round",
+    "calibration_parameters": "pass: finite slope and discrepancy variance means and ordered 95% intervals",
+    "parameter_resolution_history.csv_generation_mapping": "pass: all 12 campaigns, prior -1, shared initialization 0, generations 1\u20138; generation equals round"
+  },
+  "visually_inspected": [
+    "/workspace/scratch/c03d85d11c8a/active_v4/validation_runs/results_v4/20261225T191337Z_active_v4_light_6f22bd/figures/parameters/epsilon_mixture_seed42_memory_functional_parameters.png",
+    "/workspace/scratch/c03d85d11c8a/active_v4/validation_runs/results_v4/20261225T191337Z_active_v4_light_6f22bd/figures/parameters/epsilon_mixture_seed42_c008_functional_parameters.png",
+    "/workspace/scratch/c03d85d11c8a/active_v4/validation_runs/results_v4/20261225T191337Z_active_v4_light_6f22bd/figures/parameters/epsilon_mixture_seed42_calibration_parameters.png"
+  ],
+  "visual_findings": [
+    "Memory plot shows onset voltage (V) and memory time (s), with log scale for time.",
+    "C008 plot shows rate scale and all three voltage zeros; means visibly update across outer experimental generations.",
+    "All four grammar curves (Hold, Ramp, Lagrange, Fourier), generation 0\u20138, posterior means and conditional 95% credible bands are present.",
+    "Titles, units, legends, and experimental-generation axis are readable and unclipped.",
+    "Caption identifies generation 0 as shared initialization and states that inner-GA state is frozen.",
+    "Calibration plot shows slope and discrepancy variance for all four hypotheses with conditional 95% intervals."
+  ],
+  "limitations": [
+    "Overlapping credible bands are naturally dense, but all four mean trajectories remain visible.",
+    "These conditional within-family posterior plots are not evidence that a mechanism is physically correct."
+  ]
+}

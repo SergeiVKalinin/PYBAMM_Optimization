@@ -1,0 +1,295 @@
+{
+  "schema_version": "active-hypotheses-4.0",
+  "notebook_version": "4.0.0",
+  "profile": "LIGHT",
+  "run_id": "20261225T191337Z_active_v4_light_6f22bd",
+  "grammars": [
+    "hold",
+    "ramp",
+    "lagrange",
+    "fourier"
+  ],
+  "seeds": [
+    42
+  ],
+  "policies": [
+    "epsilon_mixture",
+    "posterior_information",
+    "random"
+  ],
+  "method": "Exact waveform algebra + GA + joint DKL, epsilon-mixture family design with learned functional parameters",
+  "source_baseline": "active-hypotheses-3.0.0 + evolutionary-waveform-v3",
+  "physics": {
+    "model": "DFN",
+    "parameter_set": "OKane2022",
+    "initial_soc": 0.2,
+    "target_soc": 0.8,
+    "temperature_K": 298.15,
+    "mesh_points": 20,
+    "period_s": 2.0,
+    "rtol": 1e-06,
+    "atol": 1e-08,
+    "upper_voltage_cutoff_V": 4.21,
+    "lower_voltage_cutoff_V": 2.5,
+    "diagnostic_current_A": 30.0,
+    "diagnostic_voltage_V": [
+      3.4,
+      4.2
+    ]
+  },
+  "experiment": {
+    "probe_duration_s": 600.0,
+    "current_ref_A": 5.0,
+    "time_ref_s": 600.0,
+    "threshold": 1.0,
+    "observation_rest_s": 0.0,
+    "enforce_response_limits": true,
+    "readout_times_s": [
+      150.0,
+      300.0,
+      450.0,
+      600.0
+    ],
+    "charge_gate_Ah": 1.5,
+    "memory_tau_s": 240.0,
+    "primary_outcome": "gross_observation_mAh"
+  },
+  "validation_design": {
+    "heldout_distribution": "shared_family_regime_stratified",
+    "physical_regimes": [
+      "current_steps",
+      "current_voltage",
+      "pulse_rest",
+      "high_current_voltage_tail"
+    ],
+    "shared_per_seed": true,
+    "freeze_all_campaigns_before_test": true,
+    "scope": "four waveform families crossed with four physical regimes; reserved before learning; common test across all policies/families in a seed"
+  },
+  "grammar": {
+    "max_segments": 8,
+    "min_duration_s": 60.0,
+    "max_duration_s": 600.0,
+    "max_horizon_s": 600.0,
+    "current_bounds_A": [
+      -15.0,
+      0.0
+    ],
+    "voltage_bounds_V": [
+      3.4,
+      4.2
+    ],
+    "allowed_modes": [
+      "I",
+      "V"
+    ],
+    "lagrange_degree": 3,
+    "fourier_harmonics": 2,
+    "fourier_amplitude_fraction": 0.12,
+    "parameter_mutation_fraction": 0.1,
+    "operator_regime": "structural",
+    "enable_global_duration": false
+  },
+  "search": {
+    "initial_size": 16,
+    "rounds": 8,
+    "heldout_size": 16,
+    "batch_size": 1,
+    "population_size": 48,
+    "ga_generations": 3,
+    "dkl_steps": 40,
+    "dkl_hidden": 32,
+    "dkl_latent": 4,
+    "dkl_lr": 0.015,
+    "response_draws": 4,
+    "info_samples": 48,
+    "focus": "global",
+    "design_epsilon": 0.2,
+    "finalist_count": 3,
+    "finalist_info_samples": 96,
+    "dkl_min_train": 4,
+    "immigrant_fraction": 0.15,
+    "encoder_segment_samples": 32,
+    "crossover_probability": 0.35,
+    "tournament_size": 3
+  },
+  "inference": {
+    "damage_scale_mAh": 1.0,
+    "feature_scales": [
+      1.0,
+      1.0,
+      0.1,
+      0.1
+    ],
+    "feature_transform": "log1p",
+    "zero_intercept": true,
+    "model_prior": [
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ],
+    "prior_mean": [
+      0.0
+    ],
+    "prior_covariance": [
+      [
+        4.0
+      ]
+    ],
+    "prior_shape": 2.5,
+    "prior_scale": 0.25,
+    "information_samples": 64,
+    "likelihood": "Gaussian working discrepancy on log1p(gross_mAh / damage_scale_mAh)",
+    "positive_slope": true
+  },
+  "functional_parameters": {
+    "enabled": true,
+    "method": "fixed_scrambled_Sobol_prior_quadrature",
+    "nodes_per_hypothesis": 256,
+    "design_nodes_per_hypothesis": 8,
+    "prior_seed": 730241,
+    "minimum_ess_fraction": 0.02,
+    "boundary_fraction": 0.05,
+    "prior_semantics": "Independent bounded priors declared before any outcomes; loguniform uses uniform log coordinates",
+    "priors": {
+      "c042": [
+        {
+          "name": "amplitude",
+          "bounds": [
+            1.9143079646672,
+            191.43079646671998
+          ],
+          "distribution": "loguniform",
+          "unit": "rate scale; V/A numerical convention"
+        },
+        {
+          "name": "onset_voltage_V",
+          "bounds": [
+            3.4,
+            4.2
+          ],
+          "distribution": "uniform",
+          "unit": "V"
+        },
+        {
+          "name": "zero_voltage_V",
+          "bounds": [
+            3.9,
+            4.6
+          ],
+          "distribution": "uniform",
+          "unit": "V"
+        }
+      ],
+      "c008": [
+        {
+          "name": "amplitude",
+          "bounds": [
+            0.0014505649072360002,
+            0.1450564907236
+          ],
+          "distribution": "loguniform",
+          "unit": "rate scale; V/A numerical convention"
+        },
+        {
+          "name": "root_low_V",
+          "bounds": [
+            2.8,
+            3.6
+          ],
+          "distribution": "uniform",
+          "unit": "V"
+        },
+        {
+          "name": "root_mid_V",
+          "bounds": [
+            3.6,
+            4.4
+          ],
+          "distribution": "uniform",
+          "unit": "V"
+        },
+        {
+          "name": "root_high_V",
+          "bounds": [
+            4.5,
+            7.5
+          ],
+          "distribution": "uniform",
+          "unit": "V"
+        }
+      ],
+      "charge_gated": [
+        {
+          "name": "charge_gate_Ah",
+          "bounds": [
+            0.0,
+            2.5
+          ],
+          "distribution": "uniform",
+          "unit": "Ah"
+        }
+      ],
+      "memory": [
+        {
+          "name": "onset_voltage_V",
+          "bounds": [
+            3.4,
+            4.2
+          ],
+          "distribution": "uniform",
+          "unit": "V"
+        },
+        {
+          "name": "memory_tau_s",
+          "bounds": [
+            15.0,
+            1200.0
+          ],
+          "distribution": "loguniform",
+          "unit": "s"
+        }
+      ]
+    },
+    "fixed_normalizations": {
+      "current_ref_A": 5.0,
+      "memory_voltage_scale_V": 0.2,
+      "memory_initial_state": 0.0,
+      "current_exponent": 2
+    }
+  },
+  "adequacy": {
+    "minimum_eligible_heldout": 8,
+    "minimum_eligible_per_stratum": 1,
+    "minimum_eligible_per_family": 1,
+    "minimum_90pct_coverage": 0.75,
+    "maximum_log_rmse": 0.5,
+    "minimum_model_probability": 0.95,
+    "minimum_transformed_response_range": 0.01
+  },
+  "github": {
+    "mode": "off",
+    "repository": "SergeiVKalinin/PYBAMM_Optimization",
+    "branch": "main",
+    "results_path": "4 Hypothesis Based Discovery/results_v4",
+    "checkpoint_every": 4,
+    "max_blob_mib": 30,
+    "max_commit_retries": 4
+  },
+  "resolved_budget": {
+    "campaigns": 12,
+    "initial_per_campaign": 16,
+    "adaptive_per_campaign": 8,
+    "heldout_per_campaign": 16,
+    "shared_initial_physical_calls": 16,
+    "adaptive_physical_attempts": 96,
+    "shared_heldout_physical_calls": 16,
+    "candidate_calls_upper_bound": 128,
+    "planned_candidate_attempts": 128,
+    "logical_campaign_observations": 480,
+    "calibration_calls_per_session": 2,
+    "validation_calls": "Separate smoke/convergence fixtures, not included above",
+    "note": "Initial and reserved programs are physically shared once per seed. Adaptive calls are not reused across policies. Failed attempts consume budget. Recovery retries are counted separately. Seeds are not independent battery cells."
+  }
+}

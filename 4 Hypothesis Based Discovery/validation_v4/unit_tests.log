@@ -1,0 +1,203 @@
+test_analytic_integrals_match_independent_quadrature (test_grammar_transfer.BoundsAndIntegrationTests.test_analytic_integrals_match_independent_quadrature) ... ok
+test_conservative_phase_bounds_enclose_dense_realization (test_grammar_transfer.BoundsAndIntegrationTests.test_conservative_phase_bounds_enclose_dense_realization) ... ok
+test_continuous_overshoot_is_rejected (test_grammar_transfer.BoundsAndIntegrationTests.test_continuous_overshoot_is_rejected) ... ok
+test_legacy_current_functionals_respect_restriction (test_grammar_transfer.BoundsAndIntegrationTests.test_legacy_current_functionals_respect_restriction) ... ok
+test_phase_aware_known_gate_matches_time_domain_integral (test_grammar_transfer.BoundsAndIntegrationTests.test_phase_aware_known_gate_matches_time_domain_integral) ... ok
+test_physics_decoder_tracks_every_phase_aware_grammar (test_grammar_transfer.BoundsAndIntegrationTests.test_physics_decoder_tracks_every_phase_aware_grammar) ... ok
+test_compatible_fourier_split_merge_is_exact (test_grammar_transfer.ExactRestrictionTests.test_compatible_fourier_split_merge_is_exact) ... ok
+test_every_family_and_order_preserves_restricted_command (test_grammar_transfer.ExactRestrictionTests.test_every_family_and_order_preserves_restricted_command) ... ok
+test_incompatible_merge_exposes_approximation (test_grammar_transfer.ExactRestrictionTests.test_incompatible_merge_exposes_approximation) ... ok
+test_short_prefix_is_not_repaired_or_mutated (test_grammar_transfer.ExactRestrictionTests.test_short_prefix_is_not_repaired_or_mutated) ... ok
+test_binary_endpoint_tolerance_keeps_requested_readout (test_grammar_transfer.IdentityAndEncodingTests.test_binary_endpoint_tolerance_keeps_requested_readout) ... ok
+test_encoder_dimensions_and_short_terminal_piece (test_grammar_transfer.IdentityAndEncodingTests.test_encoder_dimensions_and_short_terminal_piece) ... ok
+test_explicit_prefix_and_implicit_prefix_have_same_identity (test_grammar_transfer.IdentityAndEncodingTests.test_explicit_prefix_and_implicit_prefix_have_same_identity) ... ok
+test_future_suffix_does_not_affect_observation_or_encoder (test_grammar_transfer.IdentityAndEncodingTests.test_future_suffix_does_not_affect_observation_or_encoder) ... ok
+test_phase_variants_are_not_identity_collisions (test_grammar_transfer.IdentityAndEncodingTests.test_phase_variants_are_not_identity_collisions) ... ok
+test_shared_hold_anchors_are_cross_family_identical (test_grammar_transfer.IdentityAndEncodingTests.test_shared_hold_anchors_are_cross_family_identical) ... ok
+test_split_does_not_create_a_new_physical_command (test_grammar_transfer.IdentityAndEncodingTests.test_split_does_not_create_a_new_physical_command) ... ok
+test_all_eligible_operators_preserve_fixed_proposal_contract (test_grammar_transfer.OperatorsTests.test_all_eligible_operators_preserve_fixed_proposal_contract) ... ok
+test_crossover_repairs_are_visible_and_not_claimed_as_exact_time_inheritance (test_grammar_transfer.OperatorsTests.test_crossover_repairs_are_visible_and_not_claimed_as_exact_time_inheritance) ... ok
+test_random_proposals_have_continuous_certificates (test_grammar_transfer.OperatorsTests.test_random_proposals_have_continuous_certificates) ... ok
+test_actual_evidence_updates_all_models_independently_of_design (test_inference.InferenceTests.test_actual_evidence_updates_all_models_independently_of_design) ... ok
+test_design_floor_endpoints_and_no_mutation (test_inference.InferenceTests.test_design_floor_endpoints_and_no_mutation) ... ok
+test_each_planted_hypothesis_can_be_identified (test_inference.InferenceTests.test_each_planted_hypothesis_can_be_identified) ... ok
+test_epsilon_zero_collapsed_control_and_unchanged_science (test_inference.InferenceTests.test_epsilon_zero_collapsed_control_and_unchanged_science) ... ok
+test_exact_total_sampling_and_invalid_design_vectors (test_inference.InferenceTests.test_exact_total_sampling_and_invalid_design_vectors) ... ok
+test_feature_conditioning_is_not_damage_only_marginalization (test_inference.InferenceTests.test_feature_conditioning_is_not_damage_only_marginalization) ... ok
+test_identical_predictive_laws_have_zero_information (test_inference.InferenceTests.test_identical_predictive_laws_have_zero_information) ... ok
+test_relative_winner_can_fail_all_model_adequacy (test_inference.InferenceTests.test_relative_winner_can_fail_all_model_adequacy) ... ok
+test_separated_laws_reach_design_not_scientific_entropy (test_inference.InferenceTests.test_separated_laws_reach_design_not_scientific_entropy) ... ok
+test_stable_normalization_retains_small_leading_correction (test_inference.InferenceTests.test_stable_normalization_retains_small_leading_correction) ... ok
+test_inner_ga_scores_current_design_and_audits_finalists (test_inference.SearchContractTests.test_inner_ga_scores_current_design_and_audits_finalists) ... ok
+test_operation_metadata_preserves_each_repair (test_inference.SearchContractTests.test_operation_metadata_preserves_each_repair) ... ok
+test_random_selection_does_not_depend_on_design_weights (test_inference.SearchContractTests.test_random_selection_does_not_depend_on_design_weights) ... ok
+test_declared_grid_reproducible_and_prior_sensitive (test_parametric_inference.ParameterInferenceTests.test_declared_grid_reproducible_and_prior_sensitive) ... ok
+test_degenerate_grid_matches_existing_nig_law (test_parametric_inference.ParameterInferenceTests.test_degenerate_grid_matches_existing_nig_law) ... ok
+test_design_view_cannot_overwrite_full_evidence (test_parametric_inference.ParameterInferenceTests.test_design_view_cannot_overwrite_full_evidence) ... ok
+test_exact_charge_gates_include_reverse_current_and_duplicates (test_parametric_inference.ParameterInferenceTests.test_exact_charge_gates_include_reverse_current_and_duplicates) ... ok
+test_feature_prefix_is_causal (test_parametric_inference.ParameterInferenceTests.test_feature_prefix_is_causal) ... ok
+test_frozen_features_rejected_and_snapshot_json_complete (test_parametric_inference.ParameterInferenceTests.test_frozen_features_rejected_and_snapshot_json_complete) ... ok
+test_marginal_evidence_equals_explicit_prior_node_average (test_parametric_inference.ParameterInferenceTests.test_marginal_evidence_equals_explicit_prior_node_average) ... ok
+test_memory_matches_independent_quadrature_across_onsets_and_taus (test_parametric_inference.ParameterInferenceTests.test_memory_matches_independent_quadrature_across_onsets_and_taus) ... ok
+test_memory_small_intervals_and_boundary_continuity (test_parametric_inference.ParameterInferenceTests.test_memory_small_intervals_and_boundary_continuity) ... ok
+test_parameter_prior_validation (test_parametric_inference.ParameterInferenceTests.test_parameter_prior_validation) ... ok
+test_planted_threshold_and_memory_learning (test_parametric_inference.ParameterInferenceTests.test_planted_threshold_and_memory_learning) ... ok
+test_sequential_predictive_identity_and_idempotent_resume (test_parametric_inference.ParameterInferenceTests.test_sequential_predictive_identity_and_idempotent_resume) ... ok
+test_all_twelve_campaigns_update_parameters_and_share_physical_sidecars (test_parametric_run.ParametricRunTests.test_all_twelve_campaigns_update_parameters_and_share_physical_sidecars) ... ok
+test_cached_tensor_tampering_is_detected (test_parametric_run.ParametricRunTests.test_cached_tensor_tampering_is_detected) ... ok
+test_pending_parameter_action_replays_without_reselecting (test_parametric_run.ParametricRunTests.test_pending_parameter_action_replays_without_reselecting) ... ok
+test_full_node_tensor_and_common_draws_reach_all_epsilon_comparisons (test_parametric_search.ParameterAcquisitionTests.test_full_node_tensor_and_common_draws_reach_all_epsilon_comparisons) ... ok
+test_ga_and_finalists_preserve_parameter_context (test_parametric_search.ParameterAcquisitionTests.test_ga_and_finalists_preserve_parameter_context) ... ok
+test_mismatched_design_nodes_are_rejected (test_parametric_search.ParameterAcquisitionTests.test_mismatched_design_nodes_are_rejected) ... ok
+test_command_gate_override_uses_each_learned_threshold_and_readout (test_parametric_search.ParameterResponseTests.test_command_gate_override_uses_each_learned_threshold_and_readout) ... ok
+test_missing_or_mismatched_parameter_data_fails_instead_of_frozen_fallback (test_parametric_search.ParameterResponseTests.test_missing_or_mismatched_parameter_data_fails_instead_of_frozen_fallback) ... ok
+test_repeated_nodes_share_one_channel_and_exact_same_draw (test_parametric_search.ParameterResponseTests.test_repeated_nodes_share_one_channel_and_exact_same_draw) ... ok
+test_authorized_defaults_and_exact_shared_designs (test_run_contract.RunContractTests.test_authorized_defaults_and_exact_shared_designs) ... ok
+test_failed_publication_retries_only_at_physical_interval (test_run_contract.RunContractTests.test_failed_publication_retries_only_at_physical_interval) ... GitHub preflight: published
+Physics: fixed scheduled probes, exact algebra; target SOC is diagnostic. Shared test outcomes remain locked until all models are frozen.
+hold_seed42_epsilon_mixture_initial000: completed_probe | eligible=True | readout=300.0s | gross_mAh=1.3857278308706185 | physical_calls=1
+hold_seed42_epsilon_mixture_initial001: completed_probe | eligible=True | readout=600.0s | gross_mAh=4.3624168153057585 | physical_calls=2
+hold_seed42_epsilon_mixture_initial002: completed_probe | eligible=True | readout=450.0s | gross_mAh=2.300246972456394 | physical_calls=3
+hold_seed42_epsilon_mixture_initial003: completed_probe | eligible=True | readout=600.0s | gross_mAh=4.151735153301666 | physical_calls=4
+hold_seed42_epsilon_mixture_initial004: completed_probe | eligible=True | readout=600.0s | gross_mAh=4.698901898199432 | physical_calls=5
+hold_seed42_epsilon_mixture_initial005: completed_probe | eligible=True | readout=600.0s | gross_mAh=2.953845590582227 | physical_calls=6
+hold_seed42_epsilon_mixture round 1/2: acquisition=1.000000e-01, reason=fixture
+hold_seed42_epsilon_mixture_round001: completed_probe | eligible=True | readout=600.0s | gross_mAh=2.515784645425358 | physical_calls=7
+hold_seed42_epsilon_mixture round 2/2: acquisition=1.000000e-01, reason=fixture
+hold_seed42_epsilon_mixture_round002: completed_probe | eligible=True | readout=600.0s | gross_mAh=1.719070351664445 | physical_calls=8
+hold_seed42_posterior_information round 1/2: acquisition=1.000000e-01, reason=fixture
+hold_seed42_posterior_information_round001: completed_probe | eligible=True | readout=600.0s | gross_mAh=2.515784645425358 | physical_calls=9
+hold_seed42_posterior_information round 2/2: acquisition=1.000000e-01, reason=fixture
+hold_seed42_posterior_information_round002: completed_probe | eligible=True | readout=600.0s | gross_mAh=1.719070351664445 | physical_calls=10
+hold_seed42_random round 1/2: acquisition=0.000000e+00, reason=fixture
+hold_seed42_random_round001: completed_probe | eligible=True | readout=600.0s | gross_mAh=2.515784645425358 | physical_calls=11
+hold_seed42_random round 2/2: acquisition=0.000000e+00, reason=fixture
+hold_seed42_random_round002: completed_probe | eligible=True | readout=600.0s | gross_mAh=1.719070351664445 | physical_calls=12
+hold_seed42_epsilon_mixture_heldout000: completed_probe | eligible=True | readout=450.0s | gross_mAh=4.802676292221325 | physical_calls=13
+hold_seed42_epsilon_mixture_heldout001: completed_probe | eligible=True | readout=450.0s | gross_mAh=4.836447794821727 | physical_calls=14
+hold_seed42_epsilon_mixture_heldout002: completed_probe | eligible=True | readout=600.0s | gross_mAh=1.6389165430615273 | physical_calls=15
+hold_seed42_epsilon_mixture_heldout003: completed_probe | eligible=True | readout=600.0s | gross_mAh=3.4782814817596366 | physical_calls=16
+Completed. Physical attempts: 16 logical observations: 36
+ok
+test_local_progress_prefix_and_immutable_tampering (test_run_contract.RunContractTests.test_local_progress_prefix_and_immutable_tampering) ... GitHub preflight: disabled
+ok
+test_partial_heldout_resume_reuses_all_frozen_forecasts (test_run_contract.RunContractTests.test_partial_heldout_resume_reuses_all_frozen_forecasts) ... GitHub preflight: disabled
+Physics: fixed scheduled probes, exact algebra; target SOC is diagnostic. Shared test outcomes remain locked until all models are frozen.
+hold_seed42_epsilon_mixture_initial000: completed_probe | eligible=True | readout=300.0s | gross_mAh=1.3857278308706185 | physical_calls=1
+hold_seed42_epsilon_mixture_initial001: completed_probe | eligible=True | readout=600.0s | gross_mAh=4.3624168153057585 | physical_calls=2
+hold_seed42_epsilon_mixture_initial002: completed_probe | eligible=True | readout=450.0s | gross_mAh=2.300246972456394 | physical_calls=3
+hold_seed42_epsilon_mixture_initial003: completed_probe | eligible=True | readout=600.0s | gross_mAh=4.151735153301666 | physical_calls=4
+hold_seed42_epsilon_mixture_initial004: completed_probe | eligible=True | readout=600.0s | gross_mAh=4.698901898199432 | physical_calls=5
+hold_seed42_epsilon_mixture_initial005: completed_probe | eligible=True | readout=600.0s | gross_mAh=2.953845590582227 | physical_calls=6
+hold_seed42_epsilon_mixture round 1/2: acquisition=1.000000e-01, reason=fixture
+hold_seed42_epsilon_mixture_round001: completed_probe | eligible=True | readout=600.0s | gross_mAh=2.515784645425358 | physical_calls=7
+hold_seed42_epsilon_mixture round 2/2: acquisition=1.000000e-01, reason=fixture
+hold_seed42_epsilon_mixture_round002: completed_probe | eligible=True | readout=600.0s | gross_mAh=1.719070351664445 | physical_calls=8
+hold_seed42_posterior_information round 1/2: acquisition=1.000000e-01, reason=fixture
+hold_seed42_posterior_information_round001: completed_probe | eligible=True | readout=600.0s | gross_mAh=2.515784645425358 | physical_calls=9
+hold_seed42_posterior_information round 2/2: acquisition=1.000000e-01, reason=fixture
+hold_seed42_posterior_information_round002: completed_probe | eligible=True | readout=600.0s | gross_mAh=1.719070351664445 | physical_calls=10
+hold_seed42_random round 1/2: acquisition=0.000000e+00, reason=fixture
+hold_seed42_random_round001: completed_probe | eligible=True | readout=600.0s | gross_mAh=2.515784645425358 | physical_calls=11
+hold_seed42_random round 2/2: acquisition=0.000000e+00, reason=fixture
+hold_seed42_random_round002: completed_probe | eligible=True | readout=600.0s | gross_mAh=1.719070351664445 | physical_calls=12
+ramp_seed42_epsilon_mixture round 1/2: acquisition=1.000000e-01, reason=fixture
+ramp_seed42_epsilon_mixture_round001: completed_probe | eligible=True | readout=600.0s | gross_mAh=2.515784645425358 | physical_calls=13
+ramp_seed42_epsilon_mixture round 2/2: acquisition=1.000000e-01, reason=fixture
+ramp_seed42_epsilon_mixture_round002: completed_probe | eligible=True | readout=600.0s | gross_mAh=1.719070351664445 | physical_calls=14
+ramp_seed42_posterior_information round 1/2: acquisition=1.000000e-01, reason=fixture
+ramp_seed42_posterior_information_round001: completed_probe | eligible=True | readout=600.0s | gross_mAh=2.515784645425358 | physical_calls=15
+ramp_seed42_posterior_information round 2/2: acquisition=1.000000e-01, reason=fixture
+ramp_seed42_posterior_information_round002: completed_probe | eligible=True | readout=600.0s | gross_mAh=1.719070351664445 | physical_calls=16
+ramp_seed42_random round 1/2: acquisition=0.000000e+00, reason=fixture
+ramp_seed42_random_round001: completed_probe | eligible=True | readout=600.0s | gross_mAh=2.515784645425358 | physical_calls=17
+ramp_seed42_random round 2/2: acquisition=0.000000e+00, reason=fixture
+ramp_seed42_random_round002: completed_probe | eligible=True | readout=600.0s | gross_mAh=1.719070351664445 | physical_calls=18
+hold_seed42_epsilon_mixture_heldout000: completed_probe | eligible=True | readout=450.0s | gross_mAh=4.802676292221325 | physical_calls=19
+hold_seed42_epsilon_mixture_heldout001: completed_probe | eligible=True | readout=300.0s | gross_mAh=3.4527282251553673 | physical_calls=20
+hold_seed42_epsilon_mixture_heldout002: completed_probe | eligible=True | readout=450.0s | gross_mAh=3.732401832485308 | physical_calls=21
+GitHub preflight: disabled
+Physics: fixed scheduled probes, exact algebra; target SOC is diagnostic. Shared test outcomes remain locked until all models are frozen.
+hold_seed42_epsilon_mixture_heldout003: completed_probe | eligible=True | readout=450.0s | gross_mAh=1.70599879837029 | physical_calls=23
+hold_seed42_epsilon_mixture_heldout004: completed_probe | eligible=True | readout=600.0s | gross_mAh=1.4527161337564072 | physical_calls=24
+hold_seed42_epsilon_mixture_heldout005: completed_probe | eligible=True | readout=600.0s | gross_mAh=2.7913973451493588 | physical_calls=25
+hold_seed42_epsilon_mixture_heldout006: completed_probe | eligible=True | readout=600.0s | gross_mAh=1.6165157620022157 | physical_calls=26
+hold_seed42_epsilon_mixture_heldout007: completed_probe | eligible=True | readout=600.0s | gross_mAh=2.476323726554139 | physical_calls=27
+Completed. Physical attempts: 27 logical observations: 96
+ok
+test_pending_action_replayed_and_completed_resume_no_work (test_run_contract.RunContractTests.test_pending_action_replayed_and_completed_resume_no_work) ... GitHub preflight: disabled
+Physics: fixed scheduled probes, exact algebra; target SOC is diagnostic. Shared test outcomes remain locked until all models are frozen.
+hold_seed42_epsilon_mixture_initial000: completed_probe | eligible=True | readout=300.0s | gross_mAh=1.3857278308706185 | physical_calls=1
+hold_seed42_epsilon_mixture_initial001: completed_probe | eligible=True | readout=600.0s | gross_mAh=4.3624168153057585 | physical_calls=2
+hold_seed42_epsilon_mixture_initial002: completed_probe | eligible=True | readout=450.0s | gross_mAh=2.300246972456394 | physical_calls=3
+hold_seed42_epsilon_mixture_initial003: completed_probe | eligible=True | readout=600.0s | gross_mAh=4.151735153301666 | physical_calls=4
+hold_seed42_epsilon_mixture_initial004: completed_probe | eligible=True | readout=600.0s | gross_mAh=4.698901898199432 | physical_calls=5
+hold_seed42_epsilon_mixture_initial005: completed_probe | eligible=True | readout=600.0s | gross_mAh=2.953845590582227 | physical_calls=6
+hold_seed42_epsilon_mixture round 1/2: acquisition=1.000000e-01, reason=fixture
+hold_seed42_epsilon_mixture_round001: completed_probe | eligible=True | readout=600.0s | gross_mAh=2.515784645425358 | physical_calls=7
+hold_seed42_epsilon_mixture round 2/2: acquisition=1.000000e-01, reason=fixture
+GitHub preflight: disabled
+Physics: fixed scheduled probes, exact algebra; target SOC is diagnostic. Shared test outcomes remain locked until all models are frozen.
+hold_seed42_epsilon_mixture round 2/2: acquisition=1.000000e-01, reason=fixture
+hold_seed42_epsilon_mixture_round002: completed_probe | eligible=True | readout=600.0s | gross_mAh=1.719070351664445 | physical_calls=9
+hold_seed42_epsilon_mixture_heldout000: completed_probe | eligible=True | readout=450.0s | gross_mAh=4.802676292221325 | physical_calls=10
+hold_seed42_epsilon_mixture_heldout001: completed_probe | eligible=True | readout=450.0s | gross_mAh=4.836447794821727 | physical_calls=11
+hold_seed42_epsilon_mixture_heldout002: completed_probe | eligible=True | readout=600.0s | gross_mAh=1.6389165430615273 | physical_calls=12
+hold_seed42_epsilon_mixture_heldout003: completed_probe | eligible=True | readout=600.0s | gross_mAh=3.4782814817596366 | physical_calls=13
+Completed. Physical attempts: 13 logical observations: 12
+GitHub preflight: disabled
+Completed. Physical attempts: 13 logical observations: 12
+ok
+test_remote_restore_pins_commit_reassembles_parts_and_verifies (test_run_contract.RunContractTests.test_remote_restore_pins_commit_reassembles_parts_and_verifies) ... GitHub preflight: disabled
+ok
+test_restore_rejects_traversal (test_run_contract.RunContractTests.test_restore_rejects_traversal) ... ok
+test_resume_refuses_scientific_source_environment_changes (test_run_contract.RunContractTests.test_resume_refuses_scientific_source_environment_changes) ... GitHub preflight: disabled
+ok
+test_shared_physics_separate_histories_freeze_before_test (test_run_contract.RunContractTests.test_shared_physics_separate_histories_freeze_before_test) ... GitHub preflight: disabled
+GitHub preflight: disabled
+Physics: fixed scheduled probes, exact algebra; target SOC is diagnostic. Shared test outcomes remain locked until all models are frozen.
+hold_seed42_epsilon_mixture_initial000: completed_probe | eligible=True | readout=300.0s | gross_mAh=1.3857278308706185 | physical_calls=1
+hold_seed42_epsilon_mixture_initial001: completed_probe | eligible=True | readout=600.0s | gross_mAh=4.3624168153057585 | physical_calls=2
+hold_seed42_epsilon_mixture_initial002: completed_probe | eligible=True | readout=450.0s | gross_mAh=2.300246972456394 | physical_calls=3
+hold_seed42_epsilon_mixture_initial003: completed_probe | eligible=True | readout=600.0s | gross_mAh=4.151735153301666 | physical_calls=4
+hold_seed42_epsilon_mixture_initial004: completed_probe | eligible=True | readout=600.0s | gross_mAh=4.698901898199432 | physical_calls=5
+hold_seed42_epsilon_mixture_initial005: completed_probe | eligible=True | readout=600.0s | gross_mAh=2.953845590582227 | physical_calls=6
+hold_seed42_epsilon_mixture round 1/2: acquisition=1.000000e-01, reason=fixture
+hold_seed42_epsilon_mixture_round001: completed_probe | eligible=True | readout=600.0s | gross_mAh=2.515784645425358 | physical_calls=7
+hold_seed42_epsilon_mixture round 2/2: acquisition=1.000000e-01, reason=fixture
+hold_seed42_epsilon_mixture_round002: completed_probe | eligible=True | readout=600.0s | gross_mAh=1.719070351664445 | physical_calls=8
+hold_seed42_posterior_information round 1/2: acquisition=1.000000e-01, reason=fixture
+hold_seed42_posterior_information_round001: completed_probe | eligible=True | readout=600.0s | gross_mAh=2.515784645425358 | physical_calls=9
+hold_seed42_posterior_information round 2/2: acquisition=1.000000e-01, reason=fixture
+hold_seed42_posterior_information_round002: completed_probe | eligible=True | readout=600.0s | gross_mAh=1.719070351664445 | physical_calls=10
+hold_seed42_random round 1/2: acquisition=0.000000e+00, reason=fixture
+hold_seed42_random_round001: completed_probe | eligible=True | readout=600.0s | gross_mAh=2.515784645425358 | physical_calls=11
+hold_seed42_random round 2/2: acquisition=0.000000e+00, reason=fixture
+hold_seed42_random_round002: completed_probe | eligible=True | readout=600.0s | gross_mAh=1.719070351664445 | physical_calls=12
+ramp_seed42_epsilon_mixture round 1/2: acquisition=1.000000e-01, reason=fixture
+ramp_seed42_epsilon_mixture_round001: completed_probe | eligible=True | readout=600.0s | gross_mAh=2.515784645425358 | physical_calls=13
+ramp_seed42_epsilon_mixture round 2/2: acquisition=1.000000e-01, reason=fixture
+ramp_seed42_epsilon_mixture_round002: completed_probe | eligible=True | readout=600.0s | gross_mAh=1.719070351664445 | physical_calls=14
+ramp_seed42_posterior_information round 1/2: acquisition=1.000000e-01, reason=fixture
+ramp_seed42_posterior_information_round001: completed_probe | eligible=True | readout=600.0s | gross_mAh=2.515784645425358 | physical_calls=15
+ramp_seed42_posterior_information round 2/2: acquisition=1.000000e-01, reason=fixture
+ramp_seed42_posterior_information_round002: completed_probe | eligible=True | readout=600.0s | gross_mAh=1.719070351664445 | physical_calls=16
+ramp_seed42_random round 1/2: acquisition=0.000000e+00, reason=fixture
+ramp_seed42_random_round001: simulation_error | eligible=False | readout=600.0s | gross_mAh=None | physical_calls=17
+ramp_seed42_random round 2/2: acquisition=0.000000e+00, reason=fixture
+ramp_seed42_random_round002: completed_probe | eligible=True | readout=600.0s | gross_mAh=1.719070351664445 | physical_calls=18
+hold_seed42_epsilon_mixture_heldout000: completed_probe | eligible=True | readout=450.0s | gross_mAh=4.802676292221325 | physical_calls=19
+hold_seed42_epsilon_mixture_heldout001: completed_probe | eligible=True | readout=300.0s | gross_mAh=3.4527282251553673 | physical_calls=20
+hold_seed42_epsilon_mixture_heldout002: completed_probe | eligible=True | readout=450.0s | gross_mAh=3.732401832485308 | physical_calls=21
+hold_seed42_epsilon_mixture_heldout003: completed_probe | eligible=True | readout=450.0s | gross_mAh=1.70599879837029 | physical_calls=22
+hold_seed42_epsilon_mixture_heldout004: completed_probe | eligible=True | readout=600.0s | gross_mAh=1.4527161337564072 | physical_calls=23
+hold_seed42_epsilon_mixture_heldout005: completed_probe | eligible=True | readout=600.0s | gross_mAh=2.7913973451493588 | physical_calls=24
+hold_seed42_epsilon_mixture_heldout006: completed_probe | eligible=True | readout=600.0s | gross_mAh=1.6165157620022157 | physical_calls=25
+hold_seed42_epsilon_mixture_heldout007: completed_probe | eligible=True | readout=600.0s | gross_mAh=2.476323726554139 | physical_calls=26
+Completed. Physical attempts: 26 logical observations: 96
+ok
+
+----------------------------------------------------------------------
+Ran 63 tests in 14.496s
+
+OK
