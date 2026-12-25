@@ -1,0 +1,786 @@
+"""Fresh or locally resumed active GA + DKL waveform-identification campaigns."""
+from __future__ import annotations
+import copy
+import hashlib
+import json
+import shutil
+import time
+from datetime import datetime, timezone
+from pathlib import Path
+import numpy as np
+
+from ah_grammar import (GRAMMARS, admissible_program, constant_segment,
+                        normalize_program, physical_program_key, sample_protocol)
+from ah_physics import build_physics, evaluate_protocol
+from ah_hypotheses import (HypothesisBank, HYPOTHESIS_NAMES, default_inference_config,
+                           transform_damage, stable_log_normalize, categorical_entropy)
+from ah_search import fit_response_dkl, propose_informative, propose_random
+from ah_actions import action_key, observation_key, observation_time, with_readout
+from ah_features import extract_hypothesis_features
+from ah_reporting import (RunJournal, save_json, append_json, read_jsonl, json_safe,
+                          report_run, make_results_zip, environment_info)
+from ah_github import preflight_publish, publish_results
+from ah_restore import (write_integrity_manifest, verify_integrity, verify_resume_compatibility,
+                        verify_journal_traces, science_signature)
+
+
+def make_config(profile="LIGHT", run_id=None):
+    profile = str(profile).upper()
+    if profile not in {"LIGHT", "FULL"}:
+        raise ValueError("RUN_PROFILE must be LIGHT or FULL")
+    full = profile == "FULL"
+    inference = default_inference_config()
+    inference.update(damage_scale_mAh=1., feature_scales=[1., 1., .1, .1])
+    return {
+        "schema_version": "active-hypotheses-3.0", "notebook_version": "3.0.0",
+        "profile": profile, "run_id": run_id, "grammars": list(GRAMMARS),
+        "seeds": [42, 123, 2026] if full else [42],
+        "policies": ["epsilon_mixture", "posterior_information", "random"],
+        "method": "Exact waveform algebra + GA + joint DKL, global epsilon-mixture hypothesis design",
+        "source_baseline": "active-hypotheses-2.0.1 + evolutionary-waveform-v3",
+        "physics": {"model": "DFN", "parameter_set": "OKane2022", "initial_soc": .2,
+            "target_soc": .8, "temperature_K": 298.15, "mesh_points": 20,
+            "period_s": 2.0, "rtol": 1e-6, "atol": 1e-8,
+            "upper_voltage_cutoff_V": 4.21, "lower_voltage_cutoff_V": 2.5,
+            "diagnostic_current_A": 30., "diagnostic_voltage_V": [3.4, 4.2]},
+        "experiment": {"probe_duration_s": 600., "current_ref_A": 5., "time_ref_s": 600.,
+            "threshold": 1., "observation_rest_s": 0., "enforce_response_limits": True,
+            "readout_times_s": [150., 300., 450., 600.], "charge_gate_Ah": 1.5,
+            "memory_tau_s": 240., "primary_outcome": "gross_observation_mAh"},
+        "validation_design": {"heldout_distribution": "shared_family_regime_stratified",
+            "physical_regimes": ["current_steps", "current_voltage", "pulse_rest", "high_current_voltage_tail"],
+            "shared_per_seed": True, "freeze_all_campaigns_before_test": True,
+            "scope": "four waveform families crossed with four physical regimes; reserved before learning; common test across all policies/families in a seed"},
+        "grammar": {"max_segments": 8, "min_duration_s": 60., "max_duration_s": 600.,
+            "max_horizon_s": 600., "current_bounds_A": [-15., 0.], "voltage_bounds_V": [3.4, 4.2],
+            "allowed_modes": ["I", "V"], "lagrange_degree": 5 if full else 3,
+            "fourier_harmonics": 4 if full else 2,
+            "fourier_amplitude_fraction": .12, "parameter_mutation_fraction": .10,
+            "operator_regime": "structural", "enable_global_duration": False},
+        "search": {"initial_size": 32 if full else 16, "rounds": 160 if full else 8,
+            "heldout_size": 48 if full else 16, "batch_size": 1,
+            "population_size": 128 if full else 48, "ga_generations": 5 if full else 3,
+            "dkl_steps": 80 if full else 40, "dkl_hidden": 32, "dkl_latent": 4,
+            "dkl_lr": .015, "response_draws": 8 if full else 4,
+            "info_samples": 96 if full else 48, "focus": "global", "design_epsilon": .2,
+            "finalist_count": 5 if full else 3,
+            "finalist_info_samples": 384 if full else 96,
+            "dkl_min_train": 4, "immigrant_fraction": .15,
+            "encoder_segment_samples": 64 if full else 32,
+            "crossover_probability": .35, "tournament_size": 3},
+        "inference": inference,
+        "adequacy": {"minimum_eligible_heldout": 32 if full else 8,
+            "minimum_eligible_per_stratum": 6 if full else 1,
+            "minimum_eligible_per_family": 6 if full else 1,
+            "minimum_90pct_coverage": .75,
+            "maximum_log_rmse": .5, "minimum_model_probability": .95,
+            "minimum_transformed_response_range": .01},
+        "github": {"mode": "required", "repository": "SergeiVKalinin/PYBAMM_Optimization",
+            "branch": "main", "results_path": "4 Hypothesis Based Discovery/results_v3",
+            "checkpoint_every": 10 if full else 4, "max_blob_mib": 30, "max_commit_retries": 4},
+    }
+
+
+def validate_config(cfg):
+    if not cfg["grammars"] or any(g not in GRAMMARS for g in cfg["grammars"]):
+        raise ValueError("Choose one or more of hold, ramp, lagrange, fourier")
+    if len(set(cfg["grammars"])) != len(cfg["grammars"]):
+        raise ValueError("Duplicate grammar campaigns are not independent experiments")
+    if not cfg["seeds"] or len(set(cfg["seeds"])) != len(cfg["seeds"]):
+        raise ValueError("SEEDS must be a nonempty list of distinct integers")
+    if int(cfg["search"]["batch_size"]) != 1:
+        raise ValueError("This notebook evaluates one candidate then updates; use batch_size=1")
+    if int(cfg["search"]["initial_size"]) < 6:
+        raise ValueError("Use at least six initial programs for DKL warmup")
+    if cfg["search"]["focus"] != "global":
+        raise ValueError("V3 compares global design policies; focus must be global")
+    if not cfg.get("policies") or not set(cfg["policies"]).issubset({"epsilon_mixture", "posterior_information", "random"}):
+        raise ValueError("Choose epsilon_mixture, posterior_information and/or random")
+    if len(set(cfg["policies"])) != len(cfg["policies"]):
+        raise ValueError("Duplicate policies are not independent campaigns")
+    e, g = cfg["experiment"], cfg["grammar"]
+    if min(e["probe_duration_s"], e["current_ref_A"], e["time_ref_s"]) <= 0 or e["threshold"] < 0:
+        raise ValueError("Positive reference scales/horizon and nonnegative threshold are required")
+    if not 0 < cfg["physics"]["initial_soc"] < 1:
+        raise ValueError("INITIAL_SOC must lie strictly between 0 and 1")
+    times = np.asarray(e["readout_times_s"], float)
+    if times.ndim != 1 or not len(times) or np.any(~np.isfinite(times)) or np.any(times <= 0) or np.any(times > e["probe_duration_s"]):
+        raise ValueError("Readout times must be finite, positive and within the probe")
+    if len(set(times.tolist())) != len(times):
+        raise ValueError("Readout times must be distinct")
+    if e["memory_tau_s"] <= 0 or e["charge_gate_Ah"] < 0:
+        raise ValueError("Memory time must be positive and charge gate nonnegative")
+    if e.get("observation_rest_s", 0.) != 0:
+        raise ValueError("Use planned in-probe readouts and explicit rest segments")
+    g["max_duration_s"] = e["probe_duration_s"]
+    g["max_horizon_s"] = e["probe_duration_s"]
+    if g["max_segments"] * g["min_duration_s"] > e["probe_duration_s"]:
+        raise ValueError("Maximum segments times minimum duration exceeds the probe horizon")
+    if not set(g["allowed_modes"]).issubset({"I", "V"}) or not g["allowed_modes"]:
+        raise ValueError("Allowed modes must contain I, V, or both")
+    if g.get("enable_global_duration", False):
+        raise ValueError("The V3 benchmark fixes the horizon; global-duration mutation requires a separate study")
+    if not 0 <= float(cfg["search"].get("design_epsilon", .2)) <= 1:
+        raise ValueError("design_epsilon must lie in [0, 1]")
+    if int(cfg["search"]["rounds"]) < 0 or int(cfg["search"]["heldout_size"]) < 1:
+        raise ValueError("Rounds must be nonnegative and heldout_size positive")
+    return cfg
+
+
+def budget_summary(cfg):
+    s = cfg["search"]
+    campaigns = len(cfg["grammars"]) * len(cfg["seeds"]) * len(cfg["policies"])
+    seeds = len(cfg["seeds"])
+    initial, heldout = seeds*int(s["initial_size"]), seeds*int(s["heldout_size"])
+    adaptive = campaigns*int(s["rounds"])
+    per = int(s["initial_size"]) + int(s["rounds"]) + int(s["heldout_size"])
+    return {"campaigns": campaigns, "initial_per_campaign": s["initial_size"],
+            "adaptive_per_campaign": s["rounds"], "heldout_per_campaign": s["heldout_size"],
+            "shared_initial_physical_calls": initial, "adaptive_physical_attempts": adaptive,
+            "shared_heldout_physical_calls": heldout,
+            "candidate_calls_upper_bound": initial+adaptive+heldout,
+            "planned_candidate_attempts": initial+adaptive+heldout,
+            "logical_campaign_observations": campaigns*per, "calibration_calls_per_session": 2,
+            "validation_calls": "Separate smoke/convergence fixtures, not included above",
+            "note": "Initial and reserved programs are physically shared once per seed. Adaptive calls are not reused across policies. Failed attempts consume budget. Recovery retries are counted separately. Seeds are not independent battery cells."}
+
+
+def _science_signature(cfg):
+    return science_signature(json_safe(cfg))
+
+
+def _program(family, segments, cfg):
+    return normalize_program({"grammar": family,
+        "segments": [constant_segment(mode, duration, value, family, cfg) for mode, duration, value in segments]}, cfg)
+
+
+def _heldout_program(family, cfg, rng, stratum):
+    """Independent predeclared physical-regime draws, not outcome-selected cases.
+
+    These narrower strata improve completed-validation coverage. They do not
+    certify prediction over every admissible command. Parameters are drawn
+    before initial or active observations, shared between policies, and never
+    adjusted according to any candidate's prediction error.
+    """
+    horizon = float(cfg["experiment"]["probe_duration_s"])
+    modes = set(cfg["grammar"]["allowed_modes"])
+    if modes == {"V"}:
+        pattern = [("V", 1., float(rng.uniform(3.75, 3.90)))]
+        preferred = .75
+    elif stratum == 0 or modes == {"I"}:
+        fraction = float(rng.uniform(.35, .65))
+        pattern = [("I", fraction, -float(rng.uniform(2., 6.))),
+                   ("I", 1.-fraction, -float(rng.uniform(2., 6.)))]
+        preferred = float(rng.choice([.5, .75, 1.]))
+    elif stratum == 1:
+        fraction = float(rng.uniform(.53, .60))
+        pattern = [("I", fraction, -float(rng.uniform(5.8, 6.2))),
+                   ("V", 1.-fraction, float(rng.uniform(4.03, 4.08)))]
+        preferred = .75
+    elif stratum == 2:
+        lead, gap = float(rng.uniform(.23, .32)), float(rng.uniform(.12, .20))
+        pattern = [("I", lead, -float(rng.uniform(6.5, 7.5))), ("I", gap, 0.),
+                   ("I", 1.-lead-gap, -float(rng.uniform(6., 7.5)))]
+        preferred = 1.
+    else:
+        fraction = float(rng.uniform(.105, .13))
+        pattern = [("I", fraction, -float(rng.uniform(14.2, 14.8))),
+                   ("V", 1.-fraction, float(rng.uniform(4.13, 4.16)))]
+        preferred = 1.
+    p = _program(family, [(mode, fraction*horizon, value) for mode, fraction, value in pattern], cfg)
+    if family != "hold":
+        # Keep the chosen grammar's nonconstant shapes in validation. Rest
+        # segments remain exactly zero; all continuous bounds are still checked.
+        for segment in p["segments"]:
+            if segment["mode"] == "I" and all(abs(x) < 1e-12 for x in segment["coeff"]):
+                continue
+            amplitude = .08 if segment["mode"] == "I" else .002
+            c = np.asarray(segment["coeff"], float)
+            if family == "fourier":
+                c[:2] += rng.uniform(-amplitude, amplitude, 2)
+                c[2:] += rng.uniform(-amplitude*.1, amplitude*.1, len(c)-2)
+            else:
+                c += rng.uniform(-amplitude, amplitude, len(c))
+            segment["coeff"] = c.tolist()
+    choices = np.asarray(cfg["experiment"]["readout_times_s"], float)
+    return with_readout(p, cfg, value=float(choices[np.argmin(abs(choices-preferred*horizon))]))
+
+
+def seed_programs(family, cfg, seed, count, excluded=None, heldout=False):
+    """Diverse programs; no matched-functional constraints are imposed."""
+    rng = np.random.default_rng(int(seed) + (900001 if heldout else 501))
+    horizon = cfg["experiment"]["probe_duration_s"]
+    patterns = [
+        ([("I", 1., -3.)], 300.), ([("I", 1., -6.)], 600.),
+        ([("I", .5, -6.), ("V", .5, 4.10)], 450.),
+        ([("I", .1, -15.), ("V", .9, 4.18)], 600.),
+        ([("I", .1, -10.), ("I", .9, -2.)], 600.),
+        ([("I", .3, -6.), ("I", .2, 0.), ("V", .5, 4.10)], 600.),
+        ([("V", 1., 3.85)], 150.), ([("I", .35, 0.), ("V", .65, 3.90)], 450.),
+    ] if not heldout else []
+    out, seen = [], set(excluded or [])
+    attempts = 0
+    while len(out) < count:
+        attempts += 1
+        if attempts > 10000:
+            raise RuntimeError("Could not create enough distinct admissible programs in the requested grammar")
+        if patterns:
+            pattern, preferred_readout = patterns.pop(0)
+            if any(mode not in cfg["grammar"]["allowed_modes"] for mode, _, _ in pattern):
+                continue
+            bounds = {"I": cfg["grammar"]["current_bounds_A"], "V": cfg["grammar"]["voltage_bounds_V"]}
+            if any(not bounds[mode][0] <= value <= bounds[mode][1] for mode, _, value in pattern):
+                continue
+            p = _program(family, [(mode, fraction*horizon, value) for mode, fraction, value in pattern], cfg)
+            choices = np.asarray(cfg["experiment"]["readout_times_s"], float)
+            # Anchor timing is declared before any response is observed. If the
+            # user's grid differs, select its nearest permitted observation.
+            readout = float(choices[np.argmin(abs(choices-preferred_readout/600.*horizon))])
+            p = with_readout(p, cfg, value=readout)
+        elif heldout and cfg.get("validation_design", {}).get("heldout_distribution") == "prespecified_stratified":
+            p = _heldout_program(family, cfg, rng, len(out) % 4)
+        else:
+            p = normalize_program(sample_protocol(family, cfg, rng), cfg)
+            p = with_readout(p, cfg, rng)
+        if not admissible_program(p, cfg):
+            continue
+        key = physical_program_key(p)
+        prefix = observation_key(p, cfg)
+        if key not in seen and prefix not in seen:
+            seen.update([key, prefix]); out.append(p)
+    return out
+
+
+def _learning_records(journal, campaign, eligible_only=False):
+    result, seen = [], set()
+    for r in journal.records:
+        if r["campaign"] != campaign or r.get("stage") == "heldout":
+            continue
+        keys = {r["physical_program_key"], r.get("observation_key", r["physical_program_key"])}
+        if keys.intersection(seen):
+            continue
+        seen.update(keys)
+        if not eligible_only or r.get("eligible_damage"):
+            result.append(r)
+    return result
+
+
+def _fit_bank(journal, campaign, cfg, max_round=None):
+    good = _learning_records(journal, campaign, eligible_only=True)
+    if max_round is not None:
+        good = [r for r in good if int(r.get("round", 0)) <= int(max_round)]
+    F = np.asarray([r["features"] for r in good], dtype=float).reshape(-1, 4)
+    y = np.asarray([r["outcome_y"] for r in good], dtype=float)
+    return HypothesisBank(cfg).fit(F, y)
+
+
+def _snapshot(bank, campaign, round_index, dkl=None):
+    value = bank.snapshot()
+    value.update(campaign=campaign, round=int(round_index), n_learning=int(bank.n_observations),
+                 weights=bank.weights.tolist(), log_evidence=bank.log_evidence.tolist(),
+                 entropy_nats=float(categorical_entropy(bank.weights)))
+    if dkl is not None:
+        value["dkl_diagnostics"] = dkl.diagnostics
+    return value
+
+
+def _replay_pending_action(plan, cid, campaign, round_index, bank, cfg, blocked):
+    """Reuse a durable prospective decision, never re-optimize it on resume."""
+    if (plan.get("candidate_id") != cid or plan.get("campaign") != campaign
+            or plan.get("stage") != "active" or int(plan.get("round", -1)) != round_index):
+        raise ValueError("Pending plan does not match the resumed campaign and round")
+    program = copy.deepcopy(plan["protocol"])
+    identities = {"action_key": action_key(program, cfg),
+                  "physical_program_key": physical_program_key(program),
+                  "observation_key": observation_key(program, cfg)}
+    if any(plan.get(key) != value for key, value in identities.items()):
+        raise ValueError("Pending plan identity does not match its saved waveform/readout")
+    if not admissible_program(program, cfg):
+        raise ValueError("Pending plan is outside the unchanged scientific configuration")
+    if {identities["physical_program_key"], identities["observation_key"]}.intersection(blocked):
+        raise ValueError("Pending plan duplicates an observation or a reserved held-out program")
+    old = plan.get("hypothesis_state_before_simulation") or {}
+    if (old.get("names") != list(bank.names)
+            or old.get("n_observations") != int(bank.n_observations)
+            or not np.allclose(old.get("log_evidence", []), bank.log_evidence, rtol=0., atol=1e-9)
+            or not np.allclose(old.get("weights", []), bank.weights, rtol=1e-9, atol=1e-14)):
+        raise ValueError("Pending plan's presimulation hypothesis state does not match the saved observations")
+    selection = copy.deepcopy(plan.get("selection") or {})
+    if selection.get("action_key") != identities["action_key"] or not selection.get("selected"):
+        raise ValueError("Pending plan has no matching prospective selection record")
+    return program, selection
+
+
+
+def policy_config(cfg, policy):
+    """Change design attention only; inference priors/likelihood remain identical."""
+    result = copy.deepcopy(cfg)
+    result["search"]["design_epsilon"] = 0. if policy == "posterior_information" else float(cfg["search"].get("design_epsilon", .2))
+    result["active_policy"] = policy
+    return result
+
+
+def _convert_shared_anchor(program, family, cfg):
+    if program["grammar"] != "hold":
+        raise ValueError("Universal initial anchors must be exactly piecewise constant")
+    converted = {"grammar": family,
+                 "segments": [constant_segment(s["mode"], s["duration_s"], s["coeff"][0], family, cfg)
+                              for s in program["segments"]],
+                 "observation_time_s": observation_time(program, cfg)}
+    if not admissible_program(converted, cfg) or physical_program_key(converted) != physical_program_key(program):
+        raise ValueError("Shared anchor conversion changed its physical waveform")
+    if observation_key(converted, cfg) != observation_key(program, cfg):
+        raise ValueError("Shared anchor conversion changed its observed prefix")
+    return converted
+
+
+def make_shared_design(cfg, seed):
+    """Reserve common initial/test experiments before any outcome is available."""
+    initial = seed_programs("hold", cfg, seed, int(cfg["search"]["initial_size"]))
+    seen = {key for p in initial for key in (physical_program_key(p), observation_key(p, cfg))}
+    families = list(cfg["validation_design"].get("test_grammars", cfg["grammars"]))
+    rng = np.random.default_rng(int(seed) + 900001)
+    tests = []
+    attempts = 0
+    while len(tests) < int(cfg["search"]["heldout_size"]):
+        attempts += 1
+        if attempts > 20000:
+            raise RuntimeError("Could not reserve distinct admissible held-out programs")
+        index = len(tests)
+        family = families[index % len(families)]
+        stratum = (index // len(families)) % 4
+        program = _heldout_program(family, cfg, rng, stratum)
+        if family == "fourier":
+            for segment in program["segments"]:
+                # Phase is part of the actual command, including in validation.
+                lower = float(rng.uniform(0., .25))
+                segment["phase"] = [lower, float(rng.uniform(max(.65, lower+.1), 1.))]
+        if not admissible_program(program, cfg):
+            continue
+        keys = {physical_program_key(program), observation_key(program, cfg)}
+        if keys.intersection(seen):
+            continue
+        seen.update(keys)
+        tests.append({"protocol": program, "heldout_waveform_family": family,
+                      "heldout_stratum": stratum,
+                      "heldout_regime": cfg["validation_design"]["physical_regimes"][stratum],
+                      "replicate_index": index // (4*len(families))})
+    return {"schema_version": "active-hypotheses-design-3", "seed": int(seed),
+            "initial": initial, "heldout": tests,
+            "initial_physical_role": "Shared exact hold-shaped initial observations once per seed",
+            "heldout_reserved_before_learning": True,
+            "freeze_all_campaigns_before_test": True,
+            "science_signature": _science_signature(cfg)}
+
+
+def _get_designs(cfg, run_dir):
+    designs = {}
+    for seed in cfg["seeds"]:
+        path = Path(run_dir) / "seed_designs" / f"seed{int(seed)}.json"
+        if path.exists():
+            design = json.loads(path.read_text())
+            if (design.get("science_signature") != _science_signature(cfg)
+                    or len(design["initial"]) != int(cfg["search"]["initial_size"])
+                    or len(design["heldout"]) != int(cfg["search"]["heldout_size"])):
+                raise ValueError("Reserved design differs from the unchanged scientific configuration")
+        else:
+            design = make_shared_design(cfg, seed)
+            save_json(path, design)
+        designs[int(seed)] = design
+    return designs
+
+
+def _prepare_journal(cfg, run_dir, source_dir=None, resume=False):
+    cfg = validate_config(copy.deepcopy(cfg))
+    run_dir = Path(run_dir)
+    cfg["run_id"] = run_dir.name
+    source_dir = Path(source_dir) if source_dir is not None else Path(__file__).resolve().parent
+    exists = (run_dir / "manifest.json").exists()
+    if not resume and (run_dir / "evaluations.jsonl").exists():
+        raise ValueError("This run already has observations; resume explicitly or choose a new run ID")
+    if resume and not exists:
+        raise ValueError("Resume directory has no durable run manifest")
+    prior_status = None
+    if exists:
+        verify_integrity(run_dir, allow_local_progress=True)
+        verify_resume_compatibility(run_dir, cfg, source_dir, environment_info())
+        prior_status = json.loads((run_dir / "manifest.json").read_text()).get("status")
+        verify_journal_traces(run_dir, read_jsonl(run_dir / "evaluations.jsonl"))
+    journal = RunJournal(run_dir, cfg, resume=exists)
+    files = sorted(source_dir.glob("ah_*.py"))
+    if not files:
+        raise ValueError("No runnable ah_*.py source modules are available for this run")
+    source_hashes = {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in files}
+    for source in files:
+        destination = run_dir / "source_code" / source.name
+        if source.resolve() != destination.resolve():
+            shutil.copyfile(source, destination)
+    save_json(run_dir / "source_hashes.json", source_hashes)
+    save_json(run_dir / "budget.json", budget_summary(cfg))
+    journal.checkpoint("prepared" if prior_status != "completed" else "completed",
+                       schema_version="active-hypotheses-3.0", science_signature=_science_signature(cfg))
+    designs = _get_designs(cfg, run_dir)
+    write_integrity_manifest(run_dir)
+    return cfg, journal, designs, prior_status
+
+
+def prepare_run(cfg, run_dir, source_dir=None, resume=False):
+    """Source/environment checks and verified Git write BEFORE physical validation."""
+    cfg, journal, designs, prior_status = _prepare_journal(cfg, run_dir, source_dir, resume)
+    receipt = preflight_publish(journal.run_dir, cfg)
+    save_json(journal.run_dir / "publication_receipt.json", receipt)
+    save_json(journal.run_dir / "preflight_receipt.json", receipt)
+    print("GitHub preflight:", receipt.get("status"), flush=True)
+    return {"run_dir": str(journal.run_dir), "manifest": journal.manifest,
+            "budget": budget_summary(cfg), "publication": receipt,
+            "previous_status": prior_status}
+
+
+def _training_signature(records):
+    values = [{k: row.get(k) for k in ("candidate_id", "physical_observation_id", "action_key", "status",
+               "eligible_damage", "features", "outcome_y")} for row in records]
+    return hashlib.sha256(json.dumps(json_safe(values), sort_keys=True, allow_nan=False).encode()).hexdigest()
+
+
+def _strip_to_physics(prior):
+    keys = prior.get("_physical_fields")
+    if not keys:
+        raise ValueError("Shared observation has no V3 physical provenance fields")
+    record = {key: copy.deepcopy(prior[key]) for key in keys if key in prior}
+    for key in ("trace_path", "trace_sha256"):
+        if key in prior:
+            record[key] = prior[key]
+    record["_physical_fields"] = list(keys)
+    return record
+
+
+def _add_prediction(record, bank, cfg, stage):
+    if not record.get("eligible_damage"):
+        record.update(outcome_y=None, used_for_learning=False)
+        return
+    record["outcome_y"] = float(transform_damage([record["gross_observation_mAh"]], cfg)[0])
+    if bank is None:
+        return
+    F = np.asarray(record["features"], float).reshape(1, 4)
+    mean, sd = bank.predict(F)
+    logs = bank.log_predictive(F, [record["outcome_y"]])[0]
+    record["hypothesis_predictions_before"] = {
+        "conditioning": "Measured electrical features with parameters frozen before this damage outcome",
+        "mean": mean[0].tolist(), "std": sd[0].tolist(), "weights": bank.weights.tolist()}
+    record["pre_update_log_predictive"] = logs.tolist()
+    if stage == "heldout":
+        record["holdout_log_predictive"] = logs.tolist()
+    else:
+        old = np.asarray(bank.log_weights, float)
+        new = stable_log_normalize(old + logs)
+        raw = float(np.sum(np.exp(new)*(new-old)))
+        record["raw_realized_information_nats"] = raw
+        record["realized_information_nats"] = max(0., raw)
+        record["realized_target_information_nats"] = max(0., raw)
+
+
+def execute_study(cfg, run_dir, source_dir=None, resume=False):
+    """Run paired policies; freeze every seed's models before any reserved outcome.
+
+    Shared initial/test observations are reused exactly once per campaign view.
+    Adaptive physical attempts are independent calls, including failed attempts.
+    A durable pending selection is always replayed after interruption.
+    """
+    cfg, journal, designs, prior_status = _prepare_journal(cfg, run_dir, source_dir, resume)
+    run_dir = journal.run_dir
+    started = time.perf_counter()
+    previous_wall = float(journal.manifest.get("wall_seconds", 0.))
+    calibration_calls = int(journal.manifest.get("calibration_calls", 0))
+    # prepare_run is also useful as a notebook pre-validation cell. Execution's
+    # preflight re-verifies that the current coherent checkpoint can be written.
+    preflight = preflight_publish(run_dir, cfg)
+    save_json(run_dir / "publication_receipt.json", preflight)
+    print("GitHub preflight:", preflight.get("status"), flush=True)
+    plans_path = run_dir / "planned_experiments.jsonl"
+    planned = {r["candidate_id"]: r for r in read_jsonl(plans_path)}
+    attempt_path = run_dir / "physical_attempts.jsonl"
+    attempt_events = read_jsonl(attempt_path)
+    physical_attempts = sum(r.get("event") == "started" for r in attempt_events)
+    last_publication_attempt_at = physical_attempts
+    last_verified_publication_at = physical_attempts if preflight.get("status") == "published" else None
+    shared = {}
+    campaign_keys = {}
+    for record in journal.records:
+        campaign_keys.setdefault(record["campaign"], set()).update(
+            [record["physical_program_key"], record["observation_key"]])
+        if record.get("shared_role"):
+            shared.setdefault(record["physical_observation_id"], record)
+
+    def checkpoint_local(status="running", **fields):
+        completed_physical = sum(bool(r.get("actual_simulation")) for r in journal.records)
+        journal.checkpoint(status, physical_attempts_total=physical_attempts,
+                           physical_outcomes_durable=completed_physical,
+                           attempts_without_durable_outcome=max(0, physical_attempts-completed_physical),
+                           **fields)
+
+    def publish_checkpoint(stage, force=False):
+        nonlocal last_publication_attempt_at, last_verified_publication_at
+        interval = int(cfg["github"].get("checkpoint_every", 0))
+        if not force and (interval <= 0 or physical_attempts-last_publication_attempt_at < interval):
+            return None
+        checkpoint_local(journal.manifest.get("status", "running"))
+        write_integrity_manifest(run_dir)
+        transport = copy.deepcopy(cfg)
+        transport["github"]["mode"] = "off" if cfg["github"]["mode"] == "off" else "auto"
+        transport["github"]["required"] = False
+        last_publication_attempt_at = physical_attempts
+        receipt = publish_results(run_dir, transport, stage=stage)
+        receipt.update(physical_attempts_at_snapshot=physical_attempts,
+                       logical_observations_at_snapshot=len(journal.records))
+        save_json(run_dir / "publication_receipt.json", receipt)
+        if receipt.get("status") == "published":
+            last_verified_publication_at = physical_attempts
+            save_json(run_dir / "latest_verified_publication.json", receipt)
+        journal.manifest.update(last_publication_attempt_physical_count=last_publication_attempt_at,
+                                last_verified_publication_physical_count=last_verified_publication_at)
+        return receipt
+
+    def observe(program, cid, campaign, family, policy, seed, stage, round_index,
+                bank=None, selection=None, response_forecast=None, physical_id=None,
+                shared_role=None, heldout_metadata=None):
+        pcfg = policy_config(cfg, policy)
+        if cid in journal.by_id:
+            saved = journal.by_id[cid]
+            if saved.get("action_key") != action_key(program, pcfg):
+                raise ValueError("Existing observation differs from its declared prospective action")
+            return saved
+        key = physical_program_key(program)
+        prefix = observation_key(program, pcfg)
+        identities = {key, prefix}
+        if identities.intersection(campaign_keys.setdefault(campaign, set())):
+            raise ValueError("A deterministic physical program or observed prefix cannot add duplicate evidence")
+        physical_id = physical_id or cid
+        if cid in planned:
+            if planned[cid].get("action_key") != action_key(program, pcfg):
+                raise ValueError("Pending action differs from its durable prospective plan")
+        else:
+            plan = {"candidate_id": cid, "physical_observation_id": physical_id,
+                    "campaign": campaign, "campaign_grammar": family, "seed": int(seed),
+                    "policy": policy, "stage": stage, "round": int(round_index),
+                    "protocol": program, "physical_program_key": key, "observation_key": prefix,
+                    "action_key": action_key(program, pcfg), "observation_time_s": observation_time(program, pcfg),
+                    "hypothesis_state_before_simulation": bank.snapshot() if bank is not None else None,
+                    "selection": selection, "response_forecast": response_forecast,
+                    "role": "durably written before physical evaluation or shared-result access"}
+            append_json(plans_path, plan)
+            planned[cid] = json_safe(plan)
+        trace = {}
+        if shared_role and physical_id in shared:
+            prior = shared[physical_id]
+            if prior["physical_program_key"] != key or prior["observation_key"] != prefix:
+                raise ValueError("Shared physical cache identity differs from its exact program/readout")
+            record = _strip_to_physics(prior)
+            record.update(cache_hit=True, cached_from=prior["candidate_id"], actual_simulation=False, wall_s=0.)
+        else:
+            nonlocal physical_attempts
+            physical_attempts += 1
+            append_json(attempt_path, {"event": "started", "attempt_index": physical_attempts,
+                "candidate_id": cid, "physical_observation_id": physical_id, "campaign": campaign,
+                "stage": stage, "round": int(round_index), "action_key": action_key(program, pcfg)})
+            record, trace = evaluate_protocol(program, context, physical_id)
+            record["_physical_fields"] = sorted(record)
+            record.update(cache_hit=False, actual_simulation=True)
+            append_json(attempt_path, {"event": "returned", "attempt_index": physical_attempts,
+                "candidate_id": cid, "physical_observation_id": physical_id, "status": record.get("status")})
+        record.update(candidate_id=cid, physical_observation_id=physical_id,
+                      shared_role=shared_role, campaign=campaign, campaign_grammar=family,
+                      seed=int(seed), policy=policy, stage=stage, round=int(round_index),
+                      grammar=program["grammar"], source_waveform_grammar=program["grammar"],
+                      protocol=copy.deepcopy(program), physical_program_key=key, observation_key=prefix,
+                      action_key=action_key(program, pcfg), observation_time_s=observation_time(program, pcfg),
+                      design_epsilon=float(pcfg["search"]["design_epsilon"]),
+                      used_for_learning=bool(record.get("eligible_damage") and stage != "heldout"))
+        if selection:
+            # All acquisition components are retained without overwriting the
+            # physical result or the current campaign identity.
+            record["selection"] = copy.deepcopy(selection)
+            for field, value in selection.items():
+                if field not in record or field == "design_epsilon":
+                    record[field] = copy.deepcopy(value)
+            for legacy, before in (("scientific_weights", "scientific_weights_before"),
+                                   ("design_weights", "design_weights_before")):
+                if before in selection:
+                    record[legacy] = copy.deepcopy(selection[before])
+        else:
+            record["selection_reason"] = "shared_reserved_test" if stage == "heldout" else "shared_initial_program"
+        if response_forecast is not None:
+            record["response_prediction_before"] = copy.deepcopy(response_forecast["features"])
+            record["predicted_validity"] = float(response_forecast["validity"])
+            record["forecast_frozen_before_shared_test"] = True
+        if heldout_metadata:
+            record.update({k: v for k, v in heldout_metadata.items() if k != "protocol"})
+            record["heldout_in_training_family"] = program["grammar"] == family
+        _add_prediction(record, bank, pcfg, stage)
+        journal.save_observation(record, trace)
+        saved = journal.by_id[cid]
+        campaign_keys[campaign].update(identities)
+        if shared_role:
+            shared.setdefault(physical_id, saved)
+        checkpoint_local()
+        if record.get("actual_simulation") or stage == "active":
+            print(f"{cid}: {record.get('status')} | eligible={record.get('eligible_damage')} | readout={record.get('observation_time_s')}s | gross_mAh={record.get('gross_observation_mAh')} | physical_calls={physical_attempts}", flush=True)
+        publish_checkpoint("checkpoint")
+        return saved
+
+    def freeze_forecasts(campaign, family, policy, seed, tests):
+        pcfg = policy_config(cfg, policy)
+        training = _learning_records(journal, campaign)
+        signature = _training_signature(training)
+        path = run_dir / "frozen_forecasts" / (campaign + ".json")
+        bank = _fit_bank(journal, campaign, pcfg)
+        if path.exists():
+            frozen = json.loads(path.read_text())
+            if frozen.get("training_signature") != signature:
+                raise ValueError("Frozen test forecasts differ from the campaign's final training set")
+            return bank, frozen
+        if any(r.get("seed") == int(seed) and r.get("stage") == "heldout" for r in journal.records):
+            raise ValueError("Refusing to generate a final forecast after any shared test outcome was exposed")
+        fit_seed = int(seed)+1009*(int(cfg["search"]["rounds"])+1)+100003*GRAMMARS.index(family)
+        dkl = fit_response_dkl(training, pcfg, fit_seed)
+        save_json(run_dir / "posteriors" / (campaign + "_dkl_final.json"), dkl.diagnostics)
+        programs = [entry["protocol"] for entry in tests]
+        draws = dkl.sample_features(programs, 256, np.random.default_rng(int(seed)+710003))
+        valid = dkl.valid_probability(programs)
+        forecasts = []
+        for index, values in enumerate(draws):
+            forecasts.append({"features": {"mean": values.mean(0).tolist(), "std": values.std(0).tolist(),
+                "q05": np.quantile(values, .05, axis=0).tolist(), "q95": np.quantile(values, .95, axis=0).tolist(),
+                "conditioning": "Final campaign response model frozen before every shared held-out outcome; conditional on valid completion",
+                "samples": 256}, "validity": float(valid[index])})
+        frozen = {"campaign": campaign, "campaign_grammar": family, "policy": policy, "seed": int(seed),
+                  "created_utc": datetime.now(timezone.utc).isoformat(), "training_signature": signature,
+                  "training_candidate_ids": [r["candidate_id"] for r in training],
+                  "hypothesis_state": bank.snapshot(), "response_diagnostics": dkl.diagnostics,
+                  "test_action_keys": [action_key(p, pcfg) for p in programs], "forecasts": forecasts,
+                  "heldout_outcomes_seen": 0}
+        save_json(path, frozen)
+        return bank, frozen
+
+    try:
+        if prior_status == "completed" and (run_dir / "summary.json").exists():
+            summary = json.loads((run_dir / "summary.json").read_text())
+            checkpoint_local("completed", wall_seconds=previous_wall)
+        else:
+            context = build_physics(cfg)
+            calibration_calls += int(context.calibration.get("simulator_calls", 2))
+            checkpoint_local("running", calibration_calls=calibration_calls)
+            save_json(run_dir / "calibration.json", context.calibration)
+            save_json(run_dir / "mechanisms.json", context.mechanisms)
+            print("Physics: fixed scheduled probes, exact algebra; target SOC is diagnostic. Shared test outcomes remain locked until all models are frozen.", flush=True)
+            for seed in cfg["seeds"]:
+                seed = int(seed)
+                design = designs[seed]
+                initial, tests = design["initial"], design["heldout"]
+                reserved = {key for entry in tests for key in
+                            (physical_program_key(entry["protocol"]), observation_key(entry["protocol"], cfg))}
+                campaigns = [(f"{family}_seed{seed}_{policy}", family, policy)
+                             for family in cfg["grammars"] for policy in cfg["policies"]]
+                frozen_banks = {}
+                frozen_values = {}
+                for campaign, family, policy in campaigns:
+                    pcfg = policy_config(cfg, policy)
+                    journal.save_posterior(_snapshot(HypothesisBank(pcfg), campaign, -1))
+                    for index, anchor in enumerate(initial):
+                        program = _convert_shared_anchor(anchor, family, pcfg)
+                        observe(program, f"{campaign}_initial{index:03d}", campaign, family, policy, seed,
+                                "initial", 0, physical_id=f"shared_seed{seed}_initial{index:03d}", shared_role="initial")
+                    bank = _fit_bank(journal, campaign, pcfg, max_round=0)
+                    journal.save_posterior(_snapshot(bank, campaign, 0))
+                    for round_index in range(1, int(cfg["search"]["rounds"])+1):
+                        cid = f"{campaign}_round{round_index:03d}"
+                        dkl_path = run_dir / "posteriors" / f"{campaign}_dkl_round{round_index:03d}.json"
+                        if cid in journal.by_id:
+                            if not any(h["campaign"] == campaign and int(h["round"]) == round_index for h in journal.history):
+                                historical = _fit_bank(journal, campaign, pcfg, max_round=round_index)
+                                snap = _snapshot(historical, campaign, round_index)
+                                snap["reconstructed_from_saved_observations"] = True
+                                if dkl_path.exists():
+                                    snap["dkl_diagnostics"] = json.loads(dkl_path.read_text())
+                                journal.save_posterior(snap)
+                            continue
+                        training = _learning_records(journal, campaign)
+                        bank = _fit_bank(journal, campaign, pcfg)
+                        blocked = campaign_keys[campaign] | reserved
+                        dkl = None
+                        if cid in planned:
+                            program, selection = _replay_pending_action(planned[cid], cid, campaign, round_index, bank, pcfg, blocked)
+                        else:
+                            fit_seed = seed+1009*round_index+100003*GRAMMARS.index(family)
+                            dkl = fit_response_dkl(training, pcfg, fit_seed)
+                            save_json(dkl_path, dkl.diagnostics)
+                            if policy == "random":
+                                chosen, rows = propose_random(blocked, dkl, bank, family, pcfg, seed, round_index)
+                            else:
+                                chosen, rows = propose_informative([r["protocol"] for r in training], blocked,
+                                                                  dkl, bank, family, pcfg, seed, round_index)
+                            if len(chosen) != 1:
+                                raise RuntimeError("Sequential discovery requires exactly one chosen physical experiment")
+                            for proposal_index, row in enumerate(rows):
+                                row["proposal_local_id"] = row["candidate_id"]
+                                row.update(candidate_id=f"{campaign}_r{round_index:03d}_p{proposal_index:05d}",
+                                           campaign=campaign, campaign_grammar=family, round=round_index, policy=policy, seed=seed)
+                            previous = {(r.get("campaign"), r.get("round"), r.get("action_key")) for r in journal.proposals}
+                            journal.save_proposals([r for r in rows if (campaign, round_index, r.get("action_key")) not in previous])
+                            selection = next(row for row in rows if row.get("selected"))
+                            program = chosen[0]
+                        print(f"{campaign} round {round_index}/{cfg['search']['rounds']}: acquisition={selection.get('acquisition',0):.6e}, reason={selection.get('selection_reason')}", flush=True)
+                        observe(program, cid, campaign, family, policy, seed, "active", round_index, bank, selection)
+                        bank = _fit_bank(journal, campaign, pcfg)
+                        snap = _snapshot(bank, campaign, round_index, dkl)
+                        if dkl is None:
+                            snap["replayed_saved_prospective_plan"] = True
+                            if dkl_path.exists():
+                                snap["dkl_diagnostics"] = json.loads(dkl_path.read_text())
+                        journal.save_posterior(snap)
+                        checkpoint_local("running", current_campaign=campaign, current_round=round_index)
+                    final_bank, frozen = freeze_forecasts(campaign, family, policy, seed, tests)
+                    frozen_banks[campaign], frozen_values[campaign] = final_bank, frozen
+                    checkpoint_local("running", last_trained_campaign=campaign)
+                # One durable barrier proves every model/forecast preceded tests.
+                barrier_path = run_dir / "frozen_forecasts" / f"seed{seed}_complete.json"
+                hashes = {campaign: hashlib.sha256((run_dir / "frozen_forecasts" / (campaign+".json")).read_bytes()).hexdigest()
+                          for campaign, _, _ in campaigns}
+                if barrier_path.exists():
+                    if json.loads(barrier_path.read_text()).get("forecast_sha256") != hashes:
+                        raise ValueError("Frozen-forecast barrier checksum differs")
+                else:
+                    if any(r.get("seed") == seed and r.get("stage") == "heldout" for r in journal.records):
+                        raise ValueError("Shared held-out outcomes exist without the prior freeze barrier")
+                    save_json(barrier_path, {"seed": seed, "campaigns": [c[0] for c in campaigns],
+                        "forecast_sha256": hashes, "heldout_outcomes_seen": 0,
+                        "created_utc": datetime.now(timezone.utc).isoformat()})
+                publish_checkpoint("models_frozen_before_test", force=True)
+                for index, test in enumerate(tests):
+                    for campaign, family, policy in campaigns:
+                        observe(test["protocol"], f"{campaign}_heldout{index:03d}", campaign, family, policy, seed,
+                            "heldout", int(cfg["search"]["rounds"])+1, bank=frozen_banks[campaign],
+                            response_forecast=frozen_values[campaign]["forecasts"][index],
+                            physical_id=f"shared_seed{seed}_heldout{index:03d}", shared_role="heldout",
+                            heldout_metadata=test)
+                checkpoint_local("running", last_completed_seed=seed)
+                publish_checkpoint("seed_completed", force=True)
+            summary = report_run(journal, cfg)
+            checkpoint_local("completed", wall_seconds=previous_wall+time.perf_counter()-started,
+                calibration_calls=calibration_calls,
+                scientific_conclusion="Relative posterior and design weights are separate; consult independent held-out adequacy")
+    except BaseException as exc:
+        status = "interrupted" if isinstance(exc, KeyboardInterrupt) else "failed"
+        save_json(run_dir / "failure.json", {"type": type(exc).__name__, "message": str(exc), "status": status})
+        checkpoint_local(status, wall_seconds=previous_wall+time.perf_counter()-started, calibration_calls=calibration_calls)
+        try:
+            publish_checkpoint(status, force=True)
+        except Exception:
+            pass
+        make_results_zip(run_dir)
+        raise
+    publication = publish_checkpoint("completed", force=True)
+    archive_path = make_results_zip(run_dir)
+    print("Completed. Physical attempts:", physical_attempts, "logical observations:", len(journal.records), flush=True)
+    return {"run_dir": str(run_dir), "summary": summary, "records": journal.records,
+            "history": journal.history, "manifest": journal.manifest,
+            "publication": publication, "archive": str(archive_path)}
