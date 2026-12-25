@@ -1,0 +1,15 @@
+{
+  "campaigns": 12,
+  "initial_per_campaign": 16,
+  "adaptive_per_campaign": 8,
+  "heldout_per_campaign": 16,
+  "shared_initial_physical_calls": 16,
+  "adaptive_physical_attempts": 96,
+  "shared_heldout_physical_calls": 16,
+  "candidate_calls_upper_bound": 128,
+  "planned_candidate_attempts": 128,
+  "logical_campaign_observations": 480,
+  "calibration_calls_per_session": 2,
+  "validation_calls": "Separate smoke/convergence fixtures, not included above",
+  "note": "Initial and reserved programs are physically shared once per seed. Adaptive calls are not reused across policies. Failed attempts consume budget. Recovery retries are counted separately. Seeds are not independent battery cells."
+}

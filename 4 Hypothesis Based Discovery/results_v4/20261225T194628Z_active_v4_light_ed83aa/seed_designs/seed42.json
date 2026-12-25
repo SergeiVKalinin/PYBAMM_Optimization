@@ -1,0 +1,1079 @@
+{
+  "schema_version": "active-hypotheses-design-3",
+  "seed": 42,
+  "initial": [
+    {
+      "grammar": "hold",
+      "segments": [
+        {
+          "mode": "I",
+          "duration_s": 600.0,
+          "coeff": [
+            -3.0
+          ]
+        }
+      ],
+      "observation_time_s": 300.0
+    },
+    {
+      "grammar": "hold",
+      "segments": [
+        {
+          "mode": "I",
+          "duration_s": 600.0,
+          "coeff": [
+            -6.0
+          ]
+        }
+      ],
+      "observation_time_s": 600.0
+    },
+    {
+      "grammar": "hold",
+      "segments": [
+        {
+          "mode": "I",
+          "duration_s": 300.0,
+          "coeff": [
+            -6.0
+          ]
+        },
+        {
+          "mode": "V",
+          "duration_s": 300.0,
+          "coeff": [
+            4.1
+          ]
+        }
+      ],
+      "observation_time_s": 450.0
+    },
+    {
+      "grammar": "hold",
+      "segments": [
+        {
+          "mode": "I",
+          "duration_s": 60.0,
+          "coeff": [
+            -15.0
+          ]
+        },
+        {
+          "mode": "V",
+          "duration_s": 540.0,
+          "coeff": [
+            4.18
+          ]
+        }
+      ],
+      "observation_time_s": 600.0
+    },
+    {
+      "grammar": "hold",
+      "segments": [
+        {
+          "mode": "I",
+          "duration_s": 60.0,
+          "coeff": [
+            -10.0
+          ]
+        },
+        {
+          "mode": "I",
+          "duration_s": 540.0,
+          "coeff": [
+            -2.0
+          ]
+        }
+      ],
+      "observation_time_s": 600.0
+    },
+    {
+      "grammar": "hold",
+      "segments": [
+        {
+          "mode": "I",
+          "duration_s": 180.0,
+          "coeff": [
+            -6.0
+          ]
+        },
+        {
+          "mode": "I",
+          "duration_s": 120.0,
+          "coeff": [
+            0.0
+          ]
+        },
+        {
+          "mode": "V",
+          "duration_s": 300.0,
+          "coeff": [
+            4.1
+          ]
+        }
+      ],
+      "observation_time_s": 600.0
+    },
+    {
+      "grammar": "hold",
+      "segments": [
+        {
+          "mode": "V",
+          "duration_s": 600.0,
+          "coeff": [
+            3.85
+          ]
+        }
+      ],
+      "observation_time_s": 150.0
+    },
+    {
+      "grammar": "hold",
+      "segments": [
+        {
+          "mode": "I",
+          "duration_s": 210.0,
+          "coeff": [
+            0.0
+          ]
+        },
+        {
+          "mode": "V",
+          "duration_s": 390.0,
+          "coeff": [
+            3.9
+          ]
+        }
+      ],
+      "observation_time_s": 450.0
+    },
+    {
+      "grammar": "hold",
+      "segments": [
+        {
+          "mode": "V",
+          "duration_s": 79.83617995060962,
+          "coeff": [
+            3.7568994679872825
+          ],
+          "parameter_sampling_scale": 1.0
+        },
+        {
+          "mode": "V",
+          "duration_s": 65.02871946588506,
+          "coeff": [
+            3.7171188064035423
+          ],
+          "parameter_sampling_scale": 1.0
+        },
+        {
+          "mode": "I",
+          "duration_s": 102.5181773924159,
+          "coeff": [
+            -13.774732769387843
+          ],
+          "parameter_sampling_scale": 1.0
+        },
+        {
+          "mode": "I",
+          "duration_s": 78.73887869149257,
+          "coeff": [
+            -7.987450371393629
+          ],
+          "parameter_sampling_scale": 1.0
+        },
+        {
+          "mode": "I",
+          "duration_s": 73.50895607868867,
+          "coeff": [
+            -1.8105724099868965
+          ],
+          "parameter_sampling_scale": 1.0
+        },
+        {
+          "mode": "I",
+          "duration_s": 97.44860162936808,
+          "coeff": [
+            -14.966456051020426
+          ],
+          "parameter_sampling_scale": 1.0
+        },
+        {
+          "mode": "V",
+          "duration_s": 102.92048679154007,
+          "coeff": [
+            3.973426348091705
+          ],
+          "parameter_sampling_scale": 1.0
+        }
+      ],
+      "observation_time_s": 300.0
+    },
+    {
+      "grammar": "hold",
+      "segments": [
+        {
+          "mode": "I",
+          "duration_s": 150.36804480501047,
+          "coeff": [
+            -5.782423657114284
+          ],
+          "parameter_sampling_scale": 1.0
+        },
+        {
+          "mode": "I",
+          "duration_s": 291.41876655275655,
+          "coeff": [
+            -14.414036865416447
+          ],
+          "parameter_sampling_scale": 1.0
+        },
+        {
+          "mode": "V",
+          "duration_s": 158.21318864223295,
+          "coeff": [
+            3.6600932199164005
+          ],
+          "parameter_sampling_scale": 1.0
+        }
+      ],
+      "observation_time_s": 150.0
+    },
+    {
+      "grammar": "hold",
+      "segments": [
+        {
+          "mode": "V",
+          "duration_s": 86.12327274894238,
+          "coeff": [
+            3.768515267043097
+          ],
+          "parameter_sampling_scale": 1.0
+        },
+        {
+          "mode": "I",
+          "duration_s": 84.97353272602416,
+          "coeff": [
+            -0.7930385879576178
+          ],
+          "parameter_sampling_scale": 1.0
+        },
+        {
+          "mode": "I",
+          "duration_s": 68.04913155337725,
+          "coeff": [
+            -10.864483740109005
+          ],
+          "parameter_sampling_scale": 1.0
+        },
+        {
+          "mode": "I",
+          "duration_s": 103.72974010336523,
+          "coeff": [
+            -12.549498633548941
+          ],
+          "parameter_sampling_scale": 1.0
+        },
+        {
+          "mode": "I",
+          "duration_s": 91.27738509690711,
+          "coeff": [
+            -0.06801253759209658
+          ],
+          "parameter_sampling_scale": 1.0
+        },
+        {
+          "mode": "I",
+          "duration_s": 80.4348836056332,
+          "coeff": [
+            -13.812990867133584
+          ],
+          "parameter_sampling_scale": 1.0
+        },
+        {
+          "mode": "V",
+          "duration_s": 85.41205416575067,
+          "coeff": [
+            3.533810752646926
+          ],
+          "parameter_sampling_scale": 1.0
+        }
+      ],
+      "observation_time_s": 150.0
+    },
+    {
+      "grammar": "hold",
+      "segments": [
+        {
+          "mode": "I",
+          "duration_s": 77.37339323227411,
+          "coeff": [
+            -14.37954303810932
+          ],
+          "parameter_sampling_scale": 1.0
+        },
+        {
+          "mode": "I",
+          "duration_s": 79.5562534282502,
+          "coeff": [
+            -10.66223039405861
+          ],
+          "parameter_sampling_scale": 1.0
+        },
+        {
+          "mode": "I",
+          "duration_s": 89.1336588493805,
+          "coeff": [
+            -12.622294555322288
+          ],
+          "parameter_sampling_scale": 1.0
+        },
+        {
+          "mode": "I",
+          "duration_s": 78.43582989583118,
+          "coeff": [
+            -11.32329011987975
+          ],
+          "parameter_sampling_scale": 1.0
+        },
+        {
+          "mode": "I",
+          "duration_s": 86.14083641422837,
+          "coeff": [
+            -11.970561862881517
+          ],
+          "parameter_sampling_scale": 1.0
+        },
+        {
+          "mode": "I",
+          "duration_s": 62.91664948827828,
+          "coeff": [
+            -4.302478489276037
+          ],
+          "parameter_sampling_scale": 1.0
+        },
+        {
+          "mode": "I",
+          "duration_s": 61.07087746792321,
+          "coeff": [
+            -1.4043581717229312
+          ],
+          "parameter_sampling_scale": 1.0
+        },
+        {
+          "mode": "I",
+          "duration_s": 65.37250122383415,
+          "coeff": [
+            -8.796153614663677
+          ],
+          "parameter_sampling_scale": 1.0
+        }
+      ],
+      "observation_time_s": 300.0
+    },
+    {
+      "grammar": "hold",
+      "segments": [
+        {
+          "mode": "I",
+          "duration_s": 92.0251907262675,
+          "coeff": [
+            -2.3317712390045564
+          ],
+          "parameter_sampling_scale": 1.0
+        },
+        {
+          "mode": "V",
+          "duration_s": 89.80393550854058,
+          "coeff": [
+            3.6910162997247498
+          ],
+          "parameter_sampling_scale": 1.0
+        },
+        {
+          "mode": "V",
+          "duration_s": 90.57902417337489,
+          "coeff": [
+            3.6087639012017587
+          ],
+          "parameter_sampling_scale": 1.0
+        },
+        {
+          "mode": "I",
+          "duration_s": 78.5632712677183,
+          "coeff": [
+            -2.019645689890586
+          ],
+          "parameter_sampling_scale": 1.0
+        },
+        {
+          "mode": "V",
+          "duration_s": 91.53443242629533,
+          "coeff": [
+            3.566287550124727
+          ],
+          "parameter_sampling_scale": 1.0
+        },
+        {
+          "mode": "V",
+          "duration_s": 72.56898666905637,
+          "coeff": [
+            3.6442204587106266
+          ],
+          "parameter_sampling_scale": 1.0
+        },
+        {
+          "mode": "I",
+          "duration_s": 84.92515922874702,
+          "coeff": [
+            -0.9364011178732206
+          ],
+          "parameter_sampling_scale": 1.0
+        }
+      ],
+      "observation_time_s": 600.0
+    },
+    {
+      "grammar": "hold",
+      "segments": [
+        {
+          "mode": "V",
+          "duration_s": 378.6146171747548,
+          "coeff": [
+            3.5223135131370125
+          ],
+          "parameter_sampling_scale": 1.0
+        },
+        {
+          "mode": "I",
+          "duration_s": 221.38538282524516,
+          "coeff": [
+            -8.095489723450115
+          ],
+          "parameter_sampling_scale": 1.0
+        }
+      ],
+      "observation_time_s": 300.0
+    },
+    {
+      "grammar": "hold",
+      "segments": [
+        {
+          "mode": "I",
+          "duration_s": 600.0,
+          "coeff": [
+            -0.8110357335928384
+          ],
+          "parameter_sampling_scale": 1.0
+        }
+      ],
+      "observation_time_s": 300.0
+    },
+    {
+      "grammar": "hold",
+      "segments": [
+        {
+          "mode": "I",
+          "duration_s": 238.89328200421642,
+          "coeff": [
+            -10.826265735126018
+          ],
+          "parameter_sampling_scale": 1.0
+        },
+        {
+          "mode": "V",
+          "duration_s": 152.25524415532317,
+          "coeff": [
+            4.1009112929648355
+          ],
+          "parameter_sampling_scale": 1.0
+        },
+        {
+          "mode": "I",
+          "duration_s": 102.8708532329972,
+          "coeff": [
+            -11.886461576040492
+          ],
+          "parameter_sampling_scale": 1.0
+        },
+        {
+          "mode": "I",
+          "duration_s": 105.9806206074632,
+          "coeff": [
+            -8.59375074770124
+          ],
+          "parameter_sampling_scale": 1.0
+        }
+      ],
+      "observation_time_s": 600.0
+    }
+  ],
+  "heldout": [
+    {
+      "protocol": {
+        "grammar": "hold",
+        "segments": [
+          {
+            "mode": "I",
+            "duration_s": 229.21735502293876,
+            "coeff": [
+              -3.867919028501658
+            ]
+          },
+          {
+            "mode": "I",
+            "duration_s": 370.78264497706124,
+            "coeff": [
+              -4.972793940369174
+            ]
+          }
+        ],
+        "observation_time_s": 450.0
+      },
+      "heldout_waveform_family": "hold",
+      "heldout_stratum": 0,
+      "heldout_regime": "current_steps",
+      "replicate_index": 0
+    },
+    {
+      "protocol": {
+        "grammar": "ramp",
+        "segments": [
+          {
+            "mode": "I",
+            "duration_s": 375.8752620396684,
+            "coeff": [
+              -2.1072391312049783,
+              -2.0972586389262737
+            ]
+          },
+          {
+            "mode": "I",
+            "duration_s": 224.12473796033157,
+            "coeff": [
+              -2.080200982673806,
+              -2.048157123717264
+            ]
+          }
+        ],
+        "observation_time_s": 300.0
+      },
+      "heldout_waveform_family": "ramp",
+      "heldout_stratum": 0,
+      "heldout_regime": "current_steps",
+      "replicate_index": 0
+    },
+    {
+      "protocol": {
+        "grammar": "lagrange",
+        "segments": [
+          {
+            "mode": "I",
+            "duration_s": 360.9516515036849,
+            "coeff": [
+              -4.8291567645211675,
+              -4.798991917624391,
+              -4.734488172749078,
+              -4.705364108259779
+            ]
+          },
+          {
+            "mode": "I",
+            "duration_s": 239.0483484963151,
+            "coeff": [
+              -2.0138818344969467,
+              -2.05492752917255,
+              -2.025074385488032,
+              -2.0249460668558346
+            ]
+          }
+        ],
+        "observation_time_s": 450.0
+      },
+      "heldout_waveform_family": "lagrange",
+      "heldout_stratum": 0,
+      "heldout_regime": "current_steps",
+      "replicate_index": 0
+    },
+    {
+      "protocol": {
+        "grammar": "fourier",
+        "segments": [
+          {
+            "mode": "I",
+            "duration_s": 386.31432452868637,
+            "coeff": [
+              -2.577579327465642,
+              -2.5395525534042407,
+              -0.003486041186652916,
+              0.0003642306982926946,
+              -0.002115768708275928,
+              -0.00789743425246451
+            ],
+            "phase": [
+              0.15586824859304654,
+              0.864975404952442
+            ]
+          },
+          {
+            "mode": "I",
+            "duration_s": 213.68567547131363,
+            "coeff": [
+              -4.606095365718291,
+              -4.703190158271337,
+              -0.0003652622921081544,
+              0.0063114250800914914,
+              -0.004007204837637744,
+              0.007639126680686229
+            ],
+            "phase": [
+              0.20507827825133781,
+              0.7512738025036981
+            ]
+          }
+        ],
+        "observation_time_s": 300.0
+      },
+      "heldout_waveform_family": "fourier",
+      "heldout_stratum": 0,
+      "heldout_regime": "current_steps",
+      "replicate_index": 0
+    },
+    {
+      "protocol": {
+        "grammar": "hold",
+        "segments": [
+          {
+            "mode": "I",
+            "duration_s": 340.7416925099449,
+            "coeff": [
+              -5.893932044789772
+            ]
+          },
+          {
+            "mode": "V",
+            "duration_s": 259.2583074900551,
+            "coeff": [
+              4.0691992823110565
+            ]
+          }
+        ],
+        "observation_time_s": 450.0
+      },
+      "heldout_waveform_family": "hold",
+      "heldout_stratum": 1,
+      "heldout_regime": "current_voltage",
+      "replicate_index": 0
+    },
+    {
+      "protocol": {
+        "grammar": "ramp",
+        "segments": [
+          {
+            "mode": "I",
+            "duration_s": 341.0546628631866,
+            "coeff": [
+              -5.958146386074647,
+              -5.9195002492832005
+            ]
+          },
+          {
+            "mode": "V",
+            "duration_s": 258.9453371368134,
+            "coeff": [
+              4.069969193184263,
+              4.070478043694089
+            ]
+          }
+        ],
+        "observation_time_s": 450.0
+      },
+      "heldout_waveform_family": "ramp",
+      "heldout_stratum": 1,
+      "heldout_regime": "current_voltage",
+      "replicate_index": 0
+    },
+    {
+      "protocol": {
+        "grammar": "lagrange",
+        "segments": [
+          {
+            "mode": "I",
+            "duration_s": 335.0208235077262,
+            "coeff": [
+              -5.879677945164897,
+              -5.79140431217245,
+              -5.807737319552027,
+              -5.861739591772237
+            ]
+          },
+          {
+            "mode": "V",
+            "duration_s": 264.9791764922738,
+            "coeff": [
+              4.049472037235974,
+              4.049350867111628,
+              4.0487276915740935,
+              4.047299269854821
+            ]
+          }
+        ],
+        "observation_time_s": 450.0
+      },
+      "heldout_waveform_family": "lagrange",
+      "heldout_stratum": 1,
+      "heldout_regime": "current_voltage",
+      "replicate_index": 0
+    },
+    {
+      "protocol": {
+        "grammar": "fourier",
+        "segments": [
+          {
+            "mode": "I",
+            "duration_s": 322.1867361941618,
+            "coeff": [
+              -5.965840506694686,
+              -5.992827306855395,
+              0.00799381497851797,
+              0.00717185756760854,
+              -0.00623405551665851,
+              -0.0012305589818403517
+            ],
+            "phase": [
+              0.04616847617709546,
+              0.6873838149024232
+            ]
+          },
+          {
+            "mode": "V",
+            "duration_s": 277.8132638058382,
+            "coeff": [
+              4.044320775551707,
+              4.043822576019814,
+              -3.3191629919530696e-05,
+              -0.00013442325692974663,
+              6.0803695474558945e-05,
+              0.00016839435165560856
+            ],
+            "phase": [
+              0.11614033653589201,
+              0.6783146830350479
+            ]
+          }
+        ],
+        "observation_time_s": 450.0
+      },
+      "heldout_waveform_family": "fourier",
+      "heldout_stratum": 1,
+      "heldout_regime": "current_voltage",
+      "replicate_index": 0
+    },
+    {
+      "protocol": {
+        "grammar": "hold",
+        "segments": [
+          {
+            "mode": "I",
+            "duration_s": 145.59629710477802,
+            "coeff": [
+              -7.495252189718996
+            ]
+          },
+          {
+            "mode": "I",
+            "duration_s": 89.73241062841927,
+            "coeff": [
+              0.0
+            ]
+          },
+          {
+            "mode": "I",
+            "duration_s": 364.6712922668027,
+            "coeff": [
+              -6.543544531927152
+            ]
+          }
+        ],
+        "observation_time_s": 600.0
+      },
+      "heldout_waveform_family": "hold",
+      "heldout_stratum": 2,
+      "heldout_regime": "pulse_rest",
+      "replicate_index": 0
+    },
+    {
+      "protocol": {
+        "grammar": "ramp",
+        "segments": [
+          {
+            "mode": "I",
+            "duration_s": 153.91881286415747,
+            "coeff": [
+              -6.717707261724598,
+              -6.807365479406179
+            ]
+          },
+          {
+            "mode": "I",
+            "duration_s": 74.20957317554897,
+            "coeff": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "mode": "I",
+            "duration_s": 371.87161396029353,
+            "coeff": [
+              -6.2321805526361524,
+              -6.2645335736472205
+            ]
+          }
+        ],
+        "observation_time_s": 600.0
+      },
+      "heldout_waveform_family": "ramp",
+      "heldout_stratum": 2,
+      "heldout_regime": "pulse_rest",
+      "replicate_index": 0
+    },
+    {
+      "protocol": {
+        "grammar": "lagrange",
+        "segments": [
+          {
+            "mode": "I",
+            "duration_s": 170.7712669391873,
+            "coeff": [
+              -6.869033715708726,
+              -6.739786985149128,
+              -6.746856321343311,
+              -6.767768748600596
+            ]
+          },
+          {
+            "mode": "I",
+            "duration_s": 112.51872651518431,
+            "coeff": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "mode": "I",
+            "duration_s": 316.71000654562835,
+            "coeff": [
+              -6.1486549876912076,
+              -6.157738634058387,
+              -6.151786692795608,
+              -6.193983395282986
+            ]
+          }
+        ],
+        "observation_time_s": 600.0
+      },
+      "heldout_waveform_family": "lagrange",
+      "heldout_stratum": 2,
+      "heldout_regime": "pulse_rest",
+      "replicate_index": 0
+    },
+    {
+      "protocol": {
+        "grammar": "fourier",
+        "segments": [
+          {
+            "mode": "I",
+            "duration_s": 138.91741983748435,
+            "coeff": [
+              -6.6677995088521715,
+              -6.630241918168704,
+              -0.0012152253203473523,
+              -0.005009063540569851,
+              0.007048164679123902,
+              0.0014279282860817852
+            ],
+            "phase": [
+              0.02275873354189703,
+              0.9669037255720199
+            ]
+          },
+          {
+            "mode": "I",
+            "duration_s": 77.47853847893725,
+            "coeff": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "phase": [
+              0.05645625258908976,
+              0.8916932185107657
+            ]
+          },
+          {
+            "mode": "I",
+            "duration_s": 383.6040416835783,
+            "coeff": [
+              -6.738596760741826,
+              -6.756881089629384,
+              -0.0032661959699149075,
+              0.006457000112620674,
+              -0.003816693976704754,
+              -0.002321493244183701
+            ],
+            "phase": [
+              0.08132616486195832,
+              0.8511526315213026
+            ]
+          }
+        ],
+        "observation_time_s": 600.0
+      },
+      "heldout_waveform_family": "fourier",
+      "heldout_stratum": 2,
+      "heldout_regime": "pulse_rest",
+      "replicate_index": 0
+    },
+    {
+      "protocol": {
+        "grammar": "hold",
+        "segments": [
+          {
+            "mode": "I",
+            "duration_s": 77.33489694937987,
+            "coeff": [
+              -14.707426114460635
+            ]
+          },
+          {
+            "mode": "V",
+            "duration_s": 522.6651030506201,
+            "coeff": [
+              4.158606219639852
+            ]
+          }
+        ],
+        "observation_time_s": 600.0
+      },
+      "heldout_waveform_family": "hold",
+      "heldout_stratum": 3,
+      "heldout_regime": "high_current_voltage_tail",
+      "replicate_index": 0
+    },
+    {
+      "protocol": {
+        "grammar": "ramp",
+        "segments": [
+          {
+            "mode": "I",
+            "duration_s": 70.5141708358634,
+            "coeff": [
+              -14.277179876318337,
+              -14.271756042046272
+            ]
+          },
+          {
+            "mode": "V",
+            "duration_s": 529.4858291641366,
+            "coeff": [
+              4.135257365220672,
+              4.135029798820647
+            ]
+          }
+        ],
+        "observation_time_s": 600.0
+      },
+      "heldout_waveform_family": "ramp",
+      "heldout_stratum": 3,
+      "heldout_regime": "high_current_voltage_tail",
+      "replicate_index": 0
+    },
+    {
+      "protocol": {
+        "grammar": "lagrange",
+        "segments": [
+          {
+            "mode": "I",
+            "duration_s": 66.59413470857157,
+            "coeff": [
+              -14.597707259558414,
+              -14.568377399389291,
+              -14.582440698212386,
+              -14.531069922009284
+            ]
+          },
+          {
+            "mode": "V",
+            "duration_s": 533.4058652914284,
+            "coeff": [
+              4.134823071662835,
+              4.134722650533884,
+              4.132326892493792,
+              4.132778144652394
+            ]
+          }
+        ],
+        "observation_time_s": 600.0
+      },
+      "heldout_waveform_family": "lagrange",
+      "heldout_stratum": 3,
+      "heldout_regime": "high_current_voltage_tail",
+      "replicate_index": 0
+    },
+    {
+      "protocol": {
+        "grammar": "fourier",
+        "segments": [
+          {
+            "mode": "I",
+            "duration_s": 77.14725982686693,
+            "coeff": [
+              -14.38364045870411,
+              -14.429630605873587,
+              -0.002700701815152199,
+              -0.0035157499712473467,
+              -0.0015486418873781336,
+              -0.005753234336401757
+            ],
+            "phase": [
+              0.06012174562092859,
+              0.8879315598804367
+            ]
+          },
+          {
+            "mode": "V",
+            "duration_s": 522.8527401731332,
+            "coeff": [
+              4.141829665046541,
+              4.142755685754731,
+              6.496923833638658e-05,
+              -1.5154824281743147e-05,
+              1.1405639384399894e-05,
+              0.00014254596352698782
+            ],
+            "phase": [
+              0.07320156987118479,
+              0.9506955172830345
+            ]
+          }
+        ],
+        "observation_time_s": 600.0
+      },
+      "heldout_waveform_family": "fourier",
+      "heldout_stratum": 3,
+      "heldout_regime": "high_current_voltage_tail",
+      "replicate_index": 0
+    }
+  ],
+  "initial_physical_role": "Shared exact hold-shaped initial observations once per seed",
+  "heldout_reserved_before_learning": true,
+  "freeze_all_campaigns_before_test": true,
+  "science_signature": "5f2ae216e82b3109ebc0384b88899784bffa597f50b65e5c6a60199d90f92e7c"
+}
