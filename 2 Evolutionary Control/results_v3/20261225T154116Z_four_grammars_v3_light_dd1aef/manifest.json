@@ -1,5 +1,5 @@
 {
-  "actual_candidate_simulator_calls": 120,
+  "actual_candidate_simulator_calls": 156,
   "artifacts": [
     {
       "bytes": 2292,
@@ -15,6 +15,36 @@
       "bytes": 426,
       "path": "calibration.json",
       "sha256": "3eef2a5a689ca5e657e62e5cc664436184a98850f9c98f86ff82c411bb5e2642"
+    },
+    {
+      "bytes": 929,
+      "path": "checkpoint/fourier_DKL-GA_42.json",
+      "sha256": "1ddd83104f1ee0d2168df086f55d4cf387e5545339b2f1a1f3712253e4b419dd"
+    },
+    {
+      "bytes": 971,
+      "path": "checkpoint/fourier_DKL-GFlowNet_42.json",
+      "sha256": "3046c01ad7e92ca31815934533c0a823176140c6e46109dc4ca3254f8de83450"
+    },
+    {
+      "bytes": 955,
+      "path": "checkpoint/fourier_DKL-Random_42.json",
+      "sha256": "64165108a52db73d1b669b41a6d25ca88ac176a7e8f023c7b38fbc38d607e4b8"
+    },
+    {
+      "bytes": 901,
+      "path": "checkpoint/fourier_GA_42.json",
+      "sha256": "295090671e4e88a9431519b309bff55e9addae710e33b0c0af280aff4b502974"
+    },
+    {
+      "bytes": 944,
+      "path": "checkpoint/fourier_GFlowNet_42.json",
+      "sha256": "dba3db62a96b43cd98a6258e5bece6e8824c0ec72dd6a0727531af703f7ac1a0"
+    },
+    {
+      "bytes": 928,
+      "path": "checkpoint/fourier_Random_42.json",
+      "sha256": "2b26c233e18a6609d117e4b1c52373a60ad074695cdeeda928032c8f7d21f718"
     },
     {
       "bytes": 909,
@@ -107,9 +137,9 @@
       "sha256": "d6b53bfadc32f9674c1d64fee87248f7b9e18c7f165674a0d49902b4bc7ad471"
     },
     {
-      "bytes": 1329,
+      "bytes": 1781,
       "path": "completed_campaigns.json",
-      "sha256": "78bb39a6a946df2857f7bb01b3e42fc4f6a6910cda3fece49524224e11e228d7"
+      "sha256": "590e9a504ec19b609b9a7128ebd9e55240727cafa82853e41b440593e7ef94f4"
     },
     {
       "bytes": 2092,
@@ -122,9 +152,9 @@
       "sha256": "dc07b700052f4a3b1400e9c490312fa1bd2252de03721cb3cd0dd0f7dc4dd270"
     },
     {
-      "bytes": 428566,
+      "bytes": 589133,
       "path": "evaluations.jsonl",
-      "sha256": "579784fa5162ae67cb46ddb6ad60a08603861e22f2e4e9a7b5ddaab98501603e"
+      "sha256": "d410589d29ee7600d6cee770987cfa7ec2fd32915019ef84ab422909fcea98e5"
     },
     {
       "bytes": 128923,
@@ -132,9 +162,9 @@
       "sha256": "150423d5ab3e699a7b7f341d93a9928da8d2a789a55798bca82ba9cc98e8b4b0"
     },
     {
-      "bytes": 111123,
+      "bytes": 148139,
       "path": "generations.jsonl",
-      "sha256": "544cd997614b0434b73e213b5b3b72785e0c8748250d71c1c11ae99f0cd4232f"
+      "sha256": "82f559f124f98e929460dd7feff1b4ef765356b58374bd28eb1ec8ca3ef5c079"
     },
     {
       "bytes": 2307,
@@ -147,14 +177,14 @@
       "sha256": "4e0a7aeca2010890b029447b9161e5d335d739741272a1e3f6abcc192d94d5b1"
     },
     {
-      "bytes": 1924283,
+      "bytes": 2834826,
       "path": "proposals.jsonl",
-      "sha256": "567db888218cb13ace73744887e6f8aeabf2e126ea2be374ed661d239e9be52c"
+      "sha256": "1377b397eba74a20522c4a74a325eb01dd2dac6baf9ff6aae10a25138220d3af"
     },
     {
-      "bytes": 50013,
+      "bytes": 75905,
       "path": "protocols.jsonl",
-      "sha256": "d3fbf4290658672cdfb4d23e75496a9c6a87694178835193072e725ac15ef66a"
+      "sha256": "d0beb024b761db75d4e3ac3578e397db62c4e432308e23cbd33e5e19bc66fbde"
     },
     {
       "bytes": 8952,
@@ -205,6 +235,171 @@
       "bytes": 2958,
       "path": "synthetic_validation.json",
       "sha256": "1944b654c2e78344d518cfda4ee67a53725ab0464a1a0ad51d645c654a322d38"
+    },
+    {
+      "bytes": 41894,
+      "path": "traces/fourier_DKL-GA_42_g001_p005.npz",
+      "sha256": "fc16ed032a396c842a83e33ee7601ba917eed15bdda87f12079b96d66f2b6709"
+    },
+    {
+      "bytes": 74714,
+      "path": "traces/fourier_DKL-GA_42_g001_p013.npz",
+      "sha256": "f38975bcca6e1aee44c69523b06602d24124f1ed97717cb78d8b880f7805530b"
+    },
+    {
+      "bytes": 68133,
+      "path": "traces/fourier_DKL-GA_42_g002_p004.npz",
+      "sha256": "0c9156b346c1d308df0d986c11935d1bb3ac2735aa0bb9ee272e15747152987b"
+    },
+    {
+      "bytes": 47215,
+      "path": "traces/fourier_DKL-GA_42_g002_p008.npz",
+      "sha256": "61a32f2d4ccbcef4f789ec958ae0581fede38157e41867377a819079987c03c2"
+    },
+    {
+      "bytes": 47197,
+      "path": "traces/fourier_DKL-GA_42_g003_p008.npz",
+      "sha256": "1f4cb34abfd544acbc750305742c8b64fdb61f830c31e5a4ca44954492a882e0"
+    },
+    {
+      "bytes": 34587,
+      "path": "traces/fourier_DKL-GFlowNet_42_g001_p011.npz",
+      "sha256": "a5418fa498d2616ab6a7dc151c7cb3ee57fc753e8d283af476c43c04aed0cf36"
+    },
+    {
+      "bytes": 71602,
+      "path": "traces/fourier_DKL-GFlowNet_42_g002_p016.npz",
+      "sha256": "4069b72bab07c334d6bc14e8ec77bc20f36b12182d820c5055bfc820c2a44d8e"
+    },
+    {
+      "bytes": 42470,
+      "path": "traces/fourier_DKL-GFlowNet_42_g002_p019.npz",
+      "sha256": "ed8afd9750b564685ed13727dd1d945ccd54a07e8a10f56af56b324a958f634e"
+    },
+    {
+      "bytes": 33523,
+      "path": "traces/fourier_DKL-GFlowNet_42_g003_p002.npz",
+      "sha256": "3a49a37ca19d2afc89dbc278565c5363bcbbbe50e35f8f5eb4039a6fae3ca9bc"
+    },
+    {
+      "bytes": 38546,
+      "path": "traces/fourier_DKL-GFlowNet_42_g003_p009.npz",
+      "sha256": "f7df956346c1627a0d9072ac40962416309b733f1d8a71bc8ae3d657a6b8b3ce"
+    },
+    {
+      "bytes": 28802,
+      "path": "traces/fourier_DKL-Random_42_g001_p001.npz",
+      "sha256": "de917dc943da3e3a7f4d2a006e6ca8cde20eba75eaff6e14b43e3fde0c8e5640"
+    },
+    {
+      "bytes": 58455,
+      "path": "traces/fourier_DKL-Random_42_g001_p015.npz",
+      "sha256": "049537e041028ee55133ff30f9c6807aa2e32b690d9ed3deb033933cf5b0d725"
+    },
+    {
+      "bytes": 30673,
+      "path": "traces/fourier_DKL-Random_42_g002_p000.npz",
+      "sha256": "210e0962c7befb7104bb6ec4b1c0bf9a63fdf1aba1a514dcbd58d01be3568ee4"
+    },
+    {
+      "bytes": 54588,
+      "path": "traces/fourier_DKL-Random_42_g003_p003.npz",
+      "sha256": "8f75d2619c18dc6c79f98f1725e652c4890f1f749afcf91c0691c78cb1bba4f8"
+    },
+    {
+      "bytes": 30873,
+      "path": "traces/fourier_DKL-Random_42_g003_p005.npz",
+      "sha256": "0c15a3e13cd4492d89496cdd06286314d5a9665aabb5519133b0caf628a282f9"
+    },
+    {
+      "bytes": 63450,
+      "path": "traces/fourier_GA_42_g001_p000.npz",
+      "sha256": "6d1f7a1daad1605b99d9ed19075510b2ecdacceb42332215a8a14d7cd64b381e"
+    },
+    {
+      "bytes": 47215,
+      "path": "traces/fourier_GA_42_g001_p012.npz",
+      "sha256": "61a32f2d4ccbcef4f789ec958ae0581fede38157e41867377a819079987c03c2"
+    },
+    {
+      "bytes": 74473,
+      "path": "traces/fourier_GA_42_g002_p000.npz",
+      "sha256": "9d646a75e158e727ce0015d90f3a673caa08896931135e634d9fdae68b32b4e8"
+    },
+    {
+      "bytes": 64041,
+      "path": "traces/fourier_GA_42_g002_p022.npz",
+      "sha256": "99573d25acdd88691bd7a4f42c9266110da5ef0e7e4373fd26375c43b72d14ce"
+    },
+    {
+      "bytes": 63437,
+      "path": "traces/fourier_GA_42_g003_p001.npz",
+      "sha256": "d3e5618e0efe1702619b4b9b34b918d51b833153c56caebafc8804e249f4d5cc"
+    },
+    {
+      "bytes": 69227,
+      "path": "traces/fourier_GA_42_g003_p022.npz",
+      "sha256": "0f952f7e08d9a18ee3a8e462d2fdacfb415bcd4132b32434a53051f65bdf3287"
+    },
+    {
+      "bytes": 34587,
+      "path": "traces/fourier_GFlowNet_42_g001_p011.npz",
+      "sha256": "a5418fa498d2616ab6a7dc151c7cb3ee57fc753e8d283af476c43c04aed0cf36"
+    },
+    {
+      "bytes": 10418,
+      "path": "traces/fourier_GFlowNet_42_g001_p019.npz",
+      "sha256": "3d9df60cafb63d07a2f43e8d334382bb8e247ecfcb50ef131ae2acc8287c5755"
+    },
+    {
+      "bytes": 39308,
+      "path": "traces/fourier_GFlowNet_42_g002_p006.npz",
+      "sha256": "a3fe1775264799a96ffbc5fa170b1aca9ff3f6e4f50441f5eb8656964a263881"
+    },
+    {
+      "bytes": 127606,
+      "path": "traces/fourier_GFlowNet_42_g002_p016.npz",
+      "sha256": "68d9c6ede8e20d88d1c33907a6af109f4e753eed3fe2c26481cd7595cc6ca9ac"
+    },
+    {
+      "bytes": 35727,
+      "path": "traces/fourier_GFlowNet_42_g003_p002.npz",
+      "sha256": "6bad054aa07be21f3fa936618827f2293af6bb413105882936d2e8f29bdbb81a"
+    },
+    {
+      "bytes": 51128,
+      "path": "traces/fourier_GFlowNet_42_g003_p018.npz",
+      "sha256": "e9fbe0b7fb90cf850580cc346ada02632b5fde220f8c3a9bd87aad27bc0190c4"
+    },
+    {
+      "bytes": 69595,
+      "path": "traces/fourier_Random_42_g001_p012.npz",
+      "sha256": "86dc4ecd246fc37d5303466c1e445a86f7bff8c87cad59d5789056417d1c5bab"
+    },
+    {
+      "bytes": 55078,
+      "path": "traces/fourier_Random_42_g001_p014.npz",
+      "sha256": "a51d5766f3fe28f47a95038a066446971c1d50d5b63805d2d18ae96db924ee5d"
+    },
+    {
+      "bytes": 8865,
+      "path": "traces/fourier_Random_42_g002_p002.npz",
+      "sha256": "2bd79c1e33c1c2cb233334b32568dadbdaf78070645cb69f9d068a2a3927cec1"
+    },
+    {
+      "bytes": 43553,
+      "path": "traces/fourier_Random_42_g002_p004.npz",
+      "sha256": "72ca6161a052bbbc976a2d56be787482dec919af290470a50cdbe1196fdb1167"
+    },
+    {
+      "bytes": 51709,
+      "path": "traces/fourier_Random_42_g003_p017.npz",
+      "sha256": "14c3383ab0c4d65c45fa11dab9f7a9760c72a0b0b7d2f5ccf91a2a82b3d224a3"
+    },
+    {
+      "bytes": 69279,
+      "path": "traces/fourier_Random_42_g003_p023.npz",
+      "sha256": "fd061cacba6b3b2fe3a9e3cd6b25eb9a3967d0430cf47d7d58cbde3b54a26a0e"
     },
     {
       "bytes": 25245,
@@ -702,11 +897,11 @@
       "sha256": "0cb80eefcada87a9b0d8d8321e89f758235810efb3cdd4fa0f18a87af0daa2b5"
     }
   ],
-  "completed_campaigns": 18,
+  "completed_campaigns": 24,
   "created_utc": "2026-12-25T15:42:14.964989+00:00",
   "run_id": "20261225T154116Z_four_grammars_v3_light_dd1aef",
   "schema_version": 1,
   "status": "running",
-  "total_artifact_bytes": 8699675,
-  "updated_utc": "2026-12-25T15:46:53.444439+00:00"
+  "total_artifact_bytes": 11521741,
+  "updated_utc": "2026-12-25T15:48:21.191815+00:00"
 }
