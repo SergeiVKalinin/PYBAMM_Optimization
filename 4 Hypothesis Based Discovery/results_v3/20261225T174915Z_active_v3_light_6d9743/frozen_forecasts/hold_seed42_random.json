@@ -1,0 +1,830 @@
+{
+  "campaign": "hold_seed42_random",
+  "campaign_grammar": "hold",
+  "policy": "random",
+  "seed": 42,
+  "created_utc": "2026-12-25T17:55:20.929784+00:00",
+  "training_signature": "8afeb4074464e4d9ee70babb44fb65c3d205df1490d08a0d6087c87309a65457",
+  "training_candidate_ids": [
+    "hold_seed42_random_initial000",
+    "hold_seed42_random_initial001",
+    "hold_seed42_random_initial002",
+    "hold_seed42_random_initial003",
+    "hold_seed42_random_initial004",
+    "hold_seed42_random_initial005",
+    "hold_seed42_random_initial006",
+    "hold_seed42_random_initial007",
+    "hold_seed42_random_initial008",
+    "hold_seed42_random_initial009",
+    "hold_seed42_random_initial010",
+    "hold_seed42_random_initial011",
+    "hold_seed42_random_initial012",
+    "hold_seed42_random_initial013",
+    "hold_seed42_random_initial014",
+    "hold_seed42_random_initial015",
+    "hold_seed42_random_round001",
+    "hold_seed42_random_round002",
+    "hold_seed42_random_round003",
+    "hold_seed42_random_round004",
+    "hold_seed42_random_round005",
+    "hold_seed42_random_round006",
+    "hold_seed42_random_round007",
+    "hold_seed42_random_round008"
+  ],
+  "hypothesis_state": {
+    "names": [
+      "c042",
+      "c008",
+      "charge_gated",
+      "memory"
+    ],
+    "n_observations": 16,
+    "weights": [
+      8.145276420395868e-10,
+      0.9999999991473624,
+      1.991558594418598e-11,
+      1.8194355795249154e-11
+    ],
+    "scientific_weights": [
+      8.145276420395868e-10,
+      0.9999999991473624,
+      1.991558594418598e-11,
+      1.8194355795249154e-11
+    ],
+    "design_weights": [
+      0.05000000065162211,
+      0.8499999993178899,
+      0.05000000001593247,
+      0.050000000014555485
+    ],
+    "design_epsilon": 0.2,
+    "design_weight_formula": "(1-epsilon)*scientific_weights + epsilon/K",
+    "design_weights_role": "Acquisition attention only; never scientific evidence or parameter weighting",
+    "log_evidence": [
+      -29.675442839033714,
+      -8.747030088857542,
+      -33.3865485654788,
+      -33.47693977908837
+    ],
+    "model_prior": [
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ],
+    "feature_scales": [
+      1.0,
+      1.0,
+      0.1,
+      0.1
+    ],
+    "entropy_nats": 1.8840063496707686e-08,
+    "scientific_entropy_nats": 1.8840063496707686e-08,
+    "design_entropy_nats": 0.5875009330387706,
+    "positive_slope": true,
+    "zero_intercept": true,
+    "feature_transform": "log1p",
+    "response": "gross_observation_mAh",
+    "calibration": "Recalibrated structural laws; frozen manuscript predictions are separate diagnostics",
+    "likelihood": "Gaussian working discrepancy on log1p(gross_mAh / damage_scale_mAh)",
+    "inference": "Exact NIG evidence and predictive densities conditioned on positive slope",
+    "models": [
+      {
+        "hypothesis": "c042",
+        "untruncated_location": [
+          1.274225383857615
+        ],
+        "untruncated_covariance_factor": [
+          [
+            0.08000315120565556
+          ]
+        ],
+        "inverse_gamma_shape": 10.5,
+        "inverse_gamma_scale": 9.739250528112695,
+        "log_positive_slope_probability_untruncated": -6.43743383317476e-05,
+        "mean_intercept": 0.0,
+        "mean_positive_slope": 1.274314882506514,
+        "positive_slope_95pct_interval": [
+          0.708059426275025,
+          1.8407399151118833
+        ]
+      },
+      {
+        "hypothesis": "c008",
+        "untruncated_location": [
+          1.1895307602287197
+        ],
+        "untruncated_covariance_factor": [
+          [
+            0.03802541700901195
+          ]
+        ],
+        "inverse_gamma_shape": 10.5,
+        "inverse_gamma_scale": 1.2809071645379797,
+        "log_positive_slope_probability_untruncated": -2.7658776133930537e-14,
+        "mean_intercept": 0.0,
+        "mean_positive_slope": 1.1895307602287544,
+        "positive_slope_95pct_interval": [
+          1.0478914279794809,
+          1.3311700924779961
+        ]
+      },
+      {
+        "hypothesis": "charge_gated",
+        "untruncated_location": [
+          3.4409161931709713
+        ],
+        "untruncated_covariance_factor": [
+          [
+            1.49100123784785
+          ]
+        ],
+        "inverse_gamma_shape": 10.5,
+        "inverse_gamma_scale": 15.916211178025101,
+        "log_positive_slope_probability_untruncated": -0.016411725334765166,
+        "mean_intercept": 0.0,
+        "mean_positive_slope": 3.5091343731231124,
+        "positive_slope_95pct_interval": [
+          0.6922715576627065,
+          6.57959765658147
+        ]
+      },
+      {
+        "hypothesis": "memory",
+        "untruncated_location": [
+          3.6461319371837204
+        ],
+        "untruncated_covariance_factor": [
+          [
+            1.7992341680919808
+          ]
+        ],
+        "inverse_gamma_shape": 10.5,
+        "inverse_gamma_scale": 16.19223850855898,
+        "log_positive_slope_probability_untruncated": -0.02022400832016442,
+        "mean_intercept": 0.0,
+        "mean_positive_slope": 3.73624053247917,
+        "positive_slope_95pct_interval": [
+          0.6760666956600021,
+          7.126933833467117
+        ]
+      }
+    ],
+    "outcome_variation_resolved": true,
+    "scientific_conclusion": "Relative support within four causal cumulative candidates; assess held-out adequacy and the separate memory ablation."
+  },
+  "response_diagnostics": {
+    "method": "joint_neural_matrix_normal_exact_RBF_GP",
+    "response_targets": [
+      "c042",
+      "c008",
+      "charge_gated",
+      "memory"
+    ],
+    "feature_transform": "log1p, then training-set standardization",
+    "training_count": 16,
+    "status_training_count": 24,
+    "completed_count": 16,
+    "invalid_count": 8,
+    "input_dimension": 289,
+    "latent_dimension": 4,
+    "nll": [
+      761.7982381031943,
+      486.78774809198785,
+      286.54762873517393,
+      221.59838063257024,
+      162.041122390306,
+      100.96085666650357,
+      71.04610074459313,
+      59.99704963044517,
+      53.9612818272074,
+      48.640364234065366,
+      45.097649227669145,
+      41.99784878074027,
+      38.336084052271126,
+      34.467329496137324,
+      32.63539096115761,
+      30.681039950976608,
+      28.683710163302916,
+      26.64548736907242,
+      25.0530245247175,
+      23.533970664860377,
+      21.64374662975205,
+      19.092650371665293,
+      16.035894605747785,
+      13.330835264636683,
+      11.834850574624,
+      10.920264129808416,
+      8.961825492705074,
+      8.244144998415635,
+      7.11344078887543,
+      5.516753740529715,
+      3.5937525821417324,
+      2.9388190423251075,
+      1.2444931463487876,
+      -0.5828058044180935,
+      -1.8786995942506266,
+      -3.7194679582197807,
+      -5.712571554420606,
+      -7.801387095693769,
+      -9.964420312505567,
+      -12.466572662985001
+    ],
+    "best_nll": -13.358449955026003,
+    "encoder_parameter_change_l2": 8.447650519119124,
+    "fit_s": 0.16580498999996962,
+    "response_center": [
+      0.35027877528409346,
+      1.1015543145038003,
+      0.00545987656463899,
+      0.004613186734274648
+    ],
+    "response_scale": [
+      0.8018098323822598,
+      0.6438870682952488,
+      0.05,
+      0.05
+    ],
+    "validity_method": "Bayesian_logistic_command_summaries_plus_DKL_latent_Laplace",
+    "validity_calibrated": false,
+    "uncertainty_scope": "conditional GP response+nugget; fitted neural/kernel parameters",
+    "feature_projection": "nonnegative scores only; not a trajectory realizability proof",
+    "readout_input": "planned observation time divided by scheduled probe duration",
+    "exact_current_override": "only charge_gated for admissible all-current nonpositive commands",
+    "seed": 9123,
+    "validity_feature_names": [
+      "CC_peak",
+      "CC_dose",
+      "CC_threshold",
+      "CC_time_moment",
+      "max_contiguous_CC_dose",
+      "max_contiguous_CC_duration",
+      "V_fraction",
+      "V_integral",
+      "V_time_moment",
+      "V_min",
+      "V_max",
+      "V_first",
+      "latent_0",
+      "latent_1",
+      "latent_2",
+      "latent_3"
+    ],
+    "validity_map_objective": 6.901158715875972,
+    "validity_map_converged": true,
+    "validity_predictive_approximation": "Gaussian Laplace coefficient posterior, Gauss-Hermite sigmoid integral",
+    "validity_training_brier": 0.08502952028203455,
+    "validity_training_mean_success": 0.8006876834536036,
+    "validity_training_mean_failure": 0.32159344088906316,
+    "output_correlation": [
+      [
+        1.0,
+        0.35176214140285483,
+        0.4710559758829101,
+        0.4258248164032596
+      ],
+      [
+        0.35176214140285483,
+        1.0000000000000002,
+        0.5352857826471618,
+        0.4779220477969459
+      ],
+      [
+        0.4710559758829101,
+        0.5352857826471618,
+        1.0,
+        0.7181613151077374
+      ],
+      [
+        0.4258248164032596,
+        0.4779220477969459,
+        0.7181613151077374,
+        1.0000000000000002
+      ]
+    ],
+    "response_noise_normalized_std": 0.11317407430995576,
+    "raw_response_training_rmse": [
+      0.09235870397770425,
+      0.16756286488942557,
+      0.0005166075912654001,
+      0.00037089673700444034
+    ]
+  },
+  "test_action_keys": [
+    "82ab0e51d3b46e619c45c3aad3cf8497d6644e79fde2f4a476ca30938156224e",
+    "0ea0ddec8a6e37cf4b36302a2d556669bba241dd4ef02810c60520d4b36fb8e7",
+    "2d95868049cbdd7cf6c2d3f25a6c0d296eaec79f89bdf34ecf9b7b14c91d1551",
+    "0039993d2e2ad188307da75b0f1fc90153dcebde634edfb052dd09de071ad0da",
+    "fa1691abca4a917ba491271522c56ebe86cdf9ac0f6e6a6d626cb9b4883f4587",
+    "9cec4ce9afb8f32a6afa9036023c479f6a345b8f0be71d016b5884132f64ba6f",
+    "f260209381b243448557371aac1d3c5891d5d1a44ec96d82d64c83700081db96",
+    "2e051730d99179c1e48d356de05a078d26bb59ab2820b7c67c2b4fafe9e23557",
+    "661b509797418fe95c38c48618fe81d63e50d088e4fe6da449b1de3badf04c64",
+    "5007ad047068e91d6d5b5c7fca5b475814f5ccb78578edfdbc3f2e87b7d67899",
+    "9137ddcbcf58d5d88a0cefbbd9f90496f551cd7c3a665d15efb89f6b8d636c72",
+    "18f409bab283d6545be4c55aa66b21213cc5a20e65d6b1542b27fe06cb3d5f6b",
+    "e67c81301aeb645d586203d7d3cbc6fb9252b6106f68f2d7c148c5e91d506339",
+    "e43b3f228a4ccde6904bde57e4f3097d232722404ab4e57940710ad165617448",
+    "89781b48ae611378033df75b2e5ab87b39d7d88c566207141c26b03758c0c1d2",
+    "aff7dc81c93c29fb554ccfc833bcf009293d648626c24561f7ef20ba0d240f3f"
+  ],
+  "forecasts": [
+    {
+      "features": {
+        "mean": [
+          0.026422418215068327,
+          2.6123831571668914,
+          0.0,
+          0.002725616441573933
+        ],
+        "std": [
+          0.05008547171336654,
+          0.2852324547448548,
+          0.0,
+          0.0037815880107986257
+        ],
+        "q05": [
+          0.0,
+          2.1358889725097177,
+          0.0,
+          0.0
+        ],
+        "q95": [
+          0.12662496195233766,
+          3.1245009810122997,
+          0.0,
+          0.010567416023297043
+        ],
+        "conditioning": "Final campaign response model frozen before every shared held-out outcome; conditional on valid completion",
+        "samples": 256
+      },
+      "validity": 0.9205243411694539
+    },
+    {
+      "features": {
+        "mean": [
+          0.027763000505515747,
+          0.4255197863766889,
+          0.0,
+          0.002975754794668688
+        ],
+        "std": [
+          0.05361228778863069,
+          0.12123072957510676,
+          0.0,
+          0.004097108290586832
+        ],
+        "q05": [
+          0.0,
+          0.22379960566769735,
+          0.0,
+          0.0
+        ],
+        "q95": [
+          0.13479465356349682,
+          0.6438468177068138,
+          0.0,
+          0.011455900652628128
+        ],
+        "conditioning": "Final campaign response model frozen before every shared held-out outcome; conditional on valid completion",
+        "samples": 256
+      },
+      "validity": 0.9506100488988509
+    },
+    {
+      "features": {
+        "mean": [
+          0.060536571624308866,
+          2.8760906100412416,
+          0.0,
+          0.002624043359237593
+        ],
+        "std": [
+          0.07173687107675454,
+          0.3016870372093848,
+          0.0,
+          0.003689882215256683
+        ],
+        "q05": [
+          0.0,
+          2.371739181623936,
+          0.0,
+          0.0
+        ],
+        "q95": [
+          0.1945775750081905,
+          3.4174441775262414,
+          0.0,
+          0.010300834989914175
+        ],
+        "conditioning": "Final campaign response model frozen before every shared held-out outcome; conditional on valid completion",
+        "samples": 256
+      },
+      "validity": 0.9412101019871216
+    },
+    {
+      "features": {
+        "mean": [
+          0.027655378767529833,
+          0.6257924876059759,
+          0.0,
+          0.0029212940598292683
+        ],
+        "std": [
+          0.052990094057256965,
+          0.13605210098388631,
+          0.0,
+          0.004027461726198912
+        ],
+        "q05": [
+          0.0,
+          0.39920937063722683,
+          0.0,
+          0.0
+        ],
+        "q95": [
+          0.13348727871271543,
+          0.8706454025682651,
+          0.0,
+          0.011259994704816596
+        ],
+        "conditioning": "Final campaign response model frozen before every shared held-out outcome; conditional on valid completion",
+        "samples": 256
+      },
+      "validity": 0.9312709190816633
+    },
+    {
+      "features": {
+        "mean": [
+          6.06741500689776,
+          3.4420178768011738,
+          0.002160475103186551,
+          0.003789047969498474
+        ],
+        "std": [
+          0.8623992369404443,
+          0.4564419019654174,
+          0.0037227355084096395,
+          0.0050634868276030935
+        ],
+        "q05": [
+          4.801695955247426,
+          2.691335081361245,
+          0.0,
+          0.0
+        ],
+        "q95": [
+          7.475161524987987,
+          4.271223234404897,
+          0.010048902593397604,
+          0.014191803984896638
+        ],
+        "conditioning": "Final campaign response model frozen before every shared held-out outcome; conditional on valid completion",
+        "samples": 256
+      },
+      "validity": 0.86761247970596
+    },
+    {
+      "features": {
+        "mean": [
+          6.325099374835297,
+          3.4906332024344358,
+          0.002329823983645047,
+          0.004013415907828766
+        ],
+        "std": [
+          0.8872564274573035,
+          0.4580831635816403,
+          0.0038569949154156156,
+          0.005168934993103168
+        ],
+        "q05": [
+          5.0221416599987245,
+          2.736877800681154,
+          0.0,
+          0.0
+        ],
+        "q95": [
+          7.773097376887061,
+          4.322518857515215,
+          0.010434139675382405,
+          0.014528716446754679
+        ],
+        "conditioning": "Final campaign response model frozen before every shared held-out outcome; conditional on valid completion",
+        "samples": 256
+      },
+      "validity": 0.8642773269993691
+    },
+    {
+      "features": {
+        "mean": [
+          4.330290395621649,
+          3.1849574536784715,
+          0.001585926966183769,
+          0.0028501650545564965
+        ],
+        "std": [
+          0.7120287339729571,
+          0.4701274935352064,
+          0.003249246243341376,
+          0.004716501013860011
+        ],
+        "q05": [
+          3.2931041724155548,
+          2.4166855517773573,
+          0.0,
+          0.0
+        ],
+        "q95": [
+          5.495808554352044,
+          4.042968243623542,
+          0.008662954315490953,
+          0.01299925189641431
+        ],
+        "conditioning": "Final campaign response model frozen before every shared held-out outcome; conditional on valid completion",
+        "samples": 256
+      },
+      "validity": 0.8814235294242632
+    },
+    {
+      "features": {
+        "mean": [
+          4.275371876829658,
+          3.182149972866021,
+          0.0015839165498258228,
+          0.0028391814885302836
+        ],
+        "std": [
+          0.7070624918920634,
+          0.4713668836395438,
+          0.0032509880377768405,
+          0.004717662581645026
+        ],
+        "q05": [
+          3.2457236549241424,
+          2.4120441615727977,
+          0.0,
+          0.0
+        ],
+        "q95": [
+          5.432881172782326,
+          4.042575206734681,
+          0.008665850823214992,
+          0.01299778614622345
+        ],
+        "conditioning": "Final campaign response model frozen before every shared held-out outcome; conditional on valid completion",
+        "samples": 256
+      },
+      "validity": 0.877298150936214
+    },
+    {
+      "features": {
+        "mean": [
+          0.02128615848087903,
+          1.9781343204988784,
+          0.0,
+          0.0027062721407222633
+        ],
+        "std": [
+          0.04545425518813793,
+          0.23507996533804237,
+          0.0,
+          0.0037693759026080197
+        ],
+        "q05": [
+          0.0,
+          1.585416011523516,
+          0.0,
+          0.0
+        ],
+        "q95": [
+          0.11219625213341562,
+          2.400201178922888,
+          0.0,
+          0.010530210107588357
+        ],
+        "conditioning": "Final campaign response model frozen before every shared held-out outcome; conditional on valid completion",
+        "samples": 256
+      },
+      "validity": 0.6989335161133768
+    },
+    {
+      "features": {
+        "mean": [
+          0.019870743234156482,
+          1.970557500921965,
+          0.0,
+          0.002717385227047562
+        ],
+        "std": [
+          0.04435878404449716,
+          0.23613026183673314,
+          0.0,
+          0.0037912053331539105
+        ],
+        "q05": [
+          0.0,
+          1.5762268867727687,
+          0.0,
+          0.0
+        ],
+        "q95": [
+          0.1083344854904879,
+          2.3946284920667353,
+          0.0,
+          0.010589826702624825
+        ],
+        "conditioning": "Final campaign response model frozen before every shared held-out outcome; conditional on valid completion",
+        "samples": 256
+      },
+      "validity": 0.74113993237535
+    },
+    {
+      "features": {
+        "mean": [
+          0.019783986744254807,
+          1.9658168055422163,
+          0.0,
+          0.002718124880443715
+        ],
+        "std": [
+          0.04428802696628967,
+          0.23585759317337876,
+          0.0,
+          0.0037926089961063517
+        ],
+        "q05": [
+          0.0,
+          1.5719505369397697,
+          0.0,
+          0.0
+        ],
+        "q95": [
+          0.10808566325008083,
+          2.389405589702772,
+          0.0,
+          0.010593666866261817
+        ],
+        "conditioning": "Final campaign response model frozen before every shared held-out outcome; conditional on valid completion",
+        "samples": 256
+      },
+      "validity": 0.7259010699823695
+    },
+    {
+      "features": {
+        "mean": [
+          0.022339299481374416,
+          2.1061762731641713,
+          0.0,
+          0.0027009369416496135
+        ],
+        "std": [
+          0.04635416927479216,
+          0.24485133822753746,
+          0.0,
+          0.0037632269691643483
+        ],
+        "q05": [
+          0.0,
+          1.6971054387685847,
+          0.0,
+          0.0
+        ],
+        "q95": [
+          0.11514201310239203,
+          2.545762913336839,
+          0.0,
+          0.01051276978848968
+        ],
+        "conditioning": "Final campaign response model frozen before every shared held-out outcome; conditional on valid completion",
+        "samples": 256
+      },
+      "validity": 0.7229105516215127
+    },
+    {
+      "features": {
+        "mean": [
+          14.321054739240887,
+          15.206507221054807,
+          0.0873677453289236,
+          0.07126185894345477
+        ],
+        "std": [
+          1.9381278254111611,
+          1.7255206678505808,
+          0.008925688992576118,
+          0.00929609493989647
+        ],
+        "q05": [
+          11.484761634071932,
+          12.375643356184376,
+          0.07223539099887463,
+          0.055540445479339146
+        ],
+        "q95": [
+          17.488253551714596,
+          18.34684407282218,
+          0.10119565537255898,
+          0.08594353344263936
+        ],
+        "conditioning": "Final campaign response model frozen before every shared held-out outcome; conditional on valid completion",
+        "samples": 256
+      },
+      "validity": 0.6117948443223578
+    },
+    {
+      "features": {
+        "mean": [
+          15.314839408863186,
+          14.199687160617064,
+          0.08190462894272386,
+          0.06730792327633951
+        ],
+        "std": [
+          2.4605233243448392,
+          1.923666872416302,
+          0.01054486039027695,
+          0.010996710607752223
+        ],
+        "q05": [
+          11.771476132753737,
+          11.085989773511953,
+          0.0640406755411591,
+          0.04872455458632436
+        ],
+        "q95": [
+          19.357712103006584,
+          17.734098657195553,
+          0.09825394206517277,
+          0.08469120184339675
+        ],
+        "conditioning": "Final campaign response model frozen before every shared held-out outcome; conditional on valid completion",
+        "samples": 256
+      },
+      "validity": 0.6284100963922101
+    },
+    {
+      "features": {
+        "mean": [
+          15.068808662516389,
+          14.407565704338632,
+          0.08363268746863468,
+          0.0685485065926071
+        ],
+        "std": [
+          2.275258978716775,
+          1.832894312186207,
+          0.009931847126927493,
+          0.010353097048948889
+        ],
+        "q05": [
+          11.772008268727866,
+          11.425559892482495,
+          0.06680242743472754,
+          0.05104776047750313
+        ],
+        "q95": [
+          18.799925410847596,
+          17.763230574567224,
+          0.09902694789302,
+          0.08490877660966498
+        ],
+        "conditioning": "Final campaign response model frozen before every shared held-out outcome; conditional on valid completion",
+        "samples": 256
+      },
+      "validity": 0.627951892498566
+    },
+    {
+      "features": {
+        "mean": [
+          14.990621600725229,
+          14.585038182052433,
+          0.08388179084377692,
+          0.06874703118654743
+        ],
+        "std": [
+          2.2662404545613524,
+          1.8556576706088352,
+          0.009942918613387988,
+          0.010364178951961546
+        ],
+        "q05": [
+          11.707168576013665,
+          11.566212759386637,
+          0.06703283645304917,
+          0.05122762244478013
+        ],
+        "q95": [
+          18.70705415859772,
+          17.98254794406849,
+          0.09929327627329496,
+          0.08512489142728194
+        ],
+        "conditioning": "Final campaign response model frozen before every shared held-out outcome; conditional on valid completion",
+        "samples": 256
+      },
+      "validity": 0.6181952002565007
+    }
+  ],
+  "heldout_outcomes_seen": 0
+}
