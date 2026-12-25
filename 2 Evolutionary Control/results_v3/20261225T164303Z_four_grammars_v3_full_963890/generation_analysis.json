@@ -1,0 +1,53 @@
+{
+  "physical_records": 2904,
+  "unique_physical_candidates": 2904,
+  "logical_initial_rows": 576,
+  "grammar_scopes": [
+    "all",
+    "hold",
+    "ramp",
+    "lagrange",
+    "fourier"
+  ],
+  "methods": [
+    "Random",
+    "DKL-Random",
+    "GA",
+    "DKL-GA",
+    "GFlowNet",
+    "DKL-GFlowNet"
+  ],
+  "generations": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "lagrange_degree": 5,
+  "fourier_harmonics": 4,
+  "shape_tolerance_fraction": 0.01,
+  "successful_cohorts": "Generation-specific selected target-reaching physical cases, not cumulative archive.",
+  "initial": "Pooled charts reuse shared physical anchors once in each method panel; family plots use exact family-encoded versions. Never additional physical evaluations.",
+  "complexity": "Nominal coefficients exclude durations and phase bounds; effective Lagrange order and active Fourier pairs are diagnostic, not evolvable. Fourier phase span is independent.",
+  "failure": "Failed/incomplete cases contribute to attempts and completion denominator, not successful metric distributions; all-selected complexity also provided.",
+  "violin": "Individual finite successful observations, violin only for at least three non-identical observations; gaps have no finite results.",
+  "complexity_scatter": "Successful new physical evaluations only; slight vertical jitter for visibility.",
+  "pooling": "Combined over configured seeds; generation_metrics_by_seed.csv is emitted for multiple seeds."
+}

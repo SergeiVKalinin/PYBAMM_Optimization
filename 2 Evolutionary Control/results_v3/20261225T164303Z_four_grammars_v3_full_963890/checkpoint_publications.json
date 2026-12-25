@@ -1,0 +1,101 @@
+[
+  {
+    "branch": "main",
+    "commit_sha": "acb333b19bdb9663ee302caf5632462758f78e57",
+    "grammar": "hold",
+    "manifest_verified": true,
+    "published_bytes": 96266448,
+    "published_files": 693,
+    "repository": "SergeiVKalinin/PYBAMM_Optimization",
+    "results_url": "https://github.com/SergeiVKalinin/PYBAMM_Optimization/tree/acb333b19bdb9663ee302caf5632462758f78e57/2%20Evolutionary%20Control/results_v3/20261225T164303Z_four_grammars_v3_full_963890",
+    "seed": 42,
+    "split_artifacts": [],
+    "stage": "checkpoint",
+    "status": "published"
+  },
+  {
+    "branch": "main",
+    "commit_sha": "eb3c4f12411ff691221a54bc363ea7941cf6c3e4",
+    "grammar": "ramp",
+    "manifest_verified": true,
+    "published_bytes": 199530172,
+    "published_files": 1345,
+    "repository": "SergeiVKalinin/PYBAMM_Optimization",
+    "results_url": "https://github.com/SergeiVKalinin/PYBAMM_Optimization/tree/eb3c4f12411ff691221a54bc363ea7941cf6c3e4/2%20Evolutionary%20Control/results_v3/20261225T164303Z_four_grammars_v3_full_963890",
+    "seed": 42,
+    "split_artifacts": [],
+    "stage": "checkpoint",
+    "status": "published"
+  },
+  {
+    "branch": "main",
+    "commit_sha": "b903a39788f0257fd2ac463f665026a4d534147f",
+    "grammar": "lagrange",
+    "manifest_verified": true,
+    "published_bytes": 306277494,
+    "published_files": 2010,
+    "repository": "SergeiVKalinin/PYBAMM_Optimization",
+    "results_url": "https://github.com/SergeiVKalinin/PYBAMM_Optimization/tree/b903a39788f0257fd2ac463f665026a4d534147f/2%20Evolutionary%20Control/results_v3/20261225T164303Z_four_grammars_v3_full_963890",
+    "seed": 42,
+    "split_artifacts": [
+      {
+        "original_bytes": 51033735,
+        "original_path": "proposals.jsonl",
+        "parts": [
+          {
+            "bytes": 41943040,
+            "path": "proposals.jsonl.part0000",
+            "sha256": "4f4fb13e288548c27b9dc570df12e09273ab7937e8b0ab63704efeb001440375"
+          },
+          {
+            "bytes": 9090695,
+            "path": "proposals.jsonl.part0001",
+            "sha256": "06816e3c104ef46d5f4187e5e7584cc7c40be92241af2ea773ed984f1e8fb9f1"
+          }
+        ],
+        "reconstruction": "Concatenate the listed parts in order as binary bytes, then verify sha256.",
+        "sha256": "2e28fa219d039da7a36af465b8de6584174aac15d22a008a39f30ac4754a4330"
+      }
+    ],
+    "stage": "checkpoint",
+    "status": "published"
+  },
+  {
+    "branch": "main",
+    "commit_sha": "b5c163b1be070c62350e1a547c158982fd507483",
+    "grammar": "fourier",
+    "manifest_verified": true,
+    "published_bytes": 424447701,
+    "published_files": 2652,
+    "repository": "SergeiVKalinin/PYBAMM_Optimization",
+    "results_url": "https://github.com/SergeiVKalinin/PYBAMM_Optimization/tree/b5c163b1be070c62350e1a547c158982fd507483/2%20Evolutionary%20Control/results_v3/20261225T164303Z_four_grammars_v3_full_963890",
+    "seed": 42,
+    "split_artifacts": [
+      {
+        "original_bytes": 87237872,
+        "original_path": "proposals.jsonl",
+        "parts": [
+          {
+            "bytes": 41943040,
+            "path": "proposals.jsonl.part0000",
+            "sha256": "4f4fb13e288548c27b9dc570df12e09273ab7937e8b0ab63704efeb001440375"
+          },
+          {
+            "bytes": 41943040,
+            "path": "proposals.jsonl.part0001",
+            "sha256": "8bcbeca5fe3e11eb9ce96b35819c161e87ec89a803909fc5a32db545c8f66a4c"
+          },
+          {
+            "bytes": 3351792,
+            "path": "proposals.jsonl.part0002",
+            "sha256": "5cce54817ec044c0685624a59a044de05db40865465158ad8d2e34c71525493d"
+          }
+        ],
+        "reconstruction": "Concatenate the listed parts in order as binary bytes, then verify sha256.",
+        "sha256": "697dc92152ad3e9b53f40fcc16ef52ae163bc8f1f6626f84071553f446749c06"
+      }
+    ],
+    "stage": "checkpoint",
+    "status": "published"
+  }
+]
