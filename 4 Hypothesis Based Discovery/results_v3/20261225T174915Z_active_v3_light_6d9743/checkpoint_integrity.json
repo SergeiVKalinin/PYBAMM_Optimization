@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-12-25T18:12:02.755758+00:00",
+  "created_utc": "2026-12-25T18:12:54.696901+00:00",
   "files": {
     "budget.json": {
       "bytes": 701,
@@ -10,8 +10,24 @@
       "sha256": "55f730f2fbb8de3e3b7a1be5867956e04019894d0eb3cf203f70e0deba476a00"
     },
     "candidate_pool_index.jsonl": {
-      "bytes": 15624,
-      "sha256": "ccd71ea0c95185b86dfa53fd1be2580d690cd54f50fbfcda0cdc52cd57431342"
+      "bytes": 16516,
+      "sha256": "a0968e486b4abbde50e8df9a1d5fce9add8aed92d17d0941fc70ac60a40f3ce9"
+    },
+    "candidate_pools/fourier_seed42_epsilon_mixture_r0001.jsonl.gz": {
+      "bytes": 169986,
+      "sha256": "7b978016f6c8597c2a09ea418015dd11f53e0a54c91b0d725afa24a99a62aa51"
+    },
+    "candidate_pools/fourier_seed42_epsilon_mixture_r0002.jsonl.gz": {
+      "bytes": 164215,
+      "sha256": "7fc7d8d3a4559ff289d77b556e3d43e459e6e776635a8c0677339bfb70bc31c1"
+    },
+    "candidate_pools/fourier_seed42_epsilon_mixture_r0003.jsonl.gz": {
+      "bytes": 162949,
+      "sha256": "9d2f0c543b9caa36df48211596f136448ab8253d76e3d99296102ab10c8b83fb"
+    },
+    "candidate_pools/fourier_seed42_epsilon_mixture_r0004.jsonl.gz": {
+      "bytes": 172562,
+      "sha256": "e747ea2d3c4c60c2d8a37abee15c9eb8dc1f9f63fd03238aa82f2eee5293ff75"
     },
     "candidate_pools/hold_seed42_epsilon_mixture_r0001.jsonl.gz": {
       "bytes": 126938,
@@ -310,8 +326,8 @@
       "sha256": "369167a8b7e5a8b2a5362bad3ac7799c64cdc8c4c8052cd89257e6b93a5d8cae"
     },
     "evaluations.jsonl": {
-      "bytes": 3461457,
-      "sha256": "fdc4b374b965538496226e5ac71b874efd75d45c4f43720cf9aa96c5695bb423"
+      "bytes": 3761578,
+      "sha256": "d7ed0f991925edae59b7c037698b911c9edbd823fb0bdf2c65b88e511018dee0"
     },
     "frozen_forecasts/hold_seed42_epsilon_mixture.json": {
       "bytes": 23095,
@@ -333,6 +349,10 @@
       "bytes": 23369,
       "sha256": "f428b780cb29927ec8e3d972666381cf1e465c50604550ef255adc6c6ed92c05"
     },
+    "frozen_forecasts/lagrange_seed42_random.json": {
+      "bytes": 23021,
+      "sha256": "1fa301c93338bc50962cfc07896153d5a45d5355ccd0bd7592a9fccd17eeac6c"
+    },
     "frozen_forecasts/ramp_seed42_epsilon_mixture.json": {
       "bytes": 23188,
       "sha256": "4ac5c8f149c0fb71685f4c016b085bcdd6a636fba7afca49d321ce66eb3648f2"
@@ -347,27 +367,47 @@
     },
     "latest_verified_publication.json": {
       "bytes": 662,
-      "sha256": "943ab21456061259910bd7673f582d54fbfcf7ef67b60182d1ee78d992ad5bba"
+      "sha256": "ba19f2f1868ed7aa98e8c808dc11c5f44ed3c800d01c3bf70023c6eecf92ac73"
     },
     "manifest.json": {
-      "bytes": 933,
-      "sha256": "6b155c8d31fc7366db8fed3042eb5d2408590c72e1dd212e314f44116fe539eb"
+      "bytes": 927,
+      "sha256": "26ed25d6583df55f0aac8f0bec5f175da2a78748e4306ba35308bc9c0d0d17c3"
     },
     "mechanisms.json": {
       "bytes": 2307,
       "sha256": "2e5308896ed1220120023f45e8800924d594b840e3624f34770e6c0043489b7e"
     },
     "physical_attempts.jsonl": {
-      "bytes": 45285,
-      "sha256": "880f3b18603b7a76e61e0491da8588a9ad0c174f82fb4c01e5d7fe1f9f41c6da"
+      "bytes": 47421,
+      "sha256": "2c823c035a483bc1d53129055098fa99859205f7e0080314d783562fe2816db7"
     },
     "planned_experiments.jsonl": {
-      "bytes": 959353,
-      "sha256": "f1bae0fb5f6425d24f56f7ae408d2570fcf6ec15bd767a5b15a23b37127823b2"
+      "bytes": 1031719,
+      "sha256": "e257a22ca0f5ee761be7f4c03205fdbd5c19ae1dfe190eb061c755c38ef6a687"
     },
     "posterior_history.jsonl": {
-      "bytes": 494433,
-      "sha256": "a34ce20c08175cde3d86662d439e3af9b99e48c48ca64fa1c42f9cb849c34b7b"
+      "bytes": 525195,
+      "sha256": "49a6d4360ca346e00305cb2b049bfff152899836dcbe206641cda3e9fedf1c8e"
+    },
+    "posteriors/fourier_seed42_epsilon_mixture.json": {
+      "bytes": 7763,
+      "sha256": "060ce37ce8e22d79e521727f8e892ce16b00f1c29089a653d9a9deb16d4e7930"
+    },
+    "posteriors/fourier_seed42_epsilon_mixture_dkl_round001.json": {
+      "bytes": 3522,
+      "sha256": "eb94b0ed807191c8a813df8fdb17c5d558ceb6a4cf5758e69be804970761e639"
+    },
+    "posteriors/fourier_seed42_epsilon_mixture_dkl_round002.json": {
+      "bytes": 3503,
+      "sha256": "0573687598f69b86f9f4fc014aecd94ef4564bb08f259d1c73cdb86bd1f5b63c"
+    },
+    "posteriors/fourier_seed42_epsilon_mixture_dkl_round003.json": {
+      "bytes": 3499,
+      "sha256": "468bbbd1f27ca2622e3c3f585e037dc66ab99970af56b8bd545fc8b66df841e2"
+    },
+    "posteriors/fourier_seed42_epsilon_mixture_dkl_round004.json": {
+      "bytes": 3476,
+      "sha256": "c4c0c0732b139b34abae415d370d1ba0c4dbdab19201cb7754386ac61afeccf6"
     },
     "posteriors/hold_seed42_epsilon_mixture.json": {
       "bytes": 7796,
@@ -570,8 +610,12 @@
       "sha256": "f83f4a215d6f488698f10fbc418c153ef343477874101f40aac3aa2c603d07a3"
     },
     "posteriors/lagrange_seed42_random.json": {
-      "bytes": 7744,
-      "sha256": "574fdc20a22d1ea0fb6b1b9ffee73a4267317057f8bb0ec0f3e12779a723558b"
+      "bytes": 7751,
+      "sha256": "360e502882fe1d4ab321772be88db64e9c72923bf6fb6754d020ac390ee26f15"
+    },
+    "posteriors/lagrange_seed42_random_dkl_final.json": {
+      "bytes": 3524,
+      "sha256": "a2f0477c692bb67934e1ec6712f237a56379fad3c38e76673db90a70c50494ff"
     },
     "posteriors/lagrange_seed42_random_dkl_round001.json": {
       "bytes": 3517,
@@ -730,8 +774,8 @@
       "sha256": "ba3b677a5f0217a20f76988042b2f1c102ed4f26c8ec1d7a58f940f6a81b4d95"
     },
     "proposals.jsonl": {
-      "bytes": 489134,
-      "sha256": "cdf51ef1862f01c590189f0995b8c5ae680c848ef04d90a0a1ca4459f9dc2b3e"
+      "bytes": 523514,
+      "sha256": "2a3433f8bf0c9410eea2d6873b2783045780ea16cc60de7fa8b96d4defc10a99"
     },
     "seed_designs/seed42.json": {
       "bytes": 25339,
@@ -788,6 +832,22 @@
     "source_hashes.json": {
       "bytes": 1053,
       "sha256": "204fe34e3506b5ad07b42484ccfa09ff180cf698f3e37f2e5f6be0bbe2f39207"
+    },
+    "traces/fourier_seed42_epsilon_mixture_round001.npz": {
+      "bytes": 38161,
+      "sha256": "769481e7e161436cf8e76289c05a52ac25f85d14c714c9e2ca989a31e9025f9b"
+    },
+    "traces/fourier_seed42_epsilon_mixture_round002.npz": {
+      "bytes": 14165,
+      "sha256": "6a425d784bc20a22907bab31eb7132f4355a0c753117e094f8c13be4edcd69b4"
+    },
+    "traces/fourier_seed42_epsilon_mixture_round003.npz": {
+      "bytes": 38228,
+      "sha256": "db7b2ed1f45833945904e677fe232a803b31abee1fdeaeb6ed7d19b7b3764415"
+    },
+    "traces/fourier_seed42_epsilon_mixture_round004.npz": {
+      "bytes": 36270,
+      "sha256": "b601daafe3a2f680c834ad6df638377aee16210d337ec25df14b9f046a6f8f8e"
     },
     "traces/hold_seed42_epsilon_mixture_initial000.npz": {
       "bytes": 31562,
