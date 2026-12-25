@@ -1,0 +1,10 @@
+hypothesis,evaluation,rmse_mAh,rmse_log1p,raw_point_prediction,n
+c042,frozen printed equation; no calibration,5.363388803550741,1.059205254667714,frozen equation prediction in mAh,16
+c008,frozen printed equation; no calibration,10.061687078029506,0.7440822219851794,frozen equation prediction in mAh,16
+charge_gated,frozen printed equation; no calibration,8.456524007309536,0.9576892450527406,frozen equation prediction in mAh,16
+memory,frozen printed equation; no calibration,12.66664685976523,1.3356012133588324,frozen equation prediction in mAh,16
+net_charge,frozen printed equation; no calibration,14.571982549061204,2.2657644709374973,frozen equation prediction in mAh,16
+c042,primary recalibrated cumulative feature,9.023533177887222,1.0214461666966757,"expm1(mean log1p damage), not expected raw damage",16
+c008,primary recalibrated cumulative feature,7.978189319670583,0.5215634475924827,"expm1(mean log1p damage), not expected raw damage",16
+charge_gated,primary recalibrated cumulative feature,12.74196278766546,1.7677972694031163,"expm1(mean log1p damage), not expected raw damage",16
+memory,primary recalibrated cumulative feature,12.30613002220719,1.7220339295333755,"expm1(mean log1p damage), not expected raw damage",16
