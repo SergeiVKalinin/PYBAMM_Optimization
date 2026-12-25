@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-12-25T18:13:53.137690+00:00",
+  "created_utc": "2026-12-25T18:14:49.726561+00:00",
   "files": {
     "budget.json": {
       "bytes": 701,
@@ -10,8 +10,8 @@
       "sha256": "55f730f2fbb8de3e3b7a1be5867956e04019894d0eb3cf203f70e0deba476a00"
     },
     "candidate_pool_index.jsonl": {
-      "bytes": 17408,
-      "sha256": "5b63404973138ad4579d63b8bfbd3e17cf316d87902b3bb5639e69175b166b94"
+      "bytes": 18348,
+      "sha256": "ade3c5f4c4403c125c6c2be0b13244d0919e163264b33dbe92d595b756000f50"
     },
     "candidate_pools/fourier_seed42_epsilon_mixture_r0001.jsonl.gz": {
       "bytes": 169986,
@@ -44,6 +44,22 @@
     "candidate_pools/fourier_seed42_epsilon_mixture_r0008.jsonl.gz": {
       "bytes": 158741,
       "sha256": "ccedd0963565d0266d316fbf7582bda80222d181c1daf1b53627db97b11ab976"
+    },
+    "candidate_pools/fourier_seed42_posterior_information_r0001.jsonl.gz": {
+      "bytes": 174723,
+      "sha256": "1d610451202249c450e15b779b8cf5537f125b3a0dd9e4aafecd155433fd33f6"
+    },
+    "candidate_pools/fourier_seed42_posterior_information_r0002.jsonl.gz": {
+      "bytes": 175735,
+      "sha256": "e90d0aa1b5f38a54377ea5469998ea02ffe8a011c196d1c157e559b7346dd9a7"
+    },
+    "candidate_pools/fourier_seed42_posterior_information_r0003.jsonl.gz": {
+      "bytes": 189398,
+      "sha256": "e2e31469e3999a5755d9afbb880a119b1814250f1391857cc183aec791842704"
+    },
+    "candidate_pools/fourier_seed42_posterior_information_r0004.jsonl.gz": {
+      "bytes": 174074,
+      "sha256": "8c5caaca5865b66a31b82485b124c660dbb1b37a506be25d6083ecbbcabafb0b"
     },
     "candidate_pools/hold_seed42_epsilon_mixture_r0001.jsonl.gz": {
       "bytes": 126938,
@@ -342,8 +358,12 @@
       "sha256": "369167a8b7e5a8b2a5362bad3ac7799c64cdc8c4c8052cd89257e6b93a5d8cae"
     },
     "evaluations.jsonl": {
-      "bytes": 3886671,
-      "sha256": "4843dc2f84710553c9922a54c59f5fc0d0c98001ff9d5e6d641436045e9da971"
+      "bytes": 4177436,
+      "sha256": "66d40b2dbe343c6094f90fc49646b8dc1d2f560b9b1d7bba7fb09be87f745be6"
+    },
+    "frozen_forecasts/fourier_seed42_epsilon_mixture.json": {
+      "bytes": 23120,
+      "sha256": "da07b202f6f057c1bd66d07a54b656277ab30a534316114732e8a645a919e3e6"
     },
     "frozen_forecasts/hold_seed42_epsilon_mixture.json": {
       "bytes": 23095,
@@ -383,31 +403,35 @@
     },
     "latest_verified_publication.json": {
       "bytes": 662,
-      "sha256": "aca6f585e906d68f312d54aa90d46eda2b5e172fddf9090801bc81c0c1aee6ad"
+      "sha256": "3e3486b7663b670e8291a2447e754e6c32f699686d7367fff2df27f5a661e633"
     },
     "manifest.json": {
-      "bytes": 927,
-      "sha256": "6185a761b812068a9c5a6e5c7291b7616971da25116c1953650c5b94d3f0946b"
+      "bytes": 944,
+      "sha256": "9359867f46dc0d52976da4549c13a5840ec41b979dfc47c8ea49a9ee2ea7ef81"
     },
     "mechanisms.json": {
       "bytes": 2307,
       "sha256": "2e5308896ed1220120023f45e8800924d594b840e3624f34770e6c0043489b7e"
     },
     "physical_attempts.jsonl": {
-      "bytes": 49545,
-      "sha256": "3ff05d3f96d45c03c35b3aab38a63ef3a34be8a347bdac7ea3927e7d7950b3de"
+      "bytes": 51795,
+      "sha256": "cc78938751e99727f7061172bd0399cb764a3e1782a6bae04b165cb2c3cc4d37"
     },
     "planned_experiments.jsonl": {
-      "bytes": 1085966,
-      "sha256": "2af18b8aa12b29c4a71c9d8a288132ad91805d3e800516c2bc55aabc3fec6fb8"
+      "bytes": 1155228,
+      "sha256": "dcc382134a2d3a2b9334643af92279e0d93587d5dca6c90af7c64c6b92c8023e"
     },
     "posterior_history.jsonl": {
-      "bytes": 550027,
-      "sha256": "f33f852052f0b4e2c9393ece0c1208e6d0a77deaf31d53f2fd941382bc0b3e57"
+      "bytes": 580855,
+      "sha256": "d72a4a84eeb0acdcd4a5a3f31fcf7d0daa0b234331734467b0877af50b605bf6"
     },
     "posteriors/fourier_seed42_epsilon_mixture.json": {
-      "bytes": 7777,
-      "sha256": "3c6c02775991d008e83f795fd6fdbf10823f6af0902d4d8930713c1baa70357f"
+      "bytes": 7760,
+      "sha256": "4ef6632b10ac3e2cd70938b997dddb3cc5bc27bac1efebaba50476b80028c008"
+    },
+    "posteriors/fourier_seed42_epsilon_mixture_dkl_final.json": {
+      "bytes": 3496,
+      "sha256": "c98f6ba3ec84ce39339ccd2b9da0c1dfcb117642711d62eb5784a6b4db2211d1"
     },
     "posteriors/fourier_seed42_epsilon_mixture_dkl_round001.json": {
       "bytes": 3522,
@@ -440,6 +464,26 @@
     "posteriors/fourier_seed42_epsilon_mixture_dkl_round008.json": {
       "bytes": 3495,
       "sha256": "b8ca5eee57402cd3004adc1b4d068a8b774829fd64152e3b5f3b1175ab330454"
+    },
+    "posteriors/fourier_seed42_posterior_information.json": {
+      "bytes": 7770,
+      "sha256": "284943b3af6655a051098574564b65a571a0829e549ea0d8f264e01e22229e56"
+    },
+    "posteriors/fourier_seed42_posterior_information_dkl_round001.json": {
+      "bytes": 3522,
+      "sha256": "8e4bd819ea34ddee5e4ddc10462ee559cd8b075432f0921c2f7a66e78410a1db"
+    },
+    "posteriors/fourier_seed42_posterior_information_dkl_round002.json": {
+      "bytes": 3499,
+      "sha256": "f3360479f092e64975bb0f98d393057f1253f50cd298fe9a76d177c3127f57c8"
+    },
+    "posteriors/fourier_seed42_posterior_information_dkl_round003.json": {
+      "bytes": 3491,
+      "sha256": "b28fcf81eca996db6f9a860718295d6ebbd7347a6b1ce00c53e030e2a42e7b74"
+    },
+    "posteriors/fourier_seed42_posterior_information_dkl_round004.json": {
+      "bytes": 3497,
+      "sha256": "947e5bcf76d155ddee95d9c983d18aff86727099bc080ebb8a388267d25640ad"
     },
     "posteriors/hold_seed42_epsilon_mixture.json": {
       "bytes": 7796,
@@ -806,8 +850,8 @@
       "sha256": "ba3b677a5f0217a20f76988042b2f1c102ed4f26c8ec1d7a58f940f6a81b4d95"
     },
     "proposals.jsonl": {
-      "bytes": 558317,
-      "sha256": "e3724a66365f61d4a68c5800877ac20e0b1a8d78670f25aea4195cf1cb6da066"
+      "bytes": 589695,
+      "sha256": "6f4eca79cd887014f0f0cc5376becbc794a47d2d38145e6431b5748763834ffa"
     },
     "seed_designs/seed42.json": {
       "bytes": 25339,
@@ -896,6 +940,18 @@
     "traces/fourier_seed42_epsilon_mixture_round008.npz": {
       "bytes": 37470,
       "sha256": "81fdcf7f8640ed4fd086b8a3c8cfe3997abb646e0aa88ce7d7ce0523277b1400"
+    },
+    "traces/fourier_seed42_posterior_information_round001.npz": {
+      "bytes": 33883,
+      "sha256": "34fc8b3b4ac9a143a25f5247fb82ccbb8d6dd9f3247b39b25accb5cb3e156a3b"
+    },
+    "traces/fourier_seed42_posterior_information_round002.npz": {
+      "bytes": 34937,
+      "sha256": "dd593e428fd09bccfcff99d7a529a718f47a242409bdfa9fa5815ab4245d47f4"
+    },
+    "traces/fourier_seed42_posterior_information_round003.npz": {
+      "bytes": 38271,
+      "sha256": "18aca689b460f6e6a41c09a0c3f8aacd341e719e1f3e89d119a7e2458c61a6c8"
     },
     "traces/hold_seed42_epsilon_mixture_initial000.npz": {
       "bytes": 31562,
