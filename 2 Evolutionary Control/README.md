@@ -2,7 +2,9 @@
 
 ## Active notebook
 
-[**Evolutionary_Grammar_Search_V3.ipynb**](Evolutionary_Grammar_Search_V3.ipynb) is self-contained. Open in Jupyter or Colab, set the first cell to LIGHT or FULL, and run all cells. It generates all proposals and initial anchors from scratch. The notebook uses the tested V2 DFN/OKane2022 isothermal plating model; results are computational, not experimentally validated charging prescriptions.
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/2%20Evolutionary%20Control/Evolutionary_Grammar_Search_V3.ipynb)
+
+[**Evolutionary_Grammar_Search_V3.ipynb**](Evolutionary_Grammar_Search_V3.ipynb) is self-contained. Open directly in Google Colab using the badge, or in Jupyter. Set the first cell to LIGHT or FULL, and run all cells. It generates all proposals and initial anchors from scratch. The notebook uses the tested V2 DFN/OKane2022 isothermal plating model; results are computational, not experimentally validated charging prescriptions.
 
 ### What changed
 
@@ -29,7 +31,14 @@ Tested in Python 3.12 with PyBaMM 26.3.0 / pybammsolvers 0.6.0 / CasADi 3.7.2 / 
 
 ### Output and publication
 
-Results are written to a unique local `results_v3/<run_id>/` directory. If a GitHub runtime secret `GITHUB_TOKEN` (Contents write) is configured, AUTO mode preflights and publishes to [results_v3](results_v3/). Otherwise the ZIP remains locally available. Use the notebook's retry cell for publication without reevaluation. The active notebook includes grammar, physics, GFlowNet, search, reporting, export, orchestration and validation source in readable cells.
+Results are written to a unique local `results_v3/<run_id>/` directory.
+
+1. In Colab's **Secrets** sidebar (key icon), add `GITHUB_TOKEN` with notebook access enabled. Create a GitHub fine-grained token for this repository with **Contents: Read and write**. Never put credentials in cells, URLs, or output.
+2. Keep `GITHUB_MODE = "required"` (the default), and select LIGHT or FULL. A small test commit verifies write access before any physical simulator calls.
+3. With `GITHUB_CHECKPOINT_EACH_GRAMMAR = True`, the notebook pushes a checkpoint after every completed grammar for each seed. At the end it pushes the full result tree to [results_v3](results_v3/) and verifies the committed manifest. Git transfers are batched and do not force-push.
+4. The notebook displays a commit-specific link and publication receipt. If final publication fails, keep the runtime and use the retry cell; it can also upload an extracted saved ZIP. The download option exports a portable ZIP. A lost Colab runtime may lose work since the most recent successful checkpoint.
+
+The active notebook includes grammar, physics, GFlowNet, search, reporting, export, orchestration and validation source in readable cells. Publication logic is additionally tested against a local bare Git repository, including preflight, checkpoint, final export, split-file cleanup, retry and preservation of unrelated paths. Actual Colab execution and GitHub token permissions must be verified in the user's runtime.
 
 ## Archived notebooks and results
 
