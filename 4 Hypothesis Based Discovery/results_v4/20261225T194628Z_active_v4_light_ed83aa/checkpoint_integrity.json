@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-12-25T19:54:55.105697+00:00",
+  "created_utc": "2026-12-25T19:56:25.517196+00:00",
   "files": {
     "budget.json": {
       "bytes": 701,
@@ -10,8 +10,8 @@
       "sha256": "1567c17ffd3b649f0985c5be7c4405969e8c4e6787c2a61e5b56132881cc4660"
     },
     "candidate_pool_index.jsonl": {
-      "bytes": 5144,
-      "sha256": "8d6ec672924c01117a852481451e6b47842217620267edd8dc5283967a535fe5"
+      "bytes": 6012,
+      "sha256": "0d750b3cb5ca6104cd0262e81714090012c8220e7911ada802329afec21a6bbf"
     },
     "candidate_pools/hold_seed42_epsilon_mixture_r0001.jsonl.gz": {
       "bytes": 147418,
@@ -109,6 +109,22 @@
       "bytes": 1931,
       "sha256": "4dca7624fa06c3c91a81afde8e4f695feeb3ae15b966c5a18cc05175f36317df"
     },
+    "candidate_pools/ramp_seed42_epsilon_mixture_r0001.jsonl.gz": {
+      "bytes": 154741,
+      "sha256": "044c84c6eeef96a236c84898746cb8ac0d32e079371a5121b0c96d7a12d7e716"
+    },
+    "candidate_pools/ramp_seed42_epsilon_mixture_r0002.jsonl.gz": {
+      "bytes": 157467,
+      "sha256": "5c6bdfcb3ad9972ca86ed3bad4a5213bbf05c06280eb554e1173c01661817b53"
+    },
+    "candidate_pools/ramp_seed42_epsilon_mixture_r0003.jsonl.gz": {
+      "bytes": 160715,
+      "sha256": "3ef03c3a9c926d37ca2f200bac18499b8f9395d0b34af0e0aa61f28d365ff7f5"
+    },
+    "candidate_pools/ramp_seed42_epsilon_mixture_r0004.jsonl.gz": {
+      "bytes": 160120,
+      "sha256": "d4393edd5e19b2329e069b1db3332fa4389823860b9c2288de747701feaa243b"
+    },
     "config.json": {
       "bytes": 7313,
       "sha256": "2b1530b9c854bb3a39d8e5c1dfd386bebcabd9207e76ddf1625c1396058b2b12"
@@ -118,8 +134,8 @@
       "sha256": "369167a8b7e5a8b2a5362bad3ac7799c64cdc8c4c8052cd89257e6b93a5d8cae"
     },
     "evaluations.jsonl": {
-      "bytes": 1268323,
-      "sha256": "d44179634781c74bd66330b7fe848eedde2a1dd5c1f6bec3075fda86979c72f5"
+      "bytes": 1582167,
+      "sha256": "57b76030e2a274c0d0c5ffc2ee4035ab71366cd3292be04fe43288522850b886"
     },
     "frozen_forecasts/hold_seed42_epsilon_mixture.json": {
       "bytes": 141828,
@@ -129,17 +145,21 @@
       "bytes": 142222,
       "sha256": "52b397afa45269717c0d1b486c4c493cdb4b6adf5c224bc0043bc6aef5130ff0"
     },
+    "frozen_forecasts/hold_seed42_random.json": {
+      "bytes": 152481,
+      "sha256": "583d1d00446c6e240506cf62d3ded69ecf074f7bee549c953800a10cf76552b8"
+    },
     "functional_parameter_grid.json": {
       "bytes": 102044,
       "sha256": "badf23401b6d38fbd6f2493a7beaf855893f2106a73632ece7c1b6e19109ec87"
     },
     "latest_verified_publication.json": {
       "bytes": 660,
-      "sha256": "f0c36b85289d2bfed7ee6eb78c9695ead3e22f501b63cf232442de1f6de939ae"
+      "sha256": "9726d57701cd556dd77e09c175b8e3174037613360190003e78644b7e6b140eb"
     },
     "manifest.json": {
-      "bytes": 922,
-      "sha256": "09e1cc60312f04b21a52b91ee784fa8ce778684cd69143fad15f08eecada102b"
+      "bytes": 916,
+      "sha256": "578bb8322f427edbdfcc09ad8e9814d146919521da55e07fcd9236800122b7b4"
     },
     "mechanisms.json": {
       "bytes": 2307,
@@ -232,6 +252,22 @@
     "parameter_features/hold_seed42_random_round008.npz": {
       "bytes": 6393,
       "sha256": "06e57aeb6a9a32b9c86415f47b6b15d6c3d474240c03d56c5978e0418fe0544e"
+    },
+    "parameter_features/ramp_seed42_epsilon_mixture_round001.npz": {
+      "bytes": 5553,
+      "sha256": "a60a6aa531d7fbe7d389f1d6dc248e581e314274d0846db551997399fcb81cc3"
+    },
+    "parameter_features/ramp_seed42_epsilon_mixture_round002.npz": {
+      "bytes": 7088,
+      "sha256": "096a28820cfa836aba7488f70d9277dd65b0a4a027012d3e9f96f859f2391966"
+    },
+    "parameter_features/ramp_seed42_epsilon_mixture_round003.npz": {
+      "bytes": 4856,
+      "sha256": "e6510880759d882cb2556b1c45d37406f55358116134e47d392c9192c235ece9"
+    },
+    "parameter_features/ramp_seed42_epsilon_mixture_round004.npz": {
+      "bytes": 6381,
+      "sha256": "f91458fc14e68567277a4121b8fab5d1f4450f636a05506571be1f7e30776d77"
     },
     "parameter_features/shared_seed42_initial000.npz": {
       "bytes": 4589,
@@ -389,17 +425,41 @@
       "bytes": 7929,
       "sha256": "83489a39e6acde7d5aa71c19bda342087f07b045132dbf24d511385c4d9ef9b7"
     },
+    "parameter_posteriors/hold_seed42_random_round0008.npz": {
+      "bytes": 7931,
+      "sha256": "50c8d567b701941c7692cb628fe083886ca21ac29e353d59b83257a725689fbd"
+    },
+    "parameter_posteriors/ramp_seed42_epsilon_mixture_prior.npz": {
+      "bytes": 536,
+      "sha256": "edb3909203a4ecbec28b25ba038b0c3000ecec25d94481efa639124c05089ba3"
+    },
+    "parameter_posteriors/ramp_seed42_epsilon_mixture_round0000.npz": {
+      "bytes": 7888,
+      "sha256": "3e4ca1fe91709a2d61ef602eaf8c3bbae05cc639f1e81608c8f016cc7198789e"
+    },
+    "parameter_posteriors/ramp_seed42_epsilon_mixture_round0001.npz": {
+      "bytes": 7883,
+      "sha256": "ace61f6d3cedca2a76dae47fdc28eed7885c5830727c079d0db07ddadc733590"
+    },
+    "parameter_posteriors/ramp_seed42_epsilon_mixture_round0002.npz": {
+      "bytes": 7907,
+      "sha256": "bf581c836541c0af9fa93b89f278e695b63c7457d0356403d508f02e38cd5771"
+    },
+    "parameter_posteriors/ramp_seed42_epsilon_mixture_round0003.npz": {
+      "bytes": 7896,
+      "sha256": "3d76579f7fc62970740d0e11ddf7733e484b574a0de165748dfa7491e202b361"
+    },
     "physical_attempts.jsonl": {
-      "bytes": 20208,
-      "sha256": "7bc1ef2f28b4de141f041da35da7a7499f319151b230abe6cec73a5b8ec1916e"
+      "bytes": 22272,
+      "sha256": "bc5f21ce2076db94579a99add6ae82ce4601f13977d791037a252ce3c629ce9f"
     },
     "planned_experiments.jsonl": {
-      "bytes": 477994,
-      "sha256": "1a004ee9a4b82488dcb2ad100296b7327fc58fc82fd8b8124b420fa86c528983"
+      "bytes": 570447,
+      "sha256": "b247af58cde3fa766037cdda691ef5919be6a6e1039d115d2ae43dd2da499406"
     },
     "posterior_history.jsonl": {
-      "bytes": 768147,
-      "sha256": "933eb3b30d733bf95aa949b713dd4a2b911c482d99b385a93365e958a1898b65"
+      "bytes": 921598,
+      "sha256": "871933cd3d01f6123c2d1a0455371606d36c4353fc649bbb0ea7b4dea0f4dc32"
     },
     "posteriors/hold_seed42_epsilon_mixture.json": {
       "bytes": 35151,
@@ -482,8 +542,12 @@
       "sha256": "69ce5c31eb0ce5df2cff1cc4dc2fdfdf8572719a44caf7cd6f257c4864b1a7d7"
     },
     "posteriors/hold_seed42_random.json": {
-      "bytes": 41595,
-      "sha256": "5aaab59d10a6a08aa5190fe27b54a56badf052bc81db5f266edb70a0f41d51f5"
+      "bytes": 45118,
+      "sha256": "7c7527d84b67a07ae86bfc2268700ad4bf20e8cadf6b509c4e2953b1288d1cae"
+    },
+    "posteriors/hold_seed42_random_dkl_final.json": {
+      "bytes": 34481,
+      "sha256": "29da919573f55f77457b6390dce5ef6572f248fa229ade91dbb36e3198022a4a"
     },
     "posteriors/hold_seed42_random_dkl_round001.json": {
       "bytes": 34418,
@@ -517,13 +581,33 @@
       "bytes": 31041,
       "sha256": "aabd3f6358beedaf585929c9cf8d79c945b4d549e129d6e7bd8d6af925d358a2"
     },
+    "posteriors/ramp_seed42_epsilon_mixture.json": {
+      "bytes": 48767,
+      "sha256": "320f3da07eed4a0e4580026dde185dcf2888e270b5d68063eb69d767cba68df0"
+    },
+    "posteriors/ramp_seed42_epsilon_mixture_dkl_round001.json": {
+      "bytes": 34416,
+      "sha256": "6ee788dc67e7f1d7e07b4523b53538480e2167b118cff11778499b0fddd04dc1"
+    },
+    "posteriors/ramp_seed42_epsilon_mixture_dkl_round002.json": {
+      "bytes": 32684,
+      "sha256": "a88d28d3a8e9a8dbee6f8603110f1e5f1e7bf7949d7e6d2e7aae4bd0958ef88f"
+    },
+    "posteriors/ramp_seed42_epsilon_mixture_dkl_round003.json": {
+      "bytes": 34408,
+      "sha256": "108e735d16ebafb9c446450e5348917c0187847bbc188e733ec04f2e3865e0a9"
+    },
+    "posteriors/ramp_seed42_epsilon_mixture_dkl_round004.json": {
+      "bytes": 27781,
+      "sha256": "8eefd75bd75f573e5c8fd07eb3f4334b0cf4af039dedf18093b7bfb24915441e"
+    },
     "preflight_receipt.json": {
       "bytes": 574,
       "sha256": "62aadbb192b62cd2e852ee24fe65bd0c8cb7686a2bec2ae914e5f1360c6b3dfe"
     },
     "proposals.jsonl": {
-      "bytes": 205203,
-      "sha256": "6444976237518c56b4582dafa5317121e6b9a4d0aedb467ea92266a6d3af147b"
+      "bytes": 243407,
+      "sha256": "f89315d24d7a6ff9a9e9a8efa3869e31f70569b5ed4a46dcd4db2eb7f2fad42d"
     },
     "seed_designs/seed42.json": {
       "bytes": 25339,
@@ -748,6 +832,22 @@
     "traces/hold_seed42_random_round008.npz": {
       "bytes": 33427,
       "sha256": "3565a08de514ba6e0efbf6744e75558189ec248ffeb55b30b05df2788756b231"
+    },
+    "traces/ramp_seed42_epsilon_mixture_round001.npz": {
+      "bytes": 36306,
+      "sha256": "4bd164b6f1835d9f98f07c791fc7d74e8cd29fb78ec65454f868f70dd2dc6de0"
+    },
+    "traces/ramp_seed42_epsilon_mixture_round002.npz": {
+      "bytes": 36871,
+      "sha256": "5c16555dad449362fd048aa1cd58f2e0ded81cfe00e6116f07308277bdc2cae1"
+    },
+    "traces/ramp_seed42_epsilon_mixture_round003.npz": {
+      "bytes": 37750,
+      "sha256": "45a99361bb1a39eb2e5123acf7b4ab234d57a177bfa8593f54cbbb0b6679202a"
+    },
+    "traces/ramp_seed42_epsilon_mixture_round004.npz": {
+      "bytes": 35479,
+      "sha256": "f9d60f95b19ae549224d12620855debc83b2d7da190b8966fb7a0fbfe6b1181c"
     },
     "validation/mechanism_validation.json": {
       "bytes": 1698,
