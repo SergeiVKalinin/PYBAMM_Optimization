@@ -1,9 +1,13 @@
 {
-  "created_utc": "2026-12-25T17:49:50.762619+00:00",
+  "created_utc": "2026-12-25T17:50:06.184708+00:00",
   "files": {
     "budget.json": {
       "bytes": 701,
       "sha256": "c2d16e8e734e027e232cb9c1e65f9c364c2f11c991ed55b4866a317c886df28b"
+    },
+    "calibration.json": {
+      "bytes": 427,
+      "sha256": "55f730f2fbb8de3e3b7a1be5867956e04019894d0eb3cf203f70e0deba476a00"
     },
     "config.json": {
       "bytes": 4641,
@@ -13,9 +17,33 @@
       "bytes": 328,
       "sha256": "369167a8b7e5a8b2a5362bad3ac7799c64cdc8c4c8052cd89257e6b93a5d8cae"
     },
+    "evaluations.jsonl": {
+      "bytes": 46854,
+      "sha256": "a48d74ccb9299a5bccf7f8780b45cc85f6ec081c1f291182c6de39d92050937e"
+    },
     "manifest.json": {
-      "bytes": 550,
-      "sha256": "ae8c0561b9cd6013cb0d01e85123b38615ee8a3740a54e255df390247d81aa2f"
+      "bytes": 682,
+      "sha256": "92d444341dff14ce0503ec83efc78a6ad3b7d21316cfcf0ce8b756559a3db700"
+    },
+    "mechanisms.json": {
+      "bytes": 2307,
+      "sha256": "2e5308896ed1220120023f45e8800924d594b840e3624f34770e6c0043489b7e"
+    },
+    "physical_attempts.jsonl": {
+      "bytes": 1980,
+      "sha256": "22f136fdc275568bc2f127e3d6c84dfc486f0e272e880201280d2afc28bacb91"
+    },
+    "planned_experiments.jsonl": {
+      "bytes": 3485,
+      "sha256": "dc8e66a6ceebdb9bf6c04b8389dfc8ff2f9f5e2aefaa2735ff8bd7482066e426"
+    },
+    "posterior_history.jsonl": {
+      "bytes": 2700,
+      "sha256": "921c08344bf502fd078d16731dabd737d2992483184360a2882d314c281ef72d"
+    },
+    "posteriors/hold_seed42_epsilon_mixture.json": {
+      "bytes": 3460,
+      "sha256": "206d1df4b8a4bee75b067a20c1792a182fada157f2b6e528126a0754a8480d79"
     },
     "preflight_receipt.json": {
       "bytes": 574,
@@ -77,6 +105,22 @@
       "bytes": 1053,
       "sha256": "204fe34e3506b5ad07b42484ccfa09ff180cf698f3e37f2e5f6be0bbe2f39207"
     },
+    "traces/hold_seed42_epsilon_mixture_initial000.npz": {
+      "bytes": 31562,
+      "sha256": "28a79951c3dc88b3280a551191932119d21f6ef8567fedaf2eb594a2f9c3641b"
+    },
+    "traces/hold_seed42_epsilon_mixture_initial001.npz": {
+      "bytes": 31845,
+      "sha256": "2e5ac77067bf8c092c1239b6736737604c88c9a2431fa11a7a1c660e4265ecbc"
+    },
+    "traces/hold_seed42_epsilon_mixture_initial002.npz": {
+      "bytes": 32157,
+      "sha256": "5de8b538ea063e05accc9f48360031298b0acd2b291f124839a128d74ba7a650"
+    },
+    "traces/hold_seed42_epsilon_mixture_initial003.npz": {
+      "bytes": 32088,
+      "sha256": "25a59ba86031e7bc8071f412f8658e1c2ef893cc19ce429e1a443b0bcb16078c"
+    },
     "validation/mechanism_validation.json": {
       "bytes": 605,
       "sha256": "ec8c300305de27e2e41d116eb182f756e73903d64981c624de53f73c15885e5c"
@@ -93,5 +137,5 @@
   "run_id": "20261225T174915Z_active_v3_light_6d9743",
   "schema_version": "active-hypotheses-checkpoint-1",
   "science_signature": "a2843fc2c169f179fab747a5c8806eca9a69e09b5e0e959b3553f4be09bd5831",
-  "status": "prepared"
+  "status": "running"
 }
