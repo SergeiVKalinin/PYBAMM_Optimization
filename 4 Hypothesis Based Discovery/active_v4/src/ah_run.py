@@ -30,9 +30,9 @@ from ah_restore import (write_integrity_manifest, verify_integrity, verify_resum
 
 def make_config(profile="LIGHT", run_id=None):
     profile = str(profile).upper()
-    if profile not in {"LIGHT", "FULL"}:
-        raise ValueError("RUN_PROFILE must be LIGHT or FULL")
-    full = profile == "FULL"
+    if profile not in {"LIGHT", "EXTENDED", "FULL"}:
+        raise ValueError("RUN_PROFILE must be LIGHT, EXTENDED or FULL")
+    full = profile in {"EXTENDED", "FULL"}
     inference = default_inference_config()
     inference.update(damage_scale_mAh=1., feature_scales=[1., 1., .1, .1])
     return {
@@ -61,7 +61,8 @@ def make_config(profile="LIGHT", run_id=None):
             "fourier_harmonics": 4 if full else 2,
             "fourier_amplitude_fraction": .12, "parameter_mutation_fraction": .10,
             "operator_regime": "structural", "enable_global_duration": False},
-        "search": {"initial_size": 32 if full else 16, "rounds": 160 if full else 8,
+        "search": {"initial_size": 32 if full else 16,
+            "rounds": 40 if profile == "EXTENDED" else (160 if full else 8),
             "heldout_size": 48 if full else 16, "batch_size": 1,
             "population_size": 128 if full else 48, "ga_generations": 5 if full else 3,
             "dkl_steps": 80 if full else 40, "dkl_hidden": 32, "dkl_latent": 4,

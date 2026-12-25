@@ -1,0 +1,165 @@
+{
+  "status": "passed",
+  "checked_utc": "2026-12-25T21:14:26.776565+00:00",
+  "baseline_commit": "f7786ca3e490fb0b406e7a0ea283f6c2c05caec4",
+  "scope": "Notebook assembly, embedded-source/configuration checks; no study or physical validation executed",
+  "study_physical_calls_executed": 0,
+  "notebook": "Active_Hypothesis_GA_DKL_v4.ipynb",
+  "notebook_sha256": "1336ff346e1e478088dee8d0554286fa2381c905ce507c05581e9959e855d10c",
+  "notebook_default": "EXTENDED",
+  "notebook_valid": true,
+  "notebook_cell_count": 49,
+  "compiled_code_cell_count": 24,
+  "changed_source_cell_indices": [
+    0,
+    1,
+    4,
+    18,
+    28,
+    34,
+    36,
+    37,
+    39,
+    43,
+    48
+  ],
+  "old_output_cells_cleared": 23,
+  "notebook_runtime_metadata_preserved": true,
+  "notebook_cell_ids_preserved": true,
+  "embedded_module_matches": {
+    "ah_grammar.py": "dfa691b2e90b403b4c3f23b4de9b6c8a330a033149488cf82a7ea22eb3c7af85",
+    "ah_actions.py": "3434cff5612b5522080ed534e3909a497abd42c9784f75e9a58b1990a204fa12",
+    "ah_features.py": "d2ab428398643a3d57e0179565cce64d9b4314e4a6cbc84c7440b387ee30e420",
+    "ah_physics.py": "a998edfb39f209b00a4ae4e74c4f84652494e896058b0a24587436f5f2a66042",
+    "ah_hypotheses.py": "11372d8e9041a3d6be1d4ff0d65e9757fc8765250d409212df84240368729cf2",
+    "ah_parameters.py": "67e421038120631581c74861e0cec4452816d8ecd5d3cadf2f8b296d3a3404bc",
+    "ah_parametric.py": "3f2da311fb5661a059546715833106629a6e9952e9c2959c11446c9cc33ad98c",
+    "ah_parameter_io.py": "9886a67296680c5e24d201e1959cd77a36970c8aa3cf0f2c5301ec5a9717c143",
+    "ah_search.py": "3fe023c744b6e1c324a10e3908527f4fcf5f426f0c8af288b9d59cbd7589e489",
+    "ah_v3_reports.py": "120d5078850270f084a1a0e7d2b5c090a6fd5322ff96c15a5fb4632cbe534330",
+    "ah_reporting.py": "b462528c84822a045f5c93e49c258fec70f30695c6292a51b97facc01aad5cc9",
+    "ah_restore.py": "f0cefcd57884e06c3b24ad9949cad0a53711b78d99d6ff332ec71bc595b14ec7",
+    "ah_github.py": "32132e08d48ebcde8ddf3a9af6ceddc3152fb1c3e0a825aff75d1403922ada83",
+    "ah_validation.py": "8ff7c09e6917c164b16414bb69f269e8e307e86787636305651813df49d5b46f",
+    "ah_run.py": "0c4b3debf1e6a9938d78ebc7381b94c2958d26b7b7ba72504070bc141a26329b"
+  },
+  "embedded_module_comparison": "Exact source match after the existing builder's trailing-blank-line normalization",
+  "changed_source_modules": [
+    "ah_parameters.py",
+    "ah_reporting.py",
+    "ah_run.py",
+    "ah_validation.py"
+  ],
+  "preserved_profiles": {
+    "LIGHT": {
+      "exact_configuration_equal": true,
+      "serialized_configuration_equal": true,
+      "science_signature_equal": true,
+      "budget_equal": true,
+      "prior_config_sha256": "e8942ded810c61277bfd34e47b5ab490e95b371911498a00442479d01172996f"
+    },
+    "FULL": {
+      "exact_configuration_equal": true,
+      "serialized_configuration_equal": true,
+      "science_signature_equal": true,
+      "budget_equal": true,
+      "prior_config_sha256": "a209d11147277333f53363501745ebdcfb619172869fc53b61a4ddec7e4a8120"
+    }
+  },
+  "extended_vs_full_changed_configuration_paths": [
+    "profile",
+    "search.rounds"
+  ],
+  "profiles": {
+    "LIGHT": {
+      "seeds": [
+        42
+      ],
+      "rounds_per_campaign": 8,
+      "prior_nodes_per_hypothesis": 256,
+      "design_nodes_per_hypothesis": 8,
+      "parameter_grid_id": "f75accfe2522935982b8a9044b5a600442f98fd736d879e5cc1e004acaf91123",
+      "science_signature": "c38289547bc3b6ca8e1f291b2fb1ab26ea3f7b8e1609f26f9f8b733d6aeab658",
+      "config_sha256": "e8942ded810c61277bfd34e47b5ab490e95b371911498a00442479d01172996f",
+      "budget": {
+        "campaigns": 12,
+        "initial_per_campaign": 16,
+        "adaptive_per_campaign": 8,
+        "heldout_per_campaign": 16,
+        "shared_initial_physical_calls": 16,
+        "adaptive_physical_attempts": 96,
+        "shared_heldout_physical_calls": 16,
+        "candidate_calls_upper_bound": 128,
+        "planned_candidate_attempts": 128,
+        "logical_campaign_observations": 480,
+        "calibration_calls_per_session": 2,
+        "validation_calls": "Separate smoke/convergence fixtures, not included above",
+        "note": "Initial and reserved programs are physically shared once per seed. Adaptive calls are not reused across policies. Failed attempts consume budget. Recovery retries are counted separately. Seeds are not independent battery cells."
+      }
+    },
+    "EXTENDED": {
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "rounds_per_campaign": 40,
+      "prior_nodes_per_hypothesis": 1024,
+      "design_nodes_per_hypothesis": 16,
+      "parameter_grid_id": "85ba83e6642b0ae15ec3566ffa006ad4d6d1855e402fc78ff22f36d09692b113",
+      "science_signature": "7ea13dd397852e534a902193c1389bfad67a7514aeeb58a4e8f2ddbed70667a1",
+      "config_sha256": "c3dcb00324265bf06ba66c106d5c8b6dd26b0168fc806bf7d4b1399996088439",
+      "budget": {
+        "campaigns": 36,
+        "initial_per_campaign": 32,
+        "adaptive_per_campaign": 40,
+        "heldout_per_campaign": 48,
+        "shared_initial_physical_calls": 96,
+        "adaptive_physical_attempts": 1440,
+        "shared_heldout_physical_calls": 144,
+        "candidate_calls_upper_bound": 1680,
+        "planned_candidate_attempts": 1680,
+        "logical_campaign_observations": 4320,
+        "calibration_calls_per_session": 2,
+        "validation_calls": "Separate smoke/convergence fixtures, not included above",
+        "note": "Initial and reserved programs are physically shared once per seed. Adaptive calls are not reused across policies. Failed attempts consume budget. Recovery retries are counted separately. Seeds are not independent battery cells."
+      }
+    },
+    "FULL": {
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "rounds_per_campaign": 160,
+      "prior_nodes_per_hypothesis": 1024,
+      "design_nodes_per_hypothesis": 16,
+      "parameter_grid_id": "85ba83e6642b0ae15ec3566ffa006ad4d6d1855e402fc78ff22f36d09692b113",
+      "science_signature": "9030928f5e0c303cd2d516dcd3edfccf852f87e7370451c839f28b94cb805057",
+      "config_sha256": "a209d11147277333f53363501745ebdcfb619172869fc53b61a4ddec7e4a8120",
+      "budget": {
+        "campaigns": 36,
+        "initial_per_campaign": 32,
+        "adaptive_per_campaign": 160,
+        "heldout_per_campaign": 48,
+        "shared_initial_physical_calls": 96,
+        "adaptive_physical_attempts": 5760,
+        "shared_heldout_physical_calls": 144,
+        "candidate_calls_upper_bound": 6000,
+        "planned_candidate_attempts": 6000,
+        "logical_campaign_observations": 8640,
+        "calibration_calls_per_session": 2,
+        "validation_calls": "Separate smoke/convergence fixtures, not included above",
+        "note": "Initial and reserved programs are physically shared once per seed. Adaptive calls are not reused across policies. Failed attempts consume budget. Recovery retries are counted separately. Seeds are not independent battery cells."
+      }
+    }
+  },
+  "unit_test_log": "extended_profile_unit_tests.log",
+  "unit_tests": {
+    "status": "passed",
+    "count": 63,
+    "seconds": 15.052,
+    "log": "extended_profile_unit_tests.log",
+    "log_sha256": "ed8998230308c6798484362a6ed23a78a7e3a716dac1741d589985e6e03cb11b"
+  }
+}

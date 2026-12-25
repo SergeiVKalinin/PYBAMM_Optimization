@@ -21,15 +21,15 @@ md(f'''# Active hypothesis discovery V4 — epsilon-mixture design
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)]({COLAB})
 
-**Self-contained: open in Colab, configure LIGHT or FULL, then Run all.** A genetic algorithm uses the new waveform algebra with exact segment restriction, while joint deep kernel learning forecasts the electrical descriptors. Global information under epsilon-mixture design weights selects one waveform per physical round. Every eligible observation updates the internal numerical parameters and scientific evidence of all four hypothesis families.
+**Self-contained: open in Colab, choose LIGHT, EXTENDED or FULL, then Run all.** A genetic algorithm uses the new waveform algebra with exact segment restriction, while joint deep kernel learning forecasts the electrical descriptors. Global information under epsilon-mixture design weights selects one waveform per physical round. Every eligible observation updates the internal numerical parameters and scientific evidence of all four hypothesis families.
 
-The default is **LIGHT**, with **epsilon = 0.20**. V4 learns onset/zero voltages, rate scales, the charge threshold and the memory time within the four functional families. All physical budgets and waveform/search settings are retained from V3. LIGHT retains the agreed 8 adaptive rounds per campaign. **FULL now has 160 physical rounds per campaign**, twice the originally proposed 80. The inner GA still has five offspring generations per FULL round. With all four grammars, three policies and three seeds, FULL requests **6,000 candidate experiments**; LIGHT requests **128**. Shared initialization and reserved tests are counted once per seed. Validation and calibration are additional and separately recorded.
+The default is **EXTENDED**, with **40 adaptive experimental generations per campaign, three seeds and epsilon = 0.20**. It uses FULL-quality waveform, search, parameter-integration and validation settings and requests **1,680 candidate experiments** across all four grammars and three policies. **LIGHT remains 8 generations / one seed / 128 attempts; FULL remains 160 generations / three seeds / 6,000 attempts.** V4 learns onset/zero voltages, rate scales, the charge threshold and the memory time within the four functional families. Parameter priors, physical settings and selection rules are unchanged. EXTENDED and FULL use five inner-GA offspring generations per selected physical waveform. Shared initialization and reserved tests are counted once per seed. Validation and calibration are additional and separately recorded.
 
 The comparison policies are epsilon-mixture information, posterior information (epsilon zero), and independent admissible random selection. There is no pairwise scheduling and no charging-optimization control campaign.
 
 ## Run
 
-1. Choose `RUN_PROFILE = "LIGHT"` initially. After checking it, change only that setting to `"FULL"` for the larger study (`"HEAVY"` is accepted as an alias).
+1. Keep `RUN_PROFILE = "EXTENDED"` for the 40-generation, three-seed study. Choose `"LIGHT"` for a short check or `"FULL"` for the unchanged 160-generation study (`"HEAVY"` remains an alias for FULL).
 2. In Colab's **Secrets** sidebar, add `GITHUB_TOKEN` and enable notebook access. Use a fine-grained token for this repository with **Contents: Read and write**. Keep credentials out of notebook cells and outputs.
 3. Keep `GITHUB_MODE = "required"` to verify publication access before physical evaluations.
 4. Select **Runtime → Run all**. The final cells show commit-specific results and a portable ZIP.
@@ -38,11 +38,11 @@ The comparison policies are epsilon-mixture information, posterior information (
 These are deterministic DFN simulations and comparisons of approximate electrical damage laws. Scientific probabilities, design weights, and physical deposition measurements are reported separately.''')
 
 code('''# USER SETTINGS
-RUN_PROFILE = "LIGHT"                  # "LIGHT", "FULL"; "HEAVY" aliases FULL
+RUN_PROFILE = "EXTENDED"               # "LIGHT", "EXTENDED", "FULL"; "HEAVY" aliases FULL
 DESIGN_EPSILON = 0.20
 GRAMMARS = ["hold", "ramp", "lagrange", "fourier"]
 RUN_COMPARISONS = True                  # False runs only epsilon-mixture selection
-SEEDS = None                            # None: LIGHT [42], FULL [42, 123, 2026]
+SEEDS = None                            # None: LIGHT [42]; EXTENDED/FULL [42, 123, 2026]
 GITHUB_MODE = "required"                # required / auto / off
 GITHUB_REPOSITORY = "SergeiVKalinin/PYBAMM_Optimization"
 GITHUB_BRANCH = "main"
@@ -61,7 +61,7 @@ os.environ["OMP_NUM_THREADS"] = "1"
 os.environ["MKL_NUM_THREADS"] = "1"
 RUN_PROFILE = RUN_PROFILE.upper()
 if RUN_PROFILE == "HEAVY": RUN_PROFILE = "FULL"
-if RUN_PROFILE not in {"LIGHT", "FULL"}: raise ValueError("Choose LIGHT or FULL")
+if RUN_PROFILE not in {"LIGHT", "EXTENDED", "FULL"}: raise ValueError("Choose LIGHT, EXTENDED or FULL")
 if RESUME_RUN_DIR and RESUME_GITHUB_URL: raise ValueError("Choose one resume location")
 print("Profile:", RUN_PROFILE, "| Design epsilon:", DESIGN_EPSILON)''')
 
@@ -108,9 +108,9 @@ For each predicted electrical-feature vector, the design predictive density is \
 
 The working models use \(y=\log(1+D/(1\,\mathrm{mAh}))\), one positive slope on \(\log(1+F_h[\theta_h]/s_h)\), and zero intercept. The four fixed scales are [1 mAh, 1 mAh, 0.1, 0.1]. Unlike V3, the charge gate, voltage onsets, memory time and selected rate coefficients have within-family posterior distributions. The same declared priors are used in every policy. The Gaussian discrepancy is a working model, not measured cell-population noise.
 
-The positive-slope calibration/discrepancy distribution is integrated analytically conditional on each parameter node. A deterministic scrambled-Sobol prior grid integrates the internal parameters: **256 nodes per family in LIGHT and 1,024 in FULL**. Every eligible unique observation updates all nodes; model evidence averages their likelihoods under the declared prior. Parameter estimates are posterior summaries, not plug-in replacements for model evidence. Inspect the saved effective sample sizes, dominant weights and prior-boundary mass for insufficient grid resolution.
+The positive-slope calibration/discrepancy distribution is integrated analytically conditional on each parameter node. A deterministic scrambled-Sobol prior grid integrates the internal parameters: **256 nodes per family in LIGHT and 1,024 in EXTENDED/FULL**. Every eligible unique observation updates all nodes; model evidence averages their likelihoods under the declared prior. Parameter estimates are posterior summaries, not plug-in replacements for model evidence. Inspect the saved effective sample sizes, dominant weights and prior-boundary mass for insufficient grid resolution.
 
-The DKL surrogate forecasts the frozen reference descriptors and functionals evaluated at **8 posterior representative nodes per family in LIGHT / 16 in FULL**. These representatives are fixed during an inner GA and used only to approximate the parameter-marginal predictive distribution for acquisition. Actual evidence and reserved predictive assessment use the full grid. A new observation is first evaluated against the complete parameter grid, then both the within-family posterior and family probabilities update before the next round.
+The DKL surrogate forecasts the frozen reference descriptors and functionals evaluated at **8 posterior representative nodes per family in LIGHT / 16 in EXTENDED/FULL**. These representatives are fixed during an inner GA and used only to approximate the parameter-marginal predictive distribution for acquisition. Actual evidence and reserved predictive assessment use the full grid. A new observation is first evaluated against the complete parameter grid, then both the within-family posterior and family probabilities update before the next round.
 
 ### Declared internal parameters
 
@@ -161,9 +161,11 @@ md('''## 4. Resolve the profile and verify publication access
 
 LIGHT: 16 shared initial probes + 4 grammars × 3 policies × 8 rounds + 16 reserved probes = **128**.
 
+EXTENDED (default): 3 seeds × [32 shared initial probes + 4 grammars × 3 policies × **40** rounds + 48 reserved probes] = **1,680**.
+
 FULL: 3 seeds × [32 shared initial probes + 4 grammars × 3 policies × **160** rounds + 48 reserved probes] = **6,000**.
 
-| Search or waveform setting | LIGHT | FULL |
+| Search or waveform setting | LIGHT | EXTENDED / FULL |
 | --- | ---: | ---: |
 | GA population / offspring generations per round | 48 / 3 | 128 / 5 |
 | DKL training steps / encoder samples per segment | 40 / 32 | 80 / 64 |
@@ -174,7 +176,7 @@ FULL: 3 seeds × [32 shared initial probes + 4 grammars × 3 policies × **160**
 | Fourier harmonics / shape coefficients | 2 / 6 | 4 / 10 |
 | Maximum segments / minimum proposal duration | 8 / 60 s | 8 / 60 s |
 
-The adaptive portion is doubled from 2,880 to 5,760 attempts. Initialization and reserved tests retain their sizes. Calibration and validation calls are additional. Reducing grammars, seeds or comparison policies changes the budget shown below. Physical failures consume a round. Random-policy selection is independent of the information scores.
+EXTENDED uses 1,440 adaptive attempts plus 96 shared initial and 144 shared reserved attempts. FULL retains its 5,760 adaptive attempts and the same initialization/reserved sizes. The two profiles share all numerical and physical settings; their adaptive-generation budgets differ. Calibration and validation calls are additional. Reducing grammars, seeds or comparison policies changes the budget shown below. Physical failures consume a round. Random-policy selection is independent of the information scores.
 
 Before any reserved outcomes are exposed, all campaign models and prospective forecasts for the corresponding seed are frozen. Shared observations are reused by identity; they are not multiplied into pooled evidence.''')
 code('''from ah_run import make_config, validate_config, budget_summary, prepare_run, execute_study
@@ -235,7 +237,7 @@ md('''## 5. Validate before research execution
 
 The algebra tests exercise **both LIGHT and FULL orders**, including causal identity and exact Fourier restriction. The inference checks distinguish scientific and design weights. Additional V4 checks use electrical trajectories to confirm updating of internal thresholds/times and separation of within-family evidence from acquisition compression. Synthetic recovery uses an abstract, independently varied feature oracle and five planted cases (four hypotheses plus a missing law); its feature combinations are not asserted to be physically realizable and it makes no DKL-accuracy claim.
 
-Physical smoke checks use FULL coefficient orders and the same physical resolution as the study. Their solver calls are saved separately from the 128/6,000 campaign budget. On resume, prior validation results are preserved and these extra evaluations are skipped.''')
+Physical smoke checks use FULL coefficient orders and the same physical resolution as the study. Their solver calls are saved separately from the 128/1,680/6,000 campaign budget. On resume, prior validation results are preserved and these extra evaluations are skipped.''')
 code('''from ah_validation import algebra_checks, inference_checks, synthetic_recovery, physical_checks
 from ah_parametric import parameter_learning_checks
 VALIDATION = {}
@@ -271,7 +273,7 @@ if RESULT["publication"].get("results_url"):
 
 md('''## 7. Inspect the learning path and physical results
 
-The scientific probability and design-weight panels are separate. The parameter figures show posterior means and 95% credible intervals for the internal coefficients, including onset voltage, charge gate and memory time, from one **experimental generation** to the next. One experimental generation selects and evaluates one waveform. Parameters stay frozen during the three LIGHT or five FULL inner-GA offspring generations, then update after an eligible physical observation. Generation 0 follows shared initialization. Their bands are conditional within-family uncertainty; they are not variability pooled across search seeds. Design information is not reported as realized scientific information. The curves summarize independent search seeds; they are not pooled Bayesian probabilities.
+The scientific probability and design-weight panels are separate. The parameter figures show posterior means and 95% credible intervals for the internal coefficients, including onset voltage, charge gate and memory time, from one **experimental generation** to the next. One experimental generation selects and evaluates one waveform. Parameters stay frozen during the three LIGHT or five EXTENDED/FULL inner-GA offspring generations, then update after an eligible physical observation. Generation 0 follows shared initialization. Their bands are conditional within-family uncertainty; they are not variability pooled across search seeds. Design information is not reported as realized scientific information. The curves summarize independent search seeds; they are not pooled Bayesian probabilities.
 
 The fixed-time physical front compares SOC and deposition at **600 s**, using learning observations only. Reserved outcomes never enter the reported learning front. Counts and coefficient capacities describe waveform complexity, but do not penalize it in the selection objective.''')
 code('''figure_dir=RUN_DIR/"figures"/"discovery_v4"
@@ -326,7 +328,7 @@ if DOWNLOAD_ZIP:
 
 md('''## Interpretation
 
-LIGHT checks the mechanism and connected execution, not a physical winner. FULL compares selected policies and independently reserved predictions. A high posterior weight establishes only relative support within the declared bank. The report may conclude that no candidate is adequate or that eligible validation coverage is insufficient. A concentrated posterior on a few parameter nodes can also reveal inadequate numerical resolution; inspect the parameter diagnostics before interpreting a narrow interval.
+LIGHT checks the mechanism and connected execution, not a physical winner. EXTENDED and FULL compare selected policies and independently reserved predictions at their declared 40- and 160-generation budgets. A high posterior weight establishes only relative support within the declared bank. The report may conclude that no candidate is adequate or that eligible validation coverage is insufficient. A concentrated posterior on a few parameter nodes can also reveal inadequate numerical resolution; inspect the parameter diagnostics before interpreting a narrow interval.
 
 The baseline with epsilon zero uses the same numerical information threshold and declared coverage fallback. The random baseline selects independently of predicted information. Search seeds quantify algorithmic variability, not independent cell replicates. Prospective DKL forecasts and hypothesis calibration are assessed separately.
 

@@ -15,25 +15,34 @@ scientific model probabilities. The next waveform is selected using predictions
 marginalized over the current parameter uncertainty.
 
 The waveform algebra, physical model, GA controls, joint DKL architecture,
-comparison policies, physical budgets, epsilon mixture, and GitHub workflow are
-retained. DKL has parameter-dependent response channels so variable thresholds
-and memory times participate in prospective selection, not only retrospective
-fitting. The default design weights remain `q = 0.8 p + 0.05` for each of four
+comparison policies, epsilon mixture, and GitHub workflow are retained. LIGHT
+and FULL retain their physical budgets. The new default, **EXTENDED**, uses
+**40 adaptive experimental generations per campaign and three search seeds**,
+with the same waveform, search, inference, adequacy, validation, and checkpoint
+settings as FULL. DKL has parameter-dependent response channels so variable
+thresholds and memory times participate in prospective selection, not only
+retrospective fitting. The default design weights remain `q = 0.8 p + 0.05` for each of four
 families. They guide acquisition without altering scientific posterior weights.
 
-| Default profile | LIGHT | FULL |
-| --- | ---: | ---: |
-| Search seeds | 1 | 3 |
-| Grammar families | 4 | 4 |
-| Policies | 3 | 3 |
-| Shared initial probes per seed | 16 | 32 |
-| Adaptive experimental generations per campaign | 8 | **160** |
-| Shared reserved probes per seed | 16 | 48 |
-| Inner GA population | 48 | 128 |
-| Inner GA offspring generations per experiment | 3 | 5 |
-| Total physical candidate attempts | **128** | **6,000** |
-| Prior quadrature nodes per functional family | 256 | 1,024 |
-| Posterior representatives per family for acquisition | 8 | 16 |
+| Profile | LIGHT | EXTENDED (default) | FULL |
+| --- | ---: | ---: | ---: |
+| Search seeds | 1 | 3 | 3 |
+| Grammar families | 4 | 4 | 4 |
+| Policies | 3 | 3 | 3 |
+| Campaigns | 12 | 36 | 36 |
+| Shared initial probes per seed | 16 | 32 | 32 |
+| Adaptive experimental generations per campaign | 8 | **40** | **160** |
+| Shared reserved probes per seed | 16 | 48 | 48 |
+| Inner GA population | 48 | 128 | 128 |
+| Inner GA offspring generations per experiment | 3 | 5 | 5 |
+| Total physical candidate attempts | **128** | **1,680** | **6,000** |
+| Prior quadrature nodes per functional family | 256 | 1,024 | 1,024 |
+| Posterior representatives per family for acquisition | 8 | 16 | 16 |
+
+EXTENDED requests `3 × (32 + 4 × 3 × 40 + 48) = 1,680` physical candidate
+attempts: 96 shared initial probes, 1,440 adaptive attempts, and 144 shared
+reserved probes. Its 36 campaigns have 4,320 logical observation records because
+initial and reserved observations are reused by identity within each seed.
 
 The extra numerical integration settings are computational inference settings,
 not extra physical experiments. The fixed Sobol support approximates the
@@ -42,12 +51,19 @@ boundary mass so sparse support is visible. Unit references and functional
 structure (for example squared current) remain fixed. Calibration and physical
 validation calls are additional and separately recorded.
 
-Choose `RUN_PROFILE = "LIGHT"` first, then `"FULL"` (`"HEAVY"` is an alias).
+Keep `RUN_PROFILE = "EXTENDED"` for the default 40-generation study. Choose
+`"LIGHT"` for the shorter implementation check, or `"FULL"` for 160 adaptive
+generations per campaign (`"HEAVY"` remains an alias for FULL).
 Set the Colab secret `GITHUB_TOKEN` with repository Contents read/write access,
 leave `GITHUB_MODE = "required"`, and choose **Runtime → Run all**. Priors are
 printed before any scientific observations and can be edited in the explicit
 functional-parameter override cell. Resume requires the same scientific settings
 and source revision; publication retries do not repeat experiments.
+
+The profile update checks configuration and notebook consistency. The new
+1,680-attempt EXTENDED study has not been executed as part of this update;
+[validation records](validation_v4/) distinguish these checks from the earlier
+completed LIGHT implementation run.
 
 ### Parameter evolution and saved outputs
 

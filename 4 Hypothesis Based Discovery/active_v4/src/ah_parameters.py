@@ -28,7 +28,7 @@ def _prior(name, bounds, distribution, unit):
 
 
 def default_parameter_config(profile="LIGHT"):
-    full = str(profile).upper() == "FULL"
+    full = str(profile).upper() in {"EXTENDED", "FULL"}
     return {
         "enabled": True,
         "method": "fixed_scrambled_Sobol_prior_quadrature",

@@ -154,7 +154,7 @@ class RunContractTests(unittest.TestCase):
         self.temporary.cleanup()
 
     def test_authorized_defaults_and_exact_shared_designs(self):
-        for profile, total, logical, rounds in (("LIGHT", 128, 480, 8), ("FULL", 6000, 8640, 160)):
+        for profile, total, logical, rounds in (("LIGHT", 128, 480, 8), ("EXTENDED", 1680, 4320, 40), ("FULL", 6000, 8640, 160)):
             cfg = run.validate_config(run.make_config(profile))
             budget = run.budget_summary(cfg)
             assert budget["planned_candidate_attempts"] == total

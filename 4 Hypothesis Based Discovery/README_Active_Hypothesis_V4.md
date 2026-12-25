@@ -7,35 +7,43 @@ The self-contained notebook combines the new waveform algebra, a genetic algorit
 ## Run
 
 1. Open the notebook using the Colab badge.
-2. Start with `RUN_PROFILE = "LIGHT"`; use `"FULL"` for the research budget. `"HEAVY"` aliases FULL.
+2. Keep the default `RUN_PROFILE = "EXTENDED"` for 40 adaptive generations per campaign with three search seeds. Choose `"LIGHT"` for the shorter implementation check or `"FULL"` for 160 adaptive generations. `"HEAVY"` remains an alias for FULL.
 3. Add a Colab secret named `GITHUB_TOKEN`, grant this notebook access, and give the token Contents read/write permission for `SergeiVKalinin/PYBAMM_Optimization`.
 4. Select **Runtime → Run all**. CPU execution is supported.
 5. Results are saved in `4 Hypothesis Based Discovery/results_v4/<run_id>`. The final cell displays the verified commit-specific results link and a portable ZIP.
 
 `GITHUB_MODE = "required"` verifies write access before validation and research simulations. Completed observations are written locally immediately. Periodic remote checkpoints, seed completion, and final publication preserve the available run. A transient checkpoint publication failure is recorded and retried without changing the scientific observations.
 
-## LIGHT and FULL
+## LIGHT, EXTENDED, and FULL
 
-| Setting | LIGHT | FULL |
-| --- | ---: | ---: |
-| Independent search seeds | 1: 42 | 3: 42, 123, 2026 |
-| Waveform families | 4 | 4 |
-| Selection policies | 3 | 3 |
-| Shared initial experiments per seed | 16 | 32 |
-| Sequential adaptive rounds per campaign | 8 | **160** |
-| Shared reserved experiments per seed | 16 | 48 |
-| Planned physical candidate attempts | **128** | **6,000** |
-| GA population | 48 | 128 |
-| Inner GA offspring generations per round | 3 | 5 |
-| Joint DKL training steps per fit | 40 | 80 |
-| Encoder samples per retained segment | 32 | 64 |
-| Correlated feature draws per candidate | 4 | 8 |
-| Total predictive-mixture samples per feature draw | 48 | 96 |
-| Finalists / independent reranking samples | 3 / 96 | 5 / 384 |
-| Lagrange degree / coefficients per segment | 3 / 4 | 5 / 6 |
-| Fourier harmonics / shape coefficients per segment | 2 / 6 | 4 / 10 |
+**EXTENDED is the default.** It uses FULL's waveform, search, inference, adequacy, validation, reporting, and checkpoint settings, with **40 adaptive experimental generations per campaign**. The search seeds remain **42, 123, and 2026**. LIGHT and FULL retain their existing settings and budgets.
 
-The FULL adaptive budget is doubled by increasing the **outer experimental rounds from 80 to 160**. Its inner five-generation GA is unchanged. The adaptive calls increase from 2,880 to 5,760; initialization and reserved tests keep their sizes. Thus the complete FULL budget is `3 × (32 + 4 × 3 × 160 + 48) = 6,000`. Calibration and optional validation are additional and separately recorded. A failed physical attempt consumes its round.
+| Setting | LIGHT | EXTENDED (default) | FULL |
+| --- | ---: | ---: | ---: |
+| Independent search seeds | 1: 42 | 3: 42, 123, 2026 | 3: 42, 123, 2026 |
+| Waveform families | 4 | 4 | 4 |
+| Selection policies | 3 | 3 | 3 |
+| Campaigns | 12 | 36 | 36 |
+| Shared initial experiments per seed | 16 | 32 | 32 |
+| Sequential adaptive rounds per campaign | 8 | **40** | **160** |
+| Shared reserved experiments per seed | 16 | 48 | 48 |
+| Planned physical candidate attempts | **128** | **1,680** | **6,000** |
+| Logical campaign observations | 480 | 4,320 | 8,640 |
+| GA population | 48 | 128 | 128 |
+| Inner GA offspring generations per round | 3 | 5 | 5 |
+| Joint DKL training steps per fit | 40 | 80 | 80 |
+| Encoder samples per retained segment | 32 | 64 | 64 |
+| Correlated feature draws per candidate | 4 | 8 | 8 |
+| Total predictive-mixture samples per feature draw | 48 | 96 | 96 |
+| Finalists / independent reranking samples | 3 / 96 | 5 / 384 | 5 / 384 |
+| Prior quadrature nodes per functional family | 256 | 1,024 | 1,024 |
+| Posterior representatives per family for acquisition | 8 | 16 | 16 |
+| Lagrange degree / coefficients per segment | 3 / 4 | 5 / 6 | 5 / 6 |
+| Fourier harmonics / shape coefficients per segment | 2 / 6 | 4 / 10 | 4 / 10 |
+
+The EXTENDED physical budget is `3 × (32 + 4 × 3 × 40 + 48) = 1,680`: 96 shared initial probes, 1,440 adaptive attempts, and 144 shared reserved probes. The complete FULL budget remains `3 × (32 + 4 × 3 × 160 + 48) = 6,000`, including 5,760 adaptive attempts. Both use five inner GA offspring generations per physical round. Calibration and optional validation are additional and separately recorded. A failed physical attempt consumes its round.
+
+EXTENDED also uses FULL's validation defaults: 10 synthetic feature-oracle seeds, 40 synthetic rounds, and 128 synthetic candidates per seed; its held-out assessment uses 2,048 predictive draws per model. The five physical smoke probes use the same FULL coefficient orders in every profile. These validation calls are separate from the campaign budget.
 
 Initial and reserved observations are physically evaluated once per seed and reused by identity in each campaign. Adaptive experiments are independent across campaigns. The journal distinguishes actual simulations from logical reuse. Reducing `GRAMMARS`, `SEEDS`, or `RUN_COMPARISONS` changes the displayed budget.
 
@@ -75,9 +83,9 @@ C008 zeros are polynomial zeros, not hard activation thresholds. The 5 A and 0.2
 
 ### Numerical inference and DKL integration
 
-LIGHT uses 256 deterministic scrambled-Sobol prior nodes per hypothesis; FULL uses 1,024. The likelihood integrates the positive-slope normal–inverse-gamma calibration analytically at each internal-parameter node. Within-family evidence then averages over the complete declared prior grid. Every new eligible observation changes the parameter weights and the relative probabilities of the four families.
+LIGHT uses 256 deterministic scrambled-Sobol prior nodes per hypothesis; EXTENDED and FULL use 1,024. The likelihood integrates the positive-slope normal–inverse-gamma calibration analytically at each internal-parameter node. Within-family evidence then averages over the complete declared prior grid. Every new eligible observation changes the parameter weights and the relative probabilities of the four families.
 
-The DKL response model forecasts the original four frozen reference descriptors plus functionals at 8 posterior representative nodes per family in LIGHT / 16 in FULL. The representatives are fixed throughout one inner GA and finalist reranking, and updated before the next experimental round. They approximate parameter marginalization for acquisition only. The complete prior grid is used for scientific evidence and reserved prediction checks. The exact parameter-feature tensors are evaluated from the realized voltage/current prefix and stored in compressed files; parameter posteriors do not use DKL predictions as observed evidence.
+The DKL response model forecasts the original four frozen reference descriptors plus functionals at 8 posterior representative nodes per family in LIGHT and 16 in EXTENDED or FULL. The representatives are fixed throughout one inner GA and finalist reranking, and updated before the next experimental round. They approximate parameter marginalization for acquisition only. The complete prior grid is used for scientific evidence and reserved prediction checks. The exact parameter-feature tensors are evaluated from the realized voltage/current prefix and stored in compressed files; parameter posteriors do not use DKL predictions as observed evidence.
 
 This is finite numerical integration, not an exact continuous posterior. Saved effective sample size, maximum node weight, prior-boundary mass and resolution warnings indicate when the grid or declared support needs review. Increasing physical rounds does not automatically increase grid resolution. Parameter means are summaries; substituting a posterior mean threshold into the evidence would be a different model and is not done here.
 
@@ -119,7 +127,7 @@ Only a completed eligible probe contributes a scientific likelihood, once per un
 
 The final notebook gallery automatically shows every learned internal parameter in four hypothesis-specific figures, overlaying the four waveform-family campaigns for the default epsilon-mixture policy and first search seed. It also shows calibration-slope and discrepancy-variance trajectories. Per-campaign plots and corresponding figures for all comparison policies/seeds are saved even when the compact default gallery is selected; `DISPLAY_ALL_FIGURES=True` displays everything.
 
-The horizontal axis is **Experimental generation (one evaluated waveform)**. Generation 0 follows shared initialization; generations 1 onward are successive selected waveform evaluations. The inner GA's 3 LIGHT / 5 FULL offspring generations use a frozen parameter posterior and surrogate. An ineligible physical attempt consumes its experimental generation and leaves the scientific posterior unchanged. No artificial learning trajectory is interpolated within an inner GA.
+The horizontal axis is **Experimental generation (one evaluated waveform)**. Generation 0 follows shared initialization; generations 1 onward are successive selected waveform evaluations. The inner GA uses 3 offspring generations in LIGHT and 5 in EXTENDED or FULL, with a frozen parameter posterior and surrogate. An ineligible physical attempt consumes its experimental generation and leaves the scientific posterior unchanged. No artificial learning trajectory is interpolated within an inner GA.
 
 All parameter-history tables include both `round` and the identical `generation` column. Lines are posterior means; bands are conditional 95% credible intervals. Calibration and discrepancy summaries marginalize over internal functional parameters. Separate search seeds retain separate curves and intervals; they are not pooled as independent battery measurements.
 
@@ -155,6 +163,8 @@ For a resume, retain the recorded Python major/minor and critical package versio
 
 The notebook includes algebra tests at both coefficient orders, causal-identity checks, design/scientific separation tests, synthetic feature-oracle recovery cases, and five physical smoke probes at FULL coefficient orders. Synthetic tests are explicitly not claims that their independent descriptor combinations are physically realizable.
 
-Implementation validation and its exact execution receipt are stored alongside this notebook under `validation_v4`. V4 adds tests that the characteristic thresholds/times learn from electrical trajectories and that posterior compression is confined to acquisition. The legacy fixed-feature oracle remains a separate calibration/information diagnostic. The 6,000-attempt FULL study is intended to be launched by the user after reviewing LIGHT. Search seeds represent algorithmic variability, not independent experimental battery cells.
+The EXTENDED configuration and notebook checks are recorded under `validation_v4` in [extended_profile_check.json](validation_v4/extended_profile_check.json) and [extended_profile_unit_tests.log](validation_v4/extended_profile_unit_tests.log). The new 1,680-attempt EXTENDED study has not been executed as part of this profile update, so these records contain no 40-generation campaign results.
+
+The earlier complete LIGHT implementation validation and its execution receipt remain available in the same directory, associated with notebook revision `582617d`. That run completed 24 executable cells and 128 physical candidate attempts. V4's existing checks cover learning of characteristic thresholds/times from electrical trajectories and restriction of posterior compression to acquisition. The legacy fixed-feature oracle remains a separate calibration/information diagnostic. The 6,000-attempt FULL study was not executed in that validation. Search seeds represent algorithmic variability, not independent experimental battery cells.
 
 Historical V2 notebooks and result folders remain available for comparison. V3 and its results are archived under `Exploratiory/v3_fixed_functional_parameters/`. V4 results use `results_v4` and a separate scientific schema. A V3 checkpoint cannot be resumed as a V4 experiment because the hypothesis families and evidence have changed.

@@ -221,7 +221,7 @@ def heldout_adequacy(journal, cfg):
         from ah_parametric import ParametricHypothesisBank
         from ah_parameter_io import load_parameter_features
 
-    sample_count = 2048 if cfg["profile"] == "FULL" else 1024
+    sample_count = 2048 if cfg["profile"] in {"EXTENDED", "FULL"} else 1024
     interval_level = .90
     result = {
         "scope": "Held out from each campaign's fitted hypotheses; not independent cell-population replicates",

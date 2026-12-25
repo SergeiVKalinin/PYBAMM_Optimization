@@ -81,7 +81,7 @@ def synthetic_recovery(config, output_dir):
     """
     from ah_hypotheses import HypothesisBank, HYPOTHESIS_NAMES
     from ah_reporting import save_json
-    full=config['profile']=='FULL'
+    full=config['profile'] in {'EXTENDED','FULL'}
     repetitions=int(config.get('validation',{}).get('synthetic_seeds',10 if full else 1))
     rounds=int(config.get('validation',{}).get('synthetic_rounds',40 if full else 8))
     candidates=128 if full else 64
