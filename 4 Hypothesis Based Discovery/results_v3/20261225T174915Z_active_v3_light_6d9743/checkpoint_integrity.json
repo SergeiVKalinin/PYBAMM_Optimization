@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-12-25T17:54:31.543385+00:00",
+  "created_utc": "2026-12-25T17:55:03.134528+00:00",
   "files": {
     "budget.json": {
       "bytes": 701,
@@ -10,8 +10,8 @@
       "sha256": "55f730f2fbb8de3e3b7a1be5867956e04019894d0eb3cf203f70e0deba476a00"
     },
     "candidate_pool_index.jsonl": {
-      "bytes": 4356,
-      "sha256": "723b6b3dce698b8773ade489b710030e0b2077a81f7f1181d53b3ac9ff4d1407"
+      "bytes": 5144,
+      "sha256": "8ddf9d1012c17f93d207e9bf864d0991a2a7dd25ab988f67df3bf2d17de5c932"
     },
     "candidate_pools/hold_seed42_epsilon_mixture_r0001.jsonl.gz": {
       "bytes": 126938,
@@ -93,6 +93,22 @@
       "bytes": 1515,
       "sha256": "daeefade5b6f53c176b108090824c30b8a653b952683b6b71b15f2a7eccfe7b7"
     },
+    "candidate_pools/hold_seed42_random_r0005.jsonl.gz": {
+      "bytes": 1651,
+      "sha256": "e39dbe291a1bcf6a59593470e7368669961a39fb35861f5c6d8b906c3d867a29"
+    },
+    "candidate_pools/hold_seed42_random_r0006.jsonl.gz": {
+      "bytes": 1677,
+      "sha256": "8c78ae3cce330783565d1ad7fc77e41f8f819ecbc8973a6948696c93f424e54b"
+    },
+    "candidate_pools/hold_seed42_random_r0007.jsonl.gz": {
+      "bytes": 1493,
+      "sha256": "6def68da4a0b7bac23ad7b2ea822eaa0c7b19b8a5416bc7d64c225781ec20179"
+    },
+    "candidate_pools/hold_seed42_random_r0008.jsonl.gz": {
+      "bytes": 1540,
+      "sha256": "1d18622113f7645935dd88d3f0215862e5c51cbefef17a8c36da054cf78e736d"
+    },
     "config.json": {
       "bytes": 4641,
       "sha256": "027985710abaf3b7f6280c731a4d662102fea8bb9dfab63e5ca459aed3580f79"
@@ -102,8 +118,8 @@
       "sha256": "369167a8b7e5a8b2a5362bad3ac7799c64cdc8c4c8052cd89257e6b93a5d8cae"
     },
     "evaluations.jsonl": {
-      "bytes": 1083377,
-      "sha256": "15da4f9433428c36067d5c692dd3ef268d1a957477461551e758095a8aec94d3"
+      "bytes": 1161549,
+      "sha256": "5e4135de41b2f8cc923818c09357f3648e16eb122955e1fbadf0b73b9cf7db25"
     },
     "frozen_forecasts/hold_seed42_epsilon_mixture.json": {
       "bytes": 23095,
@@ -115,27 +131,27 @@
     },
     "latest_verified_publication.json": {
       "bytes": 660,
-      "sha256": "a5faa4509c9060aa03d711c5cb3593a3f36d5b276718982eded215cef4dbc608"
+      "sha256": "c00fff2476e9c9559f4546726148087907d63ef278ba8c57796cbcf14cc36fbd"
     },
     "manifest.json": {
       "bytes": 922,
-      "sha256": "55fac20cefb4f62a5a366c84aebd1e4bee2e48d427894f40d7558cc146ccc7b9"
+      "sha256": "dfdf1603ab85a56b16522d6de87c43ebb2f72660b5b93f6b19057170d7df54d8"
     },
     "mechanisms.json": {
       "bytes": 2307,
       "sha256": "2e5308896ed1220120023f45e8800924d594b840e3624f34770e6c0043489b7e"
     },
     "physical_attempts.jsonl": {
-      "bytes": 18327,
-      "sha256": "88c1ce7284f2160a81a4d8309510b4ea3815cd9842b8562930c6d9d493790837"
+      "bytes": 20210,
+      "sha256": "495b2865543ff64247121845039abb7f109a4df60f203faac6779a0575ebcf48"
     },
     "planned_experiments.jsonl": {
-      "bytes": 287346,
-      "sha256": "1ee20e317ab20a37de7187022d393dc55fc49cc5755c3e3b71c8984cbcf895be"
+      "bytes": 318925,
+      "sha256": "943ee4ffcd37328cfd48664d0358245b4438dfe55af29749e35319c1ba41d99b"
     },
     "posterior_history.jsonl": {
-      "bytes": 135880,
-      "sha256": "1268f73d1e4503d0ad340b827e6a9ff7f8a546958a2785fddecbe80f6c3ade2a"
+      "bytes": 160715,
+      "sha256": "064490bf6721ca995c0e8bbe8a77d00e9fe6c4c916a77938ee4970e59cf99f11"
     },
     "posteriors/hold_seed42_epsilon_mixture.json": {
       "bytes": 7796,
@@ -218,8 +234,8 @@
       "sha256": "1d6a544920c1d899d613b018eabff8156f15be5d59df03410ceda6be08166da8"
     },
     "posteriors/hold_seed42_random.json": {
-      "bytes": 7759,
-      "sha256": "83e1492519879d4cd4c8e64decaf511ed4b85b2e66b6aaee9159d8f80669b13f"
+      "bytes": 7760,
+      "sha256": "2ab77241dc87b75badac07ddf3c20c94f139372e57c9640f355281c2ecde5ed8"
     },
     "posteriors/hold_seed42_random_dkl_round001.json": {
       "bytes": 3488,
@@ -237,13 +253,29 @@
       "bytes": 3511,
       "sha256": "9d5600d1d3bb261e758254c2b90010fa7aecf40e3e3811be80be3774ce095001"
     },
+    "posteriors/hold_seed42_random_dkl_round005.json": {
+      "bytes": 3520,
+      "sha256": "02e8a6a2244cebd959d3033040c69f11a714c938edfe7a12eaf493ecfc8d09bf"
+    },
+    "posteriors/hold_seed42_random_dkl_round006.json": {
+      "bytes": 3509,
+      "sha256": "b8e29d2f596148efb3ba15f5815be46c3e415fb9160e90f06ab28af818420316"
+    },
+    "posteriors/hold_seed42_random_dkl_round007.json": {
+      "bytes": 3506,
+      "sha256": "48668c8129991e65054162d7fdaf5c155d8f789478c0c46a1e032fbe89c38dd4"
+    },
+    "posteriors/hold_seed42_random_dkl_round008.json": {
+      "bytes": 3500,
+      "sha256": "e3cf0a30944225af1fab9a700fc7962e4d02f0c9dc87cd09343f8fcc34e00e3f"
+    },
     "preflight_receipt.json": {
       "bytes": 574,
       "sha256": "ba3b677a5f0217a20f76988042b2f1c102ed4f26c8ec1d7a58f940f6a81b4d95"
     },
     "proposals.jsonl": {
-      "bytes": 151945,
-      "sha256": "ce13e6e57ce6106f3a8869d730c1613a93b9bdf0a21a65854d0d46900a42fe58"
+      "bytes": 166417,
+      "sha256": "2f7ae1a3b0f5eb7b5c8153a1acc53cdc1286aed48807a9937ac85d3dc0e01f7c"
     },
     "seed_designs/seed42.json": {
       "bytes": 25339,
@@ -440,6 +472,22 @@
     "traces/hold_seed42_random_round004.npz": {
       "bytes": 31607,
       "sha256": "ddd06574063ef3e71806e49152691c80732aefc256a4df8d44c325baae5a29c3"
+    },
+    "traces/hold_seed42_random_round005.npz": {
+      "bytes": 30892,
+      "sha256": "6851ea51424ac5fa7b7f9051dc7ee4e9eeddadefb35d0261da79621251abede0"
+    },
+    "traces/hold_seed42_random_round006.npz": {
+      "bytes": 33812,
+      "sha256": "36130ec46e98064135d01f35d43ff0e8d9f25acd714ddcaa654e8d3e6afe77c0"
+    },
+    "traces/hold_seed42_random_round007.npz": {
+      "bytes": 31853,
+      "sha256": "b44872d8fa6f56805861cc3613219c5cdffd03848189f486eef21d72d627e5eb"
+    },
+    "traces/hold_seed42_random_round008.npz": {
+      "bytes": 33427,
+      "sha256": "3565a08de514ba6e0efbf6744e75558189ec248ffeb55b30b05df2788756b231"
     },
     "validation/mechanism_validation.json": {
       "bytes": 605,
