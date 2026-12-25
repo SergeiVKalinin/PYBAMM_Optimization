@@ -1,0 +1,123 @@
+{
+  "exact_action_roundtrips": 200,
+  "exact_fourier_merge": 50,
+  "maximum_restriction_error": 1.2434497875801753e-14,
+  "operator_coverage": {
+    "fourier": [
+      "levels",
+      "duration",
+      "global_duration",
+      "mode",
+      "insert",
+      "extend",
+      "split",
+      "merge",
+      "delete",
+      "reorder",
+      "phase",
+      "crossover_block",
+      "crossover_within",
+      "crossover_coefficients"
+    ],
+    "hold": [
+      "levels",
+      "duration",
+      "global_duration",
+      "mode",
+      "insert",
+      "extend",
+      "split",
+      "merge",
+      "delete",
+      "reorder",
+      "crossover_block",
+      "crossover_within",
+      "crossover_coefficients"
+    ],
+    "lagrange": [
+      "levels",
+      "duration",
+      "global_duration",
+      "mode",
+      "insert",
+      "extend",
+      "split",
+      "merge",
+      "delete",
+      "reorder",
+      "crossover_block",
+      "crossover_within",
+      "crossover_coefficients"
+    ],
+    "ramp": [
+      "levels",
+      "duration",
+      "global_duration",
+      "mode",
+      "insert",
+      "extend",
+      "split",
+      "merge",
+      "delete",
+      "reorder",
+      "crossover_block",
+      "crossover_within",
+      "crossover_coefficients"
+    ]
+  },
+  "random_crossovers": 200,
+  "random_mutations": 200,
+  "random_operator_counts": {
+    "fourier": {
+      "delete": 4,
+      "duration": 5,
+      "extend": 8,
+      "global_duration": 2,
+      "insert": 6,
+      "levels": 5,
+      "merge": 1,
+      "mode": 5,
+      "phase": 6,
+      "reorder": 3,
+      "split": 5
+    },
+    "hold": {
+      "delete": 5,
+      "duration": 5,
+      "extend": 4,
+      "global_duration": 6,
+      "insert": 3,
+      "levels": 7,
+      "merge": 2,
+      "mode": 5,
+      "reorder": 5,
+      "split": 8
+    },
+    "lagrange": {
+      "delete": 3,
+      "duration": 7,
+      "extend": 6,
+      "global_duration": 5,
+      "insert": 4,
+      "levels": 6,
+      "merge": 4,
+      "mode": 6,
+      "reorder": 4,
+      "split": 5
+    },
+    "ramp": {
+      "delete": 3,
+      "duration": 8,
+      "extend": 3,
+      "global_duration": 6,
+      "insert": 1,
+      "levels": 7,
+      "merge": 2,
+      "mode": 9,
+      "reorder": 8,
+      "split": 3
+    }
+  },
+  "restriction_count": 200,
+  "status": "passed"
+}

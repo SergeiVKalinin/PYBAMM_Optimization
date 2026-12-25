@@ -1,0 +1,150 @@
+{
+  "campaigns": [
+    {
+      "dkl_active": false,
+      "flow_active": false,
+      "grammar": "hold",
+      "method": "Random"
+    },
+    {
+      "dkl_active": true,
+      "flow_active": false,
+      "grammar": "hold",
+      "method": "DKL-Random"
+    },
+    {
+      "dkl_active": false,
+      "flow_active": false,
+      "grammar": "hold",
+      "method": "GA"
+    },
+    {
+      "dkl_active": true,
+      "flow_active": false,
+      "grammar": "hold",
+      "method": "DKL-GA"
+    },
+    {
+      "dkl_active": false,
+      "flow_active": true,
+      "grammar": "hold",
+      "method": "GFlowNet"
+    },
+    {
+      "dkl_active": true,
+      "flow_active": true,
+      "grammar": "hold",
+      "method": "DKL-GFlowNet"
+    },
+    {
+      "dkl_active": false,
+      "flow_active": false,
+      "grammar": "ramp",
+      "method": "Random"
+    },
+    {
+      "dkl_active": true,
+      "flow_active": false,
+      "grammar": "ramp",
+      "method": "DKL-Random"
+    },
+    {
+      "dkl_active": false,
+      "flow_active": false,
+      "grammar": "ramp",
+      "method": "GA"
+    },
+    {
+      "dkl_active": true,
+      "flow_active": false,
+      "grammar": "ramp",
+      "method": "DKL-GA"
+    },
+    {
+      "dkl_active": false,
+      "flow_active": true,
+      "grammar": "ramp",
+      "method": "GFlowNet"
+    },
+    {
+      "dkl_active": true,
+      "flow_active": true,
+      "grammar": "ramp",
+      "method": "DKL-GFlowNet"
+    },
+    {
+      "dkl_active": false,
+      "flow_active": false,
+      "grammar": "lagrange",
+      "method": "Random"
+    },
+    {
+      "dkl_active": true,
+      "flow_active": false,
+      "grammar": "lagrange",
+      "method": "DKL-Random"
+    },
+    {
+      "dkl_active": false,
+      "flow_active": false,
+      "grammar": "lagrange",
+      "method": "GA"
+    },
+    {
+      "dkl_active": true,
+      "flow_active": false,
+      "grammar": "lagrange",
+      "method": "DKL-GA"
+    },
+    {
+      "dkl_active": false,
+      "flow_active": true,
+      "grammar": "lagrange",
+      "method": "GFlowNet"
+    },
+    {
+      "dkl_active": true,
+      "flow_active": true,
+      "grammar": "lagrange",
+      "method": "DKL-GFlowNet"
+    },
+    {
+      "dkl_active": false,
+      "flow_active": false,
+      "grammar": "fourier",
+      "method": "Random"
+    },
+    {
+      "dkl_active": true,
+      "flow_active": false,
+      "grammar": "fourier",
+      "method": "DKL-Random"
+    },
+    {
+      "dkl_active": false,
+      "flow_active": false,
+      "grammar": "fourier",
+      "method": "GA"
+    },
+    {
+      "dkl_active": true,
+      "flow_active": false,
+      "grammar": "fourier",
+      "method": "DKL-GA"
+    },
+    {
+      "dkl_active": false,
+      "flow_active": true,
+      "grammar": "fourier",
+      "method": "GFlowNet"
+    },
+    {
+      "dkl_active": true,
+      "flow_active": true,
+      "grammar": "fourier",
+      "method": "DKL-GFlowNet"
+    }
+  ],
+  "status": "passed",
+  "synthetic_only": true
+}
