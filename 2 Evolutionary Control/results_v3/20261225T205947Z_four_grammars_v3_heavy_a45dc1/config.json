@@ -1,0 +1,103 @@
+{
+  "github": {
+    "branch": "main",
+    "checkpoint_each_grammar": true,
+    "mode": "required",
+    "repository": "SergeiVKalinin/PYBAMM_Optimization",
+    "results_path": "2 Evolutionary Control/results_v3"
+  },
+  "grammar": {
+    "current_bounds_A": [
+      -15.0,
+      0.0
+    ],
+    "fourier_amplitude_fraction": 0.2,
+    "fourier_harmonics": 6,
+    "lagrange_degree": 7,
+    "max_duration_s": 10800.0,
+    "max_horizon_s": 10800.0,
+    "max_segments": 12,
+    "min_duration_s": 60.0,
+    "operator_regime": "structural",
+    "parameter_mutation_fraction": 0.1,
+    "voltage_bounds_V": [
+      3.4,
+      5.0
+    ],
+    "voltage_max_V": 5.0
+  },
+  "grammars": [
+    "hold",
+    "ramp",
+    "lagrange",
+    "fourier"
+  ],
+  "methods": [
+    "Random",
+    "DKL-Random",
+    "GA",
+    "DKL-GA",
+    "GFlowNet",
+    "DKL-GFlowNet"
+  ],
+  "metrics": {
+    "hypervolume_reference": [
+      180.0,
+      100.0
+    ],
+    "risk_references": {
+      "dead_mAh": 1.0,
+      "exposure_mAh_min": 10000.0,
+      "peak_mAh": 100.0
+    }
+  },
+  "notebook_version": "3.2.0",
+  "physics": {
+    "atol": 1e-08,
+    "diagnostic_current_A": 15.0,
+    "diagnostic_voltage_V": [
+      3.4,
+      4.2
+    ],
+    "initial_soc": 0.2,
+    "lower_voltage_cutoff_V": 2.5,
+    "mesh_points": 20,
+    "model": "DFN",
+    "parameter_set": "OKane2022",
+    "period_s": 2.0,
+    "rtol": 1e-06,
+    "target_soc": 0.8,
+    "temperature_K": 298.15,
+    "upper_voltage_cutoff_V": 5.0
+  },
+  "profile": "HEAVY",
+  "run_id": "20261225T205947Z_four_grammars_v3_heavy_a45dc1",
+  "schema_version": "3.0",
+  "search": {
+    "batch_size": 6,
+    "beta": 1.0,
+    "damage_ref_mAh": 50.0,
+    "damage_weight": 1.0,
+    "dkl_min_train": 6,
+    "dkl_steps": 60,
+    "failure_penalty": 20.0,
+    "flow_beta": 1.0,
+    "flow_bins": 12,
+    "flow_epsilon": 0.12,
+    "flow_lr": 0.003,
+    "flow_steps": 35,
+    "generations": 40,
+    "incomplete_penalty": 10.0,
+    "initial_size": 24,
+    "n_priority": 4,
+    "pool_size": 96,
+    "time_ref_min": 180.0,
+    "time_weight": 1.0
+  },
+  "seeds": [
+    42,
+    12345,
+    67890
+  ],
+  "validate_physics": true
+}
