@@ -3,15 +3,15 @@
     {
       "campaign": "hold_seed42_information",
       "evaluated": 128,
-      "eligible": 98,
-      "learning": 82,
+      "eligible": 94,
+      "learning": 78,
       "heldout": 16,
       "leading_hypothesis": "c008",
       "relative_model_probabilities": {
-        "c042": 4.263184092105554e-30,
+        "c042": 1.0863711440406936e-30,
         "c008": 1.0,
-        "charge_gated": 1.8933261546932803e-41,
-        "memory": 8.93446448823116e-41
+        "charge_gated": 8.222755257513554e-41,
+        "memory": 3.365742500197142e-40
       },
       "adequacy_screen": {
         "minimum_eligible_heldout": 8,
@@ -20,10 +20,8 @@
         "minimum_model_probability": 0.95,
         "minimum_transformed_response_range": 0.01
       },
-      "models_passing_predictive_screen": [
-        "c008"
-      ],
-      "conclusion_status": "supported_candidate_within_declared_bank",
+      "models_passing_predictive_screen": [],
+      "conclusion_status": "none_adequate_by_prespecified_predictive_screen",
       "screen_note": "Declared engineering adequacy screen, not a formal truth or microscopic-causality test. Memory requires its separate F1 comparison.",
       "reused_deterministic_evaluations": 0,
       "damage_range_mAh": [

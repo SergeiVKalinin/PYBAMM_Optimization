@@ -8,50 +8,50 @@
   "likelihood_support_note": "The Gaussian working discrepancy on transformed damage permits negative predictive values; below-zero probability is reported as a model-adequacy diagnostic.",
   "campaigns": {
     "hold_seed42_information": {
-      "n_unique_training_programs": 82,
+      "n_unique_training_programs": 78,
       "n_unique_eligible_heldout_programs": 16,
       "excluded_training_overlap": 0,
       "relative_model_probabilities": {
-        "c042": 4.263184092105554e-30,
+        "c042": 1.0863711440406936e-30,
         "c008": 1.0,
-        "charge_gated": 1.8933261546932803e-41,
-        "memory": 8.93446448823116e-41
+        "charge_gated": 8.222755257513554e-41,
+        "memory": 3.365742500197142e-40
       },
       "model_checks": {
         "c042": {
           "n": 16,
-          "mean_log_predictive_density": -1.46068936790931,
-          "rmse_transformed_damage": 1.021870735648455,
+          "mean_log_predictive_density": -1.4633862073003634,
+          "rmse_transformed_damage": 1.0214461666966757,
           "predictive_interval_level": 0.9,
           "predictive_interval_coverage": 0.875,
-          "mean_predictive_probability_below_zero": 0.23187255859375,
+          "mean_predictive_probability_below_zero": 0.23077392578125,
           "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
         },
         "c008": {
           "n": 16,
-          "mean_log_predictive_density": -0.695881331827463,
-          "rmse_transformed_damage": 0.48525637119080944,
+          "mean_log_predictive_density": -0.7986937483755752,
+          "rmse_transformed_damage": 0.5215634475924827,
           "predictive_interval_level": 0.9,
-          "predictive_interval_coverage": 0.875,
-          "mean_predictive_probability_below_zero": 0.010162353515625,
+          "predictive_interval_coverage": 0.8125,
+          "mean_predictive_probability_below_zero": 0.009063720703125,
           "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
         },
         "charge_gated": {
           "n": 16,
-          "mean_log_predictive_density": -2.0463148447776804,
-          "rmse_transformed_damage": 1.7660344536712393,
+          "mean_log_predictive_density": -2.0672375391261335,
+          "rmse_transformed_damage": 1.7677972694031163,
           "predictive_interval_level": 0.9,
           "predictive_interval_coverage": 1.0,
-          "mean_predictive_probability_below_zero": 0.406402587890625,
+          "mean_predictive_probability_below_zero": 0.404693603515625,
           "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
         },
         "memory": {
           "n": 16,
-          "mean_log_predictive_density": -2.0124855729451006,
-          "rmse_transformed_damage": 1.7104603876522435,
+          "mean_log_predictive_density": -2.040052848987397,
+          "rmse_transformed_damage": 1.7220339295333755,
           "predictive_interval_level": 0.9,
-          "predictive_interval_coverage": 0.9375,
-          "mean_predictive_probability_below_zero": 0.416351318359375,
+          "predictive_interval_coverage": 0.875,
+          "mean_predictive_probability_below_zero": 0.416046142578125,
           "interpretation": "Descriptive predictive checks, not proof that a model is physically true."
         }
       },
