@@ -1,0 +1,282 @@
+{
+  "names": [
+    "c042",
+    "c008",
+    "charge_gated",
+    "memory"
+  ],
+  "n_observations": 13,
+  "weights": [
+    5.753379154882578e-09,
+    0.9999999931464135,
+    5.73470208463526e-10,
+    5.267371079933868e-10
+  ],
+  "scientific_weights": [
+    5.753379154882578e-09,
+    0.9999999931464135,
+    5.73470208463526e-10,
+    5.267371079933868e-10
+  ],
+  "design_weights": [
+    5.753379154882579e-09,
+    0.9999999931464136,
+    5.734702084635261e-10,
+    5.267371079933869e-10
+  ],
+  "design_epsilon": 0.0,
+  "design_weight_formula": "(1-epsilon)*scientific_weights + epsilon/K",
+  "design_weights_role": "Acquisition attention only; never scientific evidence or parameter weighting",
+  "log_evidence": [
+    -26.40831182830364,
+    -7.434833359514341,
+    -28.714148480250547,
+    -28.799152890825514
+  ],
+  "model_prior": [
+    0.25,
+    0.25,
+    0.25,
+    0.25
+  ],
+  "feature_scales": [
+    1.0,
+    1.0,
+    0.1,
+    0.1
+  ],
+  "entropy_nats": 1.3947163517519018e-07,
+  "scientific_entropy_nats": 1.3947163517519018e-07,
+  "design_entropy_nats": 1.3947163517519018e-07,
+  "positive_slope": true,
+  "zero_intercept": true,
+  "feature_transform": "log1p",
+  "response": "gross_observation_mAh",
+  "calibration": "Recalibrated structural laws; frozen manuscript predictions are separate diagnostics",
+  "likelihood": "Gaussian working discrepancy on log1p(gross_mAh / damage_scale_mAh)",
+  "inference": "Exact NIG evidence and predictive densities conditioned on positive slope",
+  "models": [
+    {
+      "hypothesis": "c042",
+      "untruncated_location": [
+        1.1977435199742394
+      ],
+      "untruncated_covariance_factor": [
+        [
+          0.08191634597144329
+        ]
+      ],
+      "inverse_gamma_shape": 9.0,
+      "inverse_gamma_scale": 9.294642752669178,
+      "log_positive_slope_probability_untruncated": -0.0003229896351897055,
+      "mean_intercept": 0.0,
+      "mean_positive_slope": 1.198173281766742,
+      "positive_slope_95pct_interval": [
+        0.5885333921368637,
+        1.8088605592605242
+      ]
+    },
+    {
+      "hypothesis": "c008",
+      "untruncated_location": [
+        1.1631673633618076
+      ],
+      "untruncated_covariance_factor": [
+        [
+          0.03987177224684457
+        ]
+      ],
+      "inverse_gamma_shape": 9.0,
+      "inverse_gamma_scale": 1.08470508168417,
+      "log_positive_slope_probability_untruncated": -9.740953192212163e-13,
+      "mean_intercept": 0.0,
+      "mean_positive_slope": 1.163167363363011,
+      "positive_slope_95pct_interval": [
+        1.0175284969987164,
+        1.3088062297262775
+      ]
+    },
+    {
+      "hypothesis": "charge_gated",
+      "untruncated_location": [
+        3.4409161931709713
+      ],
+      "untruncated_covariance_factor": [
+        [
+          1.49100123784785
+        ]
+      ],
+      "inverse_gamma_shape": 9.0,
+      "inverse_gamma_scale": 14.080618804383633,
+      "log_positive_slope_probability_untruncated": -0.01866192060791842,
+      "mean_intercept": 0.0,
+      "mean_positive_slope": 3.519394092406779,
+      "positive_slope_95pct_interval": [
+        0.6672027046469169,
+        6.664220369493017
+      ]
+    },
+    {
+      "hypothesis": "memory",
+      "untruncated_location": [
+        3.646100729161721
+      ],
+      "untruncated_covariance_factor": [
+        [
+          1.7992341684154969
+        ]
+      ],
+      "inverse_gamma_shape": 9.0,
+      "inverse_gamma_scale": 14.356709378088379,
+      "log_positive_slope_probability_untruncated": -0.022860176071937355,
+      "mean_intercept": 0.0,
+      "mean_positive_slope": 3.7492043699637594,
+      "positive_slope_95pct_interval": [
+        0.6514944607848863,
+        7.225108062014412
+      ]
+    }
+  ],
+  "outcome_variation_resolved": true,
+  "scientific_conclusion": "Relative support within four causal cumulative candidates; assess held-out adequacy and the separate memory ablation.",
+  "campaign": "hold_seed42_posterior_information",
+  "round": 3,
+  "n_learning": 13,
+  "dkl_diagnostics": {
+    "method": "joint_neural_matrix_normal_exact_RBF_GP",
+    "response_targets": [
+      "c042",
+      "c008",
+      "charge_gated",
+      "memory"
+    ],
+    "feature_transform": "log1p, then training-set standardization",
+    "training_count": 12,
+    "status_training_count": 18,
+    "completed_count": 12,
+    "invalid_count": 6,
+    "input_dimension": 289,
+    "latent_dimension": 4,
+    "nll": [
+      572.4656250711556,
+      280.6707279026702,
+      148.38041231459238,
+      92.05317114631984,
+      63.47174288035632,
+      48.716062292239485,
+      44.207589978894774,
+      40.89632666811772,
+      38.631336283474624,
+      36.65414688083886,
+      34.79313577446961,
+      32.33517613133447,
+      29.870653431916192,
+      27.32361931419132,
+      25.15457656481902,
+      22.88009748493956,
+      20.17352385846307,
+      17.923193218111848,
+      16.35475439839431,
+      15.404635365770933,
+      14.796131944937855,
+      14.796777566297994,
+      13.58521609962845,
+      13.760680005802818,
+      11.615109631073324,
+      12.824279269091342,
+      11.90753196600545,
+      10.594137155549198,
+      10.409083137023828,
+      9.681463793875125,
+      9.162599165086107,
+      7.881101069325453,
+      7.243458990317919,
+      6.752804019942175,
+      5.5393731485930005,
+      5.334839218362916,
+      4.600278182148017,
+      3.70668325080878,
+      3.006638751175963,
+      2.3030571843851035
+    ],
+    "best_nll": 1.7045694559217779,
+    "encoder_parameter_change_l2": 8.536909381717773,
+    "fit_s": 0.14816626900000074,
+    "response_center": [
+      0.4049473556914065,
+      1.1520892631636446,
+      0.0072798354195186534,
+      0.00615082414149188
+    ],
+    "response_scale": [
+      0.9124046724816355,
+      0.7253535324068775,
+      0.05,
+      0.05
+    ],
+    "validity_method": "Bayesian_logistic_command_summaries_plus_DKL_latent_Laplace",
+    "validity_calibrated": false,
+    "uncertainty_scope": "conditional GP response+nugget; fitted neural/kernel parameters",
+    "feature_projection": "nonnegative scores only; not a trajectory realizability proof",
+    "readout_input": "planned observation time divided by scheduled probe duration",
+    "exact_current_override": "only charge_gated for admissible all-current nonpositive commands",
+    "seed": 3069,
+    "validity_feature_names": [
+      "CC_peak",
+      "CC_dose",
+      "CC_threshold",
+      "CC_time_moment",
+      "max_contiguous_CC_dose",
+      "max_contiguous_CC_duration",
+      "V_fraction",
+      "V_integral",
+      "V_time_moment",
+      "V_min",
+      "V_max",
+      "V_first",
+      "latent_0",
+      "latent_1",
+      "latent_2",
+      "latent_3"
+    ],
+    "validity_map_objective": 3.609234217942618,
+    "validity_map_converged": true,
+    "validity_predictive_approximation": "Gaussian Laplace coefficient posterior, Gauss-Hermite sigmoid integral",
+    "validity_training_brier": 0.05030938286673519,
+    "validity_training_mean_success": 0.8185724469673482,
+    "validity_training_mean_failure": 0.24283081021848388,
+    "output_correlation": [
+      [
+        1.0,
+        0.37735058864122833,
+        0.5113895877946798,
+        0.4525541583739406
+      ],
+      [
+        0.37735058864122833,
+        1.0000000000000002,
+        0.5113065768576444,
+        0.46092873868766837
+      ],
+      [
+        0.5113895877946798,
+        0.5113065768576444,
+        1.0000000000000002,
+        0.7124217321603468
+      ],
+      [
+        0.4525541583739406,
+        0.46092873868766837,
+        0.7124217321603468,
+        1.0000000000000002
+      ]
+    ],
+    "response_noise_normalized_std": 0.09803056155975857,
+    "raw_response_training_rmse": [
+      0.08551168737681757,
+      0.09489974527093076,
+      0.0004187862990449608,
+      0.00032811821171847664
+    ]
+  }
+}
