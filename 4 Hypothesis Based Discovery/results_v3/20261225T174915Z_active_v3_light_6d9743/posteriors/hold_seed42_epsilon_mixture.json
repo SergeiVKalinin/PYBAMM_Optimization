@@ -5,33 +5,33 @@
     "charge_gated",
     "memory"
   ],
-  "n_observations": 13,
+  "n_observations": 17,
   "weights": [
-    1.6756752792350024e-07,
-    0.9999998220047878,
-    5.533804580514427e-09,
-    4.8938796769012556e-09
+    4.135808172474014e-12,
+    0.9999999999942804,
+    8.169639868258244e-13,
+    7.668131327850455e-13
   ],
   "scientific_weights": [
-    1.6756752792350024e-07,
-    0.9999998220047878,
-    5.533804580514427e-09,
-    4.8938796769012556e-09
+    4.135808172474014e-12,
+    0.9999999999942804,
+    8.169639868258244e-13,
+    7.668131327850455e-13
   ],
   "design_weights": [
-    0.050000134054022344,
-    0.8499998576038303,
-    0.050000004427043665,
-    0.050000003915103744
+    0.05000000000330865,
+    0.8499999999954244,
+    0.05000000000065358,
+    0.050000000000613457
   ],
   "design_epsilon": 0.2,
   "design_weight_formula": "(1-epsilon)*scientific_weights + epsilon/K",
   "design_weights_role": "Acquisition attention only; never scientific evidence or parameter weighting",
   "log_evidence": [
-    -23.4649561905188,
-    -7.863076953370985,
-    -26.875467044100915,
-    -26.99835723344347
+    -35.29442095491493,
+    -9.083082595159883,
+    -36.916263975948944,
+    -36.97961585229896
   ],
   "model_prior": [
     0.25,
@@ -45,9 +45,9 @@
     0.1,
     0.1
   ],
-  "entropy_nats": 2.991220173396975e-06,
-  "scientific_entropy_nats": 2.991220173396975e-06,
-  "design_entropy_nats": 0.5875013345447436,
+  "entropy_nats": 1.5825478757950255e-10,
+  "scientific_entropy_nats": 1.5825478757950255e-10,
+  "design_entropy_nats": 0.5875009311191712,
   "positive_slope": true,
   "zero_intercept": true,
   "feature_transform": "log1p",
@@ -66,34 +66,34 @@
           0.08191634597144329
         ]
       ],
-      "inverse_gamma_shape": 9.0,
-      "inverse_gamma_scale": 6.702143536994634,
-      "log_positive_slope_probability_untruncated": -6.437144538913933e-05,
+      "inverse_gamma_shape": 11.0,
+      "inverse_gamma_scale": 14.980997019572522,
+      "log_positive_slope_probability_untruncated": -0.0008234700064346462,
       "mean_intercept": 0.0,
-      "mean_positive_slope": 1.1978281024289459,
+      "mean_positive_slope": 1.198843592082835,
       "positive_slope_95pct_interval": [
-        0.6791629958649946,
-        1.7166482407395964
+        0.5102722613141082,
+        1.8905734785033141
       ]
     },
     {
       "hypothesis": "c008",
       "untruncated_location": [
-        1.145046252566003
+        1.2091372590271026
       ],
       "untruncated_covariance_factor": [
         [
-          0.04580463656598388
+          0.03261754775952261
         ]
       ],
-      "inverse_gamma_shape": 9.0,
-      "inverse_gamma_scale": 1.146366346575527,
-      "log_positive_slope_probability_untruncated": -6.510861607774636e-12,
+      "inverse_gamma_shape": 11.0,
+      "inverse_gamma_scale": 1.3259798800054838,
+      "log_positive_slope_probability_untruncated": -1.4266537526700436e-15,
       "mean_intercept": 0.0,
-      "mean_positive_slope": 1.1450462525739282,
+      "mean_positive_slope": 1.2091372590271043,
       "positive_slope_95pct_interval": [
-        0.9845720902558414,
-        1.3055204148863173
+        1.079096364050496,
+        1.339178154003711
       ]
     },
     {
@@ -106,14 +106,14 @@
           1.49100123784785
         ]
       ],
-      "inverse_gamma_shape": 9.0,
-      "inverse_gamma_scale": 11.488119588709088,
-      "log_positive_slope_probability_untruncated": -0.011353375719321455,
+      "inverse_gamma_shape": 11.0,
+      "inverse_gamma_scale": 19.766973071286976,
+      "log_positive_slope_probability_untruncated": -0.023888943054329294,
       "mean_intercept": 0.0,
-      "mean_positive_slope": 3.487534206475927,
+      "mean_positive_slope": 3.542280734754913,
       "positive_slope_95pct_interval": [
-        0.8040621682660296,
-        6.347264642307644
+        0.5945970967532981,
+        6.8548605843288914
       ]
     },
     {
@@ -126,22 +126,22 @@
           1.7992341684154969
         ]
       ],
-      "inverse_gamma_shape": 9.0,
-      "inverse_gamma_scale": 11.764210162413834,
-      "log_positive_slope_probability_untruncated": -0.01446401876019677,
+      "inverse_gamma_shape": 11.0,
+      "inverse_gamma_scale": 20.043063644991722,
+      "log_positive_slope_probability_untruncated": -0.028620592493249674,
       "mean_intercept": 0.0,
-      "mean_positive_slope": 3.709711986303711,
+      "mean_positive_slope": 3.7764201427122757,
       "positive_slope_95pct_interval": [
-        0.7800440333375431,
-        6.87932778580132
+        0.5849090062153075,
+        7.426680768820976
       ]
     }
   ],
   "outcome_variation_resolved": true,
   "scientific_conclusion": "Relative support within four causal cumulative candidates; assess held-out adequacy and the separate memory ablation.",
   "campaign": "hold_seed42_epsilon_mixture",
-  "round": 3,
-  "n_learning": 13,
+  "round": 7,
+  "n_learning": 17,
   "dkl_diagnostics": {
     "method": "joint_neural_matrix_normal_exact_RBF_GP",
     "response_targets": [
@@ -151,66 +151,66 @@
       "memory"
     ],
     "feature_transform": "log1p, then training-set standardization",
-    "training_count": 12,
-    "status_training_count": 18,
-    "completed_count": 12,
+    "training_count": 16,
+    "status_training_count": 22,
+    "completed_count": 16,
     "invalid_count": 6,
     "input_dimension": 289,
     "latent_dimension": 4,
     "nll": [
-      545.0158453226855,
-      278.1096555496651,
-      183.90885197789893,
-      122.04358725466327,
-      89.1877093903717,
-      59.46364177777579,
-      45.16402159704984,
-      42.51423239423305,
-      40.59911008990167,
-      37.07210136428616,
-      34.73746358092656,
-      34.22635800840918,
-      33.39213585088739,
-      32.47067855559952,
-      31.014695361708178,
-      29.834641643014386,
-      28.499366930778308,
-      27.640261406953798,
-      26.657781870994523,
-      25.519903917251227,
-      24.68275688575119,
-      23.86231306831165,
-      23.108504455364002,
-      22.24389255031908,
-      21.56409113583674,
-      20.953868748704487,
-      20.606952336479612,
-      19.977833123373664,
-      19.170652380043105,
-      18.141071619446308,
-      17.707814154217708,
-      17.025132239589638,
-      16.551569286596788,
-      16.008250631777788,
-      15.51867080052406,
-      14.86639239060161,
-      13.905431416936423,
-      13.407387976715029,
-      12.602080388156324,
-      11.497752445334648
+      583.3589488507733,
+      316.8109239518643,
+      192.53593867215,
+      112.96209661646952,
+      70.6669731330894,
+      56.252531403783344,
+      46.830360168716325,
+      39.01548599390759,
+      37.44864249146943,
+      32.10417835272598,
+      29.194566669074213,
+      29.36396571952311,
+      27.937251169342957,
+      26.966659786474313,
+      25.105288879310514,
+      24.342368765394696,
+      23.496417360075867,
+      21.93661257959799,
+      20.39390611751206,
+      18.5039549658622,
+      17.29020050633936,
+      15.796980579078586,
+      13.960529960829994,
+      11.969406670404943,
+      9.301767723953638,
+      6.117695348033763,
+      3.680147217821677,
+      1.7707318897256457,
+      0.2395027789605706,
+      -1.1329766561978474,
+      -2.4992608661019275,
+      -4.1052289766648755,
+      -4.999233192766219,
+      -6.99594868008748,
+      -8.202926384884037,
+      -8.819286236652502,
+      -10.342124713791307,
+      -11.637194138567267,
+      -12.745286069265731,
+      -14.354073711450809
     ],
-    "best_nll": 11.497752445334648,
-    "encoder_parameter_change_l2": 8.7410942117542,
-    "fit_s": 0.1426911859999791,
+    "best_nll": -15.107184893697877,
+    "encoder_parameter_change_l2": 9.230933814591499,
+    "fit_s": 0.1485389460000306,
     "response_center": [
-      0.4049473556914065,
-      1.049076035857252,
-      0.0072798354195186534,
-      0.00615082414149188
+      0.3037105167685549,
+      1.1515867425138129,
+      0.00545987656463899,
+      0.00461311810611891
     ],
     "response_scale": [
-      0.9124046724816355,
-      0.7241318374830086,
+      0.8093876743810813,
+      0.6553686817216199,
       0.05,
       0.05
     ],
@@ -220,7 +220,7 @@
     "feature_projection": "nonnegative scores only; not a trajectory realizability proof",
     "readout_input": "planned observation time divided by scheduled probe duration",
     "exact_current_override": "only charge_gated for admissible all-current nonpositive commands",
-    "seed": 3069,
+    "seed": 7105,
     "validity_feature_names": [
       "CC_peak",
       "CC_dose",
@@ -239,44 +239,44 @@
       "latent_2",
       "latent_3"
     ],
-    "validity_map_objective": 3.8128142463442973,
+    "validity_map_objective": 3.826899627868055,
     "validity_map_converged": true,
     "validity_predictive_approximation": "Gaussian Laplace coefficient posterior, Gauss-Hermite sigmoid integral",
-    "validity_training_brier": 0.05986682755505828,
-    "validity_training_mean_success": 0.8080991261176057,
-    "validity_training_mean_failure": 0.2544528279633457,
+    "validity_training_brier": 0.04424777668565929,
+    "validity_training_mean_success": 0.8467164549355748,
+    "validity_training_mean_failure": 0.2539214261491483,
     "output_correlation": [
       [
         0.9999999999999999,
-        0.4240154066646277,
-        0.5002687457179319,
-        0.4461022448749772
+        0.35415332359991064,
+        0.5213425368607094,
+        0.45356873831847344
       ],
       [
-        0.4240154066646277,
+        0.35415332359991064,
         0.9999999999999998,
-        0.557193600935305,
-        0.5038145819778439
+        0.4842888481891967,
+        0.43822450824903403
       ],
       [
-        0.5002687457179319,
-        0.557193600935305,
-        1.0,
-        0.7164279079497962
+        0.5213425368607094,
+        0.4842888481891967,
+        0.9999999999999999,
+        0.7161469257771723
       ],
       [
-        0.4461022448749772,
-        0.5038145819778439,
-        0.7164279079497962,
+        0.45356873831847344,
+        0.43822450824903403,
+        0.7161469257771723,
         0.9999999999999999
       ]
     ],
-    "response_noise_normalized_std": 0.10503445122666784,
+    "response_noise_normalized_std": 0.09946247930467325,
     "raw_response_training_rmse": [
-      0.11610635822280728,
-      0.14932809450645249,
-      0.000604098417159241,
-      0.00047134223350573246
+      0.06318233154947109,
+      0.1072563194157621,
+      0.00037492801172672843,
+      0.0002958856506942826
     ]
   }
 }
