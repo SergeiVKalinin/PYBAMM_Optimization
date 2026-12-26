@@ -1,5 +1,5 @@
 {
-  "actual_candidate_simulator_calls": 5808,
+  "actual_candidate_simulator_calls": 5832,
   "artifacts": [
     {
       "bytes": 2276,
@@ -522,6 +522,22 @@
         "hypervolume_gross": 0.5769255052172544,
         "last_generation": 40
       }
+    },
+    {
+      "bytes": 2300847,
+      "evaluations": 24,
+      "grammar": "hold",
+      "id": "anchors_12345_hold",
+      "kind": "anchors",
+      "method": null,
+      "parts": [
+        "_checkpoints/anchors_12345_hold.bundle"
+      ],
+      "path": "_checkpoints/anchors_12345_hold.bundle",
+      "proposals": 0,
+      "seed": 12345,
+      "sha256": "1127315301ffb2199cdc729bd167e1284db87c914585340ce36fa483157b1bea",
+      "summary": null
     }
   ],
   "proposal_records": 92160,
@@ -530,5 +546,5 @@
   "status": "running",
   "storage_format": "v4_immutable_campaign_bundles",
   "total_artifact_bytes": 280952,
-  "updated_utc": "2026-12-26T17:56:51.796641+00:00"
+  "updated_utc": "2026-12-26T17:58:44.654290+00:00"
 }
