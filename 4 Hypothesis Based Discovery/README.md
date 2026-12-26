@@ -1,90 +1,102 @@
 # 4 Hypothesis Based Discovery
 
-## Active notebook: version 4.0.0 — learning parameters within each hypothesis
+## Active notebook: version 5.0.0 — epsilon-mixture discovery
 
-**[Open Active_Hypothesis_GA_DKL_v4.ipynb in Colab](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/4%20Hypothesis%20Based%20Discovery/Active_Hypothesis_GA_DKL_v4.ipynb)**
+**[Open Active_Hypothesis_GA_DKL_v5.ipynb in Colab](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/4%20Hypothesis%20Based%20Discovery/Active_Hypothesis_GA_DKL_v5.ipynb)**
 
-[Notebook on GitHub](Active_Hypothesis_GA_DKL_v4.ipynb) · [V4 run guide, priors and architecture](README_Active_Hypothesis_V4.md) · [Implementation validation](validation_v4/)
+[Notebook on GitHub](Active_Hypothesis_GA_DKL_v5.ipynb) · [V5 run guide, priors and architecture](README_Active_Hypothesis_V5.md) · [Implementation validation](validation_v5/)
 
-V4 learns the numerical parameters inside all four damage functionals during the
-sequential experiment: C042 rate scale, onset and secondary voltage zero; C008
-rate scale and three polynomial zeros; charge activation threshold; and memory
-onset voltage and relaxation time. Each observation updates these within-family
+V5 uses **epsilon-mixture as its only acquisition policy**. It retains all four
+damage hypotheses and learns the numerical parameters inside each functional:
+C042 rate scale, onset and secondary voltage zero; C008 rate scale and three
+polynomial zeros; charge activation threshold; and memory onset voltage and
+relaxation time. Each eligible unique observation updates these within-family
 posteriors together with the calibration slope, discrepancy variance, and four
-scientific model probabilities. The next waveform is selected using predictions
-marginalized over the current parameter uncertainty.
+scientific model probabilities.
 
 The waveform algebra, physical model, GA controls, joint DKL architecture,
-comparison policies, epsilon mixture, and GitHub workflow are retained. LIGHT
-and FULL retain their physical budgets. The new default, **EXTENDED**, uses
-**40 adaptive experimental generations per campaign and three search seeds**,
-with the same waveform, search, inference, adequacy, validation, and checkpoint
-settings as FULL. DKL has parameter-dependent response channels so variable
-thresholds and memory times participate in prospective selection, not only
-retrospective fitting. The default design weights remain `q = 0.8 p + 0.05` for each of four
+parameter priors, numerical integration settings, and GitHub workflow retain
+their V4 definitions. The default is **EXTENDED**, with **40 adaptive
+experimental generations per campaign and three search seeds**. LIGHT retains
+8 generations and one seed; FULL retains 160 generations and three seeds.
+The smaller total budgets come from running one selection policy. All four
+waveform families remain: hold, ramp, Lagrange, and Fourier.
+
+The design weights remain `q = 0.8 p + 0.05` for each of four hypothesis
 families. They guide acquisition without altering scientific posterior weights.
+Every selected waveform can provide evidence for every hypothesis. The
+posterior-information and random comparison campaigns are retained in V4's
+archived workflow.
 
 | Profile | LIGHT | EXTENDED (default) | FULL |
 | --- | ---: | ---: | ---: |
 | Search seeds | 1 | 3 | 3 |
 | Grammar families | 4 | 4 | 4 |
-| Policies | 3 | 3 | 3 |
-| Campaigns | 12 | 36 | 36 |
+| Selection policies | 1 | 1 | 1 |
+| Campaigns | 4 | 12 | 12 |
 | Shared initial probes per seed | 16 | 32 | 32 |
 | Adaptive experimental generations per campaign | 8 | **40** | **160** |
 | Shared reserved probes per seed | 16 | 48 | 48 |
 | Inner GA population | 48 | 128 | 128 |
 | Inner GA offspring generations per experiment | 3 | 5 | 5 |
-| Total physical candidate attempts | **128** | **1,680** | **6,000** |
+| Total physical candidate attempts | **64** | **720** | **2,160** |
 | Prior quadrature nodes per functional family | 256 | 1,024 | 1,024 |
 | Posterior representatives per family for acquisition | 8 | 16 | 16 |
 
-EXTENDED requests `3 × (32 + 4 × 3 × 40 + 48) = 1,680` physical candidate
-attempts: 96 shared initial probes, 1,440 adaptive attempts, and 144 shared
-reserved probes. Its 36 campaigns have 4,320 logical observation records because
-initial and reserved observations are reused by identity within each seed.
+EXTENDED requests `3 × (32 + 4 × 40 + 48) = 720` physical candidate attempts:
+96 shared initial probes, 480 adaptive attempts, and 144 shared reserved probes.
+Its 12 campaigns have 1,440 logical observation records because initial and
+reserved observations are reused by identity within each seed. Calibration and
+physical validation calls are additional and separately recorded.
 
-The extra numerical integration settings are computational inference settings,
-not extra physical experiments. The fixed Sobol support approximates the
-continuous-parameter posterior; the notebook reports effective sample size and
-boundary mass so sparse support is visible. Unit references and functional
-structure (for example squared current) remain fixed. Calibration and physical
-validation calls are additional and separately recorded.
+The fixed Sobol support approximates the continuous-parameter posterior; the
+notebook reports effective sample size and boundary mass so sparse support is
+visible. These diagnostics remain necessary when model probabilities concentrate.
+Unit references and functional structure remain fixed.
 
 Keep `RUN_PROFILE = "EXTENDED"` for the default 40-generation study. Choose
 `"LIGHT"` for the shorter implementation check, or `"FULL"` for 160 adaptive
-generations per campaign (`"HEAVY"` remains an alias for FULL).
+generations per campaign (`"HEAVY"` remains an alias for FULL). V5 has no
+comparison-policy switch: every campaign uses epsilon-mixture selection.
 Set the Colab secret `GITHUB_TOKEN` with repository Contents read/write access,
-leave `GITHUB_MODE = "required"`, and choose **Runtime → Run all**. Priors are
-printed before any scientific observations and can be edited in the explicit
-functional-parameter override cell. Resume requires the same scientific settings
-and source revision; publication retries do not repeat experiments.
+leave `GITHUB_MODE = "required"`, and choose **Runtime → Run all**. Priors and
+the resolved budget are printed before scientific observations.
 
-The profile update checks configuration and notebook consistency. The new
-1,680-attempt EXTENDED study has not been executed as part of this update;
-[validation records](validation_v4/) distinguish these checks from the earlier
-completed LIGHT implementation run.
+V5 starts a fresh study under `results_v5`. The new 720-attempt EXTENDED study
+has not been executed as part of this notebook update. Its [validation records](validation_v5/)
+describe implementation and configuration checks. A V5 checkpoint can be resumed
+with the same source and scientific settings; a V4 checkpoint continues through
+the archived V4 notebook with its recorded configuration.
 
 ### Parameter evolution and saved outputs
 
 The notebook displays posterior means and 95% credible intervals for every
 internal functional parameter versus **experimental generation**. One such
 generation evaluates one waveform and updates all four hypotheses. Parameters
-remain fixed during the inner GA offspring generations. All individual campaign
-plots, grouped comparisons, calibration/noise histories, prior specifications,
-posterior node weights, and CSV data are saved under `results_v4`, alongside the
-existing scientific/design probabilities, hypothesis contributions, counterfactual
-pool rankings, physical fronts, held-out checks, candidate populations, realized
-traces, exact source snapshots, and verified recovery checkpoints.
+remain fixed during the inner GA offspring generations. Per-campaign plots,
+calibration/noise histories, prior specifications, posterior node weights, and
+CSV data are saved under `results_v5`, alongside scientific/design probabilities,
+hypothesis contributions, same-pool counterfactual rankings, physical fronts,
+held-out checks, candidate populations, realized traces, exact source snapshots,
+and verified recovery checkpoints. Same-pool diagnostics do not execute extra
+comparison campaigns.
+
+### Archived V4 notebook and existing results
+
+**[Open the archived V4 notebook in Colab](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/4%20Hypothesis%20Based%20Discovery/Exploratiory/v4_three_policy_benchmark/Active_Hypothesis_GA_DKL_v4.ipynb)**
+
+[Browse the V4 notebook archive](Exploratiory/v4_three_policy_benchmark/) · [Existing V4 results](results_v4/) · [V4 source](active_v4/) · [V4 run guide](README_Active_Hypothesis_V4.md)
+
+Only the V4 notebook is moved into this archive. Its source, validation records,
+and result directories remain at their original locations, including the
+three-policy checkpoints. Use the archived notebook to resume those runs.
 
 ### Archived V3 notebook and results
 
 [Browse the intact V3 archive](Exploratiory/v3_fixed_functional_parameters/).
 It contains the V3 notebook, implementation source, validation artifacts, and
 both V3 LIGHT result directories. V3 inferred an external calibration slope and
-discrepancy variance while keeping internal functional coefficients fixed. Those
-runs therefore answer a different, narrower model-comparison question. Their
-files are preserved without rewriting their recorded scientific settings.
+discrepancy variance while keeping internal functional coefficients fixed.
 
 ---
 
@@ -381,5 +393,6 @@ to generate the substantive prospective results after LIGHT verification.
 The new notebook does not depend on these archived files at runtime.
 
 [Return to the project overview](../README.md)
+
 
 

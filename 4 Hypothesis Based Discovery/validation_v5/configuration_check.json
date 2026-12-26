@@ -1,0 +1,274 @@
+{
+  "status": "passed",
+  "checked_utc": "2026-12-26T23:08:01.987504+00:00",
+  "version": "5.0.0",
+  "notebook": "Active_Hypothesis_GA_DKL_v5.ipynb",
+  "notebook_sha256": "cff7e558982f8d51413436680ea4d3ce77d5a50c13deec03309394f1edbca9e4",
+  "notebook_cells": 49,
+  "compiled_code_cells": 24,
+  "embedded_modules": {
+    "ah_grammar.py": "dfa691b2e90b403b4c3f23b4de9b6c8a330a033149488cf82a7ea22eb3c7af85",
+    "ah_actions.py": "3434cff5612b5522080ed534e3909a497abd42c9784f75e9a58b1990a204fa12",
+    "ah_features.py": "d2ab428398643a3d57e0179565cce64d9b4314e4a6cbc84c7440b387ee30e420",
+    "ah_physics.py": "a998edfb39f209b00a4ae4e74c4f84652494e896058b0a24587436f5f2a66042",
+    "ah_hypotheses.py": "11372d8e9041a3d6be1d4ff0d65e9757fc8765250d409212df84240368729cf2",
+    "ah_parameters.py": "d075c354a3d62a1cae98a290dc8b90a3ebcafd53cdcd4a137d64d8d3bec1731a",
+    "ah_parametric.py": "3f2da311fb5661a059546715833106629a6e9952e9c2959c11446c9cc33ad98c",
+    "ah_parameter_io.py": "2ed285a0e4bfcca53da364efb5d0cda92a69645a02d4c5c24c53b82c3e39428d",
+    "ah_search.py": "75da97489326011a369ed8e28ac7888d50590594f5f3abc7948fb569380a4c04",
+    "ah_v3_reports.py": "b370f91a7ac6b9e0190ca02d09a00bceda118b5bd5e64c0f2a15b090c310e491",
+    "ah_reporting.py": "c4a5342c948ccace15270240cdfcad5e67942616499880d5ddff1921b92afd6c",
+    "ah_restore.py": "abdd9b6867c3494926391435e88c7f329262064b240fb6735bb86e792057d1e6",
+    "ah_github.py": "32132e08d48ebcde8ddf3a9af6ceddc3152fb1c3e0a825aff75d1403922ada83",
+    "ah_validation.py": "2ecf107c6021dc015a49fe43f3b4bb131b884195e8543e6d3af5de0a71784cfd",
+    "ah_run.py": "678c9af53060b6dbc2f589dc68620ab760b760798ce243049cf5a593b90f5e6c"
+  },
+  "embedded_source_comparison": "Exact after existing builder trailing-newline normalization",
+  "default_profile": "EXTENDED",
+  "campaign_policies": [
+    "epsilon_mixture"
+  ],
+  "hypothesis_names": [
+    "c042",
+    "c008",
+    "charge_gated",
+    "memory"
+  ],
+  "actual_configuration_cell_executed_for_all_profiles": true,
+  "publication_preparation_stubbed": true,
+  "study_physical_calls_executed": 0,
+  "study_executed": false,
+  "v4_preservation": {
+    "status": "passed",
+    "profiles": {
+      "LIGHT": {
+        "changed_configuration_paths": [
+          "github.results_path",
+          "notebook_version",
+          "policies",
+          "schema_version",
+          "source_baseline"
+        ],
+        "parameter_grid_identical": true,
+        "v4_budget": {
+          "campaigns": 12,
+          "initial_per_campaign": 16,
+          "adaptive_per_campaign": 8,
+          "heldout_per_campaign": 16,
+          "shared_initial_physical_calls": 16,
+          "adaptive_physical_attempts": 96,
+          "shared_heldout_physical_calls": 16,
+          "candidate_calls_upper_bound": 128,
+          "planned_candidate_attempts": 128,
+          "logical_campaign_observations": 480,
+          "calibration_calls_per_session": 2,
+          "validation_calls": "Separate smoke/convergence fixtures, not included above",
+          "note": "Initial and reserved programs are physically shared once per seed. Adaptive calls are not reused across policies. Failed attempts consume budget. Recovery retries are counted separately. Seeds are not independent battery cells."
+        },
+        "v5_budget": {
+          "campaigns": 4,
+          "initial_per_campaign": 16,
+          "adaptive_per_campaign": 8,
+          "heldout_per_campaign": 16,
+          "shared_initial_physical_calls": 16,
+          "adaptive_physical_attempts": 32,
+          "shared_heldout_physical_calls": 16,
+          "candidate_calls_upper_bound": 64,
+          "planned_candidate_attempts": 64,
+          "logical_campaign_observations": 160,
+          "calibration_calls_per_session": 2,
+          "validation_calls": "Separate smoke/convergence fixtures, not included above",
+          "note": "Initial and reserved programs are physically shared once per seed. Adaptive calls are not reused across policies. Failed attempts consume budget. Recovery retries are counted separately. Seeds are not independent battery cells."
+        }
+      },
+      "EXTENDED": {
+        "changed_configuration_paths": [
+          "github.results_path",
+          "notebook_version",
+          "policies",
+          "schema_version",
+          "source_baseline"
+        ],
+        "parameter_grid_identical": true,
+        "v4_budget": {
+          "campaigns": 36,
+          "initial_per_campaign": 32,
+          "adaptive_per_campaign": 40,
+          "heldout_per_campaign": 48,
+          "shared_initial_physical_calls": 96,
+          "adaptive_physical_attempts": 1440,
+          "shared_heldout_physical_calls": 144,
+          "candidate_calls_upper_bound": 1680,
+          "planned_candidate_attempts": 1680,
+          "logical_campaign_observations": 4320,
+          "calibration_calls_per_session": 2,
+          "validation_calls": "Separate smoke/convergence fixtures, not included above",
+          "note": "Initial and reserved programs are physically shared once per seed. Adaptive calls are not reused across policies. Failed attempts consume budget. Recovery retries are counted separately. Seeds are not independent battery cells."
+        },
+        "v5_budget": {
+          "campaigns": 12,
+          "initial_per_campaign": 32,
+          "adaptive_per_campaign": 40,
+          "heldout_per_campaign": 48,
+          "shared_initial_physical_calls": 96,
+          "adaptive_physical_attempts": 480,
+          "shared_heldout_physical_calls": 144,
+          "candidate_calls_upper_bound": 720,
+          "planned_candidate_attempts": 720,
+          "logical_campaign_observations": 1440,
+          "calibration_calls_per_session": 2,
+          "validation_calls": "Separate smoke/convergence fixtures, not included above",
+          "note": "Initial and reserved programs are physically shared once per seed. Adaptive calls are not reused across policies. Failed attempts consume budget. Recovery retries are counted separately. Seeds are not independent battery cells."
+        }
+      },
+      "FULL": {
+        "changed_configuration_paths": [
+          "github.results_path",
+          "notebook_version",
+          "policies",
+          "schema_version",
+          "source_baseline"
+        ],
+        "parameter_grid_identical": true,
+        "v4_budget": {
+          "campaigns": 36,
+          "initial_per_campaign": 32,
+          "adaptive_per_campaign": 160,
+          "heldout_per_campaign": 48,
+          "shared_initial_physical_calls": 96,
+          "adaptive_physical_attempts": 5760,
+          "shared_heldout_physical_calls": 144,
+          "candidate_calls_upper_bound": 6000,
+          "planned_candidate_attempts": 6000,
+          "logical_campaign_observations": 8640,
+          "calibration_calls_per_session": 2,
+          "validation_calls": "Separate smoke/convergence fixtures, not included above",
+          "note": "Initial and reserved programs are physically shared once per seed. Adaptive calls are not reused across policies. Failed attempts consume budget. Recovery retries are counted separately. Seeds are not independent battery cells."
+        },
+        "v5_budget": {
+          "campaigns": 12,
+          "initial_per_campaign": 32,
+          "adaptive_per_campaign": 160,
+          "heldout_per_campaign": 48,
+          "shared_initial_physical_calls": 96,
+          "adaptive_physical_attempts": 1920,
+          "shared_heldout_physical_calls": 144,
+          "candidate_calls_upper_bound": 2160,
+          "planned_candidate_attempts": 2160,
+          "logical_campaign_observations": 2880,
+          "calibration_calls_per_session": 2,
+          "validation_calls": "Separate smoke/convergence fixtures, not included above",
+          "note": "Initial and reserved programs are physically shared once per seed. Adaptive calls are not reused across policies. Failed attempts consume budget. Recovery retries are counted separately. Seeds are not independent battery cells."
+        }
+      }
+    }
+  },
+  "budgets": {
+    "LIGHT": {
+      "campaigns": 4,
+      "initial_per_campaign": 16,
+      "adaptive_per_campaign": 8,
+      "heldout_per_campaign": 16,
+      "shared_initial_physical_calls": 16,
+      "adaptive_physical_attempts": 32,
+      "shared_heldout_physical_calls": 16,
+      "candidate_calls_upper_bound": 64,
+      "planned_candidate_attempts": 64,
+      "logical_campaign_observations": 160,
+      "calibration_calls_per_session": 2,
+      "validation_calls": "Separate smoke/convergence fixtures, not included above",
+      "note": "Initial and reserved programs are physically shared once per seed. Adaptive calls are not reused across policies. Failed attempts consume budget. Recovery retries are counted separately. Seeds are not independent battery cells."
+    },
+    "EXTENDED": {
+      "campaigns": 12,
+      "initial_per_campaign": 32,
+      "adaptive_per_campaign": 40,
+      "heldout_per_campaign": 48,
+      "shared_initial_physical_calls": 96,
+      "adaptive_physical_attempts": 480,
+      "shared_heldout_physical_calls": 144,
+      "candidate_calls_upper_bound": 720,
+      "planned_candidate_attempts": 720,
+      "logical_campaign_observations": 1440,
+      "calibration_calls_per_session": 2,
+      "validation_calls": "Separate smoke/convergence fixtures, not included above",
+      "note": "Initial and reserved programs are physically shared once per seed. Adaptive calls are not reused across policies. Failed attempts consume budget. Recovery retries are counted separately. Seeds are not independent battery cells."
+    },
+    "FULL": {
+      "campaigns": 12,
+      "initial_per_campaign": 32,
+      "adaptive_per_campaign": 160,
+      "heldout_per_campaign": 48,
+      "shared_initial_physical_calls": 96,
+      "adaptive_physical_attempts": 1920,
+      "shared_heldout_physical_calls": 144,
+      "candidate_calls_upper_bound": 2160,
+      "planned_candidate_attempts": 2160,
+      "logical_campaign_observations": 2880,
+      "calibration_calls_per_session": 2,
+      "validation_calls": "Separate smoke/convergence fixtures, not included above",
+      "note": "Initial and reserved programs are physically shared once per seed. Adaptive calls are not reused across policies. Failed attempts consume budget. Recovery retries are counted separately. Seeds are not independent battery cells."
+    }
+  },
+  "resolved_profile_settings": {
+    "LIGHT": {
+      "seeds": [
+        42
+      ],
+      "rounds": 8,
+      "parameter_grid_id": "f75accfe2522935982b8a9044b5a600442f98fd736d879e5cc1e004acaf91123",
+      "configuration_sha256": "04954fa0a5a415b644de7e34861f2001f70f4cc2f0e8869cd742bdf9f80c476f"
+    },
+    "EXTENDED": {
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "rounds": 40,
+      "parameter_grid_id": "85ba83e6642b0ae15ec3566ffa006ad4d6d1855e402fc78ff22f36d09692b113",
+      "configuration_sha256": "22ec6def7b554ec191e8b31a55822aa52f0707ba6e956f5598195ea557d37e3e"
+    },
+    "FULL": {
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "rounds": 160,
+      "parameter_grid_id": "85ba83e6642b0ae15ec3566ffa006ad4d6d1855e402fc78ff22f36d09692b113",
+      "configuration_sha256": "1cabfda50c05fd409be3173799bc225050e52198c00d443563817557d7157ea3"
+    }
+  },
+  "v4_archive": {
+    "changed_cells": [
+      0
+    ],
+    "only_change": "Relocated Colab badge URL",
+    "all_code_cells_identical": true,
+    "runtime_metadata_identical": true,
+    "sha256": "754eb9b6e2f2a675f22c960128f913837f6ec39caa234ef31fae868f7e1cfed1"
+  },
+  "unit_tests": {
+    "status": "passed",
+    "count": 63,
+    "seconds": 17.585,
+    "log": "unit_tests.log",
+    "sha256": "a674590a33f1247701b1099f81c7d436175c32da1a9e092970a2978301f39452"
+  },
+  "validation_environment": {
+    "python": "3.12.16",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "packages": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "pandas": "3.1.2",
+      "matplotlib": "3.10.8",
+      "torch": "2.16.0+cpu",
+      "pybamm": "26.3.0",
+      "pybammsolvers": "0.6.0",
+      "casadi": "3.7.2",
+      "nbformat": "5.11.1"
+    }
+  }
+}

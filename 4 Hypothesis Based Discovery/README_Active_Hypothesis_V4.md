@@ -1,6 +1,6 @@
 # Active hypothesis discovery V4
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/4%20Hypothesis%20Based%20Discovery/Active_Hypothesis_GA_DKL_v4.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/4%20Hypothesis%20Based%20Discovery/Exploratiory/v4_three_policy_benchmark/Active_Hypothesis_GA_DKL_v4.ipynb)
 
 The self-contained notebook combines the new waveform algebra, a genetic algorithm, joint deep kernel learning, and **epsilon-mixture hypothesis design**. Its purpose is to choose experiments that distinguish the declared damage hypotheses. Charging performance and physical Pareto fronts are diagnostics, not the selection objective.
 
@@ -168,3 +168,4 @@ The EXTENDED configuration and notebook checks are recorded under `validation_v4
 The earlier complete LIGHT implementation validation and its execution receipt remain available in the same directory, associated with notebook revision `582617d`. That run completed 24 executable cells and 128 physical candidate attempts. V4's existing checks cover learning of characteristic thresholds/times from electrical trajectories and restriction of posterior compression to acquisition. The legacy fixed-feature oracle remains a separate calibration/information diagnostic. The 6,000-attempt FULL study was not executed in that validation. Search seeds represent algorithmic variability, not independent experimental battery cells.
 
 Historical V2 notebooks and result folders remain available for comparison. V3 and its results are archived under `Exploratiory/v3_fixed_functional_parameters/`. V4 results use `results_v4` and a separate scientific schema. A V3 checkpoint cannot be resumed as a V4 experiment because the hypothesis families and evidence have changed.
+
