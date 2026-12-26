@@ -1,5 +1,5 @@
 {
-  "actual_candidate_simulator_calls": 32,
+  "actual_candidate_simulator_calls": 38,
   "artifacts": [
     {
       "bytes": 2252,
@@ -17,7 +17,7 @@
       "sha256": "1a83a11d603661f8892d2d2fadef36a50bc1cbb3c971e1f3083b54876ea6b621"
     }
   ],
-  "completed_campaigns": 0,
+  "completed_campaigns": 1,
   "created_utc": "2026-12-26T15:35:50.804419+00:00",
   "durable_units": [
     {
@@ -35,13 +35,32 @@
       "seed": 42,
       "sha256": "fe79152e3284084cd4ac166295e24151d93246fa2222f079a5b4108400b1bc59",
       "summary": null
+    },
+    {
+      "bytes": 432913,
+      "evaluations": 6,
+      "grammar": "direct",
+      "id": "campaign_42_direct_Random",
+      "kind": "campaign",
+      "method": "Random",
+      "parts": [
+        "_checkpoints/campaign_42_direct_Random.bundle"
+      ],
+      "path": "_checkpoints/campaign_42_direct_Random.bundle",
+      "proposals": 72,
+      "seed": 42,
+      "sha256": "1b34bf74b6ab8ba59dc4262d87e2ce24973c3b1265f2f15aa142ba7600b744b8",
+      "summary": {
+        "hypervolume_gross": 0.5725314207781255,
+        "last_generation": 3
+      }
     }
   ],
-  "proposal_records": 0,
+  "proposal_records": 72,
   "run_id": "20261226T153452Z_direct_v2_light_2a05c8",
   "schema_version": 1,
   "status": "running",
   "storage_format": "v4_immutable_campaign_bundles",
   "total_artifact_bytes": 356358,
-  "updated_utc": "2026-12-26T15:37:20.471764+00:00"
+  "updated_utc": "2026-12-26T15:37:45.898335+00:00"
 }
