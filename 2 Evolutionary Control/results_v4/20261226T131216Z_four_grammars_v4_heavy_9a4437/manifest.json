@@ -1,5 +1,5 @@
 {
-  "actual_candidate_simulator_calls": 7056,
+  "actual_candidate_simulator_calls": 7296,
   "artifacts": [
     {
       "bytes": 2276,
@@ -32,7 +32,7 @@
       "sha256": "1944b654c2e78344d518cfda4ee67a53725ab0464a1a0ad51d645c654a322d38"
     }
   ],
-  "completed_campaigns": 29,
+  "completed_campaigns": 30,
   "created_utc": "2026-12-26T13:13:17.976929+00:00",
   "durable_units": [
     {
@@ -649,13 +649,32 @@
         "hypervolume_gross": 0.6140442400410324,
         "last_generation": 40
       }
+    },
+    {
+      "bytes": 23885878,
+      "evaluations": 240,
+      "grammar": "hold",
+      "id": "campaign_12345_hold_DKL-GFlowNet",
+      "kind": "campaign",
+      "method": "DKL-GFlowNet",
+      "parts": [
+        "_checkpoints/campaign_12345_hold_DKL-GFlowNet.bundle"
+      ],
+      "path": "_checkpoints/campaign_12345_hold_DKL-GFlowNet.bundle",
+      "proposals": 3840,
+      "seed": 12345,
+      "sha256": "ccd3db0588f7857e19420ee4dabcd3babf213ac7bc7c9986f6e4b0c1ea674a92",
+      "summary": {
+        "hypervolume_gross": 0.6481282222528976,
+        "last_generation": 40
+      }
     }
   ],
-  "proposal_records": 111360,
+  "proposal_records": 115200,
   "run_id": "20261226T131216Z_four_grammars_v4_heavy_9a4437",
   "schema_version": 1,
   "status": "running",
   "storage_format": "v4_immutable_campaign_bundles",
   "total_artifact_bytes": 280952,
-  "updated_utc": "2026-12-26T19:01:40.306334+00:00"
+  "updated_utc": "2026-12-26T19:10:31.670406+00:00"
 }
