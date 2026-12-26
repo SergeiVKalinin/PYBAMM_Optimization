@@ -1,12 +1,14 @@
 # Evolutionary waveform control — direct-space search and grammar baselines
 
-## New: directly evolved sampled waveforms (V1)
+## Direct trajectory evolution V2: multiscale masked GFlowNet
 
-[Open in Google Colab](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/2%20Evolutionary%20Control/Direct_Trajectory_Evolution_V1.ipynb) · [Notebook](Direct_Trajectory_Evolution_V1.ipynb) · [Executed LIGHT results](results_direct_v1/20261226T132402Z_direct_v1_light_42/README.md)
+[Open in Google Colab](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/2%20Evolutionary%20Control/Direct_Trajectory_Evolution_V2.ipynb) · [Notebook](Direct_Trajectory_Evolution_V2.ipynb) · [V2 results](results_direct_v2/)
 
-Four matched-budget methods (Random, DKL-Random, GA, DKL-GA) evolve physical current/voltage samples, not algebraic basis coefficients. Exact SOC 80% truncation; successful prefixes become parents. 16 mutations, 5 crossover types, broad paired physical archetypes and stochastic waveforms. GFlowNet is not included in this direct-space baseline. LIGHT defaults to 32 shared anchors, 3 generations, 24 proposals and 2 new physical candidates per method per generation (56 unique physical evaluations). FULL: 64 anchors, 20 generations, 544 physical evaluations. HEAVY: 3 seeds, 96 anchors per seed, 40 generations, 3,168 physical evaluations. Use the Colab GITHUB_TOKEN secret for durable campaign-level checkpoints.
+Eight matched-budget methods: Random, DKL-Random, GA, DKL-GA; GFlowNet and DKL-GFlowNet at lambda=0.5 (time and damage) and lambda=1 (time only). All physical evaluations terminate at 80% calibrated SOC or an earlier failure/horizon event. All four damage objectives are recorded for every successful charge. GFlowNet generates complete physical waveforms through grouped multiscale masks and reconstruction, not chronological point appending. The adaptive layout catalogue is finite and frozen per generation; the learned forward and uniform backward group policies use trajectory balance on measured proposals. The 30/40/30 global/local/large proposal mix is configurable. Retain ceil(20% of failed cohort) as eligible parents, while every physical outcome remains in the ledger. DKL is optional allocation rather than a GFlowNet dependency. Pareto galleries, failed-parent survival, reconstruction locations and TB diagnostics are automatic.
 
-LIGHT was executed with PyBaMM: 34/56 candidates reached target, fastest target 17.59 min. The report was regenerated from completed physical ledgers after correcting a plotting-column mismatch; no simulations were repeated. Source hashes, actual outputs, figures, and all raw traces within checksum-indexed bundles are retained. Earlier grammar notebooks and results are preserved below.
+LIGHT: 80 physical evaluations; FULL: 1,024; HEAVY: three seeds, 40 generations, 6,048 evaluations. Original V1's LIGHT/FULL results and notebook are archived without changing their blobs/trees: [V1 notebook](Exploratiory/Direct_Trajectory_Evolution_V1.ipynb), [all V1 results](Exploratiory/results_direct_v1/), [LIGHT](Exploratiory/results_direct_v1/20261226T132402Z_direct_v1_light_42/), [FULL](Exploratiory/results_direct_v1/20261226T134905Z_direct_v1_full_9c3ace/).
+
+Use the existing Colab GITHUB_TOKEN secret, select the profile and Run all. Completed campaign checkpoints and derived results are written to results_direct_v2. The V3/V4 grammar studies below remain unchanged.
 
 ---
 
