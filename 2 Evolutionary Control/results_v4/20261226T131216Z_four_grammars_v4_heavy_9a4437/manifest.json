@@ -1,5 +1,5 @@
 {
-  "actual_candidate_simulator_calls": 288,
+  "actual_candidate_simulator_calls": 528,
   "artifacts": [
     {
       "bytes": 2276,
@@ -32,7 +32,7 @@
       "sha256": "1944b654c2e78344d518cfda4ee67a53725ab0464a1a0ad51d645c654a322d38"
     }
   ],
-  "completed_campaigns": 1,
+  "completed_campaigns": 2,
   "created_utc": "2026-12-26T13:13:17.976929+00:00",
   "durable_units": [
     {
@@ -85,13 +85,32 @@
         "hypervolume_gross": 0.6386341467134187,
         "last_generation": 40
       }
+    },
+    {
+      "bytes": 17400574,
+      "evaluations": 240,
+      "grammar": "hold",
+      "id": "campaign_42_hold_DKL-Random",
+      "kind": "campaign",
+      "method": "DKL-Random",
+      "parts": [
+        "_checkpoints/campaign_42_hold_DKL-Random.bundle"
+      ],
+      "path": "_checkpoints/campaign_42_hold_DKL-Random.bundle",
+      "proposals": 3840,
+      "seed": 42,
+      "sha256": "c8ddea1c34f314b2e5be3df122cb39b9d3339ac328d7104db91668dabb7796dc",
+      "summary": {
+        "hypervolume_gross": 0.5901095299080376,
+        "last_generation": 40
+      }
     }
   ],
-  "proposal_records": 3840,
+  "proposal_records": 7680,
   "run_id": "20261226T131216Z_four_grammars_v4_heavy_9a4437",
   "schema_version": 1,
   "status": "running",
   "storage_format": "v4_immutable_campaign_bundles",
   "total_artifact_bytes": 280952,
-  "updated_utc": "2026-12-26T13:27:54.611683+00:00"
+  "updated_utc": "2026-12-26T13:39:40.436433+00:00"
 }
