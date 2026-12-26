@@ -1,5 +1,5 @@
 {
-  "actual_candidate_simulator_calls": 0,
+  "actual_candidate_simulator_calls": 24,
   "artifacts": [
     {
       "bytes": 2276,
@@ -34,12 +34,29 @@
   ],
   "completed_campaigns": 0,
   "created_utc": "2026-12-26T13:13:17.976929+00:00",
-  "durable_units": [],
+  "durable_units": [
+    {
+      "bytes": 1991340,
+      "evaluations": 24,
+      "grammar": "hold",
+      "id": "anchors_42_hold",
+      "kind": "anchors",
+      "method": null,
+      "parts": [
+        "_checkpoints/anchors_42_hold.bundle"
+      ],
+      "path": "_checkpoints/anchors_42_hold.bundle",
+      "proposals": 0,
+      "seed": 42,
+      "sha256": "3dfb4a6412faef93081f70701895c2d36528f78533ab4e097d92fda81bcc75c4",
+      "summary": null
+    }
+  ],
   "proposal_records": 0,
   "run_id": "20261226T131216Z_four_grammars_v4_heavy_9a4437",
   "schema_version": 1,
-  "status": "started",
+  "status": "running",
   "storage_format": "v4_immutable_campaign_bundles",
   "total_artifact_bytes": 280952,
-  "updated_utc": "2026-12-26T13:13:18.009067+00:00"
+  "updated_utc": "2026-12-26T13:15:24.604664+00:00"
 }
