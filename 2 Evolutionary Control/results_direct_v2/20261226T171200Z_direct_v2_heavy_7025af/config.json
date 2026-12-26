@@ -1,0 +1,109 @@
+{
+  "github": {
+    "branch": "main",
+    "checkpoint_unit": "campaign",
+    "mode": "required",
+    "repository": "SergeiVKalinin/PYBAMM_Optimization",
+    "results_path": "2 Evolutionary Control/results_direct_v2"
+  },
+  "grammar": {
+    "current_bounds_A": [
+      -15.0,
+      0.0
+    ],
+    "max_duration_s": 10800.0,
+    "max_horizon_s": 10800.0,
+    "max_sample_factor": 3.0,
+    "max_segments": 12,
+    "min_duration_s": 60.0,
+    "sample_spacing_s": 120.0,
+    "voltage_bounds_V": [
+      3.4,
+      5.0
+    ],
+    "voltage_max_V": 5.0
+  },
+  "grammars": [
+    "direct"
+  ],
+  "methods": [
+    "Random",
+    "DKL-Random",
+    "GA",
+    "DKL-GA",
+    "GFlowNet-L05",
+    "DKL-GFlowNet-L05",
+    "GFlowNet-L10",
+    "DKL-GFlowNet-L10"
+  ],
+  "metrics": {
+    "hypervolume_reference": [
+      180.0,
+      100.0
+    ],
+    "risk_references": {
+      "dead_mAh": 1.0,
+      "exposure_mAh_min": 10000.0,
+      "peak_mAh": 100.0
+    }
+  },
+  "notebook_version": "2.0.0",
+  "physics": {
+    "atol": 1e-08,
+    "diagnostic_current_A": 15.0,
+    "diagnostic_voltage_V": [
+      3.4,
+      4.2
+    ],
+    "initial_soc": 0.2,
+    "lower_voltage_cutoff_V": 2.5,
+    "mesh_points": 20,
+    "model": "DFN",
+    "parameter_set": "OKane2022",
+    "period_s": 2.0,
+    "rtol": 1e-06,
+    "target_soc": 0.8,
+    "temperature_K": 298.15,
+    "upper_voltage_cutoff_V": 5.0
+  },
+  "profile": "HEAVY",
+  "run_id": "20261226T171200Z_direct_v2_heavy_7025af",
+  "schema_version": "direct_2.0",
+  "search": {
+    "batch_size": 6,
+    "beta": 1.0,
+    "damage_ref_mAh": 50.0,
+    "damage_weight": 1.0,
+    "dkl_min_train": 6,
+    "dkl_steps": 60,
+    "failed_retention_fraction": 0.2,
+    "failure_penalty": 20.0,
+    "flow_beta": 1.0,
+    "flow_bins": 12,
+    "flow_epsilon": 0.12,
+    "flow_fresh_layouts": 64,
+    "flow_lr": 0.003,
+    "flow_proposal_mix": [
+      0.3,
+      0.4,
+      0.3
+    ],
+    "flow_replay_batch": 8,
+    "flow_steps": 35,
+    "generations": 40,
+    "incomplete_parent_fraction": 0.2,
+    "incomplete_penalty": 10.0,
+    "initial_size": 96,
+    "initialization": "broad_direct",
+    "n_priority": 4,
+    "parent_policy": "reward_tournament",
+    "pool_size": 96,
+    "time_ref_min": 180.0,
+    "time_weight": 1.0
+  },
+  "seeds": [
+    42,
+    12345,
+    67890
+  ]
+}

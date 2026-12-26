@@ -1,0 +1,44 @@
+{
+  "distinct_initial_anchors": 96,
+  "exact_operator_successes": {
+    "cross:alternating": 10,
+    "cross:blend": 10,
+    "cross:fractional_splice": 10,
+    "cross:single_time": 10,
+    "cross:window_replace": 10,
+    "mut:delete_window": 10,
+    "mut:duration_scale": 10,
+    "mut:early_ramp": 10,
+    "mut:extend": 10,
+    "mut:global_level": 10,
+    "mut:insert_window": 10,
+    "mut:local_bump": 10,
+    "mut:local_oscillation": 10,
+    "mut:local_scale": 10,
+    "mut:plateau": 10,
+    "mut:point": 10,
+    "mut:reverse_window": 10,
+    "mut:smooth": 10,
+    "mut:switch_mode": 10,
+    "mut:terminal_taper": 10,
+    "mut:time_warp": 10
+  },
+  "masked_flow": {
+    "diag": {
+      "catalogue_size": 21,
+      "logZ": 0.006121423095464706,
+      "replay_steps": 3,
+      "tb_abs_residual": 5.6195759773254395,
+      "tb_last": 37.66642761230469,
+      "tb_loss": 41.71642557779948
+    },
+    "failed_cohort": 5,
+    "retained_failed": 1,
+    "status": "passed",
+    "validated_proposals": 12
+  },
+  "maximum_restriction_error": 1.7763568394002505e-15,
+  "operator_trials": 210,
+  "restriction_cases": 40,
+  "status": "passed"
+}
