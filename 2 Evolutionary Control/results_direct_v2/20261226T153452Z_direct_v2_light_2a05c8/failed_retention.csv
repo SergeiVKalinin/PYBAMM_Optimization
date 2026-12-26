@@ -1,0 +1,33 @@
+method,seed,generation,failed_cohort_count,failed_retained_count,active_failed_parents,failed_retained_ids
+Random,42,0,11,3,3,"['shared_seed42_direct_initial001', 'shared_seed42_direct_initial004', 'shared_seed42_direct_initial012']"
+Random,42,1,1,1,4,['direct_Random_42_g001_p023']
+Random,42,2,0,0,4,[]
+Random,42,3,1,1,5,['direct_Random_42_g003_p015']
+DKL-Random,42,0,11,3,3,"['shared_seed42_direct_initial001', 'shared_seed42_direct_initial004', 'shared_seed42_direct_initial012']"
+DKL-Random,42,1,0,0,3,[]
+DKL-Random,42,2,1,1,4,['direct_DKL-Random_42_g002_p017']
+DKL-Random,42,3,1,1,5,['direct_DKL-Random_42_g003_p002']
+GA,42,0,11,3,3,"['shared_seed42_direct_initial001', 'shared_seed42_direct_initial004', 'shared_seed42_direct_initial012']"
+GA,42,1,1,1,4,['direct_GA_42_g001_p014']
+GA,42,2,0,0,4,[]
+GA,42,3,1,1,5,['direct_GA_42_g003_p018']
+DKL-GA,42,0,11,3,3,"['shared_seed42_direct_initial001', 'shared_seed42_direct_initial004', 'shared_seed42_direct_initial012']"
+DKL-GA,42,1,1,1,4,['direct_DKL-GA_42_g001_p022']
+DKL-GA,42,2,1,1,5,['direct_DKL-GA_42_g002_p016']
+DKL-GA,42,3,2,1,6,['direct_DKL-GA_42_g003_p005']
+GFlowNet-L05,42,0,11,3,3,"['shared_seed42_direct_initial001', 'shared_seed42_direct_initial004', 'shared_seed42_direct_initial012']"
+GFlowNet-L05,42,1,1,1,4,['direct_GFlowNet-L05_42_g001_p008']
+GFlowNet-L05,42,2,1,1,5,['direct_GFlowNet-L05_42_g002_p020']
+GFlowNet-L05,42,3,1,1,6,['direct_GFlowNet-L05_42_g003_p010']
+DKL-GFlowNet-L05,42,0,11,3,3,"['shared_seed42_direct_initial001', 'shared_seed42_direct_initial004', 'shared_seed42_direct_initial012']"
+DKL-GFlowNet-L05,42,1,2,1,4,['direct_DKL-GFlowNet-L05_42_g001_p015']
+DKL-GFlowNet-L05,42,2,1,1,5,['direct_DKL-GFlowNet-L05_42_g002_p015']
+DKL-GFlowNet-L05,42,3,1,1,6,['direct_DKL-GFlowNet-L05_42_g003_p009']
+GFlowNet-L10,42,0,11,3,3,"['shared_seed42_direct_initial001', 'shared_seed42_direct_initial004', 'shared_seed42_direct_initial012']"
+GFlowNet-L10,42,1,1,1,4,['direct_GFlowNet-L10_42_g001_p011']
+GFlowNet-L10,42,2,2,1,5,['direct_GFlowNet-L10_42_g002_p008']
+GFlowNet-L10,42,3,1,1,6,['direct_GFlowNet-L10_42_g003_p020']
+DKL-GFlowNet-L10,42,0,11,3,3,"['shared_seed42_direct_initial001', 'shared_seed42_direct_initial004', 'shared_seed42_direct_initial012']"
+DKL-GFlowNet-L10,42,1,2,1,4,['direct_DKL-GFlowNet-L10_42_g001_p011']
+DKL-GFlowNet-L10,42,2,1,1,5,['direct_DKL-GFlowNet-L10_42_g002_p006']
+DKL-GFlowNet-L10,42,3,1,1,6,['direct_DKL-GFlowNet-L10_42_g003_p000']
