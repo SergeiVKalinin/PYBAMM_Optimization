@@ -1,3 +1,15 @@
+# Evolutionary waveform control — direct-space search and grammar baselines
+
+## New: directly evolved sampled waveforms (V1)
+
+[Open in Google Colab](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/2%20Evolutionary%20Control/Direct_Trajectory_Evolution_V1.ipynb) · [Notebook](Direct_Trajectory_Evolution_V1.ipynb) · [Executed LIGHT results](results_direct_v1/20261226T132402Z_direct_v1_light_42/README.md)
+
+Four matched-budget methods (Random, DKL-Random, GA, DKL-GA) evolve physical current/voltage samples, not algebraic basis coefficients. Exact SOC 80% truncation; successful prefixes become parents. 16 mutations, 5 crossover types, broad paired physical archetypes and stochastic waveforms. GFlowNet is not included in this direct-space baseline. LIGHT defaults to 32 shared anchors, 3 generations, 24 proposals and 2 new physical candidates per method per generation (56 unique physical evaluations). FULL: 64 anchors, 20 generations, 544 physical evaluations. HEAVY: 3 seeds, 96 anchors per seed, 40 generations, 3,168 physical evaluations. Use the Colab GITHUB_TOKEN secret for durable campaign-level checkpoints.
+
+LIGHT was executed with PyBaMM: 34/56 candidates reached target, fastest target 17.59 min. The report was regenerated from completed physical ledgers after correcting a plotting-column mismatch; no simulations were repeated. Source hashes, actual outputs, figures, and all raw traces within checksum-indexed bundles are retained. Earlier grammar notebooks and results are preserved below.
+
+---
+
 # Evolutionary waveform control — V4 and preserved V3
 
 ## New: V4 physically diverse initialization

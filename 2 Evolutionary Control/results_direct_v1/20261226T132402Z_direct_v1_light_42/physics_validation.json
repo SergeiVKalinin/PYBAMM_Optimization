@@ -1,0 +1,46 @@
+{
+  "records": [
+    {
+      "case": "constant_voltage",
+      "final_soc": 0.8000000000000023,
+      "gross_mAh": 60.12547373942235,
+      "max_replay_error": 0.0,
+      "status": "target_reached",
+      "target_reached": true,
+      "time_min": 27.854089356225867,
+      "wall_s": 1.7000861369997438
+    },
+    {
+      "case": "initial_ramp",
+      "final_soc": 0.8000000000000038,
+      "gross_mAh": 42.6928267839884,
+      "max_replay_error": 8.881784197001252e-16,
+      "status": "target_reached",
+      "target_reached": true,
+      "time_min": 31.90091351893734,
+      "wall_s": 1.0614827929998683
+    },
+    {
+      "case": "mixed_control",
+      "final_soc": 0.8000000000000047,
+      "gross_mAh": 39.84204953577593,
+      "max_replay_error": 0.0,
+      "status": "target_reached",
+      "target_reached": true,
+      "time_min": 49.039223000209475,
+      "wall_s": 2.124004745000093
+    },
+    {
+      "case": "incomplete_zero_current",
+      "final_soc": 0.19999115219643204,
+      "gross_mAh": 0.04522542997578518,
+      "max_replay_error": 0.0,
+      "status": "waveform_exhausted",
+      "target_reached": false,
+      "time_min": null,
+      "wall_s": 0.9414653940002609
+    }
+  ],
+  "status": "passed",
+  "validation_candidate_calls": 4
+}
