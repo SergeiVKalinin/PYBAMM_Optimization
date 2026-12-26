@@ -1,3 +1,6 @@
-# V3 results
+# Preserved V3 results
 
-This folder receives independent run directories from [Evolutionary_Grammar_Search_V3.ipynb](../Evolutionary_Grammar_Search_V3.ipynb). The active notebook defaults to expanded FULL: 20 generations, fifth-degree Lagrange, four Fourier harmonic pairs and 2,904 physical candidate attempts per seed. Each completed run includes generation-resolved time/damage distributions, completion and waveform-complexity analyses. The previous V3 LIGHT outputs were removed from the active results folder at the owner's request; no FULL scientific results have yet been produced by this revision.
+- [Completed FULL run](20261225T164303Z_four_grammars_v3_full_963890/) — 2,904 physical candidates, 20 generations, seed 42.
+- [Recoverable HEAVY checkpoint](20261225T211004Z_four_grammars_v3_heavy_14452b/) — 36 of 72 campaigns / 8,688 physical candidate attempts; seed 42 complete and seed 12345 hold/ramp complete. This is an interrupted checkpoint, **not** a completed three-seed run.
+
+Two startup-only HEAVY directories with no physical evaluations were removed from this active results tree. The full and recoverable heavy result trees are unchanged. Their previous commit-pinned links remain available. The executed [V3 notebook](../Evolutionary_Grammar_Search_V3.ipynb) is retained alongside [V4](../Evolutionary_Grammar_Search_V4.ipynb); new V4 runs use [results_v4](../results_v4/).

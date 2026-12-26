@@ -1,6 +1,27 @@
-# Evolutionary waveform control — V3
+# Evolutionary waveform control — V4 and preserved V3
 
-## Active notebook
+## New: V4 physically diverse initialization
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/2%20Evolutionary%20Control/Evolutionary_Grammar_Search_V4.ipynb)
+
+[**Evolutionary_Grammar_Search_V4.ipynb**](Evolutionary_Grammar_Search_V4.ipynb) is a separate, self-contained notebook. V3's executed notebook and recoverable data remain unchanged. The only scientific search change is initialization: twelve waveform archetypes include early/late steep increases and decreases, constants, pulses, tapers, alternating peaks, and mixed control. FULL and HEAVY have both initial control modes per archetype. Reference ramps are shared exactly by ramp, Lagrange and Fourier; holds receive independently simulated staircase approximations, with normalized error recorded. Every algorithm within each grammar receives the same physical anchors. The original initialization remains selectable using `INITIALIZATION_STRATEGY = "legacy"`.
+
+| Profile | Seeds | Generations | Anchors per campaign | Physical attempts (diverse) | Physical attempts (legacy) |
+|---|---:|---:|---:|---:|---:|
+| LIGHT | 1 | 3 | 12 | 168 | 156 |
+| FULL | 1 | 20 | 24 | 2,928 | 2,904 |
+| HEAVY | 3 | 40 | 24 | 17,424 | 17,352 |
+
+HEAVY is the default. All six methods, objectives, bounds, physical resolution, orders, termination, candidate pools, and generation/statistical/physical analyses are retained. New outputs include initialization gallery, individual physical anchor metrics and archetype summaries. No prior Pareto archive is imported.
+
+### Recovery and publication
+Use the existing Colab `GITHUB_TOKEN` secret. Results go to [results_v4](results_v4/); each completed anchor group and campaign has a verified, incremental recovery bundle. If the kernel is lost, save the run ID and set `RESUME_RUN_ID` in a fresh runtime, with identical notebook revision and settings. Completed campaigns are recovered from GitHub and skipped; the unfinished campaign starts over. Final analysis is uploaded in bounded batches; raw trace/proposal ledgers are preserved in checksum-indexed bundles. The consolidated full ZIP remains local. The default required mode stops on a checkpoint failure. This is not mid-generation resumption.
+
+V4 local validation: all three profiles passed 200 algebra restriction, mutation, crossover and action roundtrip checks per profile; exact initial reference conversions were below 3.3e-15 RMSE. A local bare-Git test used synthetic physics, interrupted after two campaigns, restored them, finished eight campaigns (40 dummy physical records), generated reports and verified the final manifest. All candidate IDs, protocols and rewards matched the uninterrupted Random/GA reference. V4 has not been run using actual PyBaMM or neural training in this environment; the notebook's embedded real and synthetic validation cells run in Colab before research execution.
+
+---
+
+## Preserved V3 baseline
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/2%20Evolutionary%20Control/Evolutionary_Grammar_Search_V3.ipynb)
 
