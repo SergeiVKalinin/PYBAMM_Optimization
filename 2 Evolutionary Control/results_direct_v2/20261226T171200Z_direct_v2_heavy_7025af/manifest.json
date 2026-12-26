@@ -1,5 +1,5 @@
 {
-  "actual_candidate_simulator_calls": 2016,
+  "actual_candidate_simulator_calls": 2112,
   "artifacts": [
     {
       "bytes": 2276,
@@ -187,6 +187,22 @@
         "hypervolume_gross": 0.6129560109143,
         "last_generation": 40
       }
+    },
+    {
+      "bytes": 9460224,
+      "evaluations": 96,
+      "grammar": "direct",
+      "id": "anchors_12345_direct",
+      "kind": "anchors",
+      "method": null,
+      "parts": [
+        "_checkpoints/anchors_12345_direct.bundle"
+      ],
+      "path": "_checkpoints/anchors_12345_direct.bundle",
+      "proposals": 0,
+      "seed": 12345,
+      "sha256": "99593308b48389df65b9185b8cfb7b912cddd885a373460ddfc67ed379a5594e",
+      "summary": null
     }
   ],
   "proposal_records": 30720,
@@ -195,5 +211,5 @@
   "status": "running",
   "storage_format": "v4_immutable_campaign_bundles",
   "total_artifact_bytes": 1429948,
-  "updated_utc": "2026-12-26T19:10:02.297777+00:00"
+  "updated_utc": "2026-12-26T19:14:43.390389+00:00"
 }
