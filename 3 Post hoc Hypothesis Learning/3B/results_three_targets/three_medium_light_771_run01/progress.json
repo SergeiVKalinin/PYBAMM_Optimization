@@ -1,6 +1,11 @@
 {
  "checkpoint_count": 0,
  "files": {
+  "baseline_runs.csv": {
+   "blob": "117793952b493a561827b9bec9133268470008db",
+   "sha256": "747dbfe5cdad6f74ade350acbe3ee93348f914ed75122445cf1727fbf4ba3ed9",
+   "size": 1450
+  },
   "fold_12345/early_D.json": {
    "blob": "d1ebb060f2750b035b26b3924fd27a41277633dc",
    "sha256": "d76b982b711491ec6ae0952ef227e95da11468545003de28ca073e7eab2ff9df",
@@ -115,6 +120,11 @@
    "blob": "1ef223dfa1136d2023b446f9198abcbfcedf380e",
    "sha256": "41f028b3fe927c215dccb89b6c0305696bd49060b505bab1498c1373a38c5f6c",
    "size": 358
+  },
+  "training.png": {
+   "blob": "7390f026e09c20c746fc4b0449e6ee392e5e2329",
+   "sha256": "9dcf62c7511437ce3491d92e51d494b86196b8490bb425a24738240eaa7bd9a7",
+   "size": 142905
   }
  },
  "run": "three_medium_light_771_run01",
@@ -148,6 +158,6 @@
   "symbol_iterations": 15,
   "top_k": 10
  },
- "stage": "12345 \u00b7 early_DRT trained",
- "updated_utc": "2026-12-27T21:50:45Z"
+ "stage": "all seven arms on three rotations",
+ "updated_utc": "2026-12-27T21:50:49Z"
 }
