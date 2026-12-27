@@ -1,0 +1,43 @@
+{
+ "checkpoint_count": 0,
+ "files": {
+  "settings.json": {
+   "blob": "5420b799f70f4040fa43b9adf35e6f585078bd55",
+   "sha256": "c78fecf5c78e68da90088c8cf6ae61ba0e00c35ba7a2291bca9f02b055942cdd",
+   "size": 438
+  }
+ },
+ "run": "light_light_771_run01",
+ "settings": {
+  "batch": 192,
+  "epochs": 18,
+  "generations": 7,
+  "initial": 30,
+  "intensity": "light",
+  "kmax": 6,
+  "mode": "light",
+  "pop": 16,
+  "probabilities": {
+   "addition": 0.1,
+   "crossover": 0.15,
+   "deletion": 0.1,
+   "duplication": 0.15,
+   "fusion": 0.1,
+   "immigration": 0.05,
+   "numerical": 0.1,
+   "pruning": 0.05,
+   "replacement": 0.1,
+   "structural": 0.1
+  },
+  "prune_corr": 0.99,
+  "refit_warmup": 250,
+  "restarts": 2,
+  "revision": "0542b9afbddf46634001657157f5744b0eec7ce6",
+  "seed": 771,
+  "size": 24,
+  "steps": 110,
+  "warmup": 40
+ },
+ "stage": "setup",
+ "updated_utc": "2026-12-27T19:23:24Z"
+}
