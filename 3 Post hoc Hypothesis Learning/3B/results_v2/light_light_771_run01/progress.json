@@ -1,6 +1,11 @@
 {
  "checkpoint_count": 42,
  "files": {
+  "08_validation.png": {
+   "blob": "c112148c185d32917f69616d203768f59f9b2aa6",
+   "sha256": "8ef6eb347ff25c16edd9e58ca1d4b7da716cb6226b766efff0be7c2b3a9dc5ea",
+   "size": 71509
+  },
   "fold_12345/initial_bank.json": {
    "blob": "b369f8d6adf1a8649310c1b52b7ab70efa55403d",
    "sha256": "1e52eff3e4de3210ec137d19692e4f6478356358d53d5ac82b0cff0ab42f582e",
@@ -210,6 +215,11 @@
    "blob": "ee5ff8b218cb0cde3acb4552582de1bead33dac4",
    "sha256": "3f0ca306a6baa11a388bc69d49621016e7423380938260cab27371cc07bf9e67",
    "size": 722
+  },
+  "fold_12345/validation.csv": {
+   "blob": "5d0ac4ca31a1810f51bf8ef4d24f304d276fbdd2",
+   "sha256": "6f38ecd71e35fc1387900f21185b7adffca1d18a3c7949c8d80e3cbdfbdfc421",
+   "size": 844
   },
   "fold_12345/weights_01.json": {
    "blob": "3fa7da20f58bba3df86a118807109df9fec42bd6",
@@ -731,6 +741,11 @@
    "sha256": "aba50b562d2ee4038fa918a913d45dbb6833eb6d122bc5552ec9eca0dc6b5b0e",
    "size": 32810
   },
+  "fronts.csv": {
+   "blob": "e27815db678edb5f404ea719e251a2da3048f983",
+   "sha256": "af85e905e27989928af4e56d782fe25c363e736caa6ab3bf56d003cfad921b4d",
+   "size": 2318
+  },
   "library.csv": {
    "blob": "6b7bf5c272f3242aba06454451bedc13abf5ea34",
    "sha256": "f934b6e1d09354224cd2fdbd313ea9fe7c949eb57b92d1196c09023418c36f29",
@@ -740,6 +755,11 @@
    "blob": "5420b799f70f4040fa43b9adf35e6f585078bd55",
    "sha256": "c78fecf5c78e68da90088c8cf6ae61ba0e00c35ba7a2291bca9f02b055942cdd",
    "size": 438
+  },
+  "stability.csv": {
+   "blob": "bf8e46054a5a4c2060d5780b0d38b075fefe2285",
+   "sha256": "4b812dd3b7abeeef06dea9a8067bac67ca97fd87201f3c1dd4783b09c865bd44",
+   "size": 418
   },
   "tutorial/01_demo_training.png": {
    "blob": "8f61cbf0fe9cccb0dedfe1930be2929b74300f01",
@@ -808,6 +828,6 @@
   "steps": 110,
   "warmup": 40
  },
- "stage": "refit 12345 k=6",
- "updated_utc": "2026-12-27T20:00:17Z"
+ "stage": "validation and selected banks",
+ "updated_utc": "2026-12-27T20:00:20Z"
 }
