@@ -1,0 +1,71 @@
+{
+  "definition": "Seed means/ranges and sample SD across independent runs; no significance tests. Matched seed labels enable descriptive paired contrasts. A cohort with no successes has missing conditional means. Pooled generation HV is the equal-weight mean of grammar HV; pooled final archive HV uses union of grammars. Seed attainment uses full observed archive plus initial anchors once.",
+  "diagnostics": "Observed response extrema are sampled. Threshold durations assume linear interpolation within each segment, not across switches. Throughput is absolute current integral; energy out is positive discharge energy. Variation sums absolute sampled increments including boundary jumps, separately by physical unit. Negative net plating rate is an integrated proxy, not a direct chemical stripping flux. Diagnostic-window filtering is post hoc and never changes search rewards, feasibility, or Pareto archive.",
+  "early_late_window_generations": 10,
+  "figures": [
+    "figures/extended_analysis/all_seed_outcomes.png",
+    "figures/extended_analysis/all_seed_hypervolume.png",
+    "figures/extended_analysis/hold_seed_outcomes.png",
+    "figures/extended_analysis/hold_seed_hypervolume.png",
+    "figures/extended_analysis/ramp_seed_outcomes.png",
+    "figures/extended_analysis/ramp_seed_hypervolume.png",
+    "figures/extended_analysis/lagrange_seed_outcomes.png",
+    "figures/extended_analysis/lagrange_seed_hypervolume.png",
+    "figures/extended_analysis/fourier_seed_outcomes.png",
+    "figures/extended_analysis/fourier_seed_hypervolume.png",
+    "figures/extended_analysis/wall_time_hypervolume.png",
+    "figures/extended_analysis/all_physics_evolution.png",
+    "figures/extended_analysis/hold_physics_evolution.png",
+    "figures/extended_analysis/ramp_physics_evolution.png",
+    "figures/extended_analysis/lagrange_physics_evolution.png",
+    "figures/extended_analysis/fourier_physics_evolution.png",
+    "figures/extended_analysis/mode_resolved_physics.png",
+    "figures/extended_analysis/lagrange_seed_shape_complexity.png",
+    "figures/extended_analysis/fourier_seed_shape_complexity.png",
+    "figures/extended_analysis/seed_time_budget_damage.png",
+    "figures/extended_analysis/seed_time_budget_attainment.png",
+    "figures/extended_analysis/physical_damage_scatter.png",
+    "figures/extended_analysis/damage_metric_redundancy.png"
+  ],
+  "generation_zero": "Generation-zero pooled panels count physical anchors once; each grammar panel uses only the anchors assigned to its own group.",
+  "scope": [
+    "all",
+    "hold",
+    "ramp",
+    "lagrange",
+    "fourier"
+  ],
+  "seed_count": 3,
+  "seeds": [
+    42,
+    12345,
+    67890
+  ],
+  "statistical_limits": "Successful-cohort means are conditional on target attainment. Within-seed adaptive evaluations are not independent replicates. FULL vs HEAVY changes both grammar capacity and evaluation budget; not an isolated causal comparison.",
+  "tables": [
+    "physics_metrics.csv",
+    "physics_generation_by_seed.csv",
+    "seed_generation_benchmark.csv",
+    "seed_generation_aggregate.csv",
+    "seed_final_generation.csv",
+    "seed_early_late.csv",
+    "seed_final_archive.csv",
+    "seed_final_archive_aggregate.csv",
+    "seed_early_late_changes.csv",
+    "diagnostic_pareto_membership.csv",
+    "paired_seed_contrasts.csv",
+    "seed_time_budget_attainment.csv",
+    "time_budget_attainment_summary.csv",
+    "pareto_complexity_physics.csv",
+    "dkl_prequential_by_seed_generation.csv",
+    "physics_spearman_by_seed.csv",
+    "extended_analysis.json"
+  ],
+  "thresholds": {
+    "absolute_current_A": 15.0,
+    "voltage_V": [
+      3.4,
+      4.2
+    ]
+  }
+}
