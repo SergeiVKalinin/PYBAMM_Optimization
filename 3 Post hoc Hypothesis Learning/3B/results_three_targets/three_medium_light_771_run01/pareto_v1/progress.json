@@ -1,6 +1,16 @@
 {
  "checkpoint_count": 0,
  "files": {
+  "fold_12345/D/bank_01.json": {
+   "blob": "80d0deba7693b10073879d5eaccf1a7a3e1a4bc2",
+   "sha256": "608674a07fc08b182dc44b3b066052f0b88185423e89fe8ac18c23d1b51391fb",
+   "size": 11834
+  },
+  "fold_12345/D/inputs_01.npz": {
+   "blob": "e1713aa324e13afa0520bd68e8fe715bb006b63d",
+   "sha256": "e5c0e41bc6f93383e97fa4a5e9a7359ca7a2c3e70396745ca23d7f57630d6080",
+   "size": 48843
+  },
   "fold_42/D/bank_01.json": {
    "blob": "68e9d4983227a26bd6b12057536b927ca430511f",
    "sha256": "7693c8bcf83c93e3f70689c0efc3e80322e00e4b4e94d996c2baf8a077d27c5b",
@@ -780,6 +790,6 @@
   },
   "version": "pareto-v1"
  },
- "stage": "42 T \u00b7 predictions for the front",
- "updated_utc": "2026-12-27T23:25:10Z"
+ "stage": "12345 D \u00b7 frozen bank 1 and candidate equations",
+ "updated_utc": "2026-12-27T23:25:14Z"
 }
