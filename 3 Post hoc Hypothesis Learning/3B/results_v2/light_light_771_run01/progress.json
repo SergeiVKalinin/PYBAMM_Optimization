@@ -846,6 +846,21 @@
    "sha256": "2efac221fbd45d9e5a69127cdcc834383834fc057d1f79df7f3a936525f8b7ad",
    "size": 26966
   },
+  "single_bank/symbol_candidates.csv": {
+   "blob": "ee181f4c1047f5928d2b28f21897e5cbf5b233e2",
+   "sha256": "7258ed3965a8073cc630251ea41bbdd010be45759aeb95805cf83efeacef7b7b",
+   "size": 75867
+  },
+  "single_bank/symbol_checkpoints/12345_D_0d017c6b0e6b1cb63389417f95acd4eb811de3b2357971fa72169a0b56a102cc.json": {
+   "blob": "b0e3907c83d16998987896474c48996a02979bb5",
+   "sha256": "b7b767c7edafc83542475eb2057f621eb8e80dc86942c39a37896fc961c3edfb",
+   "size": 109051
+  },
+  "single_bank/symbol_checkpoints/12345_teacher_4578183fd8226fc969cb69549e2736a567777d1114d8db64abddffa60d6b9638.json": {
+   "blob": "40ffc14776e7001896847be03d0a118a7c7ba185",
+   "sha256": "2c6f68602d4542967da294b3bfd5e1a9ae25dc1bb85becd3f6c9af87e43cda16",
+   "size": 110386
+  },
   "single_bank/symbol_checkpoints/42_D_9654083285365c4de4a9f099e002f06e0b6acd6c40e46f8a6576ae09d6841fda.json": {
    "blob": "364c6ddce2499730c8b628ea02916564d202cb4e",
    "sha256": "1e410662b939cbab45f23fcc7dc8613adff95ce7ee8b7c8375286e83c0d1917b",
@@ -865,6 +880,26 @@
    "blob": "a3fedd1b7951eede4d05c0f5d94252a7677e367e",
    "sha256": "f18daae440c8777eda2a6ea251fce5ec97df4e230822d19cb22c585ad7e61918",
    "size": 112187
+  },
+  "single_bank/symbol_metrics.csv": {
+   "blob": "691bc8ce2ac372527e9d6a9a2ba40354caa5aea4",
+   "sha256": "40e006e73e361824e43d276ffcc089ab46233140ae45577f82cbc60a5e566306",
+   "size": 2321
+  },
+  "single_bank/symbol_predictions.csv": {
+   "blob": "3c8a80f42af1158dd74567185086293859e11d4a",
+   "sha256": "76ad74c71fb089b3f081aae440bb76fda725b3af849ed36345483c08ae01e5b5",
+   "size": 1427304
+  },
+  "single_bank/symbol_run.json": {
+   "blob": "a7b67b4cd98b2885fccb4c2192c78f526081c1da",
+   "sha256": "7e28df5571b194a359e51c3c3dc6c1be2b681c408cf3f7b62630ce4e9ccc2a81",
+   "size": 590
+  },
+  "single_bank/symbol_selected.csv": {
+   "blob": "7cf84bb5008590944c6ce107dcc318030f688611",
+   "sha256": "53f6724da81d4e1f137c5e60b6b6cc22ccf25cbaa45409feb426e82a8936a84c",
+   "size": 2740
   },
   "stability.csv": {
    "blob": "bf8e46054a5a4c2060d5780b0d38b075fefe2285",
@@ -993,6 +1028,6 @@
   "steps": 110,
   "warmup": 40
  },
- "stage": "symbolic targets completed 10",
- "updated_utc": "2026-12-27T20:12:24Z"
+ "stage": "symbolic targets completed 12",
+ "updated_utc": "2026-12-27T20:12:37Z"
 }
