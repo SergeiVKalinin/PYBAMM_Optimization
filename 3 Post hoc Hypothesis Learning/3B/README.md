@@ -1,123 +1,55 @@
-# 3B · Learning a damage hypothesis from charging waveforms
+# 3B · Evolutionary ShapeNet
 
-[Open the executed notebook](Temporal_ShapeNet_3B.ipynb) · [Run in Colab](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/3%20Post%20hoc%20Hypothesis%20Learning/3B/Temporal_ShapeNet_3B.ipynb) · [Metrics](results/metrics.csv) · [Selected equations](results/symbol_selected.csv) · [One-input equations](results/single_bank/symbol_selected.csv)
+[Open the new notebook in Colab](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/3%20Post%20hoc%20Hypothesis%20Learning/3B/Evolutionary_ShapeNet_v2.ipynb) · [View notebook](Evolutionary_ShapeNet_v2.ipynb) · [Previous notebook and results](Exploratory/)
 
-We trained a bank of analytical waveform descriptors, evolved small subsets, refitted the selected filters with a new MLP, then froze them and fitted PySR expressions. The only predictor inputs are time, terminal voltage and charging-positive current. The scalar label is **simulated gross lithium deposition in mAh** through the end of the charge. It is a proxy for damage. No assumptions about irreversibility or cycle life are required.
+The notebook learns analytical descriptors of a voltage and current history, evolves compact descriptor banks, and fits symbolic hypotheses for the simulated gross lithium deposition endpoint. The ten-filter tutorial is already executed. Run the remaining experiment with the controls in the first code cell.
 
-## What worked
+## Run it
 
-The 24-filter network gave the best predictive accuracy. Learning descriptor parameters reduced pooled RMSE by 4.3% and improved all three test rotations. The GA reduced pooled RMSE by 5.5% against a random search with the same number of screened networks, winning two rotations. Compression to five or six filters increased error by 25.6% relative to the full trainable bank.
+1. Select `MODE` and `PRUNING_INTENSITY` independently. The default is Light with light compression. To compare the two compression intensities, leave the run size, base seed, label and correlation threshold unchanged.
+2. For a long Colab run, choose a GPU and enable `SAVE_TO_DRIVE`. The default stores results in the current runtime. Drive persistence uses `MyDrive/PyBaMM_3B_v2/runs`. No GitHub token is needed.
+3. Run all cells. If the session disconnects, reopen with the original settings and the same storage. Progress is recorded every four offspring, at generation and refit boundaries, and after every PySR target. The initial pretraining block repeats if interrupted before its checkpoint. Use a fresh `RUN_LABEL` for an independent run.
+4. Keep `RUN_PYSR` enabled for equations. You can disable it for an initial neural comparison and enable it later with the same label. Each symbolic search uses Julia and may need several minutes of compilation. The optional final cell can package the run as a ZIP.
 
-| Model | Inputs | RMSE (mAh) | MAE (mAh) | Window RMSE (mAh) |
-|---|---:|---:|---:|---:|
-| Fixed filters and ridge | 24 | 32.45 | 17.28 | 7.88 |
-| Fixed filters and MLP | 24 | 21.07 | 6.63 | 2.51 |
-| **Trainable filters and MLP** | **24** | **20.16** | **6.45** | **2.05** |
-| Random subset and MLP | 4–6 | 26.79 | 11.43 | 11.07 |
-| Genetic subset and MLP | 5–6 | 25.32 | 10.65 | 6.33 |
-| PySR fitted to deposition | 2–4 used | 36.84 | 24.22 | 19.77 |
-| PySR fitted to the compact MLP | 2 used | 37.82 | 21.67 | 17.92 |
-| One exposure and MLP | 1 | 30.77 | 11.55 | 8.72 |
-| One exposure and PySR fitted to deposition | 1 | 32.69 | 15.29 | 7.79 |
-| One exposure and PySR fitted to its MLP | 1 | 34.03 | 16.12 | 4.48 |
+| Run size | Initial filters | Population | Generations | Restarts | Bank size | Joint updates per child | Refitting epochs | Total candidate fits |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Light | 24 | 16 | 7 | 2 | 1–6 | 110 | 18 | 672 |
+| Full | 128 | 64 | 20 | 5 | 1–12 | 200 | 60 | 19,200 |
+| Heavy | 128 | 64 | 100 | 5 | 1–12 | 200 | 60 | 96,000 |
 
-The scores pool held-out predictions across 13,384 histories from three optimization seeds. Each rotation reserves a full seed for validation and a different full seed for testing. The 315-history diagnostic window uses the campaign's native electrical limits of 3.4–4.2 V and absolute current up to 15 A. The discovery seed's within-window mean alone yields 5.14 mAh RMSE in that window. Both the GA network and the direct symbolic fits have negative window R². The full learned network reaches 0.823 there.
+All counts include generation zero and three held-out seed rotations. The only budget change between Full and Heavy is the generation count. The Light search adds joint optimization of each new child's analytical parameters to the earlier screening design. The 40-step readout warm-up precedes the stated joint updates. Heavy can require multiple sessions. Use the first restart's measured cost to estimate runtime on your hardware.
 
-![Predictive error across models and the restricted window](figures/01_scores.png)
+## Pruning and fusion
 
-## One recurring hypothesis
+| Requested operation | Light intensity | Heavy intensity |
+|---|---:|---:|
+| Cluster pruning | 5% | 20% |
+| Same-family fusion | 10% | 30% |
+| Addition | 10% | 5.882% |
+| Deletion | 10% | 5.882% |
+| Replacement | 10% | 5.882% |
+| Crossover | 15% | 8.824% |
+| Duplication and divergence | 15% | 8.824% |
+| Numerical mutation | 10% | 5.882% |
+| Structural mutation | 10% | 5.882% |
+| Immigration | 5% | 2.941% |
 
-The three compact banks differ. All retain a current-dependent voltage threshold. When restricted to one descriptor, the GA retained the same initial filter each time. In this exploratory comparison, direct PySR on the single exposure beat direct PySR on the larger selected bank in every rotation. With $v=V/(1\,\mathrm{V})$, $j=I/(5\,\mathrm{A})$, $s=t/(3600\,\mathrm{s})$, and $S(z)=\log(1+\exp(65z))/65$, the exposure is
+The other eight probabilities equal their relative weights times the remaining mass divided by 85. The code normalizes before sampling. Printed percentages are rounded. The controls specify the probability of requesting each move for an offspring after initialization, not the fraction of genes that must be removed.
 
-$$
-x=\int_0^{T/(3600\,\mathrm{s})}S(v-u-aj)\,\max(j,0)^p\,ds.
-$$
+- **Pruning** collapses each complete-link cluster for which every pair has absolute training-set Pearson correlation at least `PRUNE_CORR`, initially 0.99. A representative is retained and refined. The original parent still competes with the new child. Exact duplicate genes collapse automatically.
+- **Fusion** averages compatible parameters within a family. Time constants use their geometric mean. If no eligible within-bank pair exists, blending across parents can preserve bank size. Infeasible moves generate an immigrant. Requested, realized and surviving operations are logged separately.
+- **Inheritance** carries fitted analytical parameters into offspring. Each new bank receives a fresh MLP. NSGA-II survival uses discovery holdout RMSE, descriptor count and a weighted expression cost. Quadratic ridge error is a separate diagnostic. The expression grammar is bounded to the 14 or 18 implemented families.
 
-| Held-out seed | Intercept (V) | Shift (mV/A) | Power | Direct one-input PySR RMSE (mAh) |
-|---:|---:|---:|---:|---:|
-| 67890 | 4.0663 | 8.37 | 1.757 | 32.87 |
-| 42 | 4.0622 | 8.49 | 1.743 | 33.85 |
-| 12345 | 4.0552 | 8.86 | 1.730 | 31.31 |
+## What to inspect
 
-For example, the model tested on seed 42 gives the following result in mAh, rounded for display.
+The tutorial follows the ten descriptors over 30 epochs. It shows prediction errors, response curves, parameter changes and correlations. Evolutionary dashboards show error, complexity, family frequencies, diversity, effective rank, cost, genealogy, requests and survival. The candidate inspector compares inherited and fitted parameter values. The output tables record the change relative to the first parent, including the low-deposition window when available.
 
-$$
-\widehat D=\max(0,\ 1132.566x+122.994\lvert3.74193x-0.514545\rvert-37.974).
-$$
+Each rotation uses one seed for discovery, one for validation and one for testing. The lowest inner-error candidate per size across restarts receives a joint refit. Validation selects the smallest size within 2% of the best validation RMSE. Both this bank and a one-gene alternative are frozen before fitting direct and distilled [PySR](https://arxiv.org/abs/2305.01582) equations. The single-fold tutorial curves are internal training diagnostics. Only `metrics.csv` and `heldout.csv` give the final held-out comparisons after a run.
 
-Its nonzero intercept at zero exposure limits its use at low deposition. Different initial conditions moved fitted thresholds toward 4.00 and 4.25 V. The 4.06 V result is conditional on the starting bank. Neither the fitted voltage nor its current dependence establishes a physical onset or an internal resistance.
+## Data and reproducibility
 
-![Two simulated charges and their cumulative exposure](figures/05_histories.png)
+The [40.9 MB cache](data/) contains eleven checksum-verified parts of one ZIP with `inputs/waveforms.npz` and `inputs/groups.csv`. It reproduces the 13,384 completed histories in the public [original campaign snapshot](https://github.com/SergeiVKalinin/PYBAMM_Optimization/tree/9f4d56da8d8d0bc3bf0f69578693a50a0b4948c1/2%20Evolutionary%20Control). Time, realized terminal voltage and charging-positive current are the only predictor inputs. Protocol information is used for bookkeeping, never as a predictor. The outcome is a simulator proxy. Transfer to experimental cells remains untested.
 
-[Training and validation curves](figures/02_selection.png) · [Held-out parity plots](figures/03_parity.png) · [Thresholds and response curves](figures/04_threshold.png) · [Descriptor parameters](results/descriptors.csv) · [Validation fronts](results/fronts.csv)
+Colab fetches [versioned Python modules](src/) and verifies their hashes. A local copy can run from this directory with `requirements.txt` and a Jupyter kernel. To rebuild from 96 original bundles, choose `REBUILD_RAW` with an empty input cache, or supply the previous Type C archive using `TYPE_C_ZIP`.
 
-## Run or inspect the study
-
-Run the [notebook](Temporal_ShapeNet_3B.ipynb) from top to bottom. It reads the source files from this directory or fetches verified copies in Colab. The notebook writes to a separate directory per mode. The included outputs are an executed replay of the completed study.
-
-| Mode | Network and search budget | Data requirements |
-|---|---|---|
-| `replay` | Verify 110 score rows and all 12 equations, redraw five figures | About 6 MB of archived outputs, no Julia |
-| `light` | 1 test seed, 5 epochs, 24 screens per policy, 1 PySR start | Full cohort, abbreviated training |
-| `study` | 3 test seeds, 30 epochs, 224 screens per policy and seed, 3 PySR starts | Budget used for the reported results |
-| `full` | 3 test seeds, 80 epochs, 2,880 screens per policy and seed, longer symbolic search | Larger optional experiment |
-
-Training reuses the [pinned campaign outputs](https://github.com/SergeiVKalinin/PYBAMM_Optimization/tree/9f4d56da8d8d0bc3bf0f69578693a50a0b4948c1/2%20Evolutionary%20Control). The loader accepts validated `inputs/`, a local `Type_C_Analysis.zip`, or 96 checked public bundles totaling about 2.60 GB. It keeps distinct completed histories after initialization. Each native waveform is integrated into 512 equal-time bins. Binning can attenuate narrow peaks. Protocol metadata is used only for grouping and diagnostics. The model has no access to simulator state or instantaneous deposition rates.
-
-The study used Python 3.12, CPU PyTorch, PySR 2.7.3, Julia 1.13.5 and SymbolicRegression.jl 2.7.2. The first PySR call may install Julia and compile packages. Exact floating-point trajectories and symbolic search results can vary by environment. Use archived outputs for exact study values.
-
-### Local replay
-
-From this directory, with NumPy, pandas and Matplotlib installed, run the commands below. They leave the published CSV files untouched.
-
-```bash
-python -m zipfile -e study.zip replay
-python -m zipfile -e banks.zip replay
-python verify.py replay/results
-python plots.py replay/results replay/figures
-python illustrate.py replay/results replay/figures examples
-```
-
-[study.zip](study.zip) includes per-history held-out predictions, neural weights in JSON, training histories, both search logs, sensitivities and competing equations. [banks.zip](banks.zip) contains six frozen tables with fit, validation and test labels. PySR alone can be repeated by passing the extracted `replay/results` and `replay/results/single_bank` folders separately to `symbol.py` with `--folder` and `--mode study`. Use a fresh extraction for new searches.
-
-### Predict from a waveform
-
-After local replay, install PyTorch and scikit-learn for neural inference. This example uses the held-out rotation for seed 42. Time must increase strictly. Positive current means charging. Negate the native PyBaMM current when supplying raw simulator data. The provided example CSVs already use charging-positive current.
-
-```python
-import pandas as pd
-from predict_3b import predict
-
-trace = pd.read_csv("examples/direct_DKL-GA_42_g001_p092.csv", float_precision="round_trip")
-out = predict(trace.t_s, trace.voltage_V, trace.charge_current_A,
-              test_seed=42, folder="replay/results")
-print(out["learned_mlp"], out["ga"], out["one_pysr"])
-# Approximately 193.54, 192.83, 212.11 mAh. Simulated deposition was 223.57 mAh.
-```
-
-### Retrain locally
-
-Install the dependencies in `requirements.txt`. From this directory, the following Bash commands reproduce the study workflow. The alternative light run in the notebook exercises the same stages.
-
-```bash
-export OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 JULIA_NUM_THREADS=1
-python -c 'from data_3b import ensure_inputs; ensure_inputs()'
-for fold in 0 1 2; do
-    python run3b.py --mode study --fold "$fold" --folder new_study
-done
-python single.py new_study study
-for fold in 0 1 2; do
-    python sensitivity.py "$fold" study new_study
-done
-python symbol.py --mode study --folder new_study
-python symbol.py --mode study --folder new_study/single_bank
-python evaluate.py new_study study
-python verify.py new_study --neural
-python plots.py new_study new_figures
-```
-
-## Scope and intellectual context
-
-The filters are initialized analytical families. Backpropagation learns their numerical parameters and the MLP weights. The genetic algorithm searches subsets of the 24 filters. Only PySR searches expression trees. No common bank is refitted using all three test groups. The one-descriptor and initialization checks are exploratory. Strictly prospective confirmation would require independent histories. The archive contains simulated waveforms generated during optimization, with shared physics and related histories. Transfer to real cells or a different simulator setting remains untested.
-
-The approach draws on [Raghavan and Kalinin's evolutionary spatial descriptors](https://arxiv.org/abs/2611.06811) and [ShapeNets](https://arxiv.org/abs/2612.32238). [MAGNETS](https://arxiv.org/abs/2512.03578) and [BuckiNet](https://doi.org/10.1038/s43588-022-00355-5) provide the background for learned time aggregation and dimensional consistency. We use fixed reference scales and internal controls. [PySR](https://arxiv.org/abs/2305.01582) supplies the final symbolic search.
+To run the CPU tests from this directory, use `PYTHONPATH=src python -m unittest discover -s tests -v`. These cover the budgets, operation probabilities, gene inheritance, pruning, fusion, selection, gradients and recovery from a partial generation.
