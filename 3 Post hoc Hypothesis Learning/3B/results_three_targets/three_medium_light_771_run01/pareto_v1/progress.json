@@ -1,6 +1,11 @@
 {
  "checkpoint_count": 0,
  "files": {
+  "candidates.csv": {
+   "blob": "43058b7487ef5318d518a388c9c85291ed3b2a82",
+   "sha256": "d7e12beee083379445fd29a1f6d517a88f039b5647ade4e57275f30823bc4b28",
+   "size": 1451559
+  },
   "fold_12345/D/bank_01.json": {
    "blob": "80d0deba7693b10073879d5eaccf1a7a3e1a4bc2",
    "sha256": "608674a07fc08b182dc44b3b066052f0b88185423e89fe8ac18c23d1b51391fb",
@@ -811,15 +816,40 @@
    "sha256": "e7ea1425a94f98183e6f9837a127ffdf62b49ae338f75e281dfe8ac50979f4d7",
    "size": 142786
   },
+  "front_by_seed.csv": {
+   "blob": "1573615b03797485f5667ec0f83f3efde143bea7",
+   "sha256": "212c598919206b3e7c82a2c4105033d89743000adba3317a4262cc3e977dd7b6",
+   "size": 44397
+  },
+  "fronts.csv": {
+   "blob": "cf73a23e4e20b68651a83e002c987a2999b4f277",
+   "sha256": "e865814737923e8a29ae6b0523ece963b805c5e4ec0855b7c27e25ff509a42bd",
+   "size": 12866
+  },
+  "references.csv": {
+   "blob": "b00b8675079b9ce26a378ac2069d7f954747ac9c",
+   "sha256": "4c6ab0cfe44610e0c77fb844526303e7bcf6f86d3c26673e34e16efa281ab7e9",
+   "size": 414
+  },
   "rows.csv": {
    "blob": "4cf42a4988e36645394ce43a016c099c9c540da6",
    "sha256": "254bed56cf52ae724f75376426483048d06c2751a76e2cff9b55e60befdadd65",
    "size": 1392339
   },
+  "selections.csv": {
+   "blob": "00c158baa89baa8540c6710a77aefb3675b632ef",
+   "sha256": "c447afa433ccf51d0ad8c19383ba6da591cc081a6d1ca021e498122bc1e1859c",
+   "size": 76948
+  },
   "settings.json": {
    "blob": "f97c5db7859b484245d121217ae72d62439f11d1",
    "sha256": "380ca8e68fea09f1e46524a2ee372a8114f34011a33b4c1b47079bcc0d2b781c",
    "size": 9658
+  },
+  "shortlist.csv": {
+   "blob": "9c767c86c957cf014fb43626db75af9db8b85a9d",
+   "sha256": "8c5d2f006a335a2a13650b8affcdbeb0ebb39e5c9005ef74a3f2e00560ba4b3d",
+   "size": 4494
   }
  },
  "run": "pareto_v1",
@@ -1050,6 +1080,6 @@
   },
   "version": "pareto-v1"
  },
- "stage": "12345 T \u00b7 predictions for the front",
- "updated_utc": "2026-12-27T23:27:28Z"
+ "stage": "validation frontiers and held-out scores",
+ "updated_utc": "2026-12-27T23:27:32Z"
 }
