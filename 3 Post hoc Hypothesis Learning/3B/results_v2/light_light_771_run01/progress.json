@@ -1,5 +1,5 @@
 {
- "checkpoint_count": 0,
+ "checkpoint_count": 1,
  "files": {
   "fold_67890/initial_bank.json": {
    "blob": "4d6a7a923502475d28fe21318c94681dbfb43716",
@@ -10,6 +10,11 @@
    "blob": "2c7e6d99f744162ae5c524112d1726cc918482ba",
    "sha256": "92ac8aeb69031b0414fbe0810f64fbd374038c65d1e7f7526f07dcd445800231",
    "size": 53845
+  },
+  "fold_67890/restart_00/generation_000.json": {
+   "blob": "934dc3df148c505803b671c03e6de4751744d965",
+   "sha256": "0717486e2277e9bfe5bb82f38e9529d06aebb909e0dfa77ea97743a680fceaf7",
+   "size": 36396
   },
   "library.csv": {
    "blob": "6b7bf5c272f3242aba06454451bedc13abf5ea34",
@@ -88,6 +93,6 @@
   "steps": 110,
   "warmup": 40
  },
- "stage": "pretrained bank for 67890",
- "updated_utc": "2026-12-27T19:25:56Z"
+ "stage": "seed 67890 restart 1 generation 1 of 7",
+ "updated_utc": "2026-12-27T19:26:38Z"
 }
