@@ -1,0 +1,17 @@
+task,generation,id,seed,k,complexity,objective,requested,op,survived,seconds,parents,families,fallback,test_seed,restart
+D,0,g000i000,10000771,1,1,126.4084546309141,initial,initial,True,0.0799408399980166,,net,,42,0
+D,0,g000i001,10000772,2,11,87.96841227729071,initial,initial,True,0.307716811003047,,reverse|voltage,,42,0
+D,0,g000i002,10000773,3,16,69.15181100082421,initial,initial,True,0.2813195519993315,,moving|duration|current,,42,0
+D,0,g000i003,10000774,4,25,67.96380141510534,initial,initial,True,0.4702646110017668,,joint|gated|current|voltage,,42,0
+D,0,g000i004,10000775,5,37,57.73727384907317,initial,initial,True,0.5422014389987453,,joint|current|moving|joint|gated,,42,0
+D,0,g000i005,10000776,1,8,85.60139110420035,initial,initial,True,0.1683504419997917,,gated,,42,0
+D,0,g000i006,10000777,2,16,104.6417283685493,initial,initial,True,0.2150184639976942,,early|gated,,42,0
+D,0,g000i007,10000778,3,23,76.79058857825549,initial,initial,True,0.4307959209982073,,late|joint|memory,,42,0
+D,1,g001i000,10000779,4,16,65.39612860555343,immigration,immigration,True,0.2790813790052198,,voltage|net|positive|gated,,42,0
+D,1,g001i001,10000780,5,35,57.64857017567142,crossover,crossover,False,0.6060052949978854,g000i004|g000i001,moving|reverse|joint|voltage|joint,,42,0
+D,1,g001i002,10000781,5,32,70.27405222840828,duplication,duplication,False,0.5512861969982623,g000i003,joint|gated|current|voltage|joint,,42,0
+D,1,g001i003,10000782,2,6,94.5804022807496,addition,addition,True,0.3109146429997054,g000i000,net|current,,42,0
+D,1,g001i004,10000783,5,37,56.59609128343177,numerical,numerical,False,0.5616127709945431,g000i004,joint|current|moving|joint|gated,,42,0
+D,1,g001i005,10000784,3,11,82.66014270928304,crossover,crossover,True,0.2984322080010315,g000i003|g000i000,voltage|net|current,,42,0
+D,1,g001i006,10000785,2,16,85.48833548208698,duplication,duplication,True,0.2366778349969536,g000i005,gated|gated,,42,0
+D,1,g001i007,10000786,3,23,55.44799968426893,structural,structural,True,0.4340323590004118,g000i007,early|joint|memory,,42,0

@@ -1,0 +1,17 @@
+task,generation,id,seed,k,complexity,objective,requested,op,survived,seconds,parents,families,fallback,test_seed,restart
+D,0,g000i000,771,1,7,62.27310464463072,initial,initial,True,0.188897949999955,,joint,,67890,0
+D,0,g000i001,772,2,7,161.2241831713158,initial,initial,True,0.2042377790057799,,positive|current,,67890,0
+D,0,g000i002,773,3,16,63.69726414723691,initial,initial,True,0.3121721319985227,,dwell|joint|reverse,,67890,0
+D,0,g000i003,774,4,23,63.13680767871903,initial,initial,True,0.3828976730001159,,reverse|moving|positive|voltage,,67890,0
+D,0,g000i004,775,5,41,68.95055956100997,initial,initial,True,0.7410645999989356,,moving|joint|late|memory|memory,,67890,0
+D,0,g000i005,776,1,8,107.1190380960117,initial,initial,True,0.2719913649998489,,memory,,67890,0
+D,0,g000i006,777,2,13,76.6655998415571,initial,initial,True,0.3904867969977204,,voltage|memory,,67890,0
+D,0,g000i007,778,3,22,53.68044112461762,initial,initial,True,0.2808675100022811,,joint|early|joint,,67890,0
+D,1,g001i000,779,2,15,107.3125943067352,fusion,fusion,False,0.2079100040064077,g000i007,joint|early,,67890,0
+D,1,g001i001,780,4,30,68.24455107680443,duplication,duplication,False,0.3406168520014035,g000i007,joint|early|joint|early,,67890,0
+D,1,g001i002,781,2,12,67.90150920755408,structural,structural,True,0.4320103930003825,g000i001,joint|current,,67890,0
+D,1,g001i003,782,1,8,93.33717545439657,structural,structural,True,0.3416136380037642,g000i000,memory,,67890,0
+D,1,g001i004,783,2,15,86.05424138457069,crossover,crossover,False,0.406968269002391,g000i007|g000i005,joint|memory,,67890,0
+D,1,g001i005,784,3,16,84.48604393217143,numerical,numerical,False,0.319418659004441,g000i002,dwell|joint|reverse,,67890,0
+D,1,g001i006,785,4,27,61.13794331213934,addition,addition,True,0.4642116079994594,g000i007,joint|early|joint|voltage,,67890,0
+D,1,g001i007,786,2,15,78.93956468268337,crossover,crossover,False,0.3980590210048831,g000i007|g000i005,joint|memory,,67890,0
