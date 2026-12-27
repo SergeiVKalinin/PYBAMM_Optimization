@@ -7,7 +7,7 @@ import pandas as pd
 import torch
 from temporal import ROTATIONS, torch_setup, PARAMS, Bank
 from training import Fold
-from experiment import (settings,prepare,evolve,generation_rows,read,save,
+from experiment import (settings,rotations_for,prepare,evolve,generation_rows,read,save,
                         pretrain,finalists,freeze,stability,log_summary)
 from finish import evaluate
 from genetics import library
@@ -27,10 +27,10 @@ class Study(unittest.TestCase):
                        window=np.arange(n)%3==0))
         cls.data=Fold(d,(v,j,h),ROTATIONS[0],'cpu')
     def test_budgets(self):
-        for mode,n in [('light',672),('full',19200),('heavy',96000)]:
+        for mode,n in [('light',672),('medium',1280),('full',19200),('heavy',96000)]:
             for strength in ('light','heavy'):
                 c=settings(mode,strength)
-                self.assertEqual(3*c['pop']*c['restarts']*c['generations'],n)
+                self.assertEqual(len(rotations_for(mode))*c['pop']*c['restarts']*c['generations'],n)
                 self.assertAlmostEqual(sum(c['probabilities'].values()),1.)
     def test_bank(self):
         b=Bank(library(128,117))

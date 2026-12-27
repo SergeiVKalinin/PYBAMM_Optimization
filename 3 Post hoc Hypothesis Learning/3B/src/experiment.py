@@ -13,6 +13,8 @@ from training import train, predict, score, diagnostics
 
 PRESETS={
     'light': dict(size=24,pop=16,generations=7,restarts=2,kmax=6,steps=110,epochs=18,initial=30),
+    # One full-resolution restart on the first held-out campaign.
+    'medium':dict(size=128,pop=64,generations=20,restarts=1,kmax=12,steps=200,epochs=30,initial=60),
     'full': dict(size=128,pop=64,generations=20,restarts=5,kmax=12,steps=200,epochs=60,initial=60),
     'heavy':dict(size=128,pop=64,generations=100,restarts=5,kmax=12,steps=200,epochs=60,initial=60),
 }
@@ -25,6 +27,10 @@ def settings(mode='light',intensity='light',seed=771,prune_corr=.99):
     return dict(mode=mode,intensity=intensity,seed=int(seed),prune_corr=float(prune_corr),
                 probabilities=probabilities(intensity),batch=192,warmup=40,refit_warmup=250,
                 **PRESETS[mode])
+
+
+def rotations_for(mode):
+    return ROTATIONS[:1] if mode=='medium' else ROTATIONS
 
 
 def save(path,obj):
@@ -136,7 +142,7 @@ def evolve(data,cfg,root,rep,lib=None,callback=None):
             if len(births)%4==0:
                 save(partial,dict(generation=gen,births=births))
                 if gen==0 and pos==3:
-                    print(f"First four candidates finished in {(time.perf_counter()-start):.1f} s. Progress saved.",flush=True)
+                    print(f"First four candidates finished in {(time.perf_counter()-start):.1f} s. Local checkpoint saved.",flush=True)
         pool=pop+births
         pop=survive(pool,len(pool))[:cfg['pop']]
         kept={p['id'] for p in pop}
@@ -159,7 +165,7 @@ def evolve(data,cfg,root,rep,lib=None,callback=None):
     return folder
 
 
-def finalists(data,cfg,root):
+def finalists(data,cfg,root,on_refit=None):
     """Keep one champion per size and perform long refits using only discovery."""
     folder=_folder(root,data)
     champions={}
@@ -198,6 +204,8 @@ def finalists(data,cfg,root):
                       families='|'.join(g[0] for g in r['genes']))
             save(path,dict(info=info,history=hist,genes=net[0].spec()))
             print(f"Refit k={k} · validation {err:.2f} mAh",flush=True)
+            if on_refit:
+                on_refit(k)
         scores.append(read(path)['info'])
     df=pd.DataFrame(scores)
     k=int(df[df.val_RMSE<=1.02*df.val_RMSE.min()].k.min())
