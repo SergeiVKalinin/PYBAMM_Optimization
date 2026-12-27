@@ -776,10 +776,20 @@
    "sha256": "6992e46ee22dc1897ce04f0d06a93d5dfe6afc1f97da71e86b21996f8d351e82",
    "size": 41700
   },
+  "fold_42/T/expressions.json": {
+   "blob": "b9033d017c13e1a2b3bd1ee750a9af2b9c1b047d",
+   "sha256": "cdea31496266b6d1ad18bbc1f188e156653b1c91b6786949bfa9e942b8d425ab",
+   "size": 5582
+  },
   "fold_42/T/front.csv": {
    "blob": "94d55901ba5b74163caf8cf103a2da7aba5fb33a",
    "sha256": "893c04d42e616de84cbd881384ec37f45ec467222e03b9419dc921cc082db315",
    "size": 689
+  },
+  "fold_42/T/frozen.npz": {
+   "blob": "9467ee28b000ba5907ec5d82734d1e9253522af4",
+   "sha256": "0fc08572321d10c8215c0054f263c060d176ff663e2147d63c707223d2b0fe4f",
+   "size": 251201
   },
   "fold_42/T/refit_01.json": {
    "blob": "8212e7c578acdb434e4d4f71dfb70adb66ed1bbe",
@@ -1483,6 +1493,6 @@
   "symbol_iterations": 15,
   "top_k": 10
  },
- "stage": "42 \u00b7 R \u00b7 frozen responses and symbolic search",
- "updated_utc": "2026-12-27T23:18:48Z"
+ "stage": "42 \u00b7 T \u00b7 frozen responses and symbolic search",
+ "updated_utc": "2026-12-27T23:18:53Z"
 }
