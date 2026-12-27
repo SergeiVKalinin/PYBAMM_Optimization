@@ -321,10 +321,20 @@
    "sha256": "a36da1f07e99ce458559b0d69ed207b699c0f8cfd5fafbdb6b96dbb6e3488656",
    "size": 42308
   },
+  "fold_12345/T/expressions.json": {
+   "blob": "5dab22ff43751f4c21f3e7347e76313e49031df5",
+   "sha256": "8a164d6afd5e7a578a43dc63d2b9cc8378c47eae3bf4a0dfbce5fe4b4906de30",
+   "size": 4707
+  },
   "fold_12345/T/front.csv": {
    "blob": "c4a3bc614633da2420afbefbbd45785dbd003a88",
    "sha256": "e13e63c201ef28146095a3b78c1e0fea233be6f664d640ef1d2f62a5514979fd",
    "size": 712
+  },
+  "fold_12345/T/frozen.npz": {
+   "blob": "7929642665ea79ace306990c0400e27be9051f49",
+   "sha256": "5f2bd7abe5d1c027e6bbc9d6750c74f1e03fe6f9b38101815a8e93da24769194",
+   "size": 213602
   },
   "fold_12345/T/refit_01.json": {
    "blob": "6984a1381e8bda36f283f9dece80e07da5b42c22",
@@ -1513,6 +1523,6 @@
   "symbol_iterations": 15,
   "top_k": 10
  },
- "stage": "12345 \u00b7 R \u00b7 frozen responses and symbolic search",
- "updated_utc": "2026-12-27T23:19:03Z"
+ "stage": "12345 \u00b7 T \u00b7 frozen responses and symbolic search",
+ "updated_utc": "2026-12-27T23:19:09Z"
 }
