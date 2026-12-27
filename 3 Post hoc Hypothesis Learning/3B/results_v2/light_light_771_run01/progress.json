@@ -1,6 +1,21 @@
 {
  "checkpoint_count": 0,
  "files": {
+  "fold_67890/initial_bank.json": {
+   "blob": "4d6a7a923502475d28fe21318c94681dbfb43716",
+   "sha256": "05cd27dfc116adf3ddfbfcf78554637c3477be004d73ff6f145273695fcb8f37",
+   "size": 2834
+  },
+  "fold_67890/initial_weights.json": {
+   "blob": "2c7e6d99f744162ae5c524112d1726cc918482ba",
+   "sha256": "92ac8aeb69031b0414fbe0810f64fbd374038c65d1e7f7526f07dcd445800231",
+   "size": 53845
+  },
+  "library.csv": {
+   "blob": "6b7bf5c272f3242aba06454451bedc13abf5ea34",
+   "sha256": "f934b6e1d09354224cd2fdbd313ea9fe7c949eb57b92d1196c09023418c36f29",
+   "size": 582
+  },
   "settings.json": {
    "blob": "5420b799f70f4040fa43b9adf35e6f585078bd55",
    "sha256": "c78fecf5c78e68da90088c8cf6ae61ba0e00c35ba7a2291bca9f02b055942cdd",
@@ -73,6 +88,6 @@
   "steps": 110,
   "warmup": 40
  },
- "stage": "ten-filter training and diagnostics",
- "updated_utc": "2026-12-27T19:24:46Z"
+ "stage": "pretrained bank for 67890",
+ "updated_utc": "2026-12-27T19:25:56Z"
 }
