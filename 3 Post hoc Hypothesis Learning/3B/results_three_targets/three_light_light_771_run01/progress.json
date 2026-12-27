@@ -11,6 +11,11 @@
    "sha256": "3b52d4d2703657ad3a2096532641129229765226af4a060771f797965c72599a",
    "size": 516
   },
+  "features.csv": {
+   "blob": "5afe9e94ea17beefa625e8c8930d2c940513432e",
+   "sha256": "b499729fd97892a750d5c0a76934e0b125ec2706e4ec08bc21e984a7af1e8a75",
+   "size": 2167
+  },
   "fold_12345/D/evolution.csv": {
    "blob": "d806498a62139b17a04a1f6b6ace58d5011da1d8",
    "sha256": "c68f9c23906fc892230d7eaae4dbae05f4b17775c1ccbff724205605f5b600d9",
@@ -686,10 +691,20 @@
    "sha256": "abd8b63eac5bf7fbe096c5d0c49c49b079e59cae26f770448c99ef17709e3f6a",
    "size": 12583
   },
+  "fold_67890/D/expressions.json": {
+   "blob": "10603676632dedf94afd1ee40ec9f209cf695015",
+   "sha256": "69e2035b52e24e7ba9e560950408d53669ea4924185a48b3eeb7421278fef20c",
+   "size": 4769
+  },
   "fold_67890/D/front.csv": {
    "blob": "78ffc425c97a4cba627e2abecc39a96d3d7a23b1",
    "sha256": "8441c643356c1798d0ef1e048822d831aa6b9783824d523a3bf4d2c2ba6441bd",
    "size": 568
+  },
+  "fold_67890/D/frozen.npz": {
+   "blob": "08068eefc6e340f297e77eb28e44a2400dce0d77",
+   "sha256": "e8405886effe86bd57ffb689fa50eb6641f19447569f6d4f6aa9c28ac3b2df34",
+   "size": 282139
   },
   "fold_67890/D/refit_01.json": {
    "blob": "ed630b6a8514db00f3cb381e029fd1ab3dc34321",
@@ -1068,6 +1083,6 @@
   "symbol_iterations": 0,
   "top_k": 10
  },
- "stage": "validated all compact banks",
- "updated_utc": "2026-12-27T21:17:05Z"
+ "stage": "67890 \u00b7 D \u00b7 frozen responses and symbolic search",
+ "updated_utc": "2026-12-27T21:17:09Z"
 }
