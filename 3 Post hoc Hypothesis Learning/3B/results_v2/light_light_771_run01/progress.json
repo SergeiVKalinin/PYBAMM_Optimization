@@ -1,5 +1,5 @@
 {
- "checkpoint_count": 32,
+ "checkpoint_count": 33,
  "files": {
   "fold_12345/initial_bank.json": {
    "blob": "b369f8d6adf1a8649310c1b52b7ab70efa55403d",
@@ -30,6 +30,11 @@
    "blob": "19dbdac84201cfd7593f25254fedcf1193bce0ab",
    "sha256": "c2f2b1ef887a83d3f99df5512eb9404a1c4521823333ae4a750d9a6f5a925a70",
    "size": 35203
+  },
+  "fold_12345/restart_00/generation_004.json": {
+   "blob": "7eae9eac879067b19e6bcfac1021788e880514d4",
+   "sha256": "05814c544c37abb38f20f263877016ca4b013e9dd6995b80d3afd4981211e020",
+   "size": 33975
   },
   "fold_42/initial_bank.json": {
    "blob": "227bf53a70de8942e8343aef07c4d4ae38a71b03",
@@ -598,6 +603,6 @@
   "steps": 110,
   "warmup": 40
  },
- "stage": "seed 12345 restart 1 generation 4 of 7",
- "updated_utc": "2026-12-27T19:52:36Z"
+ "stage": "seed 12345 restart 1 generation 5 of 7",
+ "updated_utc": "2026-12-27T19:53:07Z"
 }
