@@ -6,10 +6,20 @@
    "sha256": "8ef6eb347ff25c16edd9e58ca1d4b7da716cb6226b766efff0be7c2b3a9dc5ea",
    "size": 71509
   },
+  "bank_42.csv": {
+   "blob": "87bf82a8a986240303a09a879a5d88001fcc6798",
+   "sha256": "38ccad5ce633af8d534944b64442a33d1bc9e17921070699b8df563bc2ed5038",
+   "size": 2651218
+  },
   "bank_67890.csv": {
    "blob": "d832d71b30696d87eae9ef93e9f881af0383ac3b",
    "sha256": "4396f511faf32a3dde878e098a5b527cb215a006f1133777b8c26455ef748df1",
    "size": 2629726
+  },
+  "descriptors_42.csv": {
+   "blob": "ffde8531a59b313290ad3f497dfb74f77c00e926",
+   "sha256": "809b6cc22e99dc297c9f016ea0a7c3f75a87bd0cbebafde31d563220c30b5937",
+   "size": 341
   },
   "descriptors_67890.csv": {
    "blob": "378aa7c71d8e05c692b01823378e4798f155f962",
@@ -756,6 +766,11 @@
    "sha256": "af85e905e27989928af4e56d782fe25c363e736caa6ab3bf56d003cfad921b4d",
    "size": 2318
   },
+  "ga_42.json": {
+   "blob": "852feb8eeb8ffd4d865191fcae92a69a60517b94",
+   "sha256": "fe9d72b665ab5d19273d230c525fcb6951e53c762316910c5a9d3a79e8666438",
+   "size": 32935
+  },
   "ga_67890.json": {
    "blob": "60b3ee4e8be48786fa5457fa2f7139e3830a45d0",
    "sha256": "aba50b562d2ee4038fa918a913d45dbb6833eb6d122bc5552ec9eca0dc6b5b0e",
@@ -771,15 +786,30 @@
    "sha256": "c78fecf5c78e68da90088c8cf6ae61ba0e00c35ba7a2291bca9f02b055942cdd",
    "size": 438
   },
+  "single_bank/bank_42.csv": {
+   "blob": "d4b8036f677e0780718e3e9d24cf9e1f6a6a72e9",
+   "sha256": "12c42f0d087be112ac7d0f6fa8f6259241757fb73d736a53098dbc8431677d36",
+   "size": 1268613
+  },
   "single_bank/bank_67890.csv": {
    "blob": "402a691f4f922cc5bfd8e706d6122d7965e39b22",
    "sha256": "068759c3cd4d8527ab29c56f18eb64438aeb5aff0a1b302551f29247b3ee643b",
    "size": 1271795
   },
+  "single_bank/descriptors_42.csv": {
+   "blob": "0ed0bcc35ce2ca43cb4e30a09bfbd2fc681958ed",
+   "sha256": "2c9d7c1b5d06c72ea3c4d4e1c36ca2451d40923e996db53406b02542742d48c1",
+   "size": 60
+  },
   "single_bank/descriptors_67890.csv": {
    "blob": "de6e9550a1c97a372eb83e699a2deb6b8084da89",
    "sha256": "3d5d00f40414fa423615aaabb88838e73bd91e0b54f1a3f40cf8183d5aab1719",
    "size": 86
+  },
+  "single_bank/ga_42.json": {
+   "blob": "1e8e0ff28a4653f669d6dad2fbb7f3b6536051e4",
+   "sha256": "6b79a9cad4db223bf21635aa17986ee2aa19feef9594d2e5ffffac19dfd7ca32",
+   "size": 26960
   },
   "single_bank/ga_67890.json": {
    "blob": "dc287e2f695842070e2b0b2ab4f5c82eb6fb507d",
@@ -858,6 +888,6 @@
   "steps": 110,
   "warmup": 40
  },
- "stage": "frozen inputs and networks for 67890",
- "updated_utc": "2026-12-27T20:00:28Z"
+ "stage": "frozen inputs and networks for 42",
+ "updated_utc": "2026-12-27T20:00:34Z"
 }
