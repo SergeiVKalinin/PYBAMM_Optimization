@@ -126,6 +126,11 @@
    "sha256": "fb0b13a7ec109f72bde8b76f03002d93de96d7666ab797f4398f5db3378cb312",
    "size": 179471
   },
+  "fold_42/R/front.csv": {
+   "blob": "22ea829a2e24170fdf82847361178dfc615818fc",
+   "sha256": "8d7405e64af5fd7fad597d580c8c61c3b268bde25a2b430d64416a057b8bf917",
+   "size": 3545
+  },
   "fold_42/R/inputs_01.npz": {
    "blob": "48c3e4dd1560373c59ec303ef40e2cbab88ebaf7",
    "sha256": "6e8d6fb33aabab8e6fda27722a8e70939e5a8e413eadd7299916a92717511aa9",
@@ -160,6 +165,11 @@
    "blob": "e43dffbb74e22df7f79eb55728dfaaea5ad4c0d0",
    "sha256": "ad96227a357804b69c83186d785eb29029b73f26f4bcfb42c36902168c628e8d",
    "size": 1135346
+  },
+  "fold_42/R/predictions.npz": {
+   "blob": "c91201d985adceb4fb610dbc49b2e4e94b0b89c8",
+   "sha256": "d5a4ec524fd12fc8617cf616a0cd7e4d1a21c99fc05e5d5a33a657b4176e32b8",
+   "size": 111401
   },
   "fold_42/R/selection.json": {
    "blob": "53fb5d27123212c713625a8e562fb6147c24d0f2",
@@ -680,6 +690,6 @@
   },
   "version": "pareto-v1"
  },
- "stage": "42 R \u00b7 validation choices frozen",
- "updated_utc": "2026-12-27T23:24:24Z"
+ "stage": "42 R \u00b7 predictions for the front",
+ "updated_utc": "2026-12-27T23:24:27Z"
 }
