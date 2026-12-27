@@ -1,6 +1,16 @@
 {
  "checkpoint_count": 28,
  "files": {
+  "fold_12345/initial_bank.json": {
+   "blob": "b369f8d6adf1a8649310c1b52b7ab70efa55403d",
+   "sha256": "1e52eff3e4de3210ec137d19692e4f6478356358d53d5ac82b0cff0ab42f582e",
+   "size": 2830
+  },
+  "fold_12345/initial_weights.json": {
+   "blob": "eedab191dbb9caaf5ee95cfc22a308dc7e6020e1",
+   "sha256": "988688c45a81d67a98454b6e5b79251d72aea1dac9337859f90d0db96d245853",
+   "size": 53966
+  },
   "fold_42/initial_bank.json": {
    "blob": "227bf53a70de8942e8343aef07c4d4ae38a71b03",
    "sha256": "8bf7b38c725ee20710696b49e6ae43ceca82665802ecf808a8b5235cce1ef2a0",
@@ -210,6 +220,11 @@
    "blob": "5cb463a9878f35e4b84cd2bc85610c9427a8f791",
    "sha256": "6d3d03a902a58598af291e6cc9ed05e8cec5ecd25c6db3ae38be44e5474f6bb1",
    "size": 722
+  },
+  "fold_42/validation.csv": {
+   "blob": "9c17f1b890fe96c304b139b0b8564cd2a3325301",
+   "sha256": "b7fc72f6b8dfaad268e2e8ae3a8301cc8ad73068cdab744b2e61877c1a0453ac",
+   "size": 816
   },
   "fold_42/weights_01.json": {
    "blob": "1e8e0ff28a4653f669d6dad2fbb7f3b6536051e4",
@@ -563,6 +578,6 @@
   "steps": 110,
   "warmup": 40
  },
- "stage": "refit 42 k=6",
- "updated_utc": "2026-12-27T19:49:08Z"
+ "stage": "pretrained bank for 12345",
+ "updated_utc": "2026-12-27T19:50:14Z"
 }
