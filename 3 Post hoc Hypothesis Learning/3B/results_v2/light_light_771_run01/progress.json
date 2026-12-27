@@ -11,6 +11,16 @@
    "sha256": "988688c45a81d67a98454b6e5b79251d72aea1dac9337859f90d0db96d245853",
    "size": 53966
   },
+  "fold_12345/operations.csv": {
+   "blob": "c4c60c0407bbe726452c4e8b869c4f34fb5f57ba",
+   "sha256": "bda93a3fd3ae14cffdc71a08645e65bcfce19bcfd3b19c1be4ef05c00968cbd3",
+   "size": 283
+  },
+  "fold_12345/refit_01.json": {
+   "blob": "e854da75b97bb9cad647b3109f978563fc7ab854",
+   "sha256": "2bd892a9342a0dd39d98cd75f38ec13d605cfa4751f7ce261e701e951fc6fe07",
+   "size": 1010
+  },
   "fold_12345/restart_00/04_evolution.png": {
    "blob": "5a006258d41edda731fad96278da446ab9e485c1",
    "sha256": "a61937ef3259907e191aacf4804af90f87abdf7f268544a3b0e007906a396782",
@@ -170,6 +180,16 @@
    "blob": "623e1f9d9da4144b8a9372bd12f01c88d09fa88c",
    "sha256": "91751986c590df09d82c866e5d71378452cc23a70f6cb76b16fa25b84276d1ed",
    "size": 549
+  },
+  "fold_12345/restart_winners.csv": {
+   "blob": "ee5ff8b218cb0cde3acb4552582de1bead33dac4",
+   "sha256": "3f0ca306a6baa11a388bc69d49621016e7423380938260cab27371cc07bf9e67",
+   "size": 722
+  },
+  "fold_12345/weights_01.json": {
+   "blob": "3fa7da20f58bba3df86a118807109df9fec42bd6",
+   "sha256": "0856ec31158cb6cb254e315e6a92177a30dea58ce24dab1106913643b74aeb9b",
+   "size": 26938
   },
   "fold_42/initial_bank.json": {
    "blob": "227bf53a70de8942e8343aef07c4d4ae38a71b03",
@@ -738,6 +758,6 @@
   "steps": 110,
   "warmup": 40
  },
- "stage": "seed 12345 restart 2 diagnostics",
- "updated_utc": "2026-12-27T19:59:14Z"
+ "stage": "refit 12345 k=1",
+ "updated_utc": "2026-12-27T19:59:23Z"
 }
