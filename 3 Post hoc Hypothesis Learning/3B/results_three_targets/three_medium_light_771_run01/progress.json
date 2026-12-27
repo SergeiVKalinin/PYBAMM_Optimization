@@ -1,0 +1,43 @@
+{
+ "checkpoint_count": 0,
+ "files": {
+  "settings.json": {
+   "blob": "1ef223dfa1136d2023b446f9198abcbfcedf380e",
+   "sha256": "41f028b3fe927c215dccb89b6c0305696bd49060b505bab1498c1373a38c5f6c",
+   "size": 358
+  }
+ },
+ "run": "three_medium_light_771_run01",
+ "settings": {
+  "bin_s": 5,
+  "cap": 75.0,
+  "filters": 24,
+  "intensity": "light",
+  "limits": [
+   120,
+   16,
+   6,
+   1,
+   100,
+   18,
+   12,
+   15
+  ],
+  "mode": "medium",
+  "pilot": false,
+  "policies": [
+   "absolute_damage",
+   "relative_order",
+   "time_to_80"
+  ],
+  "prefix_s": 600,
+  "revision": "3B-targets-1.0",
+  "run": "three_medium_light_771_run01",
+  "seed": 771,
+  "source": "99dfdcc10dd6ea3eb25bfdada73a758beba08a32",
+  "symbol_iterations": 15,
+  "top_k": 10
+ },
+ "stage": "setup",
+ "updated_utc": "2026-12-27T21:41:51Z"
+}
