@@ -1,5 +1,5 @@
 {
- "checkpoint_count": 60,
+ "checkpoint_count": 61,
  "files": {
   "baseline_runs.csv": {
    "blob": "117793952b493a561827b9bec9133268470008db",
@@ -45,6 +45,11 @@
    "blob": "6f0461106d26b50e8e7f91007406320cbaee5d9a",
    "sha256": "d0ace6c2a43410e1287009d4ebd37a20d91fd98f704ecca4391bb7fc84ab4340",
    "size": 65665
+  },
+  "fold_42/D/restart_00/generation_000.json": {
+   "blob": "c2ce5a9e4a26583eb2d2919013a0465d8392170a",
+   "sha256": "b94be03bcf0324f12a20b7c8cd59482422f308fd39a02449d95cfc86e497266b",
+   "size": 33797
   },
   "fold_42/early_D.json": {
    "blob": "7f2f05f78b69482115c1bfb5156fa49fab19dbc6",
@@ -583,6 +588,6 @@
   "symbol_iterations": 15,
   "top_k": 10
  },
- "stage": "67890 \u00b7 T \u00b7 all refits and validation, selected k=4",
- "updated_utc": "2026-12-27T22:15:23Z"
+ "stage": "fold_42 \u00b7 D \u00b7 restart_00 \u00b7 generation 1",
+ "updated_utc": "2026-12-27T22:15:56Z"
 }
