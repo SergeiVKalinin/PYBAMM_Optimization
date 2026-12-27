@@ -1,23 +1,65 @@
 # 3B · Evolutionary ShapeNet
 
-[Open the new notebook in Colab](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/3%20Post%20hoc%20Hypothesis%20Learning/3B/Evolutionary_ShapeNet_v2.ipynb) · [View notebook](Evolutionary_ShapeNet_v2.ipynb) · [Previous notebook and results](Exploratory/)
+[Run the notebook in Colab](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/3%20Post%20hoc%20Hypothesis%20Learning/3B/Evolutionary_ShapeNet_v2.ipynb) · [View notebook](Evolutionary_ShapeNet_v2.ipynb) · [Previous notebook and results](Exploratory/)
 
 The notebook learns analytical descriptors of a voltage and current history, evolves compact descriptor banks, and fits symbolic hypotheses for the simulated gross lithium deposition endpoint. The ten-filter tutorial is already executed. Run the remaining experiment with the controls in the first code cell.
 
 ## Run it
 
-1. Select `MODE` and `PRUNING_INTENSITY` independently. The default is Light with light compression. To compare the two compression intensities, leave the run size, base seed, label and correlation threshold unchanged.
-2. For a long Colab run, choose a GPU and enable `SAVE_TO_DRIVE`. The default stores results in the current runtime. Drive persistence uses `MyDrive/PyBaMM_3B_v2/runs`. No GitHub token is needed.
-3. Run all cells. If the session disconnects, reopen with the original settings and the same storage. Progress is recorded every four offspring, at generation and refit boundaries, and after every PySR target. The initial pretraining block repeats if interrupted before its checkpoint. Use a fresh `RUN_LABEL` for an independent run.
-4. Keep `RUN_PYSR` enabled for equations. You can disable it for an initial neural comparison and enable it later with the same label. Each symbolic search uses Julia and may need several minutes of compilation. The optional final cell can package the run as a ZIP.
+**The default Medium experiment targets about two hours.** At 4.08 seconds per candidate the 1,280-candidate search takes about 87 minutes. This leaves approximately 33 minutes for setup, training the initial bank, 12 refits, PySR and uploads. Actual time depends on hardware and Julia startup. The notebook completes its declared budget even if it takes longer.
+
+1. Enable access to `GITHUB_TOKEN` in Colab Secrets for this notebook. It needs Contents read/write for `SergeiVKalinin/PYBAMM_Optimization`. Do not paste the token into a cell. Locally, the same environment variable works.
+2. Leave `MODE="medium"` and `SAVE_TO_GITHUB=True`. Set `PRUNING_INTENSITY` independently. Google Drive is off. Run all cells. A verified GitHub commit precedes training and the notebook prints the results link.
+3. Check `3B/results_v2/<mode>_<intensity>_<seed>_<label>/progress.json` in this public repository for the last successful save. Local backups update every four children. GitHub receives completed generations, models, plots and tables. Saved symbolic targets are picked up while PySR runs. An upload error is surfaced and local files remain intact.
+4. To resume after a disconnect, open the notebook with the same controls and run label. Missing completed files are restored and verified. To run from scratch, use a new `RUN_LABEL` and turn off `REUSE_FIRST_FULL_RESTART`. Use a separate label for concurrent runs.
+5. The initial pretraining block repeats if interrupted before it finishes. `RUN_PYSR=False` allows an initial neural-only comparison. The optional ZIP export is for local use.
 
 | Run size | Initial filters | Population | Generations | Restarts | Bank size | Joint updates per child | Refitting epochs | Total candidate fits |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | Light | 24 | 16 | 7 | 2 | 1–6 | 110 | 18 | 672 |
+| **Medium** | **128** | **64** | **20** | **1** | **1–12** | **200** | **30** | **1,280** |
 | Full | 128 | 64 | 20 | 5 | 1–12 | 200 | 60 | 19,200 |
 | Heavy | 128 | 64 | 100 | 5 | 1–12 | 200 | 60 | 96,000 |
 
-All counts include generation zero and three held-out seed rotations. The only budget change between Full and Heavy is the generation count. The Light search adds joint optimization of each new child's analytical parameters to the earlier screening design. The 40-step readout warm-up precedes the stated joint updates. Heavy can require multiple sessions. Use the first restart's measured cost to estimate runtime on your hardware.
+All counts include generation zero. Medium retains the 60-epoch initial training and the entire first restart of Full. It uses one rotation, with seed 42 for discovery, 12345 for validation and 67890 for testing. The result cannot establish repeatability across seeds. Medium uses two PySR starts of 40 iterations per target. The other three presets retain three rotations. The only budget change between Full and Heavy is the generation count. The Light search adds joint optimization of each new child's analytical parameters to the earlier screening design. The 40-step readout warm-up precedes the stated joint updates. Heavy can require multiple sessions. Use the first restart's measured cost to estimate runtime on your hardware.
+
+## Preserve an earlier Full run
+
+The [console log supplied for the first Full restart](results/full_67890_restart01_log/) contains the 13 reported training checkpoints and 20 generations. Recovering the trained model from an older session requires its original files.
+
+If you can run the updated notebook on the original runtime, Medium automatically checks for the matching first Full restart. It copies only validated completed generations from the first restart of the original Full configuration. It preserves the original directory. Only use this feature when you want to reuse that search.
+
+**If the older notebook is open and you are about to switch runtimes**, keep the old runtime connected. Run this optional cell there before leaving. The original setup cell must already have defined `root`, `cfg`, `RUN_LABEL` and `ex`. It saves the completed Full files to GitHub and stages the compatible search as a resumable Medium run. Use the same label and intensity when opening the updated notebook. The cell cannot transfer an update to a different, already executing kernel.
+
+```python
+from pathlib import Path
+from urllib.request import urlopen
+from hashlib import sha256
+import types
+
+rev = "0542b9afbddf46634001657157f5744b0eec7ce6"
+base = f"https://raw.githubusercontent.com/SergeiVKalinin/PYBAMM_Optimization/{rev}/3%20Post%20hoc%20Hypothesis%20Learning/3B/src/"
+
+def checked_module(filename, checksum):
+    with urlopen(base + filename, timeout=90) as stream:
+        source = stream.read()
+    if sha256(source).hexdigest() != checksum:
+        raise ValueError("Source verification failed")
+    mod = types.ModuleType(filename[:-3])
+    exec(compile(source, filename, "exec"), mod.__dict__)
+    return mod
+
+assert cfg["mode"] == "full"
+sync = checked_module("results_github.py", "99b4c02a0f812bdb1de58e87dfabeee7cebf32419bc819c5663f08f25e357f79")
+reuse = checked_module("reuse.py", "9b62c7db74665c599d9d30743cbadf00b5d565205310b670d4dc1fa19ba6ade0")
+print(sync.save_existing(root))
+short = dict(cfg, mode="medium", restarts=1, epochs=30, revision=rev)
+dest = ex.prepare(Path(root).parent / Path(root).name.replace("full_", "medium_", 1), short)
+store = sync.GitHubRun(dest).begin()
+print(reuse.reuse_full(dest, short, RUN_LABEL))
+store.save("recovered first Full restart")
+print(store.remote_url)
+```
 
 ## Pruning and fusion
 
@@ -52,4 +94,4 @@ The [40.9 MB cache](data/) contains eleven checksum-verified parts of one ZIP wi
 
 Colab fetches [versioned Python modules](src/) and verifies their hashes. A local copy can run from this directory with `requirements.txt` and a Jupyter kernel. To rebuild from 96 original bundles, choose `REBUILD_RAW` with an empty input cache, or supply the previous Type C archive using `TYPE_C_ZIP`.
 
-To run the CPU tests from this directory, use `PYTHONPATH=src python -m unittest discover -s tests -v`. These cover the budgets, operation probabilities, gene inheritance, pruning, fusion, selection, gradients and recovery from a partial generation.
+To run the CPU tests from this directory, use `PYTHONPATH=src python -m unittest discover -s tests -v`. These cover the budgets, operation probabilities, gene inheritance, pruning, fusion, selection, gradients recovery from a partial generation, Full checkpoint imports and simulated GitHub write conflicts.
