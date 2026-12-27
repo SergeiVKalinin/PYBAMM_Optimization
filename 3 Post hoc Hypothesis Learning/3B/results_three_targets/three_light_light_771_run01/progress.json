@@ -11,10 +11,20 @@
    "sha256": "3b52d4d2703657ad3a2096532641129229765226af4a060771f797965c72599a",
    "size": 516
   },
+  "early_decisions.csv": {
+   "blob": "e4888cf37478ac55b5735979b2a97fe44f797b0f",
+   "sha256": "329e5d2c688728be0b576f70ec5db84db02a8661c2526f93d539b4f04084bd8d",
+   "size": 2150
+  },
   "equations.csv": {
    "blob": "c848b86d729d5ce27d7a90f8755a5c2fea358aec",
    "sha256": "548f43e48ed6509f4a3e64a549fc3bd57219423d243c844ea311dcab87b21215",
    "size": 1361
+  },
+  "errors.csv": {
+   "blob": "8cf960dd08e871919123665f786ec12f1538ee49",
+   "sha256": "087d7b2ffcdbf0da7dcfbf8396867dfe6de7adac2f9e1873cf2eab1458703a74",
+   "size": 15274
   },
   "features.csv": {
    "blob": "5afe9e94ea17beefa625e8c8930d2c940513432e",
@@ -1136,15 +1146,40 @@
    "sha256": "3f4524c4494bcdab3fcfe6770524f56bba72fff03c0096cb3dc271052f297ae6",
    "size": 4651
   },
+  "heldout.csv": {
+   "blob": "60a95695b73fbfa586cd0aaea372acf659b28f4b",
+   "sha256": "ae67ef3892652c005fe697dad589601f6670cdb42ac6e5c3d3ca2e49baeb3457",
+   "size": 8308155
+  },
+  "parameters.csv": {
+   "blob": "93cd02e0d6c6d32deccd659f633726c6af9d28ec",
+   "sha256": "c6ca52f104f5391520e5964c3254dca77e6809f55c04914a4e0fc09f8ef6dfef",
+   "size": 69578
+  },
   "partitions.csv": {
    "blob": "c5f1b2e3c8d3bc7b20da130d2ce91415356426f5",
    "sha256": "0492d4d0209e96a13b28cf515eaaf9c2ad9652ecd0556e2c744cbe9870a1f053",
    "size": 333
   },
+  "ranking.csv": {
+   "blob": "5708b0c99c86ab134ff8740649fbfc8c46e9bf84",
+   "sha256": "8c245819248349dc48a261e43b0aa1b07ff547efa2a85f5256776cd4fd2dad0a",
+   "size": 13214
+  },
+  "ranking_summary.csv": {
+   "blob": "dc9bfa64d6f38fa91e01b6f97b7c4bbcf9471fab",
+   "sha256": "2664d1c95fa173e75ade8f79bb3e7168b61799b2cb9389e1b87317aea4b1cad9",
+   "size": 4137
+  },
   "settings.json": {
    "blob": "e6a3c383729110e8a8db0e231fc76fb4afe40ed4",
    "sha256": "a20ef89849aa80987e120091405a1b8fbcecff87e1666c8811fc585ebeeae38c",
    "size": 349
+  },
+  "shortlists.csv": {
+   "blob": "a51c5d64f1019dba14b03344d8d154c06394723b",
+   "sha256": "80bad3f3efd28786553738800e38aa69bf960f64fc00a1faba6b0d8d12d804fe",
+   "size": 35375
   },
   "training.png": {
    "blob": "0b5c2303e2f3be730ecc8b71bebabf79c1989be7",
@@ -1183,6 +1218,6 @@
   "symbol_iterations": 0,
   "top_k": 10
  },
- "stage": "12345 \u00b7 held-out predictions and time intervals",
- "updated_utc": "2026-12-27T21:18:34Z"
+ "stage": "three separate scorecards and early time-constrained choices",
+ "updated_utc": "2026-12-27T21:18:40Z"
 }
