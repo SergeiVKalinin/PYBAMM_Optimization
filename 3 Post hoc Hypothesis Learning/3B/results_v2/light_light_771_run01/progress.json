@@ -1,5 +1,5 @@
 {
- "checkpoint_count": 28,
+ "checkpoint_count": 29,
  "files": {
   "fold_12345/initial_bank.json": {
    "blob": "b369f8d6adf1a8649310c1b52b7ab70efa55403d",
@@ -10,6 +10,11 @@
    "blob": "eedab191dbb9caaf5ee95cfc22a308dc7e6020e1",
    "sha256": "988688c45a81d67a98454b6e5b79251d72aea1dac9337859f90d0db96d245853",
    "size": 53966
+  },
+  "fold_12345/restart_00/generation_000.json": {
+   "blob": "ab2f47956261b4b267f8f361e2593e5c5e307946",
+   "sha256": "51a31219db273407b912995daac9afd416e2796980ab374e6c62081c1a5db254",
+   "size": 36704
   },
   "fold_42/initial_bank.json": {
    "blob": "227bf53a70de8942e8343aef07c4d4ae38a71b03",
@@ -578,6 +583,6 @@
   "steps": 110,
   "warmup": 40
  },
- "stage": "pretrained bank for 12345",
- "updated_utc": "2026-12-27T19:50:14Z"
+ "stage": "seed 12345 restart 1 generation 1 of 7",
+ "updated_utc": "2026-12-27T19:50:51Z"
 }
