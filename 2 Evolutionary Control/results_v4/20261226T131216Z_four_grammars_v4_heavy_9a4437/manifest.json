@@ -1,5 +1,5 @@
 {
-  "actual_candidate_simulator_calls": 16464,
+  "actual_candidate_simulator_calls": 16704,
   "artifacts": [
     {
       "bytes": 2276,
@@ -32,7 +32,7 @@
       "sha256": "1944b654c2e78344d518cfda4ee67a53725ab0464a1a0ad51d645c654a322d38"
     }
   ],
-  "completed_campaigns": 68,
+  "completed_campaigns": 69,
   "created_utc": "2026-12-26T13:13:17.976929+00:00",
   "durable_units": [
     {
@@ -1422,13 +1422,32 @@
         "hypervolume_gross": 0.6181461759437994,
         "last_generation": 40
       }
+    },
+    {
+      "bytes": 28071081,
+      "evaluations": 240,
+      "grammar": "fourier",
+      "id": "campaign_67890_fourier_GA",
+      "kind": "campaign",
+      "method": "GA",
+      "parts": [
+        "_checkpoints/campaign_67890_fourier_GA.bundle"
+      ],
+      "path": "_checkpoints/campaign_67890_fourier_GA.bundle",
+      "proposals": 3840,
+      "seed": 67890,
+      "sha256": "4f0cc50d2eeddd084ddfa4fab75830e55ceefcee7f3e03c5d621d8fe0b3fe63c",
+      "summary": {
+        "hypervolume_gross": 0.63375217436608,
+        "last_generation": 40
+      }
     }
   ],
-  "proposal_records": 261120,
+  "proposal_records": 264960,
   "run_id": "20261226T131216Z_four_grammars_v4_heavy_9a4437",
   "schema_version": 1,
   "status": "running",
   "storage_format": "v4_immutable_campaign_bundles",
   "total_artifact_bytes": 280952,
-  "updated_utc": "2026-12-27T02:31:12.736725+00:00"
+  "updated_utc": "2026-12-27T02:43:19.512186+00:00"
 }
