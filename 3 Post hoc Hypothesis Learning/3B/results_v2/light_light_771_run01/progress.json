@@ -1,5 +1,5 @@
 {
- "checkpoint_count": 21,
+ "checkpoint_count": 22,
  "files": {
   "fold_42/initial_bank.json": {
    "blob": "227bf53a70de8942e8343aef07c4d4ae38a71b03",
@@ -90,6 +90,11 @@
    "blob": "e38d69954b497f3f8bb68f4460cbea5146825880",
    "sha256": "f0e4745ef9c66b4d803d9fb4127559a244835577a3004dbdf404a8571d0d8234",
    "size": 552
+  },
+  "fold_42/restart_01/generation_000.json": {
+   "blob": "12eeef723d5484839883e119608a786a8c31db21",
+   "sha256": "e818f3cd64e6ce32523e1cea46f6c69ee226b03860af0e7ddb93f63c06ae5901",
+   "size": 36242
   },
   "fold_67890/initial_bank.json": {
    "blob": "4d6a7a923502475d28fe21318c94681dbfb43716",
@@ -413,6 +418,6 @@
   "steps": 110,
   "warmup": 40
  },
- "stage": "seed 42 restart 1 diagnostics",
- "updated_utc": "2026-12-27T19:42:43Z"
+ "stage": "seed 42 restart 2 generation 1 of 7",
+ "updated_utc": "2026-12-27T19:43:30Z"
 }
