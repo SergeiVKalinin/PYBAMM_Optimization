@@ -1,0 +1,335 @@
+{
+  "enabled": true,
+  "parameter_history": "functional_parameter_history.csv",
+  "calibration_history": "calibration_parameter_history.csv",
+  "resolution_history": "parameter_resolution_history.csv",
+  "figure_folder": "figures/parameters",
+  "figures": [
+    "fourier_seed42_epsilon_mixture_functional_parameters.png",
+    "hold_seed42_epsilon_mixture_functional_parameters.png",
+    "lagrange_seed42_epsilon_mixture_functional_parameters.png",
+    "ramp_seed42_epsilon_mixture_functional_parameters.png",
+    "fourier_seed42_epsilon_mixture_calibration_parameters.png",
+    "hold_seed42_epsilon_mixture_calibration_parameters.png",
+    "lagrange_seed42_epsilon_mixture_calibration_parameters.png",
+    "ramp_seed42_epsilon_mixture_calibration_parameters.png",
+    "epsilon_mixture_seed42_c042_functional_parameters.png",
+    "epsilon_mixture_seed42_c008_functional_parameters.png",
+    "epsilon_mixture_seed42_charge_gated_functional_parameters.png",
+    "epsilon_mixture_seed42_memory_functional_parameters.png",
+    "epsilon_mixture_seed42_calibration_parameters.png"
+  ],
+  "parameter_rows": 400,
+  "resolution_warnings": [
+    {
+      "campaign": "hold_seed42_epsilon_mixture",
+      "round": 0,
+      "hypothesis": "c042",
+      "parameter_ess": 12.683979037825491,
+      "parameter_ess_fraction": 0.012386698279126456,
+      "parameter_max_weight": 0.23126161810958168,
+      "grid_resolution_warning": true
+    },
+    {
+      "campaign": "ramp_seed42_epsilon_mixture",
+      "round": 0,
+      "hypothesis": "c042",
+      "parameter_ess": 12.683979037825491,
+      "parameter_ess_fraction": 0.012386698279126456,
+      "parameter_max_weight": 0.23126161810958168,
+      "grid_resolution_warning": true
+    },
+    {
+      "campaign": "lagrange_seed42_epsilon_mixture",
+      "round": 0,
+      "hypothesis": "c042",
+      "parameter_ess": 12.683979037825491,
+      "parameter_ess_fraction": 0.012386698279126456,
+      "parameter_max_weight": 0.23126161810958168,
+      "grid_resolution_warning": true
+    },
+    {
+      "campaign": "fourier_seed42_epsilon_mixture",
+      "round": 0,
+      "hypothesis": "c042",
+      "parameter_ess": 12.683979037825491,
+      "parameter_ess_fraction": 0.012386698279126456,
+      "parameter_max_weight": 0.23126161810958168,
+      "grid_resolution_warning": true
+    },
+    {
+      "campaign": "hold_seed42_epsilon_mixture",
+      "round": 1,
+      "hypothesis": "c042",
+      "parameter_ess": 10.473376104553012,
+      "parameter_ess_fraction": 0.01022790635210255,
+      "parameter_max_weight": 0.2620313371786684,
+      "grid_resolution_warning": true
+    },
+    {
+      "campaign": "ramp_seed42_epsilon_mixture",
+      "round": 1,
+      "hypothesis": "c042",
+      "parameter_ess": 7.784837276103834,
+      "parameter_ess_fraction": 0.00760238015244515,
+      "parameter_max_weight": 0.22937709386277277,
+      "grid_resolution_warning": true
+    },
+    {
+      "campaign": "lagrange_seed42_epsilon_mixture",
+      "round": 1,
+      "hypothesis": "c042",
+      "parameter_ess": 7.409311497061228,
+      "parameter_ess_fraction": 0.007235655758848856,
+      "parameter_max_weight": 0.3059296531837965,
+      "grid_resolution_warning": true
+    },
+    {
+      "campaign": "fourier_seed42_epsilon_mixture",
+      "round": 1,
+      "hypothesis": "c042",
+      "parameter_ess": 9.508520413659642,
+      "parameter_ess_fraction": 0.009285664466464495,
+      "parameter_max_weight": 0.2359357445271874,
+      "grid_resolution_warning": true
+    },
+    {
+      "campaign": "hold_seed42_epsilon_mixture",
+      "round": 2,
+      "hypothesis": "c042",
+      "parameter_ess": 7.917198187033548,
+      "parameter_ess_fraction": 0.007731638854524949,
+      "parameter_max_weight": 0.31159804773050176,
+      "grid_resolution_warning": true
+    },
+    {
+      "campaign": "ramp_seed42_epsilon_mixture",
+      "round": 2,
+      "hypothesis": "c042",
+      "parameter_ess": 6.574929302242534,
+      "parameter_ess_fraction": 0.006420829396721225,
+      "parameter_max_weight": 0.30481311926380844,
+      "grid_resolution_warning": true
+    },
+    {
+      "campaign": "lagrange_seed42_epsilon_mixture",
+      "round": 2,
+      "hypothesis": "c042",
+      "parameter_ess": 5.819139125571747,
+      "parameter_ess_fraction": 0.005682753052316159,
+      "parameter_max_weight": 0.360536811806513,
+      "grid_resolution_warning": true
+    },
+    {
+      "campaign": "fourier_seed42_epsilon_mixture",
+      "round": 2,
+      "hypothesis": "c042",
+      "parameter_ess": 17.133695307903174,
+      "parameter_ess_fraction": 0.016732124324124194,
+      "parameter_max_weight": 0.17190494113743068,
+      "grid_resolution_warning": true
+    },
+    {
+      "campaign": "hold_seed42_epsilon_mixture",
+      "round": 3,
+      "hypothesis": "c042",
+      "parameter_ess": 5.513106999210956,
+      "parameter_ess_fraction": 0.0053838935539169495,
+      "parameter_max_weight": 0.3884379665914449,
+      "grid_resolution_warning": true
+    },
+    {
+      "campaign": "ramp_seed42_epsilon_mixture",
+      "round": 3,
+      "hypothesis": "c042",
+      "parameter_ess": 5.3652596145475755,
+      "parameter_ess_fraction": 0.005239511342331617,
+      "parameter_max_weight": 0.3692833607146133,
+      "grid_resolution_warning": true
+    },
+    {
+      "campaign": "lagrange_seed42_epsilon_mixture",
+      "round": 3,
+      "hypothesis": "c042",
+      "parameter_ess": 9.100956806545407,
+      "parameter_ess_fraction": 0.008887653131391999,
+      "parameter_max_weight": 0.27189671566079426,
+      "grid_resolution_warning": true
+    },
+    {
+      "campaign": "fourier_seed42_epsilon_mixture",
+      "round": 3,
+      "hypothesis": "c042",
+      "parameter_ess": 14.744691963853148,
+      "parameter_ess_fraction": 0.01439911324595034,
+      "parameter_max_weight": 0.17389051827788066,
+      "grid_resolution_warning": true
+    },
+    {
+      "campaign": "hold_seed42_epsilon_mixture",
+      "round": 4,
+      "hypothesis": "c042",
+      "parameter_ess": 5.929684229426365,
+      "parameter_ess_fraction": 0.0057907072552991845,
+      "parameter_max_weight": 0.38520777897300684,
+      "grid_resolution_warning": true
+    },
+    {
+      "campaign": "ramp_seed42_epsilon_mixture",
+      "round": 4,
+      "hypothesis": "c042",
+      "parameter_ess": 4.749811855970701,
+      "parameter_ess_fraction": 0.0046384881405963875,
+      "parameter_max_weight": 0.4036097853760352,
+      "grid_resolution_warning": true
+    },
+    {
+      "campaign": "lagrange_seed42_epsilon_mixture",
+      "round": 4,
+      "hypothesis": "c042",
+      "parameter_ess": 10.637115396221779,
+      "parameter_ess_fraction": 0.01038780800412283,
+      "parameter_max_weight": 0.22554541424332183,
+      "grid_resolution_warning": true
+    },
+    {
+      "campaign": "hold_seed42_epsilon_mixture",
+      "round": 5,
+      "hypothesis": "c042",
+      "parameter_ess": 6.065138888418448,
+      "parameter_ess_fraction": 0.005922987195721141,
+      "parameter_max_weight": 0.3740739709124979,
+      "grid_resolution_warning": true
+    },
+    {
+      "campaign": "ramp_seed42_epsilon_mixture",
+      "round": 5,
+      "hypothesis": "c042",
+      "parameter_ess": 3.8784914511840007,
+      "parameter_ess_fraction": 0.0037875893077968757,
+      "parameter_max_weight": 0.463126026158703,
+      "grid_resolution_warning": true
+    },
+    {
+      "campaign": "lagrange_seed42_epsilon_mixture",
+      "round": 5,
+      "hypothesis": "c042",
+      "parameter_ess": 9.933644225331866,
+      "parameter_ess_fraction": 0.00970082443880065,
+      "parameter_max_weight": 0.21941860063142424,
+      "grid_resolution_warning": true
+    },
+    {
+      "campaign": "hold_seed42_epsilon_mixture",
+      "round": 6,
+      "hypothesis": "c042",
+      "parameter_ess": 6.065138888418448,
+      "parameter_ess_fraction": 0.005922987195721141,
+      "parameter_max_weight": 0.3740739709124979,
+      "grid_resolution_warning": true
+    },
+    {
+      "campaign": "ramp_seed42_epsilon_mixture",
+      "round": 6,
+      "hypothesis": "c042",
+      "parameter_ess": 3.576002305855667,
+      "parameter_ess_fraction": 0.0034921897518121747,
+      "parameter_max_weight": 0.4854933023178173,
+      "grid_resolution_warning": true
+    },
+    {
+      "campaign": "lagrange_seed42_epsilon_mixture",
+      "round": 6,
+      "hypothesis": "c042",
+      "parameter_ess": 6.84100779526875,
+      "parameter_ess_fraction": 0.0066806716750671385,
+      "parameter_max_weight": 0.2663931988017242,
+      "grid_resolution_warning": true
+    },
+    {
+      "campaign": "fourier_seed42_epsilon_mixture",
+      "round": 6,
+      "hypothesis": "c042",
+      "parameter_ess": 11.569854873127703,
+      "parameter_ess_fraction": 0.011298686399538772,
+      "parameter_max_weight": 0.18793848260105728,
+      "grid_resolution_warning": true
+    },
+    {
+      "campaign": "hold_seed42_epsilon_mixture",
+      "round": 7,
+      "hypothesis": "c042",
+      "parameter_ess": 4.959051779429857,
+      "parameter_ess_fraction": 0.00484282400334947,
+      "parameter_max_weight": 0.41923313170990134,
+      "grid_resolution_warning": true
+    },
+    {
+      "campaign": "ramp_seed42_epsilon_mixture",
+      "round": 7,
+      "hypothesis": "c042",
+      "parameter_ess": 3.088125938857087,
+      "parameter_ess_fraction": 0.003015747987165124,
+      "parameter_max_weight": 0.5278102888108814,
+      "grid_resolution_warning": true
+    },
+    {
+      "campaign": "lagrange_seed42_epsilon_mixture",
+      "round": 7,
+      "hypothesis": "c042",
+      "parameter_ess": 6.84100779526875,
+      "parameter_ess_fraction": 0.0066806716750671385,
+      "parameter_max_weight": 0.2663931988017242,
+      "grid_resolution_warning": true
+    },
+    {
+      "campaign": "fourier_seed42_epsilon_mixture",
+      "round": 7,
+      "hypothesis": "c042",
+      "parameter_ess": 10.510965604605197,
+      "parameter_ess_fraction": 0.010264614848247262,
+      "parameter_max_weight": 0.20001364949806918,
+      "grid_resolution_warning": true
+    },
+    {
+      "campaign": "hold_seed42_epsilon_mixture",
+      "round": 8,
+      "hypothesis": "c042",
+      "parameter_ess": 5.86302572769719,
+      "parameter_ess_fraction": 0.005725611062204287,
+      "parameter_max_weight": 0.38842411095624035,
+      "grid_resolution_warning": true
+    },
+    {
+      "campaign": "ramp_seed42_epsilon_mixture",
+      "round": 8,
+      "hypothesis": "c042",
+      "parameter_ess": 5.858573791050172,
+      "parameter_ess_fraction": 0.0057212634678224334,
+      "parameter_max_weight": 0.2880081805499802,
+      "grid_resolution_warning": true
+    },
+    {
+      "campaign": "lagrange_seed42_epsilon_mixture",
+      "round": 8,
+      "hypothesis": "c042",
+      "parameter_ess": 6.84100779526875,
+      "parameter_ess_fraction": 0.0066806716750671385,
+      "parameter_max_weight": 0.2663931988017242,
+      "grid_resolution_warning": true
+    },
+    {
+      "campaign": "fourier_seed42_epsilon_mixture",
+      "round": 8,
+      "hypothesis": "c042",
+      "parameter_ess": 20.13067346436024,
+      "parameter_ess_fraction": 0.019658860805039296,
+      "parameter_max_weight": 0.09785001524075637,
+      "grid_resolution_warning": true
+    }
+  ],
+  "generation_definition": "One outer experimental generation evaluates one selected waveform; parameters are updated after an eligible observation and stay frozen throughout the inner GA offspring generations. Generation zero follows shared initialization; minus one is the prior.",
+  "inference_scope": "All eligible unique learning observations update each family's parameter posterior. Reserved outcomes never fit parameters.",
+  "numerical_scope": "Deterministic scrambled-Sobol prior quadrature; within-family evidence uses all nodes. Posterior representative nodes are an acquisition approximation only. Inspect ESS, boundary mass and resolution warnings.",
+  "interval_scope": "Conditional within-family credible intervals over the declared finite prior grid; not uncertainty across search seeds or independent battery cells."
+}
