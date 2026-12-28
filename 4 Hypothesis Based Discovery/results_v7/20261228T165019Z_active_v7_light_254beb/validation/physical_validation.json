@@ -1,0 +1,47 @@
+{
+  "status": "passed",
+  "candidate_calls": 5,
+  "calibration_calls": 2,
+  "full_orders_tested": true,
+  "cases": [
+    {
+      "name": "hold",
+      "status": "completed_probe",
+      "eligible": true,
+      "readout_s": 150.0,
+      "gross_mAh": 0.37635831948680054,
+      "command_error_A": 0.0
+    },
+    {
+      "name": "ramp",
+      "status": "completed_probe",
+      "eligible": true,
+      "readout_s": 300.0,
+      "gross_mAh": 0.744629489379191,
+      "command_error_A": 8.881784197001252e-16
+    },
+    {
+      "name": "lagrange",
+      "status": "completed_probe",
+      "eligible": true,
+      "readout_s": 450.0,
+      "gross_mAh": 1.8905810612936,
+      "command_error_A": 5.329070518200751e-15
+    },
+    {
+      "name": "fourier",
+      "status": "completed_probe",
+      "eligible": true,
+      "readout_s": 600.0,
+      "gross_mAh": 2.9839496351672103,
+      "command_error_A": 1.7763568394002505e-15
+    },
+    {
+      "name": "mixed_control",
+      "status": "completed_probe",
+      "eligible": true,
+      "readout_s": 450.0,
+      "gross_mAh": 4.697932547977745
+    }
+  ]
+}
