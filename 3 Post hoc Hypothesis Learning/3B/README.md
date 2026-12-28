@@ -1,10 +1,38 @@
-# 3B · Evolutionary ShapeNet
+# 3B · ShapeNet for damage prediction and constrained selection
 
-[Run the notebook in Colab](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/3%20Post%20hoc%20Hypothesis%20Learning/3B/Evolutionary_ShapeNet_v2.ipynb) · [View notebook](Evolutionary_ShapeNet_v2.ipynb) · [Previous notebook and results](Exploratory/)
+[Run version 4 in Colab](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/3%20Post%20hoc%20Hypothesis%20Learning/3B/ShapeNet_Two_Targets_v4.ipynb) · [View the code](ShapeNet_Two_Targets_v4.ipynb) · [Archived notebooks](Exploratory/) · [Three-target study](Three_Targets.md)
+
+Use a CPU runtime and **Runtime → Run all**. The default Light run uses a 75-minute limit and light pruning. The notebook loads about 42 MB of verified data from an immutable repository revision. The full implementation is in ordinary Python cells.
+
+- **D** estimates gross lithium deposition on 13,384 successful simulated charges. The primary metric is holdout RMSE in mAh.
+- **R** chooses low-deposition candidates that reach 80% SOC by `CAP_MINUTES`. The primary metric is the mean first-choice gap to the feasible minimum over 64 fixed pools of 128 histories. The notebook also reports full-pool selections and rescoring under 30, 45 and 60 minutes.
+
+The two branches have independent filter banks, populations, readouts and symbolic hypotheses. Each compares frozen and adaptive refits. The two Pareto fronts charge both the descriptors and the symbolic readout. Filtering uses realized time to 80% SOC. This is a retrospective analysis of the electrical response.
+
+| Preset | Filters | Max D / R | Population × generations × restarts | Total screens | Child refinements |
+|---|---:|---:|---:|---:|---:|
+| Light | 24 | 4 / 2 | 8 × 3 × 1 | 144 | 18 |
+| Medium | 32 | 6 / 3 | 12 × 8 × 1 | 576 | 96 |
+| Full | 48 | 8 / 4 | 16 × 12 × 2 | 2,304 | 432 |
+| Heavy | 64 | 10 / 5 | 20 × 20 × 3 | 7,200 | 1,440 |
+
+The totals include both objectives and all three held-out rotations. Light uses built-in symbolic regression. Larger presets also support time-limited PySR.
+
+### Checkpoints and results
+
+Enable **GITHUB_TOKEN** for this notebook in Colab Secrets with Contents read/write for this repository. Each stage saves locally and synchronizes to `3B/results_two_targets/<run>/` when enabled. If a transfer fails, keep the runtime alive and call `sync_pending()`. Set `SAVE_GITHUB=False` for local-only output. No Google Drive mount is needed. Reuse the settings and label to resume. Change `RUN_LABEL` for a new run.
+
+See `summary.csv`, `pareto.png`, `shortlists.csv` and `selections.csv` for the primary results. The JSON checkpoints retain the genome history, model states, selection results and fitted equations. The older studies and their result directories remain available below.
+
+---
+
+## Archived study · Evolutionary ShapeNet v2
+
+[Run the notebook in Colab](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/3%20Post%20hoc%20Hypothesis%20Learning/3B/Exploratory/Evolutionary_ShapeNet_v2.ipynb) · [View notebook](Exploratory/Evolutionary_ShapeNet_v2.ipynb) · [Previous notebook and results](Exploratory/)
 
 The notebook learns analytical descriptors of a voltage and current history, evolves compact descriptor banks, and fits symbolic hypotheses for the simulated gross lithium deposition endpoint. The ten-filter tutorial is already executed. Run the remaining experiment with the controls in the first code cell.
 
-## Run it
+### Run it
 
 **The default Medium experiment targets about two hours.** At 4.08 seconds per candidate the 1,280-candidate search takes about 87 minutes. This leaves approximately 33 minutes for setup, training the initial bank, 12 refits, PySR and uploads. Actual time depends on hardware and Julia startup. The notebook completes its declared budget even if it takes longer.
 
@@ -23,7 +51,7 @@ The notebook learns analytical descriptors of a voltage and current history, evo
 
 All counts include generation zero. Medium retains the 60-epoch initial training and the entire first restart of Full. It uses one rotation, with seed 42 for discovery, 12345 for validation and 67890 for testing. The result cannot establish repeatability across seeds. Medium uses two PySR starts of 40 iterations per target. The other three presets retain three rotations. The only budget change between Full and Heavy is the generation count. The Light search adds joint optimization of each new child's analytical parameters to the earlier screening design. The 40-step readout warm-up precedes the stated joint updates. Heavy can require multiple sessions. Use the first restart's measured cost to estimate runtime on your hardware.
 
-## Preserve an earlier Full run
+### Preserve an earlier Full run
 
 The [console log supplied for the first Full restart](results/full_67890_restart01_log/) contains the 13 reported training checkpoints and 20 generations. Recovering the trained model from an older session requires its original files.
 
@@ -61,7 +89,7 @@ store.save("recovered first Full restart")
 print(store.remote_url)
 ```
 
-## Pruning and fusion
+### Pruning and fusion
 
 | Requested operation | Light intensity | Heavy intensity |
 |---|---:|---:|
@@ -82,13 +110,13 @@ The other eight probabilities equal their relative weights times the remaining m
 - **Fusion** averages compatible parameters within a family. Time constants use their geometric mean. If no eligible within-bank pair exists, blending across parents can preserve bank size. Infeasible moves generate an immigrant. Requested, realized and surviving operations are logged separately.
 - **Inheritance** carries fitted analytical parameters into offspring. Each new bank receives a fresh MLP. NSGA-II survival uses discovery holdout RMSE, descriptor count and a weighted expression cost. Quadratic ridge error is a separate diagnostic. The expression grammar is bounded to the 14 or 18 implemented families.
 
-## What to inspect
+### What to inspect
 
 The tutorial follows the ten descriptors over 30 epochs. It shows prediction errors, response curves, parameter changes and correlations. Evolutionary dashboards show error, complexity, family frequencies, diversity, effective rank, cost, genealogy, requests and survival. The candidate inspector compares inherited and fitted parameter values. The output tables record the change relative to the first parent, including the low-deposition window when available.
 
 Each rotation uses one seed for discovery, one for validation and one for testing. The lowest inner-error candidate per size across restarts receives a joint refit. Validation selects the smallest size within 2% of the best validation RMSE. Both this bank and a one-gene alternative are frozen before fitting direct and distilled [PySR](https://arxiv.org/abs/2305.01582) equations. The single-fold tutorial curves are internal training diagnostics. Only `metrics.csv` and `heldout.csv` give the final held-out comparisons after a run.
 
-## Data and reproducibility
+### Data and reproducibility
 
 The [40.9 MB cache](data/) contains eleven checksum-verified parts of one ZIP with `inputs/waveforms.npz` and `inputs/groups.csv`. It reproduces the 13,384 completed histories in the public [original campaign snapshot](https://github.com/SergeiVKalinin/PYBAMM_Optimization/tree/9f4d56da8d8d0bc3bf0f69578693a50a0b4948c1/2%20Evolutionary%20Control). Time, realized terminal voltage and charging-positive current are the only predictor inputs. Protocol information is used for bookkeeping, never as a predictor. The outcome is a simulator proxy. Transfer to experimental cells remains untested.
 

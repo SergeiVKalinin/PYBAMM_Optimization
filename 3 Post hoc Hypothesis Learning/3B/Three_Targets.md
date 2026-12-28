@@ -1,6 +1,6 @@
 # Three ShapeNet objectives for battery charging
 
-[Open in Colab](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/3%20Post%20hoc%20Hypothesis%20Learning/3B/ShapeNet_Three_Targets.ipynb) · [Notebook](ShapeNet_Three_Targets.ipynb) · [Pilot archive](results_three_targets/pilot_three_light_light_771_pilot01/) · [Previous study](Evolutionary_ShapeNet_v2.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/3%20Post%20hoc%20Hypothesis%20Learning/3B/Exploratory/ShapeNet_Three_Targets.ipynb) · [Notebook](Exploratory/ShapeNet_Three_Targets.ipynb) · [Pilot archive](results_three_targets/pilot_three_light_light_771_pilot01/) · [Previous study](Exploratory/Evolutionary_ShapeNet_v2.ipynb)
 
 ## Project principle
 
