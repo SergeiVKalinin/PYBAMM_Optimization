@@ -1,15 +1,22 @@
 {
   "schema_version": "jsonl-gzip-chunks-1",
   "original_path": "posterior_history.jsonl",
-  "original_bytes": 66028,
-  "sha256": "eec6036753eb0f88ab48cb0e13c99c1a3529b02f9878ca18d9df9170b8b3927e",
+  "original_bytes": 1228255,
+  "sha256": "fc28b2c30b41d31b49acf4b23354245d8330f0d356485cbdacb1a31eb314f8de",
   "chunks": [
     {
-      "path": "journal_chunks/posterior_history.jsonl/000000_d65e1f0190c8e6c32b23.gz",
-      "bytes": 4667,
-      "sha256": "d65e1f0190c8e6c32b23e5d8d97b9ae25a787a36e29abfa42aeb51635d484a66",
-      "uncompressed_bytes": 66028,
-      "uncompressed_sha256": "eec6036753eb0f88ab48cb0e13c99c1a3529b02f9878ca18d9df9170b8b3927e"
+      "path": "journal_chunks/posterior_history.jsonl/000000_1190bc9cb2f0c19753e9.gz",
+      "bytes": 323378,
+      "sha256": "1190bc9cb2f0c19753e966aad2ffb13c2a49fde005b7a1902f3076f78b59b5cd",
+      "uncompressed_bytes": 1048576,
+      "uncompressed_sha256": "45bbbd167e993da6bc70bfed81cdfec99b8f57d07520865327756b533b18feb9"
+    },
+    {
+      "path": "journal_chunks/posterior_history.jsonl/000001_94e154bd4e3a2477bffe.gz",
+      "bytes": 59555,
+      "sha256": "94e154bd4e3a2477bffe0d532edcb25a3933f99bc6fe21d9e511c3c9b76a3754",
+      "uncompressed_bytes": 179679,
+      "uncompressed_sha256": "1ef2bde3cd4cf456b0497561e260a8865ed4a34fc5ad70faa45bc3015f4702bf"
     }
   ],
   "reconstruction": "Decompress listed chunks and concatenate bytes in order."
