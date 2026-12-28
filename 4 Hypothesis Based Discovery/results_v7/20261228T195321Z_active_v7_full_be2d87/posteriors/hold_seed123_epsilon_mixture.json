@@ -1,0 +1,380 @@
+{
+  "names": [
+    "c042",
+    "c008",
+    "charge_gated",
+    "memory"
+  ],
+  "n_observations": 19,
+  "weights": [
+    0.008287880708300159,
+    0.009897538826902866,
+    0.5947216180627662,
+    0.3870929624020308
+  ],
+  "scientific_weights": [
+    0.008287880708300159,
+    0.009897538826902866,
+    0.5947216180627662,
+    0.3870929624020308
+  ],
+  "design_weights": [
+    0.05663030456664013,
+    0.057918031061522296,
+    0.525777294450213,
+    0.35967436992162466
+  ],
+  "design_epsilon": 0.2,
+  "design_weight_formula": "(1-epsilon)*scientific_weights + epsilon/K",
+  "design_weights_role": "Acquisition attention only; never scientific evidence or parameter weighting",
+  "log_evidence": [
+    -7.743777242885402,
+    -7.566285412104927,
+    -3.4704781077365956,
+    -3.899906657886972
+  ],
+  "model_prior": [
+    0.25,
+    0.25,
+    0.25,
+    0.25
+  ],
+  "feature_scales": [
+    1.0,
+    1.0,
+    0.1,
+    0.1
+  ],
+  "entropy_nats": 0.7618456266265516,
+  "scientific_entropy_nats": 0.7618456266265516,
+  "design_entropy_nats": 1.0333878566255876,
+  "positive_slope": true,
+  "zero_intercept": true,
+  "feature_transform": "log1p",
+  "response": "gross_observation_mAh",
+  "calibration": "Structural parameter posterior plus positive log-space slope and discrepancy variance",
+  "likelihood": "Gaussian working discrepancy on log1p(gross_mAh / damage_scale_mAh)",
+  "inference": "Sobol prior quadrature of exact positive-slope NIG conditional evidence and predictive densities",
+  "parameter_grid_id": "2dce1aefe921f55796ff28a82b24c776cd35faea319db2ca13fc7540a784b411",
+  "parameter_nodes_per_hypothesis": 1024,
+  "parameter_design_method": "fixed_seed_permuted_systematic_posterior_quantiles",
+  "parameter_design_permutation_salt": 170731,
+  "parameter_inference_method": "Finite prior quadrature approximation; no continuous-parameter exactness claimed",
+  "parameter_grid_resolution_warning": true,
+  "models": [
+    {
+      "hypothesis": "c042",
+      "mean_intercept": 0.0,
+      "mean_positive_slope": 1.0293087251188942,
+      "positive_slope_95pct_interval": [
+        0.5912168785430622,
+        1.3631945983710985
+      ],
+      "mean_discrepancy_variance": 0.07818474245487533,
+      "discrepancy_variance_95pct_interval": [
+        0.041389468802211386,
+        0.14370364514039627
+      ],
+      "discrepancy_variance_interval_method": "8192 deterministic-seed conditional posterior mixture draws; Monte Carlo quantiles",
+      "calibration_summary": "Mixture over structural parameters; not a single NIG distribution",
+      "functional_parameters": [
+        {
+          "name": "amplitude",
+          "mean": 6.906630702305309,
+          "median": 2.4403817717120115,
+          "credible_interval_95": [
+            1.951620891556355,
+            48.83433551405553
+          ],
+          "prior_bounds": [
+            1.9143079646672,
+            191.43079646671998
+          ],
+          "unit": "rate scale; V/A numerical convention",
+          "prior_distribution": "loguniform",
+          "boundary_mass": 0.44227457143314136
+        },
+        {
+          "name": "onset_voltage_V",
+          "mean": 3.703436784052792,
+          "median": 3.6850670047104357,
+          "credible_interval_95": [
+            3.6212953999638557,
+            3.8249953500926495
+          ],
+          "prior_bounds": [
+            3.4,
+            4.2
+          ],
+          "unit": "V",
+          "prior_distribution": "uniform",
+          "boundary_mass": 6.810565308775932e-07
+        },
+        {
+          "name": "zero_voltage_V",
+          "mean": 4.150408139730405,
+          "median": 4.007354736048728,
+          "credible_interval_95": [
+            3.957311960309744,
+            4.591029458586126
+          ],
+          "prior_bounds": [
+            3.9,
+            4.6
+          ],
+          "unit": "V",
+          "prior_distribution": "uniform",
+          "boundary_mass": 0.06742414785750171
+        }
+      ],
+      "parameter_covariance": [
+        [
+          204.70058689401714,
+          0.36791195220118317,
+          -0.47155521608462436
+        ],
+        [
+          0.3679119522011831,
+          0.005119660075400363,
+          0.012313323367386473
+        ],
+        [
+          -0.47155521608462436,
+          0.012313323367386471,
+          0.052546279925510773
+        ]
+      ],
+      "parameter_ess": 5.6351397179985,
+      "parameter_ess_fraction": 0.0055030661308579105,
+      "parameter_max_weight": 0.3989703197341072,
+      "grid_resolution_warning": true
+    },
+    {
+      "hypothesis": "c008",
+      "mean_intercept": 0.0,
+      "mean_positive_slope": 0.6075326864112459,
+      "positive_slope_95pct_interval": [
+        0.4198006817209915,
+        0.8902993344665318
+      ],
+      "mean_discrepancy_variance": 0.08273265568150412,
+      "discrepancy_variance_95pct_interval": [
+        0.044766485852487665,
+        0.1513396409014387
+      ],
+      "discrepancy_variance_interval_method": "8192 deterministic-seed conditional posterior mixture draws; Monte Carlo quantiles",
+      "calibration_summary": "Mixture over structural parameters; not a single NIG distribution",
+      "functional_parameters": [
+        {
+          "name": "amplitude",
+          "mean": 0.0450711401366898,
+          "median": 0.03525920473143324,
+          "credible_interval_95": [
+            0.0033596729229409283,
+            0.1367460250891038
+          ],
+          "prior_bounds": [
+            0.0014505649072360002,
+            0.1450564907236
+          ],
+          "unit": "rate scale; V/A numerical convention",
+          "prior_distribution": "loguniform",
+          "boundary_mass": 0.07276406110821451
+        },
+        {
+          "name": "root_low_V",
+          "mean": 3.071626121009009,
+          "median": 3.0180766664445398,
+          "credible_interval_95": [
+            2.8387559868395327,
+            3.509512969106436
+          ],
+          "prior_bounds": [
+            2.8,
+            3.6
+          ],
+          "unit": "V",
+          "prior_distribution": "uniform",
+          "boundary_mass": 0.07420386972864831
+        },
+        {
+          "name": "root_mid_V",
+          "mean": 3.6873265271238407,
+          "median": 3.675565315783024,
+          "credible_interval_95": [
+            3.602804429084063,
+            3.7854730546474458
+          ],
+          "prior_bounds": [
+            3.6,
+            4.4
+          ],
+          "unit": "V",
+          "prior_distribution": "uniform",
+          "boundary_mass": 0.26505024467780924
+        },
+        {
+          "name": "root_high_V",
+          "mean": 5.929520627962749,
+          "median": 5.853183598257601,
+          "credible_interval_95": [
+            4.5913925701752305,
+            7.4438352808356285
+          ],
+          "prior_bounds": [
+            4.5,
+            7.5
+          ],
+          "unit": "V",
+          "prior_distribution": "uniform",
+          "boundary_mass": 0.09481056329189858
+        }
+      ],
+      "parameter_covariance": [
+        [
+          0.0012833150553751551,
+          0.0008294193210282863,
+          0.0008747934748009657,
+          -0.011071352586202017
+        ],
+        [
+          0.0008294193210282863,
+          0.03366280178640828,
+          -0.0016540229341517666,
+          0.04711580433650233
+        ],
+        [
+          0.0008747934748009657,
+          -0.0016540229341517666,
+          0.00398519420701715,
+          0.013832857834654391
+        ],
+        [
+          -0.011071352586202017,
+          0.04711580433650232,
+          0.013832857834654391,
+          0.7671183920555207
+        ]
+      ],
+      "parameter_ess": 44.01201903547728,
+      "parameter_ess_fraction": 0.04298048733933328,
+      "parameter_max_weight": 0.06950112728239231,
+      "grid_resolution_warning": false
+    },
+    {
+      "hypothesis": "charge_gated",
+      "mean_intercept": 0.0,
+      "mean_positive_slope": 1.550195085780065,
+      "positive_slope_95pct_interval": [
+        1.398083837054374,
+        1.7072940108558308
+      ],
+      "mean_discrepancy_variance": 0.06062941592368534,
+      "discrepancy_variance_95pct_interval": [
+        0.03324583033165986,
+        0.10911571016503897
+      ],
+      "discrepancy_variance_interval_method": "8192 deterministic-seed conditional posterior mixture draws; Monte Carlo quantiles",
+      "calibration_summary": "Mixture over structural parameters; not a single NIG distribution",
+      "functional_parameters": [
+        {
+          "name": "charge_gate_Ah",
+          "mean": 0.0528235707492425,
+          "median": 0.05159315885975957,
+          "credible_interval_95": [
+            0.012827168684452772,
+            0.09786244248971343
+          ],
+          "prior_bounds": [
+            0.0,
+            2.5
+          ],
+          "unit": "Ah",
+          "prior_distribution": "uniform",
+          "boundary_mass": 0.9965293763891286
+        }
+      ],
+      "parameter_covariance": [
+        [
+          0.0004631952519421438
+        ]
+      ],
+      "parameter_ess": 30.41306445292456,
+      "parameter_ess_fraction": 0.02970025825480914,
+      "parameter_max_weight": 0.04710054896782882,
+      "grid_resolution_warning": false
+    },
+    {
+      "hypothesis": "memory",
+      "mean_intercept": 0.0,
+      "mean_positive_slope": 1.188940601693624,
+      "positive_slope_95pct_interval": [
+        1.029858004816029,
+        1.3595904826076382
+      ],
+      "mean_discrepancy_variance": 0.061095677295370264,
+      "discrepancy_variance_95pct_interval": [
+        0.033043675859926666,
+        0.10956148607155741
+      ],
+      "discrepancy_variance_interval_method": "8192 deterministic-seed conditional posterior mixture draws; Monte Carlo quantiles",
+      "calibration_summary": "Mixture over structural parameters; not a single NIG distribution",
+      "functional_parameters": [
+        {
+          "name": "onset_voltage_V",
+          "mean": 3.4773719056687584,
+          "median": 3.4759839102625847,
+          "credible_interval_95": [
+            3.4259994089603425,
+            3.525458476692438
+          ],
+          "prior_bounds": [
+            3.4,
+            4.2
+          ],
+          "unit": "V",
+          "prior_distribution": "uniform",
+          "boundary_mass": 0.07822145614136776
+        },
+        {
+          "name": "memory_tau_s",
+          "mean": 23.912250210398128,
+          "median": 20.121994289377888,
+          "credible_interval_95": [
+            15.147191892786221,
+            53.03504010783992
+          ],
+          "prior_bounds": [
+            15.0,
+            1200.0
+          ],
+          "unit": "s",
+          "prior_distribution": "loguniform",
+          "boundary_mass": 0.3718742226118115
+        }
+      ],
+      "parameter_covariance": [
+        [
+          0.0006545535276768142,
+          -0.04909746651082873
+        ],
+        [
+          -0.04909746651082875,
+          117.44501529167559
+        ]
+      ],
+      "parameter_ess": 22.57310508971516,
+      "parameter_ess_fraction": 0.02204404793917496,
+      "parameter_max_weight": 0.08772640829653754,
+      "grid_resolution_warning": false
+    }
+  ],
+  "outcome_variation_resolved": true,
+  "scientific_conclusion": "Relative support within parameterized functional families; inspect held-out adequacy and parameter-grid diagnostics",
+  "campaign": "hold_seed123_epsilon_mixture",
+  "round": 0,
+  "n_learning": 19,
+  "functional_parameter_grid_id": "2dce1aefe921f55796ff28a82b24c776cd35faea319db2ca13fc7540a784b411",
+  "parameter_posterior_path": "parameter_posteriors/hold_seed123_epsilon_mixture_round0000.npz",
+  "parameter_posterior_sha256": "7a6ffaee769ccbda56c17c91a637dd510e971ccebf95446fb057738a8209cd9d"
+}
