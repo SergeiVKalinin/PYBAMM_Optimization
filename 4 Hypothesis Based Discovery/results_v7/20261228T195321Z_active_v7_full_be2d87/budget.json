@@ -1,0 +1,17 @@
+{
+  "campaigns": 12,
+  "initial_per_campaign": 32,
+  "adaptive_per_campaign": 120,
+  "heldout_per_campaign": 48,
+  "shared_initial_physical_calls": 96,
+  "adaptive_physical_attempts": 1440,
+  "shared_heldout_physical_calls": 144,
+  "candidate_calls_upper_bound": 1680,
+  "planned_candidate_attempts": 1680,
+  "logical_campaign_observations": 2400,
+  "calibration_calls_per_session": 2,
+  "time_budget_hours": 12.0,
+  "finalization_reserve_minutes": 108.0,
+  "validation_calls": "Calibration and optional physical validation are recorded separately",
+  "note": "Generation targets are upper bounds. The elapsed-time limit can end discovery early; reserved tests follow frozen forecasts. Initial/test programs are physically shared once per seed. Failed attempts consume budget. Recovery retries are counted separately. Seeds are not independent battery cells."
+}
