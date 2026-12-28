@@ -1,11 +1,17 @@
-# 3B · ShapeNet for damage prediction and constrained selection
+# 3B · ShapeNet for damage prediction and distinct waveform selection
 
-[Run version 4 in Colab](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/3%20Post%20hoc%20Hypothesis%20Learning/3B/ShapeNet_Two_Targets_v4.ipynb) · [View the code](ShapeNet_Two_Targets_v4.ipynb) · [Archived notebooks](Exploratory/) · [Three-target study](Three_Targets.md)
+[Run version 5 in Colab](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/3%20Post%20hoc%20Hypothesis%20Learning/3B/ShapeNet_Two_Targets_v5.ipynb) · [View the code](ShapeNet_Two_Targets_v5.ipynb) · [v4 paper, notebook and runs](Exploratory/v4/) · [Earlier notebooks](Exploratory/) · [Three-target study](Three_Targets.md)
 
 Use a CPU runtime and **Runtime → Run all**. The default Light run uses a 75-minute limit and light pruning. The notebook loads about 42 MB of verified data from an immutable repository revision. The full implementation is in ordinary Python cells.
 
 - **D** estimates gross lithium deposition on 13,384 successful simulated charges. The primary metric is holdout RMSE in mAh.
-- **R** chooses low-deposition candidates that reach 80% SOC by `CAP_MINUTES`. The primary metric is the mean first-choice gap to the feasible minimum over 64 fixed pools of 128 histories. The notebook also reports full-pool selections and rescoring under 30, 45 and 60 minutes.
+- **R** chooses low-deposition candidates that reach 80% SOC by `CAP_MINUTES`. The primary metric is exact expected first-pick regret over uniform subsets of 128 histories. For comparison, `sampled_128_mAh` reports the v4 estimate over 64 pools. Full-list decisions and shorter deadlines are evaluated separately.
+
+### New in v5
+
+All four presets include six ordered features measuring reversal before or after elevated voltage, reversal before or after charging, reverse-current persistence, and charging at high voltage after reversal. The memory uses only previous bins. Compare the original 24-filter control with the new 24-filter control on the same starts and data splits. The two differ in six slots.
+
+The batch selector keeps the top-scoring eligible waveform and skips later traces that match an earlier choice within **1 mV** and **10 mA** in every aligned bin and **1 second** in total duration. Change the three tolerances in the first cell if needed. Experimental diversity here means separating nearly identical electrical trajectories. No damage label or protocol name is used to make the shortlist.
 
 The two branches have independent filter banks, populations, readouts and symbolic hypotheses. Each compares frozen and adaptive refits. The two Pareto fronts charge both the descriptors and the symbolic readout. Filtering uses realized time to 80% SOC. This is a retrospective analysis of the electrical response.
 
@@ -16,13 +22,13 @@ The two branches have independent filter banks, populations, readouts and symbol
 | Full | 48 | 8 / 4 | 16 × 12 × 2 | 2,304 | 432 |
 | Heavy | 64 | 10 / 5 | 20 × 20 × 3 | 7,200 | 1,440 |
 
-The totals include both objectives and all three held-out rotations. Light uses built-in symbolic regression. Larger presets also support time-limited PySR.
+The unchanged session budgets are 30 minutes, 2 hours, 8 hours and 24 hours. Actual duration depends on the runtime and search. The totals include both objectives and all three held-out rotations. Light uses built-in symbolic regression. Larger presets also support time-limited PySR.
 
 ### Checkpoints and results
 
 Enable **GITHUB_TOKEN** for this notebook in Colab Secrets with Contents read/write for this repository. Each stage saves locally and synchronizes to `3B/results_two_targets/<run>/` when enabled. If a transfer fails, keep the runtime alive and call `sync_pending()`. Set `SAVE_GITHUB=False` for local-only output. No Google Drive mount is needed. Reuse the settings and label to resume. Change `RUN_LABEL` for a new run.
 
-See `summary.csv`, `pareto.png`, `shortlists.csv` and `selections.csv` for the primary results. The JSON checkpoints retain the genome history, model states, selection results and fitted equations. The older studies and their result directories remain available below.
+Start with `summary.csv`, `reversal_errors.csv`, `pareto.png` and `shortlists.csv`. The latter contains the distinct recommendations. Compare `raw_shortlists.csv`, `diversity_summary.csv`, `skipped_duplicates.csv` and `diversity.png` to see which entries were replaced and why. The JSON checkpoints retain the genome history, model states, selection results and fitted equations. The older studies and their result directories remain available below.
 
 ---
 
