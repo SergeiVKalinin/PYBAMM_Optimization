@@ -1,9 +1,9 @@
 {
   "profile": "MEDIUM",
   "status": "running",
-  "updated_utc": "2026-12-28T17:38:40.676007+00:00",
-  "physical_attempts": 86,
-  "wall_seconds": 306.717774835,
+  "updated_utc": "2026-12-28T17:41:07.160656+00:00",
+  "physical_attempts": 96,
+  "wall_seconds": 453.20265551500006,
   "campaigns": [
     {
       "campaign": "fourier_seed123_epsilon_mixture",
@@ -20,6 +20,23 @@
         "c008": 0.057918031061522296,
         "charge_gated": 0.525777294450213,
         "memory": 0.35967436992162466
+      }
+    },
+    {
+      "campaign": "fourier_seed2026_epsilon_mixture",
+      "generation": 0,
+      "n_learning": 19,
+      "scientific_probabilities": {
+        "c042": 0.10524193861829904,
+        "c008": 0.001584620218887117,
+        "charge_gated": 0.26577700149697053,
+        "memory": 0.6273964396658434
+      },
+      "design_weights": {
+        "c042": 0.13419355089463925,
+        "c008": 0.0512676961751097,
+        "charge_gated": 0.26262160119757644,
+        "memory": 0.5519171517326747
       }
     },
     {
@@ -58,19 +75,19 @@
     },
     {
       "campaign": "hold_seed2026_epsilon_mixture",
-      "generation": -1,
-      "n_learning": 0,
+      "generation": 0,
+      "n_learning": 19,
       "scientific_probabilities": {
-        "c042": 0.25,
-        "c008": 0.25,
-        "charge_gated": 0.25,
-        "memory": 0.25
+        "c042": 0.10524193861829904,
+        "c008": 0.001584620218887117,
+        "charge_gated": 0.26577700149697053,
+        "memory": 0.6273964396658434
       },
       "design_weights": {
-        "c042": 0.25,
-        "c008": 0.25,
-        "charge_gated": 0.25,
-        "memory": 0.25
+        "c042": 0.13419355089463925,
+        "c008": 0.0512676961751097,
+        "charge_gated": 0.26262160119757644,
+        "memory": 0.5519171517326747
       }
     },
     {
@@ -108,6 +125,23 @@
       }
     },
     {
+      "campaign": "lagrange_seed2026_epsilon_mixture",
+      "generation": 0,
+      "n_learning": 19,
+      "scientific_probabilities": {
+        "c042": 0.10524193861829904,
+        "c008": 0.001584620218887117,
+        "charge_gated": 0.26577700149697053,
+        "memory": 0.6273964396658434
+      },
+      "design_weights": {
+        "c042": 0.13419355089463925,
+        "c008": 0.0512676961751097,
+        "charge_gated": 0.26262160119757644,
+        "memory": 0.5519171517326747
+      }
+    },
+    {
       "campaign": "lagrange_seed42_epsilon_mixture",
       "generation": 0,
       "n_learning": 19,
@@ -139,6 +173,23 @@
         "c008": 0.057918031061522296,
         "charge_gated": 0.525777294450213,
         "memory": 0.35967436992162466
+      }
+    },
+    {
+      "campaign": "ramp_seed2026_epsilon_mixture",
+      "generation": 0,
+      "n_learning": 19,
+      "scientific_probabilities": {
+        "c042": 0.10524193861829904,
+        "c008": 0.001584620218887117,
+        "charge_gated": 0.26577700149697053,
+        "memory": 0.6273964396658434
+      },
+      "design_weights": {
+        "c042": 0.13419355089463925,
+        "c008": 0.0512676961751097,
+        "charge_gated": 0.26262160119757644,
+        "memory": 0.5519171517326747
       }
     },
     {
