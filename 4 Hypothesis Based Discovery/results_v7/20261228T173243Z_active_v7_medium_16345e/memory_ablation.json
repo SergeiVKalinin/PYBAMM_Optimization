@@ -1,0 +1,3314 @@
+{
+  "fourier_seed123_epsilon_mixture": {
+    "scope": "Separate F2-memory versus F1-instantaneous scalar-dose diagnostic; not part of acquisition or the four-model posterior",
+    "calibration": "Identical zero-intercept positive-slope NIG law and feature scale for both alternatives",
+    "n_unique_training_programs": 34,
+    "n_unique_eligible_heldout_programs": 48,
+    "excluded_training": {
+      "ineligible_or_nonfinite": 0,
+      "duplicate": 0,
+      "wrong_stage": 0
+    },
+    "excluded_heldout": {
+      "ineligible_or_nonfinite": 0,
+      "duplicate": 0,
+      "wrong_stage": 0
+    },
+    "excluded_training_overlap": 0,
+    "mean_log_predictive_density_memory_minus_instantaneous": -0.12111168110896016,
+    "model_checks": {
+      "memory_F2": {
+        "n": 48,
+        "mean_log_predictive_density": -2.170852292933869,
+        "rmse_transformed_damage": 1.858000826175059,
+        "predictive_interval_level": 0.9,
+        "predictive_interval_coverage": 0.5416666666666666,
+        "mean_predictive_probability_below_zero": 0.4130045572916667,
+        "interpretation": "Descriptive predictive checks, not proof that a model is physically true.",
+        "coefficient": {
+          "hypothesis": "memory",
+          "untruncated_location": [
+            3.8379981346426795
+          ],
+          "untruncated_covariance_factor": [
+            [
+              1.7946943774018902
+            ]
+          ],
+          "inverse_gamma_shape": 19.5,
+          "inverse_gamma_scale": 34.14175889055508,
+          "log_positive_slope_probability_untruncated": -0.018447732405070638,
+          "mean_intercept": 0.0,
+          "mean_positive_slope": 3.9229997170573863,
+          "positive_slope_95pct_interval": [
+            0.7118767035728504,
+            7.438651868423871
+          ]
+        }
+      },
+      "instantaneous_F1": {
+        "n": 48,
+        "mean_log_predictive_density": -2.0497406118249093,
+        "rmse_transformed_damage": 1.681115705832493,
+        "predictive_interval_level": 0.9,
+        "predictive_interval_coverage": 0.5416666666666666,
+        "mean_predictive_probability_below_zero": 0.3853352864583333,
+        "interpretation": "Descriptive predictive checks, not proof that a model is physically true.",
+        "coefficient": {
+          "hypothesis": "memory",
+          "untruncated_location": [
+            3.8848313926675875
+          ],
+          "untruncated_covariance_factor": [
+            [
+              1.0965081990653203
+            ]
+          ],
+          "inverse_gamma_shape": 19.5,
+          "inverse_gamma_scale": 31.363778963117262,
+          "log_positive_slope_probability_untruncated": -0.002858955879736534,
+          "mean_intercept": 0.0,
+          "mean_positive_slope": 3.897332434382904,
+          "positive_slope_95pct_interval": [
+            1.2641387164570879,
+            6.572754846318299
+          ]
+        }
+      }
+    },
+    "paired_heldout_log_predictive_differences": [
+      {
+        "physical_program_key": "58b6204b3449808c68ab4c60af1695801f9f47e3b82ad72f4e7d70a9331b9d03",
+        "memory_minus_instantaneous": -0.012677138279857836
+      },
+      {
+        "physical_program_key": "53c919f1a01a53f5c8ae021c0af110e9b5fa3be502f021a33d0a70bf3e71a9f7",
+        "memory_minus_instantaneous": -0.015810323386693748
+      },
+      {
+        "physical_program_key": "10fcdd9160ef39ddb7e2350054f4a936d6c3d7dfa13aebb45e4fd917f560048c",
+        "memory_minus_instantaneous": -0.019965407213996533
+      },
+      {
+        "physical_program_key": "7ecc56c542af881574d359afd720fb1ca0aa44f0447944e7e139883e9154501c",
+        "memory_minus_instantaneous": -0.0189568058253613
+      },
+      {
+        "physical_program_key": "2037203fd9647a2fadb7340a7907cc6721d71ea3a8a462a9525aaacf3ea6ddf5",
+        "memory_minus_instantaneous": -0.006533662057540912
+      },
+      {
+        "physical_program_key": "4d651cb7dba7d1fe9f541071d54320da4fd4beeb657fa0fc7bdcdcb4fcb0167f",
+        "memory_minus_instantaneous": -0.11374498547833722
+      },
+      {
+        "physical_program_key": "41d03b2c4ee33874a3cda0226c413fe3a7353b55539cd36b620eb8085ac9473e",
+        "memory_minus_instantaneous": -0.06053273786976243
+      },
+      {
+        "physical_program_key": "b57ef8a3daa7ec6c36c5f571192b8b9bbc3e35c35502d8340591c0f4d03d2e63",
+        "memory_minus_instantaneous": -0.053491101712342726
+      },
+      {
+        "physical_program_key": "dc8d9dcdefbe86831d1966af175ffdb123ccf1c0494c687bf586a38a4e931b07",
+        "memory_minus_instantaneous": 0.058786852200359174
+      },
+      {
+        "physical_program_key": "77b3c1c3ba865e71c5150b40aadb4129716d4b6e463eda2c886c43dbc4153382",
+        "memory_minus_instantaneous": 0.07247590971448137
+      },
+      {
+        "physical_program_key": "8d723674f7e09663b2961d989e270d0a5ebcc9d31b3d8e89b615a07d5b63c87a",
+        "memory_minus_instantaneous": 0.05524932573257102
+      },
+      {
+        "physical_program_key": "d8f03771b529ddbdf261065b59e17a9cdf6724eb0d291f61a20c4913e1e1b602",
+        "memory_minus_instantaneous": 0.07032677541434218
+      },
+      {
+        "physical_program_key": "94dd96f410689c8b007ea72de2da8f74494448ac235f3c9c3e3e94a29500bd61",
+        "memory_minus_instantaneous": -0.5229244949269043
+      },
+      {
+        "physical_program_key": "d2365d1caad8c21aeb6e63397fca309c78f093a4ec1c3e678845cf4dee126f72",
+        "memory_minus_instantaneous": -0.5205178011144589
+      },
+      {
+        "physical_program_key": "84b34e6a099c62d8709b5fecae33388c0104d30f2b6ffe679e8178b3173c2c57",
+        "memory_minus_instantaneous": -0.5281471684636054
+      },
+      {
+        "physical_program_key": "fe9ef1a1265fad7a532192a75a593be5282f4a96b9c2db407fafa7ceab367121",
+        "memory_minus_instantaneous": -0.46073982317032924
+      },
+      {
+        "physical_program_key": "c67622fb66281d4ed243dc168d095c747fcc5b0c339df64e50508004661e6804",
+        "memory_minus_instantaneous": -0.02445249891293133
+      },
+      {
+        "physical_program_key": "74db7a7df246392c5a60636705d525f73e3a72a2daef2c80fd37bdaf7da8fdcb",
+        "memory_minus_instantaneous": 0.011470235665003603
+      },
+      {
+        "physical_program_key": "783a1e3e404bb82a6d8b822124c180e3bbeb1adfe7559ef603d4ed0be5814ebd",
+        "memory_minus_instantaneous": 0.030416688970280603
+      },
+      {
+        "physical_program_key": "c57bc2b1cc407fbaea82f6615d3a6b655e0563f20ea28cf619200d4c926ec505",
+        "memory_minus_instantaneous": -0.026533811490599524
+      },
+      {
+        "physical_program_key": "d0b9f7b18627ab31ab9ad216dd817e334efd43ecad507169c5aaefce0309e2ff",
+        "memory_minus_instantaneous": -0.005640888739286254
+      },
+      {
+        "physical_program_key": "c8381e57e9a579689f5cd7fe5af75331c31e24b5d8c4fed57bacd7e360b44140",
+        "memory_minus_instantaneous": -0.09945903977523418
+      },
+      {
+        "physical_program_key": "3a5a79369b5c5b54ce34c159db5accbd080d724e565bb5d50592fd3b0939472c",
+        "memory_minus_instantaneous": -0.06400732679220722
+      },
+      {
+        "physical_program_key": "8e20c9209d0957e46188a3464a4516a665829111d18806651cb855bfd2c78643",
+        "memory_minus_instantaneous": 0.01945188907475348
+      },
+      {
+        "physical_program_key": "fa460fae05eed437d64d07bf9a940221bafbfd5d539634fef34513838303b704",
+        "memory_minus_instantaneous": 0.06921609545507357
+      },
+      {
+        "physical_program_key": "7212b902dc60a1a0de0e8ce0a409caef4d5d6a3666e461df1074fd6db208cbcb",
+        "memory_minus_instantaneous": 0.0649235443434053
+      },
+      {
+        "physical_program_key": "6db8b3c441ab43adee3b40f05fa675fa3f2bf7a63f6554b2b1a5589fcc166c8f",
+        "memory_minus_instantaneous": 0.06158379792812951
+      },
+      {
+        "physical_program_key": "c60595ebd6f4af78e5543abb3e45eb41b91b29bd3fec8282309aceb04ea570bc",
+        "memory_minus_instantaneous": 0.06683389661749484
+      },
+      {
+        "physical_program_key": "d09ab01df3c46bd2e8cb5b5f8baf5280625e144fbe52637de6cc9cb91f83a950",
+        "memory_minus_instantaneous": -0.48554747038119817
+      },
+      {
+        "physical_program_key": "c2f912c5e835f32359217beed1e851d764f6f5b9cbc5517229a9ca2e83db04f6",
+        "memory_minus_instantaneous": -0.5225061988242958
+      },
+      {
+        "physical_program_key": "7a6eab08367d847e15353b1fe69cb9d1d0811403c5b5bfc657305098d9b0fe94",
+        "memory_minus_instantaneous": -0.49949189310497233
+      },
+      {
+        "physical_program_key": "31e6e03f58b5d9e6b75c0786d8a3c9438eb3e020b74ce9a6356d63e7a16d79de",
+        "memory_minus_instantaneous": -0.5053073634327203
+      },
+      {
+        "physical_program_key": "2541e336a1b2ab548b3b3dc65775569f864c3591281523369805686813a6366a",
+        "memory_minus_instantaneous": -0.03158795426952099
+      },
+      {
+        "physical_program_key": "41f63e16031321b8dfac14417ce8a2f6efa9dab556630c4e9c2d08fc9432d8f0",
+        "memory_minus_instantaneous": 0.000851108174169557
+      },
+      {
+        "physical_program_key": "d609432e38f6b60b1cdbd0ec9df0cc6825fb26141592ffed15c4cf6d8093ba5f",
+        "memory_minus_instantaneous": -0.022425691985836105
+      },
+      {
+        "physical_program_key": "23ec6973c167bb05d9f3dc3585f934f42a6847d5b7dd4d19b097b7abdaa93e00",
+        "memory_minus_instantaneous": 0.042276102516902725
+      },
+      {
+        "physical_program_key": "a469daddaa2308ddefd7b38bafdd6ce5b9787b5961d4880c3221169facfecb72",
+        "memory_minus_instantaneous": 0.031142668414667618
+      },
+      {
+        "physical_program_key": "df6ba5817a343c84ef587712a0e4926c189cfa446706843c5e79dd6299f3e4ea",
+        "memory_minus_instantaneous": -0.05586406133500166
+      },
+      {
+        "physical_program_key": "4fdb89d9fc38c309a365114cec5a3e1b0bd73adc69b7281e0924bd3631b842e4",
+        "memory_minus_instantaneous": 0.00802303846331931
+      },
+      {
+        "physical_program_key": "6c1b7f7224136e7beb746c242b6898b9d4b1ad92309c685c6dd2c89f0b51dabc",
+        "memory_minus_instantaneous": -0.07351064999991985
+      },
+      {
+        "physical_program_key": "254814aec05a706d7a2236ddc2cfbaa1aec164813311f28f5e20cf3763ee5f4e",
+        "memory_minus_instantaneous": 0.0659611454041431
+      },
+      {
+        "physical_program_key": "25d7b22bd070a5c21594530eaf6d791bcf567c9637c9b4c1d1700afe5fd9428b",
+        "memory_minus_instantaneous": 0.06467131679585192
+      },
+      {
+        "physical_program_key": "433484959faab04a74f89cc90fa7f15b6c1c3159ad5465242e65992cb1abc212",
+        "memory_minus_instantaneous": 0.06830800836467077
+      },
+      {
+        "physical_program_key": "0f69dadb00e1ee54cc6bd6be250178dbe3911e244d1faed342ab7bb7929a7a96",
+        "memory_minus_instantaneous": 0.07341135399849774
+      },
+      {
+        "physical_program_key": "fce6fd6caf6cbe339e12c6346ae6f51640f38439189ea687cc79eb3fbcea9d48",
+        "memory_minus_instantaneous": -0.5281493780052964
+      },
+      {
+        "physical_program_key": "e5462c645330d7d9434e6efdfa8925e48d83efb43a5c3c1fa5cf342c0a1338f3",
+        "memory_minus_instantaneous": -0.45997787255629197
+      },
+      {
+        "physical_program_key": "f24b8b676561095a77587a9de89475d73fad1db5ef61221fbffe91f07c0779e3",
+        "memory_minus_instantaneous": -0.4888614692511035
+      },
+      {
+        "physical_program_key": "a9a62c4171cd4023c290801e45a3b6ad47db8c9a76d51875e3d090e061e220bb",
+        "memory_minus_instantaneous": -0.5213754281225995
+      }
+    ],
+    "interpretation": "No independent memory-effect claim follows from the primary four-model winner alone.",
+    "F1_F2_correlation_all_scored_programs": 0.9990545175542797,
+    "status": "scored_on_heldout_programs",
+    "v5_scope": "Historical fixed-parameter F1/F2 calibration diagnostic only; does not compare the newly learned onset/tau family against a parameter-matched instantaneous family and never feeds acquisition."
+  },
+  "fourier_seed2026_epsilon_mixture": {
+    "scope": "Separate F2-memory versus F1-instantaneous scalar-dose diagnostic; not part of acquisition or the four-model posterior",
+    "calibration": "Identical zero-intercept positive-slope NIG law and feature scale for both alternatives",
+    "n_unique_training_programs": 34,
+    "n_unique_eligible_heldout_programs": 48,
+    "excluded_training": {
+      "ineligible_or_nonfinite": 0,
+      "duplicate": 0,
+      "wrong_stage": 0
+    },
+    "excluded_heldout": {
+      "ineligible_or_nonfinite": 0,
+      "duplicate": 0,
+      "wrong_stage": 0
+    },
+    "excluded_training_overlap": 0,
+    "mean_log_predictive_density_memory_minus_instantaneous": -0.12585594691339363,
+    "model_checks": {
+      "memory_F2": {
+        "n": 48,
+        "mean_log_predictive_density": -2.2853079538012935,
+        "rmse_transformed_damage": 1.8641914961316253,
+        "predictive_interval_level": 0.9,
+        "predictive_interval_coverage": 0.4791666666666667,
+        "mean_predictive_probability_below_zero": 0.40625,
+        "interpretation": "Descriptive predictive checks, not proof that a model is physically true.",
+        "coefficient": {
+          "hypothesis": "memory",
+          "untruncated_location": [
+            3.7516336308238367
+          ],
+          "untruncated_covariance_factor": [
+            [
+              1.7970630947646318
+            ]
+          ],
+          "inverse_gamma_shape": 19.5,
+          "inverse_gamma_scale": 27.52997192576979,
+          "log_positive_slope_probability_untruncated": -0.01188559097469944,
+          "mean_intercept": 0.0,
+          "mean_positive_slope": 3.804029767125735,
+          "positive_slope_95pct_interval": [
+            0.8171357639372006,
+            6.982193518771568
+          ]
+        }
+      },
+      "instantaneous_F1": {
+        "n": 48,
+        "mean_log_predictive_density": -2.1594520068879004,
+        "rmse_transformed_damage": 1.6979688344121942,
+        "predictive_interval_level": 0.9,
+        "predictive_interval_coverage": 0.4791666666666667,
+        "mean_predictive_probability_below_zero": 0.3828938802083333,
+        "interpretation": "Descriptive predictive checks, not proof that a model is physically true.",
+        "coefficient": {
+          "hypothesis": "memory",
+          "untruncated_location": [
+            3.694444933921985
+          ],
+          "untruncated_covariance_factor": [
+            [
+              1.1018246199827975
+            ]
+          ],
+          "inverse_gamma_shape": 19.5,
+          "inverse_gamma_scale": 25.252233367044557,
+          "log_positive_slope_probability_untruncated": -0.0018289115141776119,
+          "mean_intercept": 0.0,
+          "mean_positive_slope": 3.701984385856032,
+          "positive_slope_95pct_interval": [
+            1.3166324342357143,
+            6.111577180903614
+          ]
+        }
+      }
+    },
+    "paired_heldout_log_predictive_differences": [
+      {
+        "physical_program_key": "00834a3018adb358f5ae1023491c85b1270b5e228518cb0d9d562574493a5968",
+        "memory_minus_instantaneous": -0.040860941813821716
+      },
+      {
+        "physical_program_key": "ea8181763b7e8fdebc434e21866ada3bfec1b40fbce5399a42d63723b2e752c4",
+        "memory_minus_instantaneous": 0.004720336880145171
+      },
+      {
+        "physical_program_key": "ffeabc1f3bab2e60eb01bf96a0f0b2ffbf92de9d126f70ba48245fb6007eea21",
+        "memory_minus_instantaneous": -0.01060032513991116
+      },
+      {
+        "physical_program_key": "2a028ad5197f072ed02578ca1652a40a50de22aa68e200305ac30671baac484e",
+        "memory_minus_instantaneous": -0.029614266989516302
+      },
+      {
+        "physical_program_key": "d6a9b0d744aee7e1ad6435ace970075f6ad9485c684247211e30959b77843d3f",
+        "memory_minus_instantaneous": -0.014782829638334771
+      },
+      {
+        "physical_program_key": "01717e7b7e17c457b448a0f2c980379f0b1296b71741f16cc63ea2256f1e6d16",
+        "memory_minus_instantaneous": 0.01631694721491339
+      },
+      {
+        "physical_program_key": "cd5711f5c43f4478210d9dbdf0bc86a0362f14a22734bc328b97fc30e8c9b5aa",
+        "memory_minus_instantaneous": -0.07039178336423735
+      },
+      {
+        "physical_program_key": "9d0fda983eabc476cf9982ed423d224d52191887294dd53c8d1fe0a236fb987b",
+        "memory_minus_instantaneous": -0.06332720481869547
+      },
+      {
+        "physical_program_key": "fc14a8e511570ba0e0fc863b7fc5d9fe443567a4aee8172dec4f16b185f04c46",
+        "memory_minus_instantaneous": 0.09403066090801548
+      },
+      {
+        "physical_program_key": "cf06beac4008ed8c439ae07f09b6ef2a2bdc7996474cff5d7c52dd3e3bf5533b",
+        "memory_minus_instantaneous": 0.10041733594720537
+      },
+      {
+        "physical_program_key": "18b8194329449de76cf9462aca55c2b311ce08539d520448cead5f0b765c2d0f",
+        "memory_minus_instantaneous": 0.09759614193184785
+      },
+      {
+        "physical_program_key": "94d9c3657a2b0cc6701f0de2a1a25f726ca51711f0c68511cc21dadae8ada8ff",
+        "memory_minus_instantaneous": 0.10021121540448297
+      },
+      {
+        "physical_program_key": "7d89921fb0794a1a18cde88ca23fefa0f42d1e37a219f6bc06067a12de2360f7",
+        "memory_minus_instantaneous": -0.6007308918760517
+      },
+      {
+        "physical_program_key": "0b8950d350e355b26ed3d7f8219174cb0b008eac8ceddbe75db3be7537fa5a9c",
+        "memory_minus_instantaneous": -0.5950482569129123
+      },
+      {
+        "physical_program_key": "f6e00ab33ab571968512774556bde986bf3f1190d1d3fb56358b0a7d8019368b",
+        "memory_minus_instantaneous": -0.5346518200413253
+      },
+      {
+        "physical_program_key": "92d6380b21edfd2d951125c182fea25a23052b1dfe03513abd17bf410ae411df",
+        "memory_minus_instantaneous": -0.5899182571879358
+      },
+      {
+        "physical_program_key": "6a026ff842127a1dfbbbdbc7cd36753f6742491d67a7569bd78ff55dc7d351f6",
+        "memory_minus_instantaneous": 0.008107217300833858
+      },
+      {
+        "physical_program_key": "ffb42e410942946a37084569eb7c54a55054e5cef7f245121a8dbff4ad129c01",
+        "memory_minus_instantaneous": -0.011763757822760956
+      },
+      {
+        "physical_program_key": "272f196949e6d13b21f1e1596cbe558110b4b74913de1e2d41e93cc5aa4ebf86",
+        "memory_minus_instantaneous": -0.028923170216607064
+      },
+      {
+        "physical_program_key": "99863a83c07199762d600e14bdea23876ce04cf691283921affd4a1250d1bac9",
+        "memory_minus_instantaneous": 0.0009071445531307898
+      },
+      {
+        "physical_program_key": "399384d219b165b6832148bf05cde7ad71e37cdb99e73d20cc2c8cdbd20e59ef",
+        "memory_minus_instantaneous": -0.03941646858619574
+      },
+      {
+        "physical_program_key": "cfb822a30a9ebd5b7d3f0deb6f0b332648a4f7f150add46fb3fad58214357ff2",
+        "memory_minus_instantaneous": -0.05364387375700508
+      },
+      {
+        "physical_program_key": "0d2a3d89465274da8867424dd6e0f373fc876f0065613bc7b6279d3f71a4418e",
+        "memory_minus_instantaneous": 0.04091551126203141
+      },
+      {
+        "physical_program_key": "7dfab60f04f03d9c90330a6bd96cf47ac207b04494a96b01e82800d4e3351036",
+        "memory_minus_instantaneous": -0.06450223573232261
+      },
+      {
+        "physical_program_key": "088fefb71ba0283df1e5ff76bfa6b1981ccbbe7f9a7566e81d6a58a52d15e338",
+        "memory_minus_instantaneous": 0.07482326531972916
+      },
+      {
+        "physical_program_key": "4e3ad3d624f7bed1f778d321fbad16becfcbaf2b93ebed5581ff9f2c7d94ed97",
+        "memory_minus_instantaneous": 0.09174421176596326
+      },
+      {
+        "physical_program_key": "4f2beb315b9fd94634c11f7f6f557b2647719a41629d489e2493e08e7f60f3fc",
+        "memory_minus_instantaneous": 0.0847622014817313
+      },
+      {
+        "physical_program_key": "543afbbb20987d4fa40cb1111589a1583ffe76846d40c60de9509cb428e37d10",
+        "memory_minus_instantaneous": 0.08500477087072511
+      },
+      {
+        "physical_program_key": "1d2fb9f2521b5129321e27fa346595eadc64f588731c297823b6e39518e8f9a6",
+        "memory_minus_instantaneous": -0.6005118088290808
+      },
+      {
+        "physical_program_key": "7bacab63b6eb4afc93be5c631006b4c8fad55b7a2c6b2c81bdd1b70302a1a389",
+        "memory_minus_instantaneous": -0.5875382529759903
+      },
+      {
+        "physical_program_key": "f1f08736ae6192e303ee578d722ed642f2c0480235899c0fcceda1b00eab1b91",
+        "memory_minus_instantaneous": -0.6003437570420629
+      },
+      {
+        "physical_program_key": "2d3bfbe2998767ebb37136c1da9b29a793fae6f7630c8957fac7e65550aaba2a",
+        "memory_minus_instantaneous": -0.5438060815123145
+      },
+      {
+        "physical_program_key": "9956e921afcedb001298f2bfc5cad4e568a2869078f5d9641f675ff6afa36726",
+        "memory_minus_instantaneous": -0.008978985253800698
+      },
+      {
+        "physical_program_key": "8462e72ffff76e6b8179bc14919ce8860bc3701266a66018c20455a32cbcf6de",
+        "memory_minus_instantaneous": -0.00036635832018916403
+      },
+      {
+        "physical_program_key": "d6813990ac381b6600cc4c5c0397dacb9ccaecd3602e0962951a2a01187abb09",
+        "memory_minus_instantaneous": 0.02764495234210207
+      },
+      {
+        "physical_program_key": "c7dde8203f79eec112ee41bf974d062bf21b1bbc627f5dc496e9c83746b078cf",
+        "memory_minus_instantaneous": 0.0783171216127303
+      },
+      {
+        "physical_program_key": "8108dbd52c9922d403ac632c36a0f60db7ac93538440afde5a137bfbcfdfc2b2",
+        "memory_minus_instantaneous": 0.03388764198470273
+      },
+      {
+        "physical_program_key": "44487951f9b5bcee4324df321a72707bfabb565703f05b880d5281518f608b10",
+        "memory_minus_instantaneous": -0.01478848573391467
+      },
+      {
+        "physical_program_key": "c48a50a51d697524e9f931f270f1dcff17da2488618dbcca28fa25b22dba555e",
+        "memory_minus_instantaneous": -0.07005576462343566
+      },
+      {
+        "physical_program_key": "a0a955d22b4d696cd6a11b189353ec34b1722d525e833c665ad1cf0218bf21a8",
+        "memory_minus_instantaneous": 0.02918041572489649
+      },
+      {
+        "physical_program_key": "a19b546c3831261529364829f4b6dd9533d0f1e82c27916439b0e31dd0eec778",
+        "memory_minus_instantaneous": 0.09897176698166898
+      },
+      {
+        "physical_program_key": "cc49e0bae639cb83ca6103af32c684f8f2619eeb7eff3c9a0b364b9cf25b7d42",
+        "memory_minus_instantaneous": 0.10154316731720758
+      },
+      {
+        "physical_program_key": "ce6dc0d18c97d2b40831e84b83affdfceb2f0c4a73f8baacb5f6118071900884",
+        "memory_minus_instantaneous": 0.10130769276673934
+      },
+      {
+        "physical_program_key": "1ac8f5ad8fe81d300cbbce63cb1d7ed610b7892dca3369f966533068236849bf",
+        "memory_minus_instantaneous": 0.09967223313615214
+      },
+      {
+        "physical_program_key": "942a8ced675c6349905cc9955443c4b2d42087acbcf5823986852cd8e1446127",
+        "memory_minus_instantaneous": -0.5286556439650059
+      },
+      {
+        "physical_program_key": "609bba7c1b26509feba643273217710e0a70664e20e3478720800f9415b4da7d",
+        "memory_minus_instantaneous": -0.5659390855145312
+      },
+      {
+        "physical_program_key": "466d52435f94bc09746a7704330bcf8c5fef41a8218658848040f53bcd140c34",
+        "memory_minus_instantaneous": -0.5967081271391719
+      },
+      {
+        "physical_program_key": "ad89a8104d87362ef61d508b9d35cf2d368e8c6f15464f726b605a14e3c7ad26",
+        "memory_minus_instantaneous": -0.5452989697427182
+      }
+    ],
+    "interpretation": "No independent memory-effect claim follows from the primary four-model winner alone.",
+    "F1_F2_correlation_all_scored_programs": 0.9991690592057781,
+    "status": "scored_on_heldout_programs",
+    "v5_scope": "Historical fixed-parameter F1/F2 calibration diagnostic only; does not compare the newly learned onset/tau family against a parameter-matched instantaneous family and never feeds acquisition."
+  },
+  "fourier_seed42_epsilon_mixture": {
+    "scope": "Separate F2-memory versus F1-instantaneous scalar-dose diagnostic; not part of acquisition or the four-model posterior",
+    "calibration": "Identical zero-intercept positive-slope NIG law and feature scale for both alternatives",
+    "n_unique_training_programs": 36,
+    "n_unique_eligible_heldout_programs": 48,
+    "excluded_training": {
+      "ineligible_or_nonfinite": 0,
+      "duplicate": 0,
+      "wrong_stage": 0
+    },
+    "excluded_heldout": {
+      "ineligible_or_nonfinite": 0,
+      "duplicate": 0,
+      "wrong_stage": 0
+    },
+    "excluded_training_overlap": 0,
+    "mean_log_predictive_density_memory_minus_instantaneous": -0.12386176510584253,
+    "model_checks": {
+      "memory_F2": {
+        "n": 48,
+        "mean_log_predictive_density": -2.1223796459117334,
+        "rmse_transformed_damage": 1.7685408737752502,
+        "predictive_interval_level": 0.9,
+        "predictive_interval_coverage": 0.5208333333333334,
+        "mean_predictive_probability_below_zero": 0.40625,
+        "interpretation": "Descriptive predictive checks, not proof that a model is physically true.",
+        "coefficient": {
+          "hypothesis": "memory",
+          "untruncated_location": [
+            4.12397022237426
+          ],
+          "untruncated_covariance_factor": [
+            [
+              1.772129932619807
+            ]
+          ],
+          "inverse_gamma_shape": 20.5,
+          "inverse_gamma_scale": 32.257490113711036,
+          "log_positive_slope_probability_untruncated": -0.008929436854248936,
+          "mean_intercept": 0.0,
+          "mean_positive_slope": 4.166725847018411,
+          "positive_slope_95pct_interval": [
+            0.985887009561031,
+            7.503252089947264
+          ]
+        }
+      },
+      "instantaneous_F1": {
+        "n": 48,
+        "mean_log_predictive_density": -1.998517880805891,
+        "rmse_transformed_damage": 1.5933310127871494,
+        "predictive_interval_level": 0.9,
+        "predictive_interval_coverage": 0.5,
+        "mean_predictive_probability_below_zero": 0.3828938802083333,
+        "interpretation": "Descriptive predictive checks, not proof that a model is physically true.",
+        "coefficient": {
+          "hypothesis": "memory",
+          "untruncated_location": [
+            4.061828458323919
+          ],
+          "untruncated_covariance_factor": [
+            [
+              1.071646945823888
+            ]
+          ],
+          "inverse_gamma_shape": 20.5,
+          "inverse_gamma_scale": 29.358282005261426,
+          "log_positive_slope_probability_untruncated": -0.0010657868266774216,
+          "mean_intercept": 0.0,
+          "mean_positive_slope": 4.066613740289944,
+          "positive_slope_95pct_interval": [
+            1.5833017737312085,
+            6.564320902485033
+          ]
+        }
+      }
+    },
+    "paired_heldout_log_predictive_differences": [
+      {
+        "physical_program_key": "72cc83a2498784cf91a4ec59a293989296b698649992ade1449eb81665af3640",
+        "memory_minus_instantaneous": -0.03155136982533069
+      },
+      {
+        "physical_program_key": "e7022f9b3522762c0d2df06c6a889beba9c40fc997ffbdb0b8d884f2d51eedf7",
+        "memory_minus_instantaneous": -0.008547462288821528
+      },
+      {
+        "physical_program_key": "9e1e212b7fe5a9a4d08cd5ebc5f047a77e8e864b3a63700d327fc64b32505f7e",
+        "memory_minus_instantaneous": -0.020552534599489247
+      },
+      {
+        "physical_program_key": "8ba39575c497b5215078b476ad27690669475ac8a498bd3de6b0531711df0847",
+        "memory_minus_instantaneous": -0.024009818436896202
+      },
+      {
+        "physical_program_key": "d1afbadc2d231ecf6e2d6c9f741cb341e8423ec27d1aef812e0211e910cb9b9f",
+        "memory_minus_instantaneous": -0.053741124353359204
+      },
+      {
+        "physical_program_key": "e6b6b211d8114e7a43a0a41e5db1b23ae9e2d4ac718417a894dc0c915eb6b0c9",
+        "memory_minus_instantaneous": -0.024825993711761196
+      },
+      {
+        "physical_program_key": "8e1b74f90502b61a92b24f3d5d861b68370e2e694aa670ed929d65adb7ac915e",
+        "memory_minus_instantaneous": 0.006602003540361334
+      },
+      {
+        "physical_program_key": "605be3367b712179932c73d473f40b516c9740f41785d4cd725eb855f71402fc",
+        "memory_minus_instantaneous": 0.013010419415213192
+      },
+      {
+        "physical_program_key": "59ccbff4ece8beeb1f12f7c49ed3eb0d2104b97e9d6f82c4d059072bfa97bf35",
+        "memory_minus_instantaneous": 0.07565821458276467
+      },
+      {
+        "physical_program_key": "eec8d259d167a49602d931f27101aec7d6c9d143557136c096c22d7177b7e5b9",
+        "memory_minus_instantaneous": 0.08906003268355756
+      },
+      {
+        "physical_program_key": "067fcfcad34edb69bc6a1e0a0c7d628c1293f5c9004d801e6de7e8847f6245db",
+        "memory_minus_instantaneous": 0.072555831847962
+      },
+      {
+        "physical_program_key": "10f108a66c6ae191957daadc7dd8e731e151cb4f55ec8c11c8577c4d97ba3cdf",
+        "memory_minus_instantaneous": 0.06790949563710802
+      },
+      {
+        "physical_program_key": "052c325f1d297e126190e247d82a404682548a591f01321659ff501fe92cfd1d",
+        "memory_minus_instantaneous": -0.48412958858037447
+      },
+      {
+        "physical_program_key": "c0900c074f212a124b1045a46eab40f8f1e3961c42b6a8f40738b192a403b200",
+        "memory_minus_instantaneous": -0.4963423219027483
+      },
+      {
+        "physical_program_key": "9785e2bff5d816a35bbc32b564237c8f5a288749abe6ad0ef5fd5e31fe98680d",
+        "memory_minus_instantaneous": -0.546448832949616
+      },
+      {
+        "physical_program_key": "870643967c7c359595105fd9ff414bf825958a095e3f21a162aa3e0ccddc75a6",
+        "memory_minus_instantaneous": -0.5606762548568287
+      },
+      {
+        "physical_program_key": "0d2530d32cb3f9f11c2f653a50373dd83366a986a6cf9ce02c942834dd0f869e",
+        "memory_minus_instantaneous": -0.017393093382300773
+      },
+      {
+        "physical_program_key": "7da35aa47062992f74bd5fedeefa398e3ab749249b8a5979bf58ac44f86237b3",
+        "memory_minus_instantaneous": 0.005842419062390247
+      },
+      {
+        "physical_program_key": "7e3fbaf97cc505be4b68154ce2203e5cf5de91f83c3dd6e02087c04cf0ed4208",
+        "memory_minus_instantaneous": -0.04403763504319258
+      },
+      {
+        "physical_program_key": "2450a926b0d1dd7ce7833746863f49817e17cc91b7a412902c04cd45a14fd76c",
+        "memory_minus_instantaneous": -0.012004977171603537
+      },
+      {
+        "physical_program_key": "13436b5d9be511b6a85ed58076b6a7842335ef3060c9b214e8c4b3575ace67e5",
+        "memory_minus_instantaneous": 0.027063481306162984
+      },
+      {
+        "physical_program_key": "8dc9f9056da143145a735d11a2f7e16952f21d3146612f5ff65ef4d41dc7a2e9",
+        "memory_minus_instantaneous": 0.03682313658080316
+      },
+      {
+        "physical_program_key": "7394e97cd675f000181b5f7741debe3e86add0a7721faf71d1480c3605fb9d30",
+        "memory_minus_instantaneous": -0.0900276394985089
+      },
+      {
+        "physical_program_key": "086c29c9a531fe3ff9ab65e8c33ae2cab20bef5c7b5d7999089d8408e7c9a6ca",
+        "memory_minus_instantaneous": -0.025336194018257707
+      },
+      {
+        "physical_program_key": "6c9505f69e35609121428b5065a7dac98652cbd808bbe177f1d720d97ba3500c",
+        "memory_minus_instantaneous": 0.09610246753017915
+      },
+      {
+        "physical_program_key": "885625e0125c36939e4c1a941a610d0de5aada82327465aab45b6b90305b3692",
+        "memory_minus_instantaneous": 0.08842979499213488
+      },
+      {
+        "physical_program_key": "9d4df327778cbfd0806ff8f1448f91b883d233ce7e0c7951efb8856aa833ca3f",
+        "memory_minus_instantaneous": 0.07950092745670023
+      },
+      {
+        "physical_program_key": "941c338a4b18bb9c66a98966721d8f7db5f234ef5249d42a9492824ae2248f9f",
+        "memory_minus_instantaneous": 0.08237258939159187
+      },
+      {
+        "physical_program_key": "5fe3a3bbcfa3d92616e1ed20ec4640ae9063a17e64715114161d5fe5e3233d61",
+        "memory_minus_instantaneous": -0.49614585995181004
+      },
+      {
+        "physical_program_key": "4d3d6835ef6e3cff764f02f36ca07658d66239e1f806e01133569a0e899ff297",
+        "memory_minus_instantaneous": -0.5578528990307912
+      },
+      {
+        "physical_program_key": "355fdd4d3bdba6cc806798f082b5c17a4b1a88bc0da8eb2e005bbdc3714c9192",
+        "memory_minus_instantaneous": -0.5490840228846876
+      },
+      {
+        "physical_program_key": "3b91315fcb906f31f50b3014f34696ea1405801c9f029a6e17cfd9601424f227",
+        "memory_minus_instantaneous": -0.45699850576178824
+      },
+      {
+        "physical_program_key": "59dfc90bf46ebb24dc8420d305ff6899d056fb120955ab1a12669e87f2463b20",
+        "memory_minus_instantaneous": -0.03940595124765167
+      },
+      {
+        "physical_program_key": "948c9b1218e80efd2081ca63cfaface14e776282c62e3333f92d3e20b0928e9f",
+        "memory_minus_instantaneous": -0.009761031408301868
+      },
+      {
+        "physical_program_key": "53cb223b94077b000b6b66439abe4f53ac9fa0e52d29c7e235aac2a6a234662d",
+        "memory_minus_instantaneous": -0.044390563632197955
+      },
+      {
+        "physical_program_key": "400854ca7dab5f6224cfd951d1b0decef071aa747a6f7535660e33c6bce25b45",
+        "memory_minus_instantaneous": -0.022930006815476967
+      },
+      {
+        "physical_program_key": "922e2fd3805a131da59fe11788f6f63e3cd9f2d0d2c56cf4483183c41c0ec869",
+        "memory_minus_instantaneous": -0.0794809299673167
+      },
+      {
+        "physical_program_key": "84dae4713e88be25929dc3bb045306c2ac51038e5073f2f5ce0b235fe60ab70c",
+        "memory_minus_instantaneous": 0.03486920691839135
+      },
+      {
+        "physical_program_key": "0fea85903fa51b4b4cae8df655e1433a68969f9bf97c896db4a365ca7e377e18",
+        "memory_minus_instantaneous": -0.06223493591377727
+      },
+      {
+        "physical_program_key": "1ff7fba510dda3ebe5b0655ad7b5e433ed3c8bae95d668ddf341f057fcf684cd",
+        "memory_minus_instantaneous": -0.0996792349491522
+      },
+      {
+        "physical_program_key": "99ccae24fe04bb5d1f7ddd74af31caf1043641db65493c2b447565b2ed0bf896",
+        "memory_minus_instantaneous": 0.08000952353503399
+      },
+      {
+        "physical_program_key": "83bfcb7183a4bd5c164705ba59d17694954482d6ebd11e1964dbe906c8676e12",
+        "memory_minus_instantaneous": 0.06665533479665653
+      },
+      {
+        "physical_program_key": "c64e12adb5c9611de862c31da27324256bdbcb1fb613d84d4898eaf0ad25a4ce",
+        "memory_minus_instantaneous": 0.08091608935998851
+      },
+      {
+        "physical_program_key": "99c7f9dd744185c74c36053d344af98737bf3957e4ca66abc4abd80fe8e4c06c",
+        "memory_minus_instantaneous": 0.0626202895532404
+      },
+      {
+        "physical_program_key": "f2c1a72f1537d118ad86c6901e7fc21d5b2147aa152d7318b1b0d379440d8ccf",
+        "memory_minus_instantaneous": -0.48696823499543096
+      },
+      {
+        "physical_program_key": "0011a6908bd1aa5f47d9ed2f1870d37ca5b7dac0315d8668f91b377bb3bdb592",
+        "memory_minus_instantaneous": -0.5566430929016779
+      },
+      {
+        "physical_program_key": "f08ac1061eda3dcdb8f902a016ab8c1e5b2bcc8efc172c25e49d74c23240ff1a",
+        "memory_minus_instantaneous": -0.561640159582365
+      },
+      {
+        "physical_program_key": "eefbd840914af670b2e3e2143b58c66fb96943618e2ca9729a1b45ccf785ca24",
+        "memory_minus_instantaneous": -0.5485257136091672
+      }
+    ],
+    "interpretation": "No independent memory-effect claim follows from the primary four-model winner alone.",
+    "F1_F2_correlation_all_scored_programs": 0.9993034253133505,
+    "status": "scored_on_heldout_programs",
+    "v5_scope": "Historical fixed-parameter F1/F2 calibration diagnostic only; does not compare the newly learned onset/tau family against a parameter-matched instantaneous family and never feeds acquisition."
+  },
+  "hold_seed123_epsilon_mixture": {
+    "scope": "Separate F2-memory versus F1-instantaneous scalar-dose diagnostic; not part of acquisition or the four-model posterior",
+    "calibration": "Identical zero-intercept positive-slope NIG law and feature scale for both alternatives",
+    "n_unique_training_programs": 36,
+    "n_unique_eligible_heldout_programs": 48,
+    "excluded_training": {
+      "ineligible_or_nonfinite": 0,
+      "duplicate": 0,
+      "wrong_stage": 0
+    },
+    "excluded_heldout": {
+      "ineligible_or_nonfinite": 0,
+      "duplicate": 0,
+      "wrong_stage": 0
+    },
+    "excluded_training_overlap": 0,
+    "mean_log_predictive_density_memory_minus_instantaneous": -0.11546714702349735,
+    "model_checks": {
+      "memory_F2": {
+        "n": 48,
+        "mean_log_predictive_density": -2.1120442716635703,
+        "rmse_transformed_damage": 1.811732181405418,
+        "predictive_interval_level": 0.9,
+        "predictive_interval_coverage": 0.6666666666666666,
+        "mean_predictive_probability_below_zero": 0.407958984375,
+        "interpretation": "Descriptive predictive checks, not proof that a model is physically true.",
+        "coefficient": {
+          "hypothesis": "memory",
+          "untruncated_location": [
+            4.375735653799671
+          ],
+          "untruncated_covariance_factor": [
+            [
+              1.7713392807520623
+            ]
+          ],
+          "inverse_gamma_shape": 20.5,
+          "inverse_gamma_scale": 37.835873396259345,
+          "log_positive_slope_probability_untruncated": -0.010068465696583222,
+          "mean_intercept": 0.0,
+          "mean_positive_slope": 4.427120364399594,
+          "positive_slope_95pct_interval": [
+            1.005937549334193,
+            8.035700158554778
+          ]
+        }
+      },
+      "instantaneous_F1": {
+        "n": 48,
+        "mean_log_predictive_density": -1.9965771246400728,
+        "rmse_transformed_damage": 1.6125054408582895,
+        "predictive_interval_level": 0.9,
+        "predictive_interval_coverage": 0.5625,
+        "mean_predictive_probability_below_zero": 0.37939453125,
+        "interpretation": "Descriptive predictive checks, not proof that a model is physically true.",
+        "coefficient": {
+          "hypothesis": "memory",
+          "untruncated_location": [
+            4.690308119304939
+          ],
+          "untruncated_covariance_factor": [
+            [
+              1.029849060108103
+            ]
+          ],
+          "inverse_gamma_shape": 20.5,
+          "inverse_gamma_scale": 32.55987196211641,
+          "log_positive_slope_probability_untruncated": -0.0003491659613847095,
+          "mean_intercept": 0.0,
+          "mean_positive_slope": 4.6920938532208005,
+          "positive_slope_95pct_interval": [
+            2.1154267844659183,
+            7.273392263797732
+          ]
+        }
+      }
+    },
+    "paired_heldout_log_predictive_differences": [
+      {
+        "physical_program_key": "58b6204b3449808c68ab4c60af1695801f9f47e3b82ad72f4e7d70a9331b9d03",
+        "memory_minus_instantaneous": -0.023768854605524803
+      },
+      {
+        "physical_program_key": "53c919f1a01a53f5c8ae021c0af110e9b5fa3be502f021a33d0a70bf3e71a9f7",
+        "memory_minus_instantaneous": -0.029271943304338244
+      },
+      {
+        "physical_program_key": "10fcdd9160ef39ddb7e2350054f4a936d6c3d7dfa13aebb45e4fd917f560048c",
+        "memory_minus_instantaneous": -0.03656745781460091
+      },
+      {
+        "physical_program_key": "7ecc56c542af881574d359afd720fb1ca0aa44f0447944e7e139883e9154501c",
+        "memory_minus_instantaneous": -0.03479680501652038
+      },
+      {
+        "physical_program_key": "2037203fd9647a2fadb7340a7907cc6721d71ea3a8a462a9525aaacf3ea6ddf5",
+        "memory_minus_instantaneous": 0.023811377139405288
+      },
+      {
+        "physical_program_key": "4d651cb7dba7d1fe9f541071d54320da4fd4beeb657fa0fc7bdcdcb4fcb0167f",
+        "memory_minus_instantaneous": -0.10712819220310665
+      },
+      {
+        "physical_program_key": "41d03b2c4ee33874a3cda0226c413fe3a7353b55539cd36b620eb8085ac9473e",
+        "memory_minus_instantaneous": -0.043081321898802205
+      },
+      {
+        "physical_program_key": "b57ef8a3daa7ec6c36c5f571192b8b9bbc3e35c35502d8340591c0f4d03d2e63",
+        "memory_minus_instantaneous": -0.034348698805574784
+      },
+      {
+        "physical_program_key": "dc8d9dcdefbe86831d1966af175ffdb123ccf1c0494c687bf586a38a4e931b07",
+        "memory_minus_instantaneous": 0.10217947743276445
+      },
+      {
+        "physical_program_key": "77b3c1c3ba865e71c5150b40aadb4129716d4b6e463eda2c886c43dbc4153382",
+        "memory_minus_instantaneous": 0.12742721856898198
+      },
+      {
+        "physical_program_key": "8d723674f7e09663b2961d989e270d0a5ebcc9d31b3d8e89b615a07d5b63c87a",
+        "memory_minus_instantaneous": 0.09592543586314761
+      },
+      {
+        "physical_program_key": "d8f03771b529ddbdf261065b59e17a9cdf6724eb0d291f61a20c4913e1e1b602",
+        "memory_minus_instantaneous": 0.12264111117880327
+      },
+      {
+        "physical_program_key": "94dd96f410689c8b007ea72de2da8f74494448ac235f3c9c3e3e94a29500bd61",
+        "memory_minus_instantaneous": -0.583235670983101
+      },
+      {
+        "physical_program_key": "d2365d1caad8c21aeb6e63397fca309c78f093a4ec1c3e678845cf4dee126f72",
+        "memory_minus_instantaneous": -0.5777294629114254
+      },
+      {
+        "physical_program_key": "84b34e6a099c62d8709b5fecae33388c0104d30f2b6ffe679e8178b3173c2c57",
+        "memory_minus_instantaneous": -0.590431425629248
+      },
+      {
+        "physical_program_key": "fe9ef1a1265fad7a532192a75a593be5282f4a96b9c2db407fafa7ceab367121",
+        "memory_minus_instantaneous": -0.46514315242375903
+      },
+      {
+        "physical_program_key": "c67622fb66281d4ed243dc168d095c747fcc5b0c339df64e50508004661e6804",
+        "memory_minus_instantaneous": -0.04444281142882356
+      },
+      {
+        "physical_program_key": "74db7a7df246392c5a60636705d525f73e3a72a2daef2c80fd37bdaf7da8fdcb",
+        "memory_minus_instantaneous": 0.0186961973796842
+      },
+      {
+        "physical_program_key": "783a1e3e404bb82a6d8b822124c180e3bbeb1adfe7559ef603d4ed0be5814ebd",
+        "memory_minus_instantaneous": 0.05208084838669791
+      },
+      {
+        "physical_program_key": "c57bc2b1cc407fbaea82f6615d3a6b655e0563f20ea28cf619200d4c926ec505",
+        "memory_minus_instantaneous": -0.04809465802626178
+      },
+      {
+        "physical_program_key": "d0b9f7b18627ab31ab9ad216dd817e334efd43ecad507169c5aaefce0309e2ff",
+        "memory_minus_instantaneous": 0.0224133302690106
+      },
+      {
+        "physical_program_key": "c8381e57e9a579689f5cd7fe5af75331c31e24b5d8c4fed57bacd7e360b44140",
+        "memory_minus_instantaneous": -0.09002895423113122
+      },
+      {
+        "physical_program_key": "3a5a79369b5c5b54ce34c159db5accbd080d724e565bb5d50592fd3b0939472c",
+        "memory_minus_instantaneous": -0.04679793777838759
+      },
+      {
+        "physical_program_key": "8e20c9209d0957e46188a3464a4516a665829111d18806651cb855bfd2c78643",
+        "memory_minus_instantaneous": 0.05527595268083685
+      },
+      {
+        "physical_program_key": "fa460fae05eed437d64d07bf9a940221bafbfd5d539634fef34513838303b704",
+        "memory_minus_instantaneous": 0.12063508839862758
+      },
+      {
+        "physical_program_key": "7212b902dc60a1a0de0e8ce0a409caef4d5d6a3666e461df1074fd6db208cbcb",
+        "memory_minus_instantaneous": 0.11303346864471431
+      },
+      {
+        "physical_program_key": "6db8b3c441ab43adee3b40f05fa675fa3f2bf7a63f6554b2b1a5589fcc166c8f",
+        "memory_minus_instantaneous": 0.10712568282931523
+      },
+      {
+        "physical_program_key": "c60595ebd6f4af78e5543abb3e45eb41b91b29bd3fec8282309aceb04ea570bc",
+        "memory_minus_instantaneous": 0.11641357296970956
+      },
+      {
+        "physical_program_key": "d09ab01df3c46bd2e8cb5b5f8baf5280625e144fbe52637de6cc9cb91f83a950",
+        "memory_minus_instantaneous": -0.5071109019590101
+      },
+      {
+        "physical_program_key": "c2f912c5e835f32359217beed1e851d764f6f5b9cbc5517229a9ca2e83db04f6",
+        "memory_minus_instantaneous": -0.5825959387220534
+      },
+      {
+        "physical_program_key": "7a6eab08367d847e15353b1fe69cb9d1d0811403c5b5bfc657305098d9b0fe94",
+        "memory_minus_instantaneous": -0.5352930960466624
+      },
+      {
+        "physical_program_key": "31e6e03f58b5d9e6b75c0786d8a3c9438eb3e020b74ce9a6356d63e7a16d79de",
+        "memory_minus_instantaneous": -0.5493970487478828
+      },
+      {
+        "physical_program_key": "2541e336a1b2ab548b3b3dc65775569f864c3591281523369805686813a6366a",
+        "memory_minus_instantaneous": -0.056959718652345614
+      },
+      {
+        "physical_program_key": "41f63e16031321b8dfac14417ce8a2f6efa9dab556630c4e9c2d08fc9432d8f0",
+        "memory_minus_instantaneous": 1.0076423439420168e-05
+      },
+      {
+        "physical_program_key": "d609432e38f6b60b1cdbd0ec9df0cc6825fb26141592ffed15c4cf6d8093ba5f",
+        "memory_minus_instantaneous": -0.04088593457893208
+      },
+      {
+        "physical_program_key": "23ec6973c167bb05d9f3dc3585f934f42a6847d5b7dd4d19b097b7abdaa93e00",
+        "memory_minus_instantaneous": 0.073007357679443
+      },
+      {
+        "physical_program_key": "a469daddaa2308ddefd7b38bafdd6ce5b9787b5961d4880c3221169facfecb72",
+        "memory_minus_instantaneous": 0.06625110752867291
+      },
+      {
+        "physical_program_key": "df6ba5817a343c84ef587712a0e4926c189cfa446706843c5e79dd6299f3e4ea",
+        "memory_minus_instantaneous": -0.03621545839963902
+      },
+      {
+        "physical_program_key": "4fdb89d9fc38c309a365114cec5a3e1b0bd73adc69b7281e0924bd3631b842e4",
+        "memory_minus_instantaneous": 0.041257556252688676
+      },
+      {
+        "physical_program_key": "6c1b7f7224136e7beb746c242b6898b9d4b1ad92309c685c6dd2c89f0b51dabc",
+        "memory_minus_instantaneous": -0.05961152001671355
+      },
+      {
+        "physical_program_key": "254814aec05a706d7a2236ddc2cfbaa1aec164813311f28f5e20cf3763ee5f4e",
+        "memory_minus_instantaneous": 0.11486928623508819
+      },
+      {
+        "physical_program_key": "25d7b22bd070a5c21594530eaf6d791bcf567c9637c9b4c1d1700afe5fd9428b",
+        "memory_minus_instantaneous": 0.11258723147732574
+      },
+      {
+        "physical_program_key": "433484959faab04a74f89cc90fa7f15b6c1c3159ad5465242e65992cb1abc212",
+        "memory_minus_instantaneous": 0.11902221820320547
+      },
+      {
+        "physical_program_key": "0f69dadb00e1ee54cc6bd6be250178dbe3911e244d1faed342ab7bb7929a7a96",
+        "memory_minus_instantaneous": 0.12965758904033775
+      },
+      {
+        "physical_program_key": "fce6fd6caf6cbe339e12c6346ae6f51640f38439189ea687cc79eb3fbcea9d48",
+        "memory_minus_instantaneous": -0.5916491221208278
+      },
+      {
+        "physical_program_key": "e5462c645330d7d9434e6efdfa8925e48d83efb43a5c3c1fa5cf342c0a1338f3",
+        "memory_minus_instantaneous": -0.465630992662454
+      },
+      {
+        "physical_program_key": "f24b8b676561095a77587a9de89475d73fad1db5ef61221fbffe91f07c0779e3",
+        "memory_minus_instantaneous": -0.5173611845224377
+      },
+      {
+        "physical_program_key": "a9a62c4171cd4023c290801e45a3b6ad47db8c9a76d51875e3d090e061e220bb",
+        "memory_minus_instantaneous": -0.579165978220209
+      }
+    ],
+    "interpretation": "No independent memory-effect claim follows from the primary four-model winner alone.",
+    "F1_F2_correlation_all_scored_programs": 0.9981737413929084,
+    "status": "scored_on_heldout_programs",
+    "v5_scope": "Historical fixed-parameter F1/F2 calibration diagnostic only; does not compare the newly learned onset/tau family against a parameter-matched instantaneous family and never feeds acquisition."
+  },
+  "hold_seed2026_epsilon_mixture": {
+    "scope": "Separate F2-memory versus F1-instantaneous scalar-dose diagnostic; not part of acquisition or the four-model posterior",
+    "calibration": "Identical zero-intercept positive-slope NIG law and feature scale for both alternatives",
+    "n_unique_training_programs": 34,
+    "n_unique_eligible_heldout_programs": 48,
+    "excluded_training": {
+      "ineligible_or_nonfinite": 0,
+      "duplicate": 0,
+      "wrong_stage": 0
+    },
+    "excluded_heldout": {
+      "ineligible_or_nonfinite": 0,
+      "duplicate": 0,
+      "wrong_stage": 0
+    },
+    "excluded_training_overlap": 0,
+    "mean_log_predictive_density_memory_minus_instantaneous": -0.13423934509823685,
+    "model_checks": {
+      "memory_F2": {
+        "n": 48,
+        "mean_log_predictive_density": -2.397263254899253,
+        "rmse_transformed_damage": 1.8733987604263171,
+        "predictive_interval_level": 0.9,
+        "predictive_interval_coverage": 0.4791666666666667,
+        "mean_predictive_probability_below_zero": 0.404052734375,
+        "interpretation": "Descriptive predictive checks, not proof that a model is physically true.",
+        "coefficient": {
+          "hypothesis": "memory",
+          "untruncated_location": [
+            3.6748867974469177
+          ],
+          "untruncated_covariance_factor": [
+            [
+              1.7991523703758643
+            ]
+          ],
+          "inverse_gamma_shape": 19.5,
+          "inverse_gamma_scale": 23.785416958234105,
+          "log_positive_slope_probability_untruncated": -0.008805666209793058,
+          "mean_intercept": 0.0,
+          "mean_positive_slope": 3.712465200248469,
+          "positive_slope_95pct_interval": [
+            0.8845726706556301,
+            6.677345528819993
+          ]
+        }
+      },
+      "instantaneous_F1": {
+        "n": 48,
+        "mean_log_predictive_density": -2.263023909801016,
+        "rmse_transformed_damage": 1.7148542445312973,
+        "predictive_interval_level": 0.9,
+        "predictive_interval_coverage": 0.4791666666666667,
+        "mean_predictive_probability_below_zero": 0.3819173177083333,
+        "interpretation": "Descriptive predictive checks, not proof that a model is physically true.",
+        "coefficient": {
+          "hypothesis": "memory",
+          "untruncated_location": [
+            3.5464715907957274
+          ],
+          "untruncated_covariance_factor": [
+            [
+              1.11816067183386
+            ]
+          ],
+          "inverse_gamma_shape": 19.5,
+          "inverse_gamma_scale": 21.914341520846826,
+          "log_positive_slope_probability_untruncated": -0.00150892653905019,
+          "mean_intercept": 0.0,
+          "mean_positive_slope": 3.5524231645560373,
+          "positive_slope_95pct_interval": [
+            1.3088864138727008,
+            5.814658052761786
+          ]
+        }
+      }
+    },
+    "paired_heldout_log_predictive_differences": [
+      {
+        "physical_program_key": "00834a3018adb358f5ae1023491c85b1270b5e228518cb0d9d562574493a5968",
+        "memory_minus_instantaneous": -0.038627276399003874
+      },
+      {
+        "physical_program_key": "ea8181763b7e8fdebc434e21866ada3bfec1b40fbce5399a42d63723b2e752c4",
+        "memory_minus_instantaneous": 0.011206467277302234
+      },
+      {
+        "physical_program_key": "ffeabc1f3bab2e60eb01bf96a0f0b2ffbf92de9d126f70ba48245fb6007eea21",
+        "memory_minus_instantaneous": -0.005497398241212759
+      },
+      {
+        "physical_program_key": "2a028ad5197f072ed02578ca1652a40a50de22aa68e200305ac30671baac484e",
+        "memory_minus_instantaneous": -0.02629288085191317
+      },
+      {
+        "physical_program_key": "d6a9b0d744aee7e1ad6435ace970075f6ad9485c684247211e30959b77843d3f",
+        "memory_minus_instantaneous": -0.010782684721437175
+      },
+      {
+        "physical_program_key": "01717e7b7e17c457b448a0f2c980379f0b1296b71741f16cc63ea2256f1e6d16",
+        "memory_minus_instantaneous": 0.02316031261258411
+      },
+      {
+        "physical_program_key": "cd5711f5c43f4478210d9dbdf0bc86a0362f14a22734bc328b97fc30e8c9b5aa",
+        "memory_minus_instantaneous": -0.07142438736024426
+      },
+      {
+        "physical_program_key": "9d0fda983eabc476cf9982ed423d224d52191887294dd53c8d1fe0a236fb987b",
+        "memory_minus_instantaneous": -0.06383437005409087
+      },
+      {
+        "physical_program_key": "fc14a8e511570ba0e0fc863b7fc5d9fe443567a4aee8172dec4f16b185f04c46",
+        "memory_minus_instantaneous": 0.10765954155752855
+      },
+      {
+        "physical_program_key": "cf06beac4008ed8c439ae07f09b6ef2a2bdc7996474cff5d7c52dd3e3bf5533b",
+        "memory_minus_instantaneous": 0.1144397246981721
+      },
+      {
+        "physical_program_key": "18b8194329449de76cf9462aca55c2b311ce08539d520448cead5f0b765c2d0f",
+        "memory_minus_instantaneous": 0.11129986926949798
+      },
+      {
+        "physical_program_key": "94d9c3657a2b0cc6701f0de2a1a25f726ca51711f0c68511cc21dadae8ada8ff",
+        "memory_minus_instantaneous": 0.11426845253512141
+      },
+      {
+        "physical_program_key": "7d89921fb0794a1a18cde88ca23fefa0f42d1e37a219f6bc06067a12de2360f7",
+        "memory_minus_instantaneous": -0.6546202803950096
+      },
+      {
+        "physical_program_key": "0b8950d350e355b26ed3d7f8219174cb0b008eac8ceddbe75db3be7537fa5a9c",
+        "memory_minus_instantaneous": -0.6499392559875725
+      },
+      {
+        "physical_program_key": "f6e00ab33ab571968512774556bde986bf3f1190d1d3fb56358b0a7d8019368b",
+        "memory_minus_instantaneous": -0.5921183348668246
+      },
+      {
+        "physical_program_key": "92d6380b21edfd2d951125c182fea25a23052b1dfe03513abd17bf410ae411df",
+        "memory_minus_instantaneous": -0.6450773168355821
+      },
+      {
+        "physical_program_key": "6a026ff842127a1dfbbbdbc7cd36753f6742491d67a7569bd78ff55dc7d351f6",
+        "memory_minus_instantaneous": 0.014892846599876552
+      },
+      {
+        "physical_program_key": "ffb42e410942946a37084569eb7c54a55054e5cef7f245121a8dbff4ad129c01",
+        "memory_minus_instantaneous": -0.006767773593160609
+      },
+      {
+        "physical_program_key": "272f196949e6d13b21f1e1596cbe558110b4b74913de1e2d41e93cc5aa4ebf86",
+        "memory_minus_instantaneous": -0.025535768780786672
+      },
+      {
+        "physical_program_key": "99863a83c07199762d600e14bdea23876ce04cf691283921affd4a1250d1bac9",
+        "memory_minus_instantaneous": 0.007053358455590297
+      },
+      {
+        "physical_program_key": "399384d219b165b6832148bf05cde7ad71e37cdb99e73d20cc2c8cdbd20e59ef",
+        "memory_minus_instantaneous": -0.03764194463359338
+      },
+      {
+        "physical_program_key": "cfb822a30a9ebd5b7d3f0deb6f0b332648a4f7f150add46fb3fad58214357ff2",
+        "memory_minus_instantaneous": -0.05318878732846111
+      },
+      {
+        "physical_program_key": "0d2a3d89465274da8867424dd6e0f373fc876f0065613bc7b6279d3f71a4418e",
+        "memory_minus_instantaneous": 0.04999891649249566
+      },
+      {
+        "physical_program_key": "7dfab60f04f03d9c90330a6bd96cf47ac207b04494a96b01e82800d4e3351036",
+        "memory_minus_instantaneous": -0.06512912596533971
+      },
+      {
+        "physical_program_key": "088fefb71ba0283df1e5ff76bfa6b1981ccbbe7f9a7566e81d6a58a52d15e338",
+        "memory_minus_instantaneous": 0.0870478295137822
+      },
+      {
+        "physical_program_key": "4e3ad3d624f7bed1f778d321fbad16becfcbaf2b93ebed5581ff9f2c7d94ed97",
+        "memory_minus_instantaneous": 0.10520844948983354
+      },
+      {
+        "physical_program_key": "4f2beb315b9fd94634c11f7f6f557b2647719a41629d489e2493e08e7f60f3fc",
+        "memory_minus_instantaneous": 0.09772241204919929
+      },
+      {
+        "physical_program_key": "543afbbb20987d4fa40cb1111589a1583ffe76846d40c60de9509cb428e37d10",
+        "memory_minus_instantaneous": 0.0979826950762579
+      },
+      {
+        "physical_program_key": "1d2fb9f2521b5129321e27fa346595eadc64f588731c297823b6e39518e8f9a6",
+        "memory_minus_instantaneous": -0.6558965790103433
+      },
+      {
+        "physical_program_key": "7bacab63b6eb4afc93be5c631006b4c8fad55b7a2c6b2c81bdd1b70302a1a389",
+        "memory_minus_instantaneous": -0.6445033650957128
+      },
+      {
+        "physical_program_key": "f1f08736ae6192e303ee578d722ed642f2c0480235899c0fcceda1b00eab1b91",
+        "memory_minus_instantaneous": -0.6560899157459819
+      },
+      {
+        "physical_program_key": "2d3bfbe2998767ebb37136c1da9b29a793fae6f7630c8957fac7e65550aaba2a",
+        "memory_minus_instantaneous": -0.601273055688293
+      },
+      {
+        "physical_program_key": "9956e921afcedb001298f2bfc5cad4e568a2869078f5d9641f675ff6afa36726",
+        "memory_minus_instantaneous": -0.0037274735581329654
+      },
+      {
+        "physical_program_key": "8462e72ffff76e6b8179bc14919ce8860bc3701266a66018c20455a32cbcf6de",
+        "memory_minus_instantaneous": 0.005665690703495985
+      },
+      {
+        "physical_program_key": "d6813990ac381b6600cc4c5c0397dacb9ccaecd3602e0962951a2a01187abb09",
+        "memory_minus_instantaneous": 0.03611401411607629
+      },
+      {
+        "physical_program_key": "c7dde8203f79eec112ee41bf974d062bf21b1bbc627f5dc496e9c83746b078cf",
+        "memory_minus_instantaneous": 0.0908024833048997
+      },
+      {
+        "physical_program_key": "8108dbd52c9922d403ac632c36a0f60db7ac93538440afde5a137bfbcfdfc2b2",
+        "memory_minus_instantaneous": 0.042366112672194145
+      },
+      {
+        "physical_program_key": "44487951f9b5bcee4324df321a72707bfabb565703f05b880d5281518f608b10",
+        "memory_minus_instantaneous": -0.01069189513466462
+      },
+      {
+        "physical_program_key": "c48a50a51d697524e9f931f270f1dcff17da2488618dbcca28fa25b22dba555e",
+        "memory_minus_instantaneous": -0.07102622030268968
+      },
+      {
+        "physical_program_key": "a0a955d22b4d696cd6a11b189353ec34b1722d525e833c665ad1cf0218bf21a8",
+        "memory_minus_instantaneous": 0.037214481557574786
+      },
+      {
+        "physical_program_key": "a19b546c3831261529364829f4b6dd9533d0f1e82c27916439b0e31dd0eec778",
+        "memory_minus_instantaneous": 0.11294757556777979
+      },
+      {
+        "physical_program_key": "cc49e0bae639cb83ca6103af32c684f8f2619eeb7eff3c9a0b364b9cf25b7d42",
+        "memory_minus_instantaneous": 0.11552262346435471
+      },
+      {
+        "physical_program_key": "ce6dc0d18c97d2b40831e84b83affdfceb2f0c4a73f8baacb5f6118071900884",
+        "memory_minus_instantaneous": 0.11534892364917626
+      },
+      {
+        "physical_program_key": "1ac8f5ad8fe81d300cbbce63cb1d7ed610b7892dca3369f966533068236849bf",
+        "memory_minus_instantaneous": 0.11366540274280634
+      },
+      {
+        "physical_program_key": "942a8ced675c6349905cc9955443c4b2d42087acbcf5823986852cd8e1446127",
+        "memory_minus_instantaneous": -0.5863919079995308
+      },
+      {
+        "physical_program_key": "609bba7c1b26509feba643273217710e0a70664e20e3478720800f9415b4da7d",
+        "memory_minus_instantaneous": -0.624212633269559
+      },
+      {
+        "physical_program_key": "466d52435f94bc09746a7704330bcf8c5fef41a8218658848040f53bcd140c34",
+        "memory_minus_instantaneous": -0.6520441143719844
+      },
+      {
+        "physical_program_key": "ad89a8104d87362ef61d508b9d35cf2d368e8c6f15464f726b605a14e3c7ad26",
+        "memory_minus_instantaneous": -0.6027420019298437
+      }
+    ],
+    "interpretation": "No independent memory-effect claim follows from the primary four-model winner alone.",
+    "F1_F2_correlation_all_scored_programs": 0.9995535239677917,
+    "status": "scored_on_heldout_programs",
+    "v5_scope": "Historical fixed-parameter F1/F2 calibration diagnostic only; does not compare the newly learned onset/tau family against a parameter-matched instantaneous family and never feeds acquisition."
+  },
+  "hold_seed42_epsilon_mixture": {
+    "scope": "Separate F2-memory versus F1-instantaneous scalar-dose diagnostic; not part of acquisition or the four-model posterior",
+    "calibration": "Identical zero-intercept positive-slope NIG law and feature scale for both alternatives",
+    "n_unique_training_programs": 35,
+    "n_unique_eligible_heldout_programs": 48,
+    "excluded_training": {
+      "ineligible_or_nonfinite": 0,
+      "duplicate": 0,
+      "wrong_stage": 0
+    },
+    "excluded_heldout": {
+      "ineligible_or_nonfinite": 0,
+      "duplicate": 0,
+      "wrong_stage": 0
+    },
+    "excluded_training_overlap": 0,
+    "mean_log_predictive_density_memory_minus_instantaneous": -0.11673040392803857,
+    "model_checks": {
+      "memory_F2": {
+        "n": 48,
+        "mean_log_predictive_density": -2.0711669076751567,
+        "rmse_transformed_damage": 1.74348126490255,
+        "predictive_interval_level": 0.9,
+        "predictive_interval_coverage": 0.5833333333333334,
+        "mean_predictive_probability_below_zero": 0.405029296875,
+        "interpretation": "Descriptive predictive checks, not proof that a model is physically true.",
+        "coefficient": {
+          "hypothesis": "memory",
+          "untruncated_location": [
+            4.397200563505243
+          ],
+          "untruncated_covariance_factor": [
+            [
+              1.7600792530058194
+            ]
+          ],
+          "inverse_gamma_shape": 20.0,
+          "inverse_gamma_scale": 34.081433573456835,
+          "log_positive_slope_probability_untruncated": -0.007583388008654189,
+          "mean_intercept": 0.0,
+          "mean_positive_slope": 4.435709220261907,
+          "positive_slope_95pct_interval": [
+            1.1076224514173738,
+            7.903473637701058
+          ]
+        }
+      },
+      "instantaneous_F1": {
+        "n": 48,
+        "mean_log_predictive_density": -1.9544365037471183,
+        "rmse_transformed_damage": 1.5597869842780236,
+        "predictive_interval_level": 0.9,
+        "predictive_interval_coverage": 0.5,
+        "mean_predictive_probability_below_zero": 0.380615234375,
+        "interpretation": "Descriptive predictive checks, not proof that a model is physically true.",
+        "coefficient": {
+          "hypothesis": "memory",
+          "untruncated_location": [
+            4.432638817671467
+          ],
+          "untruncated_covariance_factor": [
+            [
+              1.045468279275078
+            ]
+          ],
+          "inverse_gamma_shape": 20.0,
+          "inverse_gamma_scale": 30.177306540668177,
+          "log_positive_slope_probability_untruncated": -0.0005323995455097579,
+          "mean_intercept": 0.0,
+          "mean_positive_slope": 4.435224873439683,
+          "positive_slope_95pct_interval": [
+            1.9061798411024249,
+            6.971366556428752
+          ]
+        }
+      }
+    },
+    "paired_heldout_log_predictive_differences": [
+      {
+        "physical_program_key": "72cc83a2498784cf91a4ec59a293989296b698649992ade1449eb81665af3640",
+        "memory_minus_instantaneous": -0.04209878488451735
+      },
+      {
+        "physical_program_key": "e7022f9b3522762c0d2df06c6a889beba9c40fc997ffbdb0b8d884f2d51eedf7",
+        "memory_minus_instantaneous": -0.014150968544718756
+      },
+      {
+        "physical_program_key": "9e1e212b7fe5a9a4d08cd5ebc5f047a77e8e864b3a63700d327fc64b32505f7e",
+        "memory_minus_instantaneous": -0.028739654687534255
+      },
+      {
+        "physical_program_key": "8ba39575c497b5215078b476ad27690669475ac8a498bd3de6b0531711df0847",
+        "memory_minus_instantaneous": -0.03293955098475965
+      },
+      {
+        "physical_program_key": "d1afbadc2d231ecf6e2d6c9f741cb341e8423ec27d1aef812e0211e910cb9b9f",
+        "memory_minus_instantaneous": -0.04489057598027113
+      },
+      {
+        "physical_program_key": "e6b6b211d8114e7a43a0a41e5db1b23ae9e2d4ac718417a894dc0c915eb6b0c9",
+        "memory_minus_instantaneous": -0.015420845121607574
+      },
+      {
+        "physical_program_key": "8e1b74f90502b61a92b24f3d5d861b68370e2e694aa670ed929d65adb7ac915e",
+        "memory_minus_instantaneous": 0.017391354390770886
+      },
+      {
+        "physical_program_key": "605be3367b712179932c73d473f40b516c9740f41785d4cd725eb855f71402fc",
+        "memory_minus_instantaneous": 0.024626925301015845
+      },
+      {
+        "physical_program_key": "59ccbff4ece8beeb1f12f7c49ed3eb0d2104b97e9d6f82c4d059072bfa97bf35",
+        "memory_minus_instantaneous": 0.08839462932587994
+      },
+      {
+        "physical_program_key": "eec8d259d167a49602d931f27101aec7d6c9d143557136c096c22d7177b7e5b9",
+        "memory_minus_instantaneous": 0.10475077570931779
+      },
+      {
+        "physical_program_key": "067fcfcad34edb69bc6a1e0a0c7d628c1293f5c9004d801e6de7e8847f6245db",
+        "memory_minus_instantaneous": 0.08460974317607795
+      },
+      {
+        "physical_program_key": "10f108a66c6ae191957daadc7dd8e731e151cb4f55ec8c11c8577c4d97ba3cdf",
+        "memory_minus_instantaneous": 0.07894222250574279
+      },
+      {
+        "physical_program_key": "052c325f1d297e126190e247d82a404682548a591f01321659ff501fe92cfd1d",
+        "memory_minus_instantaneous": -0.4595959416061288
+      },
+      {
+        "physical_program_key": "c0900c074f212a124b1045a46eab40f8f1e3961c42b6a8f40738b192a403b200",
+        "memory_minus_instantaneous": -0.4723611945918924
+      },
+      {
+        "physical_program_key": "9785e2bff5d816a35bbc32b564237c8f5a288749abe6ad0ef5fd5e31fe98680d",
+        "memory_minus_instantaneous": -0.5381006843118141
+      },
+      {
+        "physical_program_key": "870643967c7c359595105fd9ff414bf825958a095e3f21a162aa3e0ccddc75a6",
+        "memory_minus_instantaneous": -0.5560679650887363
+      },
+      {
+        "physical_program_key": "0d2530d32cb3f9f11c2f653a50373dd83366a986a6cf9ce02c942834dd0f869e",
+        "memory_minus_instantaneous": -0.024901017539537662
+      },
+      {
+        "physical_program_key": "7da35aa47062992f74bd5fedeefa398e3ab749249b8a5979bf58ac44f86237b3",
+        "memory_minus_instantaneous": 0.003345941166343236
+      },
+      {
+        "physical_program_key": "7e3fbaf97cc505be4b68154ce2203e5cf5de91f83c3dd6e02087c04cf0ed4208",
+        "memory_minus_instantaneous": -0.057256713888521826
+      },
+      {
+        "physical_program_key": "2450a926b0d1dd7ce7833746863f49817e17cc91b7a412902c04cd45a14fd76c",
+        "memory_minus_instantaneous": -0.018353367072822868
+      },
+      {
+        "physical_program_key": "13436b5d9be511b6a85ed58076b6a7842335ef3060c9b214e8c4b3575ace67e5",
+        "memory_minus_instantaneous": 0.03812895650074877
+      },
+      {
+        "physical_program_key": "8dc9f9056da143145a735d11a2f7e16952f21d3146612f5ff65ef4d41dc7a2e9",
+        "memory_minus_instantaneous": 0.04837039736546078
+      },
+      {
+        "physical_program_key": "7394e97cd675f000181b5f7741debe3e86add0a7721faf71d1480c3605fb9d30",
+        "memory_minus_instantaneous": -0.08275191368608104
+      },
+      {
+        "physical_program_key": "086c29c9a531fe3ff9ab65e8c33ae2cab20bef5c7b5d7999089d8408e7c9a6ca",
+        "memory_minus_instantaneous": -0.015857737554644924
+      },
+      {
+        "physical_program_key": "6c9505f69e35609121428b5065a7dac98652cbd808bbe177f1d720d97ba3500c",
+        "memory_minus_instantaneous": 0.11381771151352593
+      },
+      {
+        "physical_program_key": "885625e0125c36939e4c1a941a610d0de5aada82327465aab45b6b90305b3692",
+        "memory_minus_instantaneous": 0.10398138773396726
+      },
+      {
+        "physical_program_key": "9d4df327778cbfd0806ff8f1448f91b883d233ce7e0c7951efb8856aa833ca3f",
+        "memory_minus_instantaneous": 0.09308343901446303
+      },
+      {
+        "physical_program_key": "941c338a4b18bb9c66a98966721d8f7db5f234ef5249d42a9492824ae2248f9f",
+        "memory_minus_instantaneous": 0.09658791429394897
+      },
+      {
+        "physical_program_key": "5fe3a3bbcfa3d92616e1ed20ec4640ae9063a17e64715114161d5fe5e3233d61",
+        "memory_minus_instantaneous": -0.4743992218611406
+      },
+      {
+        "physical_program_key": "4d3d6835ef6e3cff764f02f36ca07658d66239e1f806e01133569a0e899ff297",
+        "memory_minus_instantaneous": -0.552799645110128
+      },
+      {
+        "physical_program_key": "355fdd4d3bdba6cc806798f082b5c17a4b1a88bc0da8eb2e005bbdc3714c9192",
+        "memory_minus_instantaneous": -0.5419681535979677
+      },
+      {
+        "physical_program_key": "3b91315fcb906f31f50b3014f34696ea1405801c9f029a6e17cfd9601424f227",
+        "memory_minus_instantaneous": -0.4265978396354333
+      },
+      {
+        "physical_program_key": "59dfc90bf46ebb24dc8420d305ff6899d056fb120955ab1a12669e87f2463b20",
+        "memory_minus_instantaneous": -0.05163496690044078
+      },
+      {
+        "physical_program_key": "948c9b1218e80efd2081ca63cfaface14e776282c62e3333f92d3e20b0928e9f",
+        "memory_minus_instantaneous": -0.015626060768322958
+      },
+      {
+        "physical_program_key": "53cb223b94077b000b6b66439abe4f53ac9fa0e52d29c7e235aac2a6a234662d",
+        "memory_minus_instantaneous": -0.0576850372047617
+      },
+      {
+        "physical_program_key": "400854ca7dab5f6224cfd951d1b0decef071aa747a6f7535660e33c6bce25b45",
+        "memory_minus_instantaneous": -0.03162786823694419
+      },
+      {
+        "physical_program_key": "922e2fd3805a131da59fe11788f6f63e3cd9f2d0d2c56cf4483183c41c0ec869",
+        "memory_minus_instantaneous": -0.07184366664697484
+      },
+      {
+        "physical_program_key": "84dae4713e88be25929dc3bb045306c2ac51038e5073f2f5ce0b235fe60ab70c",
+        "memory_minus_instantaneous": 0.046706494603216964
+      },
+      {
+        "physical_program_key": "0fea85903fa51b4b4cae8df655e1433a68969f9bf97c896db4a365ca7e377e18",
+        "memory_minus_instantaneous": -0.05351629364456745
+      },
+      {
+        "physical_program_key": "1ff7fba510dda3ebe5b0655ad7b5e433ed3c8bae95d668ddf341f057fcf684cd",
+        "memory_minus_instantaneous": -0.09221965380537744
+      },
+      {
+        "physical_program_key": "99ccae24fe04bb5d1f7ddd74af31caf1043641db65493c2b447565b2ed0bf896",
+        "memory_minus_instantaneous": 0.09370407908114808
+      },
+      {
+        "physical_program_key": "83bfcb7183a4bd5c164705ba59d17694954482d6ebd11e1964dbe906c8676e12",
+        "memory_minus_instantaneous": 0.07741261976327962
+      },
+      {
+        "physical_program_key": "c64e12adb5c9611de862c31da27324256bdbcb1fb613d84d4898eaf0ad25a4ce",
+        "memory_minus_instantaneous": 0.09481039675561487
+      },
+      {
+        "physical_program_key": "99c7f9dd744185c74c36053d344af98737bf3957e4ca66abc4abd80fe8e4c06c",
+        "memory_minus_instantaneous": 0.07249196724344209
+      },
+      {
+        "physical_program_key": "f2c1a72f1537d118ad86c6901e7fc21d5b2147aa152d7318b1b0d379440d8ccf",
+        "memory_minus_instantaneous": -0.46241556641492787
+      },
+      {
+        "physical_program_key": "0011a6908bd1aa5f47d9ed2f1870d37ca5b7dac0315d8668f91b377bb3bdb592",
+        "memory_minus_instantaneous": -0.5496511961493824
+      },
+      {
+        "physical_program_key": "f08ac1061eda3dcdb8f902a016ab8c1e5b2bcc8efc172c25e49d74c23240ff1a",
+        "memory_minus_instantaneous": -0.5576885489751817
+      },
+      {
+        "physical_program_key": "eefbd840914af670b2e3e2143b58c66fb96943618e2ca9729a1b45ccf785ca24",
+        "memory_minus_instantaneous": -0.5410557094946764
+      }
+    ],
+    "interpretation": "No independent memory-effect claim follows from the primary four-model winner alone.",
+    "F1_F2_correlation_all_scored_programs": 0.9990855496397788,
+    "status": "scored_on_heldout_programs",
+    "v5_scope": "Historical fixed-parameter F1/F2 calibration diagnostic only; does not compare the newly learned onset/tau family against a parameter-matched instantaneous family and never feeds acquisition."
+  },
+  "lagrange_seed123_epsilon_mixture": {
+    "scope": "Separate F2-memory versus F1-instantaneous scalar-dose diagnostic; not part of acquisition or the four-model posterior",
+    "calibration": "Identical zero-intercept positive-slope NIG law and feature scale for both alternatives",
+    "n_unique_training_programs": 33,
+    "n_unique_eligible_heldout_programs": 48,
+    "excluded_training": {
+      "ineligible_or_nonfinite": 0,
+      "duplicate": 0,
+      "wrong_stage": 0
+    },
+    "excluded_heldout": {
+      "ineligible_or_nonfinite": 0,
+      "duplicate": 0,
+      "wrong_stage": 0
+    },
+    "excluded_training_overlap": 0,
+    "mean_log_predictive_density_memory_minus_instantaneous": -0.12659459281421306,
+    "model_checks": {
+      "memory_F2": {
+        "n": 48,
+        "mean_log_predictive_density": -2.281568203494548,
+        "rmse_transformed_damage": 1.8772679079763326,
+        "predictive_interval_level": 0.9,
+        "predictive_interval_coverage": 0.4791666666666667,
+        "mean_predictive_probability_below_zero": 0.4104817708333333,
+        "interpretation": "Descriptive predictive checks, not proof that a model is physically true.",
+        "coefficient": {
+          "hypothesis": "memory",
+          "untruncated_location": [
+            3.659308255447721
+          ],
+          "untruncated_covariance_factor": [
+            [
+              1.7992225549861087
+            ]
+          ],
+          "inverse_gamma_shape": 19.0,
+          "inverse_gamma_scale": 27.654860450042456,
+          "log_positive_slope_probability_untruncated": -0.014885745178824829,
+          "mean_intercept": 0.0,
+          "mean_positive_slope": 3.724000558094629,
+          "positive_slope_95pct_interval": [
+            0.7363856648332483,
+            6.946512882783308
+          ]
+        }
+      },
+      "instantaneous_F1": {
+        "n": 48,
+        "mean_log_predictive_density": -2.1549736106803348,
+        "rmse_transformed_damage": 1.7222320539897353,
+        "predictive_interval_level": 0.9,
+        "predictive_interval_coverage": 0.4791666666666667,
+        "mean_predictive_probability_below_zero": 0.386474609375,
+        "interpretation": "Descriptive predictive checks, not proof that a model is physically true.",
+        "coefficient": {
+          "hypothesis": "memory",
+          "untruncated_location": [
+            3.511976167857764
+          ],
+          "untruncated_covariance_factor": [
+            [
+              1.118855602371477
+            ]
+          ],
+          "inverse_gamma_shape": 19.0,
+          "inverse_gamma_scale": 25.864189778992877,
+          "log_positive_slope_probability_untruncated": -0.0035579600071612215,
+          "mean_intercept": 0.0,
+          "mean_positive_slope": 3.526114504693009,
+          "positive_slope_95pct_interval": [
+            1.088659266215902,
+            6.012374878240923
+          ]
+        }
+      }
+    },
+    "paired_heldout_log_predictive_differences": [
+      {
+        "physical_program_key": "58b6204b3449808c68ab4c60af1695801f9f47e3b82ad72f4e7d70a9331b9d03",
+        "memory_minus_instantaneous": -0.005719824487634861
+      },
+      {
+        "physical_program_key": "53c919f1a01a53f5c8ae021c0af110e9b5fa3be502f021a33d0a70bf3e71a9f7",
+        "memory_minus_instantaneous": -0.008647057031404115
+      },
+      {
+        "physical_program_key": "10fcdd9160ef39ddb7e2350054f4a936d6c3d7dfa13aebb45e4fd917f560048c",
+        "memory_minus_instantaneous": -0.012532878631815736
+      },
+      {
+        "physical_program_key": "7ecc56c542af881574d359afd720fb1ca0aa44f0447944e7e139883e9154501c",
+        "memory_minus_instantaneous": -0.011589232658675508
+      },
+      {
+        "physical_program_key": "2037203fd9647a2fadb7340a7907cc6721d71ea3a8a462a9525aaacf3ea6ddf5",
+        "memory_minus_instantaneous": -0.008334368097893119
+      },
+      {
+        "physical_program_key": "4d651cb7dba7d1fe9f541071d54320da4fd4beeb657fa0fc7bdcdcb4fcb0167f",
+        "memory_minus_instantaneous": -0.12125104258505859
+      },
+      {
+        "physical_program_key": "41d03b2c4ee33874a3cda0226c413fe3a7353b55539cd36b620eb8085ac9473e",
+        "memory_minus_instantaneous": -0.06494746832267406
+      },
+      {
+        "physical_program_key": "b57ef8a3daa7ec6c36c5f571192b8b9bbc3e35c35502d8340591c0f4d03d2e63",
+        "memory_minus_instantaneous": -0.05767568926260225
+      },
+      {
+        "physical_program_key": "dc8d9dcdefbe86831d1966af175ffdb123ccf1c0494c687bf586a38a4e931b07",
+        "memory_minus_instantaneous": 0.060372865983977064
+      },
+      {
+        "physical_program_key": "77b3c1c3ba865e71c5150b40aadb4129716d4b6e463eda2c886c43dbc4153382",
+        "memory_minus_instantaneous": 0.0726269446328871
+      },
+      {
+        "physical_program_key": "8d723674f7e09663b2961d989e270d0a5ebcc9d31b3d8e89b615a07d5b63c87a",
+        "memory_minus_instantaneous": 0.057131345569755965
+      },
+      {
+        "physical_program_key": "d8f03771b529ddbdf261065b59e17a9cdf6724eb0d291f61a20c4913e1e1b602",
+        "memory_minus_instantaneous": 0.0709138501675568
+      },
+      {
+        "physical_program_key": "94dd96f410689c8b007ea72de2da8f74494448ac235f3c9c3e3e94a29500bd61",
+        "memory_minus_instantaneous": -0.5437955916779411
+      },
+      {
+        "physical_program_key": "d2365d1caad8c21aeb6e63397fca309c78f093a4ec1c3e678845cf4dee126f72",
+        "memory_minus_instantaneous": -0.5423191329669488
+      },
+      {
+        "physical_program_key": "84b34e6a099c62d8709b5fecae33388c0104d30f2b6ffe679e8178b3173c2c57",
+        "memory_minus_instantaneous": -0.5492005790763552
+      },
+      {
+        "physical_program_key": "fe9ef1a1265fad7a532192a75a593be5282f4a96b9c2db407fafa7ceab367121",
+        "memory_minus_instantaneous": -0.49635412201342155
+      },
+      {
+        "physical_program_key": "c67622fb66281d4ed243dc168d095c747fcc5b0c339df64e50508004661e6804",
+        "memory_minus_instantaneous": -0.016734145647346432
+      },
+      {
+        "physical_program_key": "74db7a7df246392c5a60636705d525f73e3a72a2daef2c80fd37bdaf7da8fdcb",
+        "memory_minus_instantaneous": 0.016756564052862633
+      },
+      {
+        "physical_program_key": "783a1e3e404bb82a6d8b822124c180e3bbeb1adfe7559ef603d4ed0be5814ebd",
+        "memory_minus_instantaneous": 0.03428872812371875
+      },
+      {
+        "physical_program_key": "c57bc2b1cc407fbaea82f6615d3a6b655e0563f20ea28cf619200d4c926ec505",
+        "memory_minus_instantaneous": -0.018684628226532718
+      },
+      {
+        "physical_program_key": "d0b9f7b18627ab31ab9ad216dd817e334efd43ecad507169c5aaefce0309e2ff",
+        "memory_minus_instantaneous": -0.006936619523795429
+      },
+      {
+        "physical_program_key": "c8381e57e9a579689f5cd7fe5af75331c31e24b5d8c4fed57bacd7e360b44140",
+        "memory_minus_instantaneous": -0.10612374596619567
+      },
+      {
+        "physical_program_key": "3a5a79369b5c5b54ce34c159db5accbd080d724e565bb5d50592fd3b0939472c",
+        "memory_minus_instantaneous": -0.0687965824091803
+      },
+      {
+        "physical_program_key": "8e20c9209d0957e46188a3464a4516a665829111d18806651cb855bfd2c78643",
+        "memory_minus_instantaneous": 0.018955910587706182
+      },
+      {
+        "physical_program_key": "fa460fae05eed437d64d07bf9a940221bafbfd5d539634fef34513838303b704",
+        "memory_minus_instantaneous": 0.0699098807628733
+      },
+      {
+        "physical_program_key": "7212b902dc60a1a0de0e8ce0a409caef4d5d6a3666e461df1074fd6db208cbcb",
+        "memory_minus_instantaneous": 0.06598868840837468
+      },
+      {
+        "physical_program_key": "6db8b3c441ab43adee3b40f05fa675fa3f2bf7a63f6554b2b1a5589fcc166c8f",
+        "memory_minus_instantaneous": 0.06293357245117459
+      },
+      {
+        "physical_program_key": "c60595ebd6f4af78e5543abb3e45eb41b91b29bd3fec8282309aceb04ea570bc",
+        "memory_minus_instantaneous": 0.06773498656286447
+      },
+      {
+        "physical_program_key": "d09ab01df3c46bd2e8cb5b5f8baf5280625e144fbe52637de6cc9cb91f83a950",
+        "memory_minus_instantaneous": -0.517646328626149
+      },
+      {
+        "physical_program_key": "c2f912c5e835f32359217beed1e851d764f6f5b9cbc5517229a9ca2e83db04f6",
+        "memory_minus_instantaneous": -0.5433907897739665
+      },
+      {
+        "physical_program_key": "7a6eab08367d847e15353b1fe69cb9d1d0811403c5b5bfc657305098d9b0fe94",
+        "memory_minus_instantaneous": -0.5273588479171885
+      },
+      {
+        "physical_program_key": "31e6e03f58b5d9e6b75c0786d8a3c9438eb3e020b74ce9a6356d63e7a16d79de",
+        "memory_minus_instantaneous": -0.5302755352780277
+      },
+      {
+        "physical_program_key": "2541e336a1b2ab548b3b3dc65775569f864c3591281523369805686813a6366a",
+        "memory_minus_instantaneous": -0.023425688710226433
+      },
+      {
+        "physical_program_key": "41f63e16031321b8dfac14417ce8a2f6efa9dab556630c4e9c2d08fc9432d8f0",
+        "memory_minus_instantaneous": 0.006890495421469023
+      },
+      {
+        "physical_program_key": "d609432e38f6b60b1cdbd0ec9df0cc6825fb26141592ffed15c4cf6d8093ba5f",
+        "memory_minus_instantaneous": -0.014835807582837424
+      },
+      {
+        "physical_program_key": "23ec6973c167bb05d9f3dc3585f934f42a6847d5b7dd4d19b097b7abdaa93e00",
+        "memory_minus_instantaneous": 0.045216988322836826
+      },
+      {
+        "physical_program_key": "a469daddaa2308ddefd7b38bafdd6ce5b9787b5961d4880c3221169facfecb72",
+        "memory_minus_instantaneous": 0.031886467589902434
+      },
+      {
+        "physical_program_key": "df6ba5817a343c84ef587712a0e4926c189cfa446706843c5e79dd6299f3e4ea",
+        "memory_minus_instantaneous": -0.06025467766907644
+      },
+      {
+        "physical_program_key": "4fdb89d9fc38c309a365114cec5a3e1b0bd73adc69b7281e0924bd3631b842e4",
+        "memory_minus_instantaneous": 0.006931007362782626
+      },
+      {
+        "physical_program_key": "6c1b7f7224136e7beb746c242b6898b9d4b1ad92309c685c6dd2c89f0b51dabc",
+        "memory_minus_instantaneous": -0.07864811527244475
+      },
+      {
+        "physical_program_key": "254814aec05a706d7a2236ddc2cfbaa1aec164813311f28f5e20cf3763ee5f4e",
+        "memory_minus_instantaneous": 0.06693729632234469
+      },
+      {
+        "physical_program_key": "25d7b22bd070a5c21594530eaf6d791bcf567c9637c9b4c1d1700afe5fd9428b",
+        "memory_minus_instantaneous": 0.06575805361430787
+      },
+      {
+        "physical_program_key": "433484959faab04a74f89cc90fa7f15b6c1c3159ad5465242e65992cb1abc212",
+        "memory_minus_instantaneous": 0.06908188859697839
+      },
+      {
+        "physical_program_key": "0f69dadb00e1ee54cc6bd6be250178dbe3911e244d1faed342ab7bb7929a7a96",
+        "memory_minus_instantaneous": 0.07333565351415317
+      },
+      {
+        "physical_program_key": "fce6fd6caf6cbe339e12c6346ae6f51640f38439189ea687cc79eb3fbcea9d48",
+        "memory_minus_instantaneous": -0.5486545589804657
+      },
+      {
+        "physical_program_key": "e5462c645330d7d9434e6efdfa8925e48d83efb43a5c3c1fa5cf342c0a1338f3",
+        "memory_minus_instantaneous": -0.4947863223978237
+      },
+      {
+        "physical_program_key": "f24b8b676561095a77587a9de89475d73fad1db5ef61221fbffe91f07c0779e3",
+        "memory_minus_instantaneous": -0.5181522167080992
+      },
+      {
+        "physical_program_key": "a9a62c4171cd4023c290801e45a3b6ad47db8c9a76d51875e3d090e061e220bb",
+        "memory_minus_instantaneous": -0.5431200456289735
+      }
+    ],
+    "interpretation": "No independent memory-effect claim follows from the primary four-model winner alone.",
+    "F1_F2_correlation_all_scored_programs": 0.9994585952316974,
+    "status": "scored_on_heldout_programs",
+    "v5_scope": "Historical fixed-parameter F1/F2 calibration diagnostic only; does not compare the newly learned onset/tau family against a parameter-matched instantaneous family and never feeds acquisition."
+  },
+  "lagrange_seed2026_epsilon_mixture": {
+    "scope": "Separate F2-memory versus F1-instantaneous scalar-dose diagnostic; not part of acquisition or the four-model posterior",
+    "calibration": "Identical zero-intercept positive-slope NIG law and feature scale for both alternatives",
+    "n_unique_training_programs": 34,
+    "n_unique_eligible_heldout_programs": 48,
+    "excluded_training": {
+      "ineligible_or_nonfinite": 0,
+      "duplicate": 0,
+      "wrong_stage": 0
+    },
+    "excluded_heldout": {
+      "ineligible_or_nonfinite": 0,
+      "duplicate": 0,
+      "wrong_stage": 0
+    },
+    "excluded_training_overlap": 0,
+    "mean_log_predictive_density_memory_minus_instantaneous": -0.12028841392484498,
+    "model_checks": {
+      "memory_F2": {
+        "n": 48,
+        "mean_log_predictive_density": -2.2449315031119936,
+        "rmse_transformed_damage": 1.8703727103702947,
+        "predictive_interval_level": 0.9,
+        "predictive_interval_coverage": 0.4791666666666667,
+        "mean_predictive_probability_below_zero": 0.4097493489583333,
+        "interpretation": "Descriptive predictive checks, not proof that a model is physically true.",
+        "coefficient": {
+          "hypothesis": "memory",
+          "untruncated_location": [
+            3.6694957001531607
+          ],
+          "untruncated_covariance_factor": [
+            [
+              1.7991833633348657
+            ]
+          ],
+          "inverse_gamma_shape": 19.5,
+          "inverse_gamma_scale": 29.870038269111735,
+          "log_positive_slope_probability_untruncated": -0.016644389900908982,
+          "mean_intercept": 0.0,
+          "mean_positive_slope": 3.7424153270191245,
+          "positive_slope_95pct_interval": [
+            0.7076683776853523,
+            7.04019734941785
+          ]
+        }
+      },
+      "instantaneous_F1": {
+        "n": 48,
+        "mean_log_predictive_density": -2.1246430891871486,
+        "rmse_transformed_damage": 1.7137539479416135,
+        "predictive_interval_level": 0.9,
+        "predictive_interval_coverage": 0.4791666666666667,
+        "mean_predictive_probability_below_zero": 0.3861490885416667,
+        "interpretation": "Descriptive predictive checks, not proof that a model is physically true.",
+        "coefficient": {
+          "hypothesis": "memory",
+          "untruncated_location": [
+            3.54593620546913
+          ],
+          "untruncated_covariance_factor": [
+            [
+              1.118204271241787
+            ]
+          ],
+          "inverse_gamma_shape": 19.5,
+          "inverse_gamma_scale": 27.989811954605724,
+          "log_positive_slope_probability_untruncated": -0.0039729001352132205,
+          "mean_intercept": 0.0,
+          "mean_positive_slope": 3.561912132680368,
+          "positive_slope_95pct_interval": [
+            1.068670460945666,
+            6.110822490839649
+          ]
+        }
+      }
+    },
+    "paired_heldout_log_predictive_differences": [
+      {
+        "physical_program_key": "00834a3018adb358f5ae1023491c85b1270b5e228518cb0d9d562574493a5968",
+        "memory_minus_instantaneous": -0.030654731302572902
+      },
+      {
+        "physical_program_key": "ea8181763b7e8fdebc434e21866ada3bfec1b40fbce5399a42d63723b2e752c4",
+        "memory_minus_instantaneous": 0.0005134238094743893
+      },
+      {
+        "physical_program_key": "ffeabc1f3bab2e60eb01bf96a0f0b2ffbf92de9d126f70ba48245fb6007eea21",
+        "memory_minus_instantaneous": -0.0099788030948611
+      },
+      {
+        "physical_program_key": "2a028ad5197f072ed02578ca1652a40a50de22aa68e200305ac30671baac484e",
+        "memory_minus_instantaneous": -0.022977700800268286
+      },
+      {
+        "physical_program_key": "d6a9b0d744aee7e1ad6435ace970075f6ad9485c684247211e30959b77843d3f",
+        "memory_minus_instantaneous": -0.030758247102862235
+      },
+      {
+        "physical_program_key": "01717e7b7e17c457b448a0f2c980379f0b1296b71741f16cc63ea2256f1e6d16",
+        "memory_minus_instantaneous": -0.004349229477748295
+      },
+      {
+        "physical_program_key": "cd5711f5c43f4478210d9dbdf0bc86a0362f14a22734bc328b97fc30e8c9b5aa",
+        "memory_minus_instantaneous": -0.08100754370692309
+      },
+      {
+        "physical_program_key": "9d0fda983eabc476cf9982ed423d224d52191887294dd53c8d1fe0a236fb987b",
+        "memory_minus_instantaneous": -0.07375876304979867
+      },
+      {
+        "physical_program_key": "fc14a8e511570ba0e0fc863b7fc5d9fe443567a4aee8172dec4f16b185f04c46",
+        "memory_minus_instantaneous": 0.06200338673858363
+      },
+      {
+        "physical_program_key": "cf06beac4008ed8c439ae07f09b6ef2a2bdc7996474cff5d7c52dd3e3bf5533b",
+        "memory_minus_instantaneous": 0.06588956209056152
+      },
+      {
+        "physical_program_key": "18b8194329449de76cf9462aca55c2b311ce08539d520448cead5f0b765c2d0f",
+        "memory_minus_instantaneous": 0.06273178908027166
+      },
+      {
+        "physical_program_key": "94d9c3657a2b0cc6701f0de2a1a25f726ca51711f0c68511cc21dadae8ada8ff",
+        "memory_minus_instantaneous": 0.06620538964461087
+      },
+      {
+        "physical_program_key": "7d89921fb0794a1a18cde88ca23fefa0f42d1e37a219f6bc06067a12de2360f7",
+        "memory_minus_instantaneous": -0.5250627631536251
+      },
+      {
+        "physical_program_key": "0b8950d350e355b26ed3d7f8219174cb0b008eac8ceddbe75db3be7537fa5a9c",
+        "memory_minus_instantaneous": -0.5196689940584065
+      },
+      {
+        "physical_program_key": "f6e00ab33ab571968512774556bde986bf3f1190d1d3fb56358b0a7d8019368b",
+        "memory_minus_instantaneous": -0.4661457733723424
+      },
+      {
+        "physical_program_key": "92d6380b21edfd2d951125c182fea25a23052b1dfe03513abd17bf410ae411df",
+        "memory_minus_instantaneous": -0.5149477878797706
+      },
+      {
+        "physical_program_key": "6a026ff842127a1dfbbbdbc7cd36753f6742491d67a7569bd78ff55dc7d351f6",
+        "memory_minus_instantaneous": 0.002835103240804049
+      },
+      {
+        "physical_program_key": "ffb42e410942946a37084569eb7c54a55054e5cef7f245121a8dbff4ad129c01",
+        "memory_minus_instantaneous": -0.010774904328579638
+      },
+      {
+        "physical_program_key": "272f196949e6d13b21f1e1596cbe558110b4b74913de1e2d41e93cc5aa4ebf86",
+        "memory_minus_instantaneous": -0.022505670103603936
+      },
+      {
+        "physical_program_key": "99863a83c07199762d600e14bdea23876ce04cf691283921affd4a1250d1bac9",
+        "memory_minus_instantaneous": -0.0020995337963929384
+      },
+      {
+        "physical_program_key": "399384d219b165b6832148bf05cde7ad71e37cdb99e73d20cc2c8cdbd20e59ef",
+        "memory_minus_instantaneous": -0.053383486116179046
+      },
+      {
+        "physical_program_key": "cfb822a30a9ebd5b7d3f0deb6f0b332648a4f7f150add46fb3fad58214357ff2",
+        "memory_minus_instantaneous": -0.06519641174524748
+      },
+      {
+        "physical_program_key": "0d2a3d89465274da8867424dd6e0f373fc876f0065613bc7b6279d3f71a4418e",
+        "memory_minus_instantaneous": 0.01766809533068958
+      },
+      {
+        "physical_program_key": "7dfab60f04f03d9c90330a6bd96cf47ac207b04494a96b01e82800d4e3351036",
+        "memory_minus_instantaneous": -0.0747146826352525
+      },
+      {
+        "physical_program_key": "088fefb71ba0283df1e5ff76bfa6b1981ccbbe7f9a7566e81d6a58a52d15e338",
+        "memory_minus_instantaneous": 0.04873194643992429
+      },
+      {
+        "physical_program_key": "4e3ad3d624f7bed1f778d321fbad16becfcbaf2b93ebed5581ff9f2c7d94ed97",
+        "memory_minus_instantaneous": 0.06041085980319494
+      },
+      {
+        "physical_program_key": "4f2beb315b9fd94634c11f7f6f557b2647719a41629d489e2493e08e7f60f3fc",
+        "memory_minus_instantaneous": 0.05559615166490817
+      },
+      {
+        "physical_program_key": "543afbbb20987d4fa40cb1111589a1583ffe76846d40c60de9509cb428e37d10",
+        "memory_minus_instantaneous": 0.05576376654202031
+      },
+      {
+        "physical_program_key": "1d2fb9f2521b5129321e27fa346595eadc64f588731c297823b6e39518e8f9a6",
+        "memory_minus_instantaneous": -0.5247200220255113
+      },
+      {
+        "physical_program_key": "7bacab63b6eb4afc93be5c631006b4c8fad55b7a2c6b2c81bdd1b70302a1a389",
+        "memory_minus_instantaneous": -0.5128872033388614
+      },
+      {
+        "physical_program_key": "f1f08736ae6192e303ee578d722ed642f2c0480235899c0fcceda1b00eab1b91",
+        "memory_minus_instantaneous": -0.5245488197178858
+      },
+      {
+        "physical_program_key": "2d3bfbe2998767ebb37136c1da9b29a793fae6f7630c8957fac7e65550aaba2a",
+        "memory_minus_instantaneous": -0.4741387658361831
+      },
+      {
+        "physical_program_key": "9956e921afcedb001298f2bfc5cad4e568a2869078f5d9641f675ff6afa36726",
+        "memory_minus_instantaneous": -0.0088692134054007
+      },
+      {
+        "physical_program_key": "8462e72ffff76e6b8179bc14919ce8860bc3701266a66018c20455a32cbcf6de",
+        "memory_minus_instantaneous": -0.0029719655520938915
+      },
+      {
+        "physical_program_key": "d6813990ac381b6600cc4c5c0397dacb9ccaecd3602e0962951a2a01187abb09",
+        "memory_minus_instantaneous": 0.016243675007636016
+      },
+      {
+        "physical_program_key": "c7dde8203f79eec112ee41bf974d062bf21b1bbc627f5dc496e9c83746b078cf",
+        "memory_minus_instantaneous": 0.05114414029730652
+      },
+      {
+        "physical_program_key": "8108dbd52c9922d403ac632c36a0f60db7ac93538440afde5a137bfbcfdfc2b2",
+        "memory_minus_instantaneous": 0.010954830803781235
+      },
+      {
+        "physical_program_key": "44487951f9b5bcee4324df321a72707bfabb565703f05b880d5281518f608b10",
+        "memory_minus_instantaneous": -0.03223760141273058
+      },
+      {
+        "physical_program_key": "c48a50a51d697524e9f931f270f1dcff17da2488618dbcca28fa25b22dba555e",
+        "memory_minus_instantaneous": -0.08054235909656748
+      },
+      {
+        "physical_program_key": "a0a955d22b4d696cd6a11b189353ec34b1722d525e833c665ad1cf0218bf21a8",
+        "memory_minus_instantaneous": 0.007211539726176053
+      },
+      {
+        "physical_program_key": "a19b546c3831261529364829f4b6dd9533d0f1e82c27916439b0e31dd0eec778",
+        "memory_minus_instantaneous": 0.06539737109058974
+      },
+      {
+        "physical_program_key": "cc49e0bae639cb83ca6103af32c684f8f2619eeb7eff3c9a0b364b9cf25b7d42",
+        "memory_minus_instantaneous": 0.0655018011121693
+      },
+      {
+        "physical_program_key": "ce6dc0d18c97d2b40831e84b83affdfceb2f0c4a73f8baacb5f6118071900884",
+        "memory_minus_instantaneous": 0.0661018907731239
+      },
+      {
+        "physical_program_key": "1ac8f5ad8fe81d300cbbce63cb1d7ed610b7892dca3369f966533068236849bf",
+        "memory_minus_instantaneous": 0.06558951924393686
+      },
+      {
+        "physical_program_key": "942a8ced675c6349905cc9955443c4b2d42087acbcf5823986852cd8e1446127",
+        "memory_minus_instantaneous": -0.4610061516656676
+      },
+      {
+        "physical_program_key": "609bba7c1b26509feba643273217710e0a70664e20e3478720800f9415b4da7d",
+        "memory_minus_instantaneous": -0.4937917652351671
+      },
+      {
+        "physical_program_key": "466d52435f94bc09746a7704330bcf8c5fef41a8218658848040f53bcd140c34",
+        "memory_minus_instantaneous": -0.5212035615962296
+      },
+      {
+        "physical_program_key": "ad89a8104d87362ef61d508b9d35cf2d368e8c6f15464f726b605a14e3c7ad26",
+        "memory_minus_instantaneous": -0.4754356562255895
+      }
+    ],
+    "interpretation": "No independent memory-effect claim follows from the primary four-model winner alone.",
+    "F1_F2_correlation_all_scored_programs": 0.9995511663488684,
+    "status": "scored_on_heldout_programs",
+    "v5_scope": "Historical fixed-parameter F1/F2 calibration diagnostic only; does not compare the newly learned onset/tau family against a parameter-matched instantaneous family and never feeds acquisition."
+  },
+  "lagrange_seed42_epsilon_mixture": {
+    "scope": "Separate F2-memory versus F1-instantaneous scalar-dose diagnostic; not part of acquisition or the four-model posterior",
+    "calibration": "Identical zero-intercept positive-slope NIG law and feature scale for both alternatives",
+    "n_unique_training_programs": 33,
+    "n_unique_eligible_heldout_programs": 48,
+    "excluded_training": {
+      "ineligible_or_nonfinite": 0,
+      "duplicate": 0,
+      "wrong_stage": 0
+    },
+    "excluded_heldout": {
+      "ineligible_or_nonfinite": 0,
+      "duplicate": 0,
+      "wrong_stage": 0
+    },
+    "excluded_training_overlap": 0,
+    "mean_log_predictive_density_memory_minus_instantaneous": -0.11735547094202257,
+    "model_checks": {
+      "memory_F2": {
+        "n": 48,
+        "mean_log_predictive_density": -2.102406698927959,
+        "rmse_transformed_damage": 1.7724265042364427,
+        "predictive_interval_level": 0.9,
+        "predictive_interval_coverage": 0.5625,
+        "mean_predictive_probability_below_zero": 0.4083658854166667,
+        "interpretation": "Descriptive predictive checks, not proof that a model is physically true.",
+        "coefficient": {
+          "hypothesis": "memory",
+          "untruncated_location": [
+            4.069918181588662
+          ],
+          "untruncated_covariance_factor": [
+            [
+              1.7726525622539617
+            ]
+          ],
+          "inverse_gamma_shape": 19.0,
+          "inverse_gamma_scale": 31.7930551547592,
+          "log_positive_slope_probability_untruncated": -0.011739454385960675,
+          "mean_intercept": 0.0,
+          "mean_positive_slope": 4.126051918147787,
+          "positive_slope_95pct_interval": [
+            0.8913599494359135,
+            7.565860688127536
+          ]
+        }
+      },
+      "instantaneous_F1": {
+        "n": 48,
+        "mean_log_predictive_density": -1.9850512279859363,
+        "rmse_transformed_damage": 1.601728996245664,
+        "predictive_interval_level": 0.9,
+        "predictive_interval_coverage": 0.5,
+        "mean_predictive_probability_below_zero": 0.3843587239583333,
+        "interpretation": "Descriptive predictive checks, not proof that a model is physically true.",
+        "coefficient": {
+          "hypothesis": "memory",
+          "untruncated_location": [
+            3.975495976139641
+          ],
+          "untruncated_covariance_factor": [
+            [
+              1.0740051162693336
+            ]
+          ],
+          "inverse_gamma_shape": 19.0,
+          "inverse_gamma_scale": 29.10744409707341,
+          "log_positive_slope_probability_untruncated": -0.0018228207196310184,
+          "mean_intercept": 0.0,
+          "mean_positive_slope": 3.983584568325358,
+          "positive_slope_95pct_interval": [
+            1.4198748819357592,
+            6.573292775566619
+          ]
+        }
+      }
+    },
+    "paired_heldout_log_predictive_differences": [
+      {
+        "physical_program_key": "72cc83a2498784cf91a4ec59a293989296b698649992ade1449eb81665af3640",
+        "memory_minus_instantaneous": -0.030299372069876318
+      },
+      {
+        "physical_program_key": "e7022f9b3522762c0d2df06c6a889beba9c40fc997ffbdb0b8d884f2d51eedf7",
+        "memory_minus_instantaneous": -0.010121905086333038
+      },
+      {
+        "physical_program_key": "9e1e212b7fe5a9a4d08cd5ebc5f047a77e8e864b3a63700d327fc64b32505f7e",
+        "memory_minus_instantaneous": -0.02065109048235736
+      },
+      {
+        "physical_program_key": "8ba39575c497b5215078b476ad27690669475ac8a498bd3de6b0531711df0847",
+        "memory_minus_instantaneous": -0.023683684679602024
+      },
+      {
+        "physical_program_key": "d1afbadc2d231ecf6e2d6c9f741cb341e8423ec27d1aef812e0211e910cb9b9f",
+        "memory_minus_instantaneous": -0.055027721944314045
+      },
+      {
+        "physical_program_key": "e6b6b211d8114e7a43a0a41e5db1b23ae9e2d4ac718417a894dc0c915eb6b0c9",
+        "memory_minus_instantaneous": -0.0284581442104459
+      },
+      {
+        "physical_program_key": "8e1b74f90502b61a92b24f3d5d861b68370e2e694aa670ed929d65adb7ac915e",
+        "memory_minus_instantaneous": 0.00028872084310238577
+      },
+      {
+        "physical_program_key": "605be3367b712179932c73d473f40b516c9740f41785d4cd725eb855f71402fc",
+        "memory_minus_instantaneous": 0.006045609363597215
+      },
+      {
+        "physical_program_key": "59ccbff4ece8beeb1f12f7c49ed3eb0d2104b97e9d6f82c4d059072bfa97bf35",
+        "memory_minus_instantaneous": 0.06367933518789393
+      },
+      {
+        "physical_program_key": "eec8d259d167a49602d931f27101aec7d6c9d143557136c096c22d7177b7e5b9",
+        "memory_minus_instantaneous": 0.07541675327842023
+      },
+      {
+        "physical_program_key": "067fcfcad34edb69bc6a1e0a0c7d628c1293f5c9004d801e6de7e8847f6245db",
+        "memory_minus_instantaneous": 0.06096191144472973
+      },
+      {
+        "physical_program_key": "10f108a66c6ae191957daadc7dd8e731e151cb4f55ec8c11c8577c4d97ba3cdf",
+        "memory_minus_instantaneous": 0.056891881973379466
+      },
+      {
+        "physical_program_key": "052c325f1d297e126190e247d82a404682548a591f01321659ff501fe92cfd1d",
+        "memory_minus_instantaneous": -0.4471756068639423
+      },
+      {
+        "physical_program_key": "c0900c074f212a124b1045a46eab40f8f1e3961c42b6a8f40738b192a403b200",
+        "memory_minus_instantaneous": -0.45832805475938354
+      },
+      {
+        "physical_program_key": "9785e2bff5d816a35bbc32b564237c8f5a288749abe6ad0ef5fd5e31fe98680d",
+        "memory_minus_instantaneous": -0.5020783278481555
+      },
+      {
+        "physical_program_key": "870643967c7c359595105fd9ff414bf825958a095e3f21a162aa3e0ccddc75a6",
+        "memory_minus_instantaneous": -0.5146951147137762
+      },
+      {
+        "physical_program_key": "0d2530d32cb3f9f11c2f653a50373dd83366a986a6cf9ce02c942834dd0f869e",
+        "memory_minus_instantaneous": -0.017879886681850365
+      },
+      {
+        "physical_program_key": "7da35aa47062992f74bd5fedeefa398e3ab749249b8a5979bf58ac44f86237b3",
+        "memory_minus_instantaneous": 0.0024964573955579272
+      },
+      {
+        "physical_program_key": "7e3fbaf97cc505be4b68154ce2203e5cf5de91f83c3dd6e02087c04cf0ed4208",
+        "memory_minus_instantaneous": -0.04125432558097053
+      },
+      {
+        "physical_program_key": "2450a926b0d1dd7ce7833746863f49817e17cc91b7a412902c04cd45a14fd76c",
+        "memory_minus_instantaneous": -0.013154167620722301
+      },
+      {
+        "physical_program_key": "13436b5d9be511b6a85ed58076b6a7842335ef3060c9b214e8c4b3575ace67e5",
+        "memory_minus_instantaneous": 0.01913503130739791
+      },
+      {
+        "physical_program_key": "8dc9f9056da143145a735d11a2f7e16952f21d3146612f5ff65ef4d41dc7a2e9",
+        "memory_minus_instantaneous": 0.028046593961174704
+      },
+      {
+        "physical_program_key": "7394e97cd675f000181b5f7741debe3e86add0a7721faf71d1480c3605fb9d30",
+        "memory_minus_instantaneous": -0.08819691874486457
+      },
+      {
+        "physical_program_key": "086c29c9a531fe3ff9ab65e8c33ae2cab20bef5c7b5d7999089d8408e7c9a6ca",
+        "memory_minus_instantaneous": -0.028930625412553646
+      },
+      {
+        "physical_program_key": "6c9505f69e35609121428b5065a7dac98652cbd808bbe177f1d720d97ba3500c",
+        "memory_minus_instantaneous": 0.0814787810679829
+      },
+      {
+        "physical_program_key": "885625e0125c36939e4c1a941a610d0de5aada82327465aab45b6b90305b3692",
+        "memory_minus_instantaneous": 0.0748648384169619
+      },
+      {
+        "physical_program_key": "9d4df327778cbfd0806ff8f1448f91b883d233ce7e0c7951efb8856aa833ca3f",
+        "memory_minus_instantaneous": 0.06704505200570932
+      },
+      {
+        "physical_program_key": "941c338a4b18bb9c66a98966721d8f7db5f234ef5249d42a9492824ae2248f9f",
+        "memory_minus_instantaneous": 0.06956012927080923
+      },
+      {
+        "physical_program_key": "5fe3a3bbcfa3d92616e1ed20ec4640ae9063a17e64715114161d5fe5e3233d61",
+        "memory_minus_instantaneous": -0.4577912181205621
+      },
+      {
+        "physical_program_key": "4d3d6835ef6e3cff764f02f36ca07658d66239e1f806e01133569a0e899ff297",
+        "memory_minus_instantaneous": -0.5121427613356446
+      },
+      {
+        "physical_program_key": "355fdd4d3bdba6cc806798f082b5c17a4b1a88bc0da8eb2e005bbdc3714c9192",
+        "memory_minus_instantaneous": -0.5043281273682798
+      },
+      {
+        "physical_program_key": "3b91315fcb906f31f50b3014f34696ea1405801c9f029a6e17cfd9601424f227",
+        "memory_minus_instantaneous": -0.4231665954563246
+      },
+      {
+        "physical_program_key": "59dfc90bf46ebb24dc8420d305ff6899d056fb120955ab1a12669e87f2463b20",
+        "memory_minus_instantaneous": -0.03719043643341102
+      },
+      {
+        "physical_program_key": "948c9b1218e80efd2081ca63cfaface14e776282c62e3333f92d3e20b0928e9f",
+        "memory_minus_instantaneous": -0.011186195380820774
+      },
+      {
+        "physical_program_key": "53cb223b94077b000b6b66439abe4f53ac9fa0e52d29c7e235aac2a6a234662d",
+        "memory_minus_instantaneous": -0.0415640002105051
+      },
+      {
+        "physical_program_key": "400854ca7dab5f6224cfd951d1b0decef071aa747a6f7535660e33c6bce25b45",
+        "memory_minus_instantaneous": -0.022736499634086194
+      },
+      {
+        "physical_program_key": "922e2fd3805a131da59fe11788f6f63e3cd9f2d0d2c56cf4483183c41c0ec869",
+        "memory_minus_instantaneous": -0.07853400645685582
+      },
+      {
+        "physical_program_key": "84dae4713e88be25929dc3bb045306c2ac51038e5073f2f5ce0b235fe60ab70c",
+        "memory_minus_instantaneous": 0.026177850580325845
+      },
+      {
+        "physical_program_key": "0fea85903fa51b4b4cae8df655e1433a68969f9bf97c896db4a365ca7e377e18",
+        "memory_minus_instantaneous": -0.06283431918233084
+      },
+      {
+        "physical_program_key": "1ff7fba510dda3ebe5b0655ad7b5e433ed3c8bae95d668ddf341f057fcf684cd",
+        "memory_minus_instantaneous": -0.09710245882764745
+      },
+      {
+        "physical_program_key": "99ccae24fe04bb5d1f7ddd74af31caf1043641db65493c2b447565b2ed0bf896",
+        "memory_minus_instantaneous": 0.06749050167021808
+      },
+      {
+        "physical_program_key": "83bfcb7183a4bd5c164705ba59d17694954482d6ebd11e1964dbe906c8676e12",
+        "memory_minus_instantaneous": 0.05579323253824464
+      },
+      {
+        "physical_program_key": "c64e12adb5c9611de862c31da27324256bdbcb1fb613d84d4898eaf0ad25a4ce",
+        "memory_minus_instantaneous": 0.06828450151176702
+      },
+      {
+        "physical_program_key": "99c7f9dd744185c74c36053d344af98737bf3957e4ca66abc4abd80fe8e4c06c",
+        "memory_minus_instantaneous": 0.05225837987788129
+      },
+      {
+        "physical_program_key": "f2c1a72f1537d118ad86c6901e7fc21d5b2147aa152d7318b1b0d379440d8ccf",
+        "memory_minus_instantaneous": -0.4497896515302824
+      },
+      {
+        "physical_program_key": "0011a6908bd1aa5f47d9ed2f1870d37ca5b7dac0315d8668f91b377bb3bdb592",
+        "memory_minus_instantaneous": -0.5113043411659539
+      },
+      {
+        "physical_program_key": "f08ac1061eda3dcdb8f902a016ab8c1e5b2bcc8efc172c25e49d74c23240ff1a",
+        "memory_minus_instantaneous": -0.5155045341429791
+      },
+      {
+        "physical_program_key": "eefbd840914af670b2e3e2143b58c66fb96943618e2ca9729a1b45ccf785ca24",
+        "memory_minus_instantaneous": -0.5038680749674056
+      }
+    ],
+    "interpretation": "No independent memory-effect claim follows from the primary four-model winner alone.",
+    "F1_F2_correlation_all_scored_programs": 0.9993368581216556,
+    "status": "scored_on_heldout_programs",
+    "v5_scope": "Historical fixed-parameter F1/F2 calibration diagnostic only; does not compare the newly learned onset/tau family against a parameter-matched instantaneous family and never feeds acquisition."
+  },
+  "ramp_seed123_epsilon_mixture": {
+    "scope": "Separate F2-memory versus F1-instantaneous scalar-dose diagnostic; not part of acquisition or the four-model posterior",
+    "calibration": "Identical zero-intercept positive-slope NIG law and feature scale for both alternatives",
+    "n_unique_training_programs": 35,
+    "n_unique_eligible_heldout_programs": 48,
+    "excluded_training": {
+      "ineligible_or_nonfinite": 0,
+      "duplicate": 0,
+      "wrong_stage": 0
+    },
+    "excluded_heldout": {
+      "ineligible_or_nonfinite": 0,
+      "duplicate": 0,
+      "wrong_stage": 0
+    },
+    "excluded_training_overlap": 0,
+    "mean_log_predictive_density_memory_minus_instantaneous": -0.119746085297269,
+    "model_checks": {
+      "memory_F2": {
+        "n": 48,
+        "mean_log_predictive_density": -2.2153429779123037,
+        "rmse_transformed_damage": 1.8748823124205156,
+        "predictive_interval_level": 0.9,
+        "predictive_interval_coverage": 0.5,
+        "mean_predictive_probability_below_zero": 0.4139811197916667,
+        "interpretation": "Descriptive predictive checks, not proof that a model is physically true.",
+        "coefficient": {
+          "hypothesis": "memory",
+          "untruncated_location": [
+            3.660968737724485
+          ],
+          "untruncated_covariance_factor": [
+            [
+              1.7992274075482204
+            ]
+          ],
+          "inverse_gamma_shape": 20.0,
+          "inverse_gamma_scale": 32.78367759159099,
+          "log_positive_slope_probability_untruncated": -0.019804801423673003,
+          "mean_intercept": 0.0,
+          "mean_positive_slope": 3.7483362554568647,
+          "positive_slope_95pct_interval": [
+            0.6600588350317942,
+            7.1475685193624425
+          ]
+        }
+      },
+      "instantaneous_F1": {
+        "n": 48,
+        "mean_log_predictive_density": -2.0955968926150352,
+        "rmse_transformed_damage": 1.719245200853557,
+        "predictive_interval_level": 0.9,
+        "predictive_interval_coverage": 0.5,
+        "mean_predictive_probability_below_zero": 0.3882649739583333,
+        "interpretation": "Descriptive predictive checks, not proof that a model is physically true.",
+        "coefficient": {
+          "hypothesis": "memory",
+          "untruncated_location": [
+            3.5301938447103858
+          ],
+          "untruncated_covariance_factor": [
+            [
+              1.1190217070702433
+            ]
+          ],
+          "inverse_gamma_shape": 20.0,
+          "inverse_gamma_scale": 30.93986966915235,
+          "log_positive_slope_probability_untruncated": -0.005291841164209901,
+          "mean_intercept": 0.0,
+          "mean_positive_slope": 3.5515311476334825,
+          "positive_slope_95pct_interval": [
+            0.986438315360652,
+            6.19258469904457
+          ]
+        }
+      }
+    },
+    "paired_heldout_log_predictive_differences": [
+      {
+        "physical_program_key": "58b6204b3449808c68ab4c60af1695801f9f47e3b82ad72f4e7d70a9331b9d03",
+        "memory_minus_instantaneous": -0.007569330350955195
+      },
+      {
+        "physical_program_key": "53c919f1a01a53f5c8ae021c0af110e9b5fa3be502f021a33d0a70bf3e71a9f7",
+        "memory_minus_instantaneous": -0.009806944062748846
+      },
+      {
+        "physical_program_key": "10fcdd9160ef39ddb7e2350054f4a936d6c3d7dfa13aebb45e4fd917f560048c",
+        "memory_minus_instantaneous": -0.012774756927879327
+      },
+      {
+        "physical_program_key": "7ecc56c542af881574d359afd720fb1ca0aa44f0447944e7e139883e9154501c",
+        "memory_minus_instantaneous": -0.012054311354850356
+      },
+      {
+        "physical_program_key": "2037203fd9647a2fadb7340a7907cc6721d71ea3a8a462a9525aaacf3ea6ddf5",
+        "memory_minus_instantaneous": -0.018773607382682744
+      },
+      {
+        "physical_program_key": "4d651cb7dba7d1fe9f541071d54320da4fd4beeb657fa0fc7bdcdcb4fcb0167f",
+        "memory_minus_instantaneous": -0.11981939467450697
+      },
+      {
+        "physical_program_key": "41d03b2c4ee33874a3cda0226c413fe3a7353b55539cd36b620eb8085ac9473e",
+        "memory_minus_instantaneous": -0.0692899288612896
+      },
+      {
+        "physical_program_key": "b57ef8a3daa7ec6c36c5f571192b8b9bbc3e35c35502d8340591c0f4d03d2e63",
+        "memory_minus_instantaneous": -0.06274433569299154
+      },
+      {
+        "physical_program_key": "dc8d9dcdefbe86831d1966af175ffdb123ccf1c0494c687bf586a38a4e931b07",
+        "memory_minus_instantaneous": 0.04339848444775107
+      },
+      {
+        "physical_program_key": "77b3c1c3ba865e71c5150b40aadb4129716d4b6e463eda2c886c43dbc4153382",
+        "memory_minus_instantaneous": 0.05270980608829623
+      },
+      {
+        "physical_program_key": "8d723674f7e09663b2961d989e270d0a5ebcc9d31b3d8e89b615a07d5b63c87a",
+        "memory_minus_instantaneous": 0.04087865834925308
+      },
+      {
+        "physical_program_key": "d8f03771b529ddbdf261065b59e17a9cdf6724eb0d291f61a20c4913e1e1b602",
+        "memory_minus_instantaneous": 0.051596748189525865
+      },
+      {
+        "physical_program_key": "94dd96f410689c8b007ea72de2da8f74494448ac235f3c9c3e3e94a29500bd61",
+        "memory_minus_instantaneous": -0.4890497950924011
+      },
+      {
+        "physical_program_key": "d2365d1caad8c21aeb6e63397fca309c78f093a4ec1c3e678845cf4dee126f72",
+        "memory_minus_instantaneous": -0.48726434533872753
+      },
+      {
+        "physical_program_key": "84b34e6a099c62d8709b5fecae33388c0104d30f2b6ffe679e8178b3173c2c57",
+        "memory_minus_instantaneous": -0.4941751972269628
+      },
+      {
+        "physical_program_key": "fe9ef1a1265fad7a532192a75a593be5282f4a96b9c2db407fafa7ceab367121",
+        "memory_minus_instantaneous": -0.4405232012201259
+      },
+      {
+        "physical_program_key": "c67622fb66281d4ed243dc168d095c747fcc5b0c339df64e50508004661e6804",
+        "memory_minus_instantaneous": -0.01598021451874243
+      },
+      {
+        "physical_program_key": "74db7a7df246392c5a60636705d525f73e3a72a2daef2c80fd37bdaf7da8fdcb",
+        "memory_minus_instantaneous": 0.009667329218786103
+      },
+      {
+        "physical_program_key": "783a1e3e404bb82a6d8b822124c180e3bbeb1adfe7559ef603d4ed0be5814ebd",
+        "memory_minus_instantaneous": 0.02318089681081803
+      },
+      {
+        "physical_program_key": "c57bc2b1cc407fbaea82f6615d3a6b655e0563f20ea28cf619200d4c926ec505",
+        "memory_minus_instantaneous": -0.01746722611816187
+      },
+      {
+        "physical_program_key": "d0b9f7b18627ab31ab9ad216dd817e334efd43ecad507169c5aaefce0309e2ff",
+        "memory_minus_instantaneous": -0.016912415664650737
+      },
+      {
+        "physical_program_key": "c8381e57e9a579689f5cd7fe5af75331c31e24b5d8c4fed57bacd7e360b44140",
+        "memory_minus_instantaneous": -0.10622317002203463
+      },
+      {
+        "physical_program_key": "3a5a79369b5c5b54ce34c159db5accbd080d724e565bb5d50592fd3b0939472c",
+        "memory_minus_instantaneous": -0.0728105225326634
+      },
+      {
+        "physical_program_key": "8e20c9209d0957e46188a3464a4516a665829111d18806651cb855bfd2c78643",
+        "memory_minus_instantaneous": 0.005833526452589499
+      },
+      {
+        "physical_program_key": "fa460fae05eed437d64d07bf9a940221bafbfd5d539634fef34513838303b704",
+        "memory_minus_instantaneous": 0.050823047036701485
+      },
+      {
+        "physical_program_key": "7212b902dc60a1a0de0e8ce0a409caef4d5d6a3666e461df1074fd6db208cbcb",
+        "memory_minus_instantaneous": 0.04776895920974766
+      },
+      {
+        "physical_program_key": "6db8b3c441ab43adee3b40f05fa675fa3f2bf7a63f6554b2b1a5589fcc166c8f",
+        "memory_minus_instantaneous": 0.045390555202077465
+      },
+      {
+        "physical_program_key": "c60595ebd6f4af78e5543abb3e45eb41b91b29bd3fec8282309aceb04ea570bc",
+        "memory_minus_instantaneous": 0.04912928844079012
+      },
+      {
+        "physical_program_key": "d09ab01df3c46bd2e8cb5b5f8baf5280625e144fbe52637de6cc9cb91f83a950",
+        "memory_minus_instantaneous": -0.4610347203768097
+      },
+      {
+        "physical_program_key": "c2f912c5e835f32359217beed1e851d764f6f5b9cbc5517229a9ca2e83db04f6",
+        "memory_minus_instantaneous": -0.4886552541184197
+      },
+      {
+        "physical_program_key": "7a6eab08367d847e15353b1fe69cb9d1d0811403c5b5bfc657305098d9b0fe94",
+        "memory_minus_instantaneous": -0.47119771653109943
+      },
+      {
+        "physical_program_key": "31e6e03f58b5d9e6b75c0786d8a3c9438eb3e020b74ce9a6356d63e7a16d79de",
+        "memory_minus_instantaneous": -0.4747846413871457
+      },
+      {
+        "physical_program_key": "2541e336a1b2ab548b3b3dc65775569f864c3591281523369805686813a6366a",
+        "memory_minus_instantaneous": -0.021078671007535466
+      },
+      {
+        "physical_program_key": "41f63e16031321b8dfac14417ce8a2f6efa9dab556630c4e9c2d08fc9432d8f0",
+        "memory_minus_instantaneous": 0.0020891485207705784
+      },
+      {
+        "physical_program_key": "d609432e38f6b60b1cdbd0ec9df0cc6825fb26141592ffed15c4cf6d8093ba5f",
+        "memory_minus_instantaneous": -0.014532253293760844
+      },
+      {
+        "physical_program_key": "23ec6973c167bb05d9f3dc3585f934f42a6847d5b7dd4d19b097b7abdaa93e00",
+        "memory_minus_instantaneous": 0.03163488075559595
+      },
+      {
+        "physical_program_key": "a469daddaa2308ddefd7b38bafdd6ce5b9787b5961d4880c3221169facfecb72",
+        "memory_minus_instantaneous": 0.018226477935384455
+      },
+      {
+        "physical_program_key": "df6ba5817a343c84ef587712a0e4926c189cfa446706843c5e79dd6299f3e4ea",
+        "memory_minus_instantaneous": -0.0653725683816
+      },
+      {
+        "physical_program_key": "4fdb89d9fc38c309a365114cec5a3e1b0bd73adc69b7281e0924bd3631b842e4",
+        "memory_minus_instantaneous": -0.004933420874751349
+      },
+      {
+        "physical_program_key": "6c1b7f7224136e7beb746c242b6898b9d4b1ad92309c685c6dd2c89f0b51dabc",
+        "memory_minus_instantaneous": -0.0812861722990732
+      },
+      {
+        "physical_program_key": "254814aec05a706d7a2236ddc2cfbaa1aec164813311f28f5e20cf3763ee5f4e",
+        "memory_minus_instantaneous": 0.04850782896078121
+      },
+      {
+        "physical_program_key": "25d7b22bd070a5c21594530eaf6d791bcf567c9637c9b4c1d1700afe5fd9428b",
+        "memory_minus_instantaneous": 0.047589345199825495
+      },
+      {
+        "physical_program_key": "433484959faab04a74f89cc90fa7f15b6c1c3159ad5465242e65992cb1abc212",
+        "memory_minus_instantaneous": 0.05017891348270531
+      },
+      {
+        "physical_program_key": "0f69dadb00e1ee54cc6bd6be250178dbe3911e244d1faed342ab7bb7929a7a96",
+        "memory_minus_instantaneous": 0.05313221229133003
+      },
+      {
+        "physical_program_key": "fce6fd6caf6cbe339e12c6346ae6f51640f38439189ea687cc79eb3fbcea9d48",
+        "memory_minus_instantaneous": -0.4938911904293819
+      },
+      {
+        "physical_program_key": "e5462c645330d7d9434e6efdfa8925e48d83efb43a5c3c1fa5cf342c0a1338f3",
+        "memory_minus_instantaneous": -0.4392597039681685
+      },
+      {
+        "physical_program_key": "f24b8b676561095a77587a9de89475d73fad1db5ef61221fbffe91f07c0779e3",
+        "memory_minus_instantaneous": -0.46222527573693717
+      },
+      {
+        "physical_program_key": "a9a62c4171cd4023c290801e45a3b6ad47db8c9a76d51875e3d090e061e220bb",
+        "memory_minus_instantaneous": -0.488057915414583
+      }
+    ],
+    "interpretation": "No independent memory-effect claim follows from the primary four-model winner alone.",
+    "F1_F2_correlation_all_scored_programs": 0.9994683026995773,
+    "status": "scored_on_heldout_programs",
+    "v5_scope": "Historical fixed-parameter F1/F2 calibration diagnostic only; does not compare the newly learned onset/tau family against a parameter-matched instantaneous family and never feeds acquisition."
+  },
+  "ramp_seed2026_epsilon_mixture": {
+    "scope": "Separate F2-memory versus F1-instantaneous scalar-dose diagnostic; not part of acquisition or the four-model posterior",
+    "calibration": "Identical zero-intercept positive-slope NIG law and feature scale for both alternatives",
+    "n_unique_training_programs": 35,
+    "n_unique_eligible_heldout_programs": 48,
+    "excluded_training": {
+      "ineligible_or_nonfinite": 0,
+      "duplicate": 0,
+      "wrong_stage": 0
+    },
+    "excluded_heldout": {
+      "ineligible_or_nonfinite": 0,
+      "duplicate": 0,
+      "wrong_stage": 0
+    },
+    "excluded_training_overlap": 0,
+    "mean_log_predictive_density_memory_minus_instantaneous": -0.1290009914073477,
+    "model_checks": {
+      "memory_F2": {
+        "n": 48,
+        "mean_log_predictive_density": -2.3437088158055728,
+        "rmse_transformed_damage": 1.87457561281036,
+        "predictive_interval_level": 0.9,
+        "predictive_interval_coverage": 0.4791666666666667,
+        "mean_predictive_probability_below_zero": 0.40576171875,
+        "interpretation": "Descriptive predictive checks, not proof that a model is physically true.",
+        "coefficient": {
+          "hypothesis": "memory",
+          "untruncated_location": [
+            3.652623333030393
+          ],
+          "untruncated_covariance_factor": [
+            [
+              1.7992305542969318
+            ]
+          ],
+          "inverse_gamma_shape": 20.0,
+          "inverse_gamma_scale": 26.28147983402042,
+          "log_positive_slope_probability_untruncated": -0.011266665293212895,
+          "mean_intercept": 0.0,
+          "mean_positive_slope": 3.7008544928402407,
+          "positive_slope_95pct_interval": [
+            0.809416533491305,
+            6.768312321871816
+          ]
+        }
+      },
+      "instantaneous_F1": {
+        "n": 48,
+        "mean_log_predictive_density": -2.214707824398225,
+        "rmse_transformed_damage": 1.7247248279618832,
+        "predictive_interval_level": 0.9,
+        "predictive_interval_coverage": 0.4791666666666667,
+        "mean_predictive_probability_below_zero": 0.3843587239583333,
+        "interpretation": "Descriptive predictive checks, not proof that a model is physically true.",
+        "coefficient": {
+          "hypothesis": "memory",
+          "untruncated_location": [
+            3.4582989203815906
+          ],
+          "untruncated_covariance_factor": [
+            [
+              1.1194176707850816
+            ]
+          ],
+          "inverse_gamma_shape": 20.0,
+          "inverse_gamma_scale": 24.647092661329026,
+          "log_positive_slope_probability_untruncated": -0.002687583793054838,
+          "mean_intercept": 0.0,
+          "mean_positive_slope": 3.4687430481417922,
+          "positive_slope_95pct_interval": [
+            1.1389597775611984,
+            5.833572341455361
+          ]
+        }
+      }
+    },
+    "paired_heldout_log_predictive_differences": [
+      {
+        "physical_program_key": "00834a3018adb358f5ae1023491c85b1270b5e228518cb0d9d562574493a5968",
+        "memory_minus_instantaneous": -0.030254966068560707
+      },
+      {
+        "physical_program_key": "ea8181763b7e8fdebc434e21866ada3bfec1b40fbce5399a42d63723b2e752c4",
+        "memory_minus_instantaneous": 0.005631845304229666
+      },
+      {
+        "physical_program_key": "ffeabc1f3bab2e60eb01bf96a0f0b2ffbf92de9d126f70ba48245fb6007eea21",
+        "memory_minus_instantaneous": -0.006422271706337135
+      },
+      {
+        "physical_program_key": "2a028ad5197f072ed02578ca1652a40a50de22aa68e200305ac30671baac484e",
+        "memory_minus_instantaneous": -0.021393576359034272
+      },
+      {
+        "physical_program_key": "d6a9b0d744aee7e1ad6435ace970075f6ad9485c684247211e30959b77843d3f",
+        "memory_minus_instantaneous": -0.028277131426944102
+      },
+      {
+        "physical_program_key": "01717e7b7e17c457b448a0f2c980379f0b1296b71741f16cc63ea2256f1e6d16",
+        "memory_minus_instantaneous": 0.001419557276324479
+      },
+      {
+        "physical_program_key": "cd5711f5c43f4478210d9dbdf0bc86a0362f14a22734bc328b97fc30e8c9b5aa",
+        "memory_minus_instantaneous": -0.08430699978261602
+      },
+      {
+        "physical_program_key": "9d0fda983eabc476cf9982ed423d224d52191887294dd53c8d1fe0a236fb987b",
+        "memory_minus_instantaneous": -0.07643823787887793
+      },
+      {
+        "physical_program_key": "fc14a8e511570ba0e0fc863b7fc5d9fe443567a4aee8172dec4f16b185f04c46",
+        "memory_minus_instantaneous": 0.07573722546232009
+      },
+      {
+        "physical_program_key": "cf06beac4008ed8c439ae07f09b6ef2a2bdc7996474cff5d7c52dd3e3bf5533b",
+        "memory_minus_instantaneous": 0.0801671476251653
+      },
+      {
+        "physical_program_key": "18b8194329449de76cf9462aca55c2b311ce08539d520448cead5f0b765c2d0f",
+        "memory_minus_instantaneous": 0.07666995255287956
+      },
+      {
+        "physical_program_key": "94d9c3657a2b0cc6701f0de2a1a25f726ca51711f0c68511cc21dadae8ada8ff",
+        "memory_minus_instantaneous": 0.08049850705749373
+      },
+      {
+        "physical_program_key": "7d89921fb0794a1a18cde88ca23fefa0f42d1e37a219f6bc06067a12de2360f7",
+        "memory_minus_instantaneous": -0.5794019689060843
+      },
+      {
+        "physical_program_key": "0b8950d350e355b26ed3d7f8219174cb0b008eac8ceddbe75db3be7537fa5a9c",
+        "memory_minus_instantaneous": -0.5743586230425297
+      },
+      {
+        "physical_program_key": "f6e00ab33ab571968512774556bde986bf3f1190d1d3fb56358b0a7d8019368b",
+        "memory_minus_instantaneous": -0.5199356343481181
+      },
+      {
+        "physical_program_key": "92d6380b21edfd2d951125c182fea25a23052b1dfe03513abd17bf410ae411df",
+        "memory_minus_instantaneous": -0.5695598782374516
+      },
+      {
+        "physical_program_key": "6a026ff842127a1dfbbbdbc7cd36753f6742491d67a7569bd78ff55dc7d351f6",
+        "memory_minus_instantaneous": 0.008295500410355094
+      },
+      {
+        "physical_program_key": "ffb42e410942946a37084569eb7c54a55054e5cef7f245121a8dbff4ad129c01",
+        "memory_minus_instantaneous": -0.007337980593509208
+      },
+      {
+        "physical_program_key": "272f196949e6d13b21f1e1596cbe558110b4b74913de1e2d41e93cc5aa4ebf86",
+        "memory_minus_instantaneous": -0.020849196420809957
+      },
+      {
+        "physical_program_key": "99863a83c07199762d600e14bdea23876ce04cf691283921affd4a1250d1bac9",
+        "memory_minus_instantaneous": 0.0026324339529020246
+      },
+      {
+        "physical_program_key": "399384d219b165b6832148bf05cde7ad71e37cdb99e73d20cc2c8cdbd20e59ef",
+        "memory_minus_instantaneous": -0.05345768674250406
+      },
+      {
+        "physical_program_key": "cfb822a30a9ebd5b7d3f0deb6f0b332648a4f7f150add46fb3fad58214357ff2",
+        "memory_minus_instantaneous": -0.06678740115196469
+      },
+      {
+        "physical_program_key": "0d2a3d89465274da8867424dd6e0f373fc876f0065613bc7b6279d3f71a4418e",
+        "memory_minus_instantaneous": 0.026019288775684934
+      },
+      {
+        "physical_program_key": "7dfab60f04f03d9c90330a6bd96cf47ac207b04494a96b01e82800d4e3351036",
+        "memory_minus_instantaneous": -0.0775294508778428
+      },
+      {
+        "physical_program_key": "088fefb71ba0283df1e5ff76bfa6b1981ccbbe7f9a7566e81d6a58a52d15e338",
+        "memory_minus_instantaneous": 0.060683747628529794
+      },
+      {
+        "physical_program_key": "4e3ad3d624f7bed1f778d321fbad16becfcbaf2b93ebed5581ff9f2c7d94ed97",
+        "memory_minus_instantaneous": 0.07393371135541482
+      },
+      {
+        "physical_program_key": "4f2beb315b9fd94634c11f7f6f557b2647719a41629d489e2493e08e7f60f3fc",
+        "memory_minus_instantaneous": 0.0684749464938137
+      },
+      {
+        "physical_program_key": "543afbbb20987d4fa40cb1111589a1583ffe76846d40c60de9509cb428e37d10",
+        "memory_minus_instantaneous": 0.06866505522717725
+      },
+      {
+        "physical_program_key": "1d2fb9f2521b5129321e27fa346595eadc64f588731c297823b6e39518e8f9a6",
+        "memory_minus_instantaneous": -0.5800415541371888
+      },
+      {
+        "physical_program_key": "7bacab63b6eb4afc93be5c631006b4c8fad55b7a2c6b2c81bdd1b70302a1a389",
+        "memory_minus_instantaneous": -0.5686425714142957
+      },
+      {
+        "physical_program_key": "f1f08736ae6192e303ee578d722ed642f2c0480235899c0fcceda1b00eab1b91",
+        "memory_minus_instantaneous": -0.5801048836961911
+      },
+      {
+        "physical_program_key": "2d3bfbe2998767ebb37136c1da9b29a793fae6f7630c8957fac7e65550aaba2a",
+        "memory_minus_instantaneous": -0.5283111402892959
+      },
+      {
+        "physical_program_key": "9956e921afcedb001298f2bfc5cad4e568a2869078f5d9641f675ff6afa36726",
+        "memory_minus_instantaneous": -0.0051462340224270875
+      },
+      {
+        "physical_program_key": "8462e72ffff76e6b8179bc14919ce8860bc3701266a66018c20455a32cbcf6de",
+        "memory_minus_instantaneous": 0.0016305991300611389
+      },
+      {
+        "physical_program_key": "d6813990ac381b6600cc4c5c0397dacb9ccaecd3602e0962951a2a01187abb09",
+        "memory_minus_instantaneous": 0.023653403661595185
+      },
+      {
+        "physical_program_key": "c7dde8203f79eec112ee41bf974d062bf21b1bbc627f5dc496e9c83746b078cf",
+        "memory_minus_instantaneous": 0.06342299748476332
+      },
+      {
+        "physical_program_key": "8108dbd52c9922d403ac632c36a0f60db7ac93538440afde5a137bfbcfdfc2b2",
+        "memory_minus_instantaneous": 0.018607754548572775
+      },
+      {
+        "physical_program_key": "44487951f9b5bcee4324df321a72707bfabb565703f05b880d5281518f608b10",
+        "memory_minus_instantaneous": -0.02964861163795085
+      },
+      {
+        "physical_program_key": "c48a50a51d697524e9f931f270f1dcff17da2488618dbcca28fa25b22dba555e",
+        "memory_minus_instantaneous": -0.08377741872222932
+      },
+      {
+        "physical_program_key": "a0a955d22b4d696cd6a11b189353ec34b1722d525e833c665ad1cf0218bf21a8",
+        "memory_minus_instantaneous": 0.014347860111243005
+      },
+      {
+        "physical_program_key": "a19b546c3831261529364829f4b6dd9533d0f1e82c27916439b0e31dd0eec778",
+        "memory_minus_instantaneous": 0.07958138954317917
+      },
+      {
+        "physical_program_key": "cc49e0bae639cb83ca6103af32c684f8f2619eeb7eff3c9a0b364b9cf25b7d42",
+        "memory_minus_instantaneous": 0.0797995564572287
+      },
+      {
+        "physical_program_key": "ce6dc0d18c97d2b40831e84b83affdfceb2f0c4a73f8baacb5f6118071900884",
+        "memory_minus_instantaneous": 0.08043071099815657
+      },
+      {
+        "physical_program_key": "1ac8f5ad8fe81d300cbbce63cb1d7ed610b7892dca3369f966533068236849bf",
+        "memory_minus_instantaneous": 0.07981508146522387
+      },
+      {
+        "physical_program_key": "942a8ced675c6349905cc9955443c4b2d42087acbcf5823986852cd8e1446127",
+        "memory_minus_instantaneous": -0.5147448627250599
+      },
+      {
+        "physical_program_key": "609bba7c1b26509feba643273217710e0a70664e20e3478720800f9415b4da7d",
+        "memory_minus_instantaneous": -0.5495007375654728
+      },
+      {
+        "physical_program_key": "466d52435f94bc09746a7704330bcf8c5fef41a8218658848040f53bcd140c34",
+        "memory_minus_instantaneous": -0.5762947459732144
+      },
+      {
+        "physical_program_key": "ad89a8104d87362ef61d508b9d35cf2d368e8c6f15464f726b605a14e3c7ad26",
+        "memory_minus_instantaneous": -0.5296420963484938
+      }
+    ],
+    "interpretation": "No independent memory-effect claim follows from the primary four-model winner alone.",
+    "F1_F2_correlation_all_scored_programs": 0.9995749534014319,
+    "status": "scored_on_heldout_programs",
+    "v5_scope": "Historical fixed-parameter F1/F2 calibration diagnostic only; does not compare the newly learned onset/tau family against a parameter-matched instantaneous family and never feeds acquisition."
+  },
+  "ramp_seed42_epsilon_mixture": {
+    "scope": "Separate F2-memory versus F1-instantaneous scalar-dose diagnostic; not part of acquisition or the four-model posterior",
+    "calibration": "Identical zero-intercept positive-slope NIG law and feature scale for both alternatives",
+    "n_unique_training_programs": 36,
+    "n_unique_eligible_heldout_programs": 48,
+    "excluded_training": {
+      "ineligible_or_nonfinite": 0,
+      "duplicate": 0,
+      "wrong_stage": 0
+    },
+    "excluded_heldout": {
+      "ineligible_or_nonfinite": 0,
+      "duplicate": 0,
+      "wrong_stage": 0
+    },
+    "excluded_training_overlap": 0,
+    "mean_log_predictive_density_memory_minus_instantaneous": -0.12811003078448316,
+    "model_checks": {
+      "memory_F2": {
+        "n": 48,
+        "mean_log_predictive_density": -2.172922648523389,
+        "rmse_transformed_damage": 1.774901357007639,
+        "predictive_interval_level": 0.9,
+        "predictive_interval_coverage": 0.5,
+        "mean_predictive_probability_below_zero": 0.40478515625,
+        "interpretation": "Descriptive predictive checks, not proof that a model is physically true.",
+        "coefficient": {
+          "hypothesis": "memory",
+          "untruncated_location": [
+            4.066408299101142
+          ],
+          "untruncated_covariance_factor": [
+            [
+              1.7726544011333811
+            ]
+          ],
+          "inverse_gamma_shape": 20.5,
+          "inverse_gamma_scale": 29.2770919910296,
+          "log_positive_slope_probability_untruncated": -0.007226836874536186,
+          "mean_intercept": 0.0,
+          "mean_positive_slope": 4.100280274474887,
+          "positive_slope_95pct_interval": [
+            1.0380962075330071,
+            7.285020941678546
+          ]
+        }
+      },
+      "instantaneous_F1": {
+        "n": 48,
+        "mean_log_predictive_density": -2.0448126177389057,
+        "rmse_transformed_damage": 1.6045691214151043,
+        "predictive_interval_level": 0.9,
+        "predictive_interval_coverage": 0.5,
+        "mean_predictive_probability_below_zero": 0.3821614583333333,
+        "interpretation": "Descriptive predictive checks, not proof that a model is physically true.",
+        "coefficient": {
+          "hypothesis": "memory",
+          "untruncated_location": [
+            3.9522898115547225
+          ],
+          "untruncated_covariance_factor": [
+            [
+              1.073959959814801
+            ]
+          ],
+          "inverse_gamma_shape": 20.5,
+          "inverse_gamma_scale": 26.668763629158345,
+          "log_positive_slope_probability_untruncated": -0.0008876975080255618,
+          "mean_intercept": 0.0,
+          "mean_positive_slope": 3.9561579841985517,
+          "positive_slope_95pct_interval": [
+            1.5838031529429206,
+            6.3398778357801735
+          ]
+        }
+      }
+    },
+    "paired_heldout_log_predictive_differences": [
+      {
+        "physical_program_key": "72cc83a2498784cf91a4ec59a293989296b698649992ade1449eb81665af3640",
+        "memory_minus_instantaneous": -0.029823416864491303
+      },
+      {
+        "physical_program_key": "e7022f9b3522762c0d2df06c6a889beba9c40fc997ffbdb0b8d884f2d51eedf7",
+        "memory_minus_instantaneous": -0.004753752971038194
+      },
+      {
+        "physical_program_key": "9e1e212b7fe5a9a4d08cd5ebc5f047a77e8e864b3a63700d327fc64b32505f7e",
+        "memory_minus_instantaneous": -0.01782944237374351
+      },
+      {
+        "physical_program_key": "8ba39575c497b5215078b476ad27690669475ac8a498bd3de6b0531711df0847",
+        "memory_minus_instantaneous": -0.021598059847103723
+      },
+      {
+        "physical_program_key": "d1afbadc2d231ecf6e2d6c9f741cb341e8423ec27d1aef812e0211e910cb9b9f",
+        "memory_minus_instantaneous": -0.0507371619632333
+      },
+      {
+        "physical_program_key": "e6b6b211d8114e7a43a0a41e5db1b23ae9e2d4ac718417a894dc0c915eb6b0c9",
+        "memory_minus_instantaneous": -0.020131838738018715
+      },
+      {
+        "physical_program_key": "8e1b74f90502b61a92b24f3d5d861b68370e2e694aa670ed929d65adb7ac915e",
+        "memory_minus_instantaneous": 0.01333649642359358
+      },
+      {
+        "physical_program_key": "605be3367b712179932c73d473f40b516c9740f41785d4cd725eb855f71402fc",
+        "memory_minus_instantaneous": 0.020279091310363206
+      },
+      {
+        "physical_program_key": "59ccbff4ece8beeb1f12f7c49ed3eb0d2104b97e9d6f82c4d059072bfa97bf35",
+        "memory_minus_instantaneous": 0.08650682339376337
+      },
+      {
+        "physical_program_key": "eec8d259d167a49602d931f27101aec7d6c9d143557136c096c22d7177b7e5b9",
+        "memory_minus_instantaneous": 0.10095838494893705
+      },
+      {
+        "physical_program_key": "067fcfcad34edb69bc6a1e0a0c7d628c1293f5c9004d801e6de7e8847f6245db",
+        "memory_minus_instantaneous": 0.08315858424151745
+      },
+      {
+        "physical_program_key": "10f108a66c6ae191957daadc7dd8e731e151cb4f55ec8c11c8577c4d97ba3cdf",
+        "memory_minus_instantaneous": 0.0781420302204503
+      },
+      {
+        "physical_program_key": "052c325f1d297e126190e247d82a404682548a591f01321659ff501fe92cfd1d",
+        "memory_minus_instantaneous": -0.5211790886503371
+      },
+      {
+        "physical_program_key": "c0900c074f212a124b1045a46eab40f8f1e3961c42b6a8f40738b192a403b200",
+        "memory_minus_instantaneous": -0.534072863946647
+      },
+      {
+        "physical_program_key": "9785e2bff5d816a35bbc32b564237c8f5a288749abe6ad0ef5fd5e31fe98680d",
+        "memory_minus_instantaneous": -0.5807826804175316
+      },
+      {
+        "physical_program_key": "870643967c7c359595105fd9ff414bf825958a095e3f21a162aa3e0ccddc75a6",
+        "memory_minus_instantaneous": -0.5941922447358134
+      },
+      {
+        "physical_program_key": "0d2530d32cb3f9f11c2f653a50373dd83366a986a6cf9ce02c942834dd0f869e",
+        "memory_minus_instantaneous": -0.014386666875974008
+      },
+      {
+        "physical_program_key": "7da35aa47062992f74bd5fedeefa398e3ab749249b8a5979bf58ac44f86237b3",
+        "memory_minus_instantaneous": 0.01089805135434374
+      },
+      {
+        "physical_program_key": "7e3fbaf97cc505be4b68154ce2203e5cf5de91f83c3dd6e02087c04cf0ed4208",
+        "memory_minus_instantaneous": -0.0434559489669768
+      },
+      {
+        "physical_program_key": "2450a926b0d1dd7ce7833746863f49817e17cc91b7a412902c04cd45a14fd76c",
+        "memory_minus_instantaneous": -0.00851794624036506
+      },
+      {
+        "physical_program_key": "13436b5d9be511b6a85ed58076b6a7842335ef3060c9b214e8c4b3575ace67e5",
+        "memory_minus_instantaneous": 0.03499938790778323
+      },
+      {
+        "physical_program_key": "8dc9f9056da143145a735d11a2f7e16952f21d3146612f5ff65ef4d41dc7a2e9",
+        "memory_minus_instantaneous": 0.045359783876723014
+      },
+      {
+        "physical_program_key": "7394e97cd675f000181b5f7741debe3e86add0a7721faf71d1480c3605fb9d30",
+        "memory_minus_instantaneous": -0.08939732542920709
+      },
+      {
+        "physical_program_key": "086c29c9a531fe3ff9ab65e8c33ae2cab20bef5c7b5d7999089d8408e7c9a6ca",
+        "memory_minus_instantaneous": -0.020603138119202224
+      },
+      {
+        "physical_program_key": "6c9505f69e35609121428b5065a7dac98652cbd808bbe177f1d720d97ba3500c",
+        "memory_minus_instantaneous": 0.10858319444529485
+      },
+      {
+        "physical_program_key": "885625e0125c36939e4c1a941a610d0de5aada82327465aab45b6b90305b3692",
+        "memory_minus_instantaneous": 0.10027922973450076
+      },
+      {
+        "physical_program_key": "9d4df327778cbfd0806ff8f1448f91b883d233ce7e0c7951efb8856aa833ca3f",
+        "memory_minus_instantaneous": 0.09065257518905323
+      },
+      {
+        "physical_program_key": "941c338a4b18bb9c66a98966721d8f7db5f234ef5249d42a9492824ae2248f9f",
+        "memory_minus_instantaneous": 0.09374962448020652
+      },
+      {
+        "physical_program_key": "5fe3a3bbcfa3d92616e1ed20ec4640ae9063a17e64715114161d5fe5e3233d61",
+        "memory_minus_instantaneous": -0.532886962307187
+      },
+      {
+        "physical_program_key": "4d3d6835ef6e3cff764f02f36ca07658d66239e1f806e01133569a0e899ff297",
+        "memory_minus_instantaneous": -0.5913902438763103
+      },
+      {
+        "physical_program_key": "355fdd4d3bdba6cc806798f082b5c17a4b1a88bc0da8eb2e005bbdc3714c9192",
+        "memory_minus_instantaneous": -0.5830073683651411
+      },
+      {
+        "physical_program_key": "3b91315fcb906f31f50b3014f34696ea1405801c9f029a6e17cfd9601424f227",
+        "memory_minus_instantaneous": -0.4945346434685005
+      },
+      {
+        "physical_program_key": "59dfc90bf46ebb24dc8420d305ff6899d056fb120955ab1a12669e87f2463b20",
+        "memory_minus_instantaneous": -0.03839701153198094
+      },
+      {
+        "physical_program_key": "948c9b1218e80efd2081ca63cfaface14e776282c62e3333f92d3e20b0928e9f",
+        "memory_minus_instantaneous": -0.006074811277905212
+      },
+      {
+        "physical_program_key": "53cb223b94077b000b6b66439abe4f53ac9fa0e52d29c7e235aac2a6a234662d",
+        "memory_minus_instantaneous": -0.04384153317089301
+      },
+      {
+        "physical_program_key": "400854ca7dab5f6224cfd951d1b0decef071aa747a6f7535660e33c6bce25b45",
+        "memory_minus_instantaneous": -0.0204208648400237
+      },
+      {
+        "physical_program_key": "922e2fd3805a131da59fe11788f6f63e3cd9f2d0d2c56cf4483183c41c0ec869",
+        "memory_minus_instantaneous": -0.0781614265378705
+      },
+      {
+        "physical_program_key": "84dae4713e88be25929dc3bb045306c2ac51038e5073f2f5ce0b235fe60ab70c",
+        "memory_minus_instantaneous": 0.0433301334783347
+      },
+      {
+        "physical_program_key": "0fea85903fa51b4b4cae8df655e1433a68969f9bf97c896db4a365ca7e377e18",
+        "memory_minus_instantaneous": -0.05971296425084205
+      },
+      {
+        "physical_program_key": "1ff7fba510dda3ebe5b0655ad7b5e433ed3c8bae95d668ddf341f057fcf684cd",
+        "memory_minus_instantaneous": -0.09943146013101867
+      },
+      {
+        "physical_program_key": "99ccae24fe04bb5d1f7ddd74af31caf1043641db65493c2b447565b2ed0bf896",
+        "memory_minus_instantaneous": 0.09120115623361835
+      },
+      {
+        "physical_program_key": "83bfcb7183a4bd5c164705ba59d17694954482d6ebd11e1964dbe906c8676e12",
+        "memory_minus_instantaneous": 0.07678752583430759
+      },
+      {
+        "physical_program_key": "c64e12adb5c9611de862c31da27324256bdbcb1fb613d84d4898eaf0ad25a4ce",
+        "memory_minus_instantaneous": 0.09217892329298039
+      },
+      {
+        "physical_program_key": "99c7f9dd744185c74c36053d344af98737bf3957e4ca66abc4abd80fe8e4c06c",
+        "memory_minus_instantaneous": 0.07242845215706817
+      },
+      {
+        "physical_program_key": "f2c1a72f1537d118ad86c6901e7fc21d5b2147aa152d7318b1b0d379440d8ccf",
+        "memory_minus_instantaneous": -0.5242349593622371
+      },
+      {
+        "physical_program_key": "0011a6908bd1aa5f47d9ed2f1870d37ca5b7dac0315d8668f91b377bb3bdb592",
+        "memory_minus_instantaneous": -0.5910540881182671
+      },
+      {
+        "physical_program_key": "f08ac1061eda3dcdb8f902a016ab8c1e5b2bcc8efc172c25e49d74c23240ff1a",
+        "memory_minus_instantaneous": -0.594910939521849
+      },
+      {
+        "physical_program_key": "eefbd840914af670b2e3e2143b58c66fb96943618e2ca9729a1b45ccf785ca24",
+        "memory_minus_instantaneous": -0.5825900732783216
+      }
+    ],
+    "interpretation": "No independent memory-effect claim follows from the primary four-model winner alone.",
+    "F1_F2_correlation_all_scored_programs": 0.9993286452755278,
+    "status": "scored_on_heldout_programs",
+    "v5_scope": "Historical fixed-parameter F1/F2 calibration diagnostic only; does not compare the newly learned onset/tau family against a parameter-matched instantaneous family and never feeds acquisition."
+  }
+}
