@@ -1,0 +1,167 @@
+{
+  "profile": "MEDIUM",
+  "status": "running",
+  "updated_utc": "2026-12-28T13:21:17.166458+00:00",
+  "physical_attempts": 91,
+  "wall_seconds": 309.71629443999973,
+  "campaigns": [
+    {
+      "campaign": "fourier_seed123_epsilon_mixture",
+      "generation": 0,
+      "n_learning": 17,
+      "scientific_probabilities": {
+        "c042": 0.013430500330989708,
+        "c008": 0.01739381334143876,
+        "charge_gated": 0.5972228319124401,
+        "memory": 0.37195285441513154
+      },
+      "design_weights": {
+        "c042": 0.06074440026479177,
+        "c008": 0.06391505067315101,
+        "charge_gated": 0.5277782655299521,
+        "memory": 0.3475622835321052
+      }
+    },
+    {
+      "campaign": "fourier_seed42_epsilon_mixture",
+      "generation": 0,
+      "n_learning": 19,
+      "scientific_probabilities": {
+        "c042": 0.0015590279042279518,
+        "c008": 0.0010536473964729985,
+        "charge_gated": 0.8394695268737753,
+        "memory": 0.15791779782552381
+      },
+      "design_weights": {
+        "c042": 0.051247222323382365,
+        "c008": 0.050842917917178404,
+        "charge_gated": 0.7215756214990203,
+        "memory": 0.17633423826041905
+      }
+    },
+    {
+      "campaign": "hold_seed123_epsilon_mixture",
+      "generation": 0,
+      "n_learning": 17,
+      "scientific_probabilities": {
+        "c042": 0.013430500330989708,
+        "c008": 0.01739381334143876,
+        "charge_gated": 0.5972228319124401,
+        "memory": 0.37195285441513154
+      },
+      "design_weights": {
+        "c042": 0.06074440026479177,
+        "c008": 0.06391505067315101,
+        "charge_gated": 0.5277782655299521,
+        "memory": 0.3475622835321052
+      }
+    },
+    {
+      "campaign": "hold_seed2026_epsilon_mixture",
+      "generation": -1,
+      "n_learning": 0,
+      "scientific_probabilities": {
+        "c042": 0.25,
+        "c008": 0.25,
+        "charge_gated": 0.25,
+        "memory": 0.25
+      },
+      "design_weights": {
+        "c042": 0.25,
+        "c008": 0.25,
+        "charge_gated": 0.25,
+        "memory": 0.25
+      }
+    },
+    {
+      "campaign": "hold_seed42_epsilon_mixture",
+      "generation": 0,
+      "n_learning": 19,
+      "scientific_probabilities": {
+        "c042": 0.0015590279042279518,
+        "c008": 0.0010536473964729985,
+        "charge_gated": 0.8394695268737753,
+        "memory": 0.15791779782552381
+      },
+      "design_weights": {
+        "c042": 0.051247222323382365,
+        "c008": 0.050842917917178404,
+        "charge_gated": 0.7215756214990203,
+        "memory": 0.17633423826041905
+      }
+    },
+    {
+      "campaign": "lagrange_seed123_epsilon_mixture",
+      "generation": 0,
+      "n_learning": 17,
+      "scientific_probabilities": {
+        "c042": 0.013430500330989708,
+        "c008": 0.01739381334143876,
+        "charge_gated": 0.5972228319124401,
+        "memory": 0.37195285441513154
+      },
+      "design_weights": {
+        "c042": 0.06074440026479177,
+        "c008": 0.06391505067315101,
+        "charge_gated": 0.5277782655299521,
+        "memory": 0.3475622835321052
+      }
+    },
+    {
+      "campaign": "lagrange_seed42_epsilon_mixture",
+      "generation": 0,
+      "n_learning": 19,
+      "scientific_probabilities": {
+        "c042": 0.0015590279042279518,
+        "c008": 0.0010536473964729985,
+        "charge_gated": 0.8394695268737753,
+        "memory": 0.15791779782552381
+      },
+      "design_weights": {
+        "c042": 0.051247222323382365,
+        "c008": 0.050842917917178404,
+        "charge_gated": 0.7215756214990203,
+        "memory": 0.17633423826041905
+      }
+    },
+    {
+      "campaign": "ramp_seed123_epsilon_mixture",
+      "generation": 0,
+      "n_learning": 17,
+      "scientific_probabilities": {
+        "c042": 0.013430500330989708,
+        "c008": 0.01739381334143876,
+        "charge_gated": 0.5972228319124401,
+        "memory": 0.37195285441513154
+      },
+      "design_weights": {
+        "c042": 0.06074440026479177,
+        "c008": 0.06391505067315101,
+        "charge_gated": 0.5277782655299521,
+        "memory": 0.3475622835321052
+      }
+    },
+    {
+      "campaign": "ramp_seed42_epsilon_mixture",
+      "generation": 0,
+      "n_learning": 19,
+      "scientific_probabilities": {
+        "c042": 0.0015590279042279518,
+        "c008": 0.0010536473964729985,
+        "charge_gated": 0.8394695268737753,
+        "memory": 0.15791779782552381
+      },
+      "design_weights": {
+        "c042": 0.051247222323382365,
+        "c008": 0.050842917917178404,
+        "charge_gated": 0.7215756214990203,
+        "memory": 0.17633423826041905
+      }
+    }
+  ],
+  "figures": [
+    "figures/progress_probabilities.png",
+    "figures/progress_parameters.png"
+  ],
+  "scope": "Current learned states only; held-out outcomes never update these posteriors."
+}
