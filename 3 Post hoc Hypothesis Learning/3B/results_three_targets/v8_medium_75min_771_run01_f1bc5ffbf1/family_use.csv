@@ -1,0 +1,15 @@
+task,test,family,composed,bank_id
+D,67890,"int(mul(soft(sub(sub(v,$u),mul($a,j))),pow(pos(j),$p)))",False,evolved_02
+D,67890,"peak(mul(soft(sub(v,$u)),pow(pos(j),$p)))",False,evolved_02
+R,67890,"int(pos(soft(sub(sub(v,$u),mul($a,j)))))",True,evolved_00
+T,67890,"int(ema(j,$tau_r))",True,evolved_01
+T,67890,"int(mul(soft(sub(sub(v,$u),mul($a,j))),pow(pos(j),$p)))",False,evolved_01
+D,42,"int(mul(soft(sub(sub(v,$u),mul($a,j))),pow(pos(j),$p)))",False,library48
+D,42,"int(mul(soft(sub(v,$u)),pow(pos(j),$p)))",False,library48
+R,42,"int(mul(soft(sub(sub(v,$u),mul($a,j))),pow(pos(j),$p)))",False,evolved_02
+T,42,int(j),False,evolved_01
+T,42,"int(mul(sig(mul(55,sub(cum(j),$q0))),pow(pos(j),$p)))",False,evolved_01
+D,12345,"int(mul(soft(sub(sub(v,$u),mul($a,j))),pow(pos(j),$p)))",False,reference
+R,12345,"int(mul(soft(sub(sub(v,$u),mul($a,j))),pow(pos(j),$p)))",False,library48
+T,12345,"int(add(mul(soft(sub(sub(v,$u),mul($a,j))),pow(pos(j),$p)),mul(soft(sub(v,$u)),pow(pos(j),$p))))",True,evolved_01
+T,12345,int(j),False,evolved_01
