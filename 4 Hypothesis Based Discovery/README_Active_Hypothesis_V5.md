@@ -1,6 +1,8 @@
+> **Archived V5 documentation.** The active workflow is [V6](README_Active_Hypothesis_V6.md). Existing V5 runs keep their recorded settings and matching archived notebook.
+
 # Active hypothesis discovery V5 — epsilon-mixture only
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/4%20Hypothesis%20Based%20Discovery/Active_Hypothesis_GA_DKL_v5.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/4%20Hypothesis%20Based%20Discovery/Exploratiory/v5_epsilon_mixture/Active_Hypothesis_GA_DKL_v5.ipynb)
 
 The self-contained notebook combines the new waveform algebra, a genetic algorithm, joint deep kernel learning, and **epsilon-mixture hypothesis design**. V5 uses epsilon-mixture as its only acquisition policy while learning all four damage hypotheses and their numerical parameters. Its purpose is to choose experiments that distinguish the declared damage hypotheses. Charging performance and physical Pareto fronts are diagnostics, not the selection objective.
 
@@ -174,3 +176,4 @@ V5's configuration/notebook checks and unit-test record are stored under [`valid
 V4's earlier validation records remain under [`validation_v4`](validation_v4/), including its complete 128-attempt LIGHT implementation validation at revision `582617d`. Existing V4 scientific run artifacts remain under [`results_v4`](results_v4/). Search seeds represent algorithmic variability, not independent experimental battery cells.
 
 Historical V2 notebooks and result folders remain available for comparison. V3 and its results remain under `Exploratiory/v3_fixed_functional_parameters/`; the V4 notebook is under `Exploratiory/v4_three_policy_benchmark/`. V5 writes to `results_v5` with its own schema and source identity.
+

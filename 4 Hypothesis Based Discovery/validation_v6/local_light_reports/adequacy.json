@@ -1,0 +1,269 @@
+{
+  "scope": "Held out from each campaign's fitted hypotheses; not independent cell-population replicates",
+  "outcome_units": "y = log1p(gross deposition at planned readout [mAh] / damage_scale_mAh)",
+  "conditioning": "Measured waveform functionals evaluated over the declared parameter grid; the full within-family posterior is frozen at the end of adaptive learning",
+  "predictive_interval_level": 0.9,
+  "predictive_interval_method": "Central quantiles of draws from the integrated positive-slope predictive law",
+  "predictive_draws_per_model": 1024,
+  "likelihood_support_note": "The Gaussian working discrepancy on transformed damage permits negative predictive values; below-zero probability is reported as a model-adequacy diagnostic.",
+  "campaigns": {
+    "fourier_seed42_epsilon_mixture": {
+      "n_unique_training_programs": 18,
+      "n_unique_eligible_heldout_programs": 16,
+      "excluded_training_overlap": 0,
+      "relative_model_probabilities": {
+        "c042": 0.0006902243941621384,
+        "c008": 0.005212073421691498,
+        "charge_gated": 0.6295248242521065,
+        "memory": 0.3645728779320398
+      },
+      "model_checks": {
+        "c042": {
+          "n": 16,
+          "mean_log_predictive_density": -0.1076012231807894,
+          "rmse_transformed_damage": 0.21788864426431978,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 1.0,
+          "mean_predictive_probability_below_zero": 0.05859375,
+          "interpretation": "Theta-marginal held-out checks; no held-out outcome updates the posterior"
+        },
+        "c008": {
+          "n": 16,
+          "mean_log_predictive_density": -0.2939255248302468,
+          "rmse_transformed_damage": 0.31194951822791395,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 0.875,
+          "mean_predictive_probability_below_zero": 0.04119873046875,
+          "interpretation": "Theta-marginal held-out checks; no held-out outcome updates the posterior"
+        },
+        "charge_gated": {
+          "n": 16,
+          "mean_log_predictive_density": 0.32814890615184955,
+          "rmse_transformed_damage": 0.11774036993094575,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 1.0,
+          "mean_predictive_probability_below_zero": 0.02313232421875,
+          "interpretation": "Theta-marginal held-out checks; no held-out outcome updates the posterior"
+        },
+        "memory": {
+          "n": 16,
+          "mean_log_predictive_density": 0.37666547527829,
+          "rmse_transformed_damage": 0.08713386305105547,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 1.0,
+          "mean_predictive_probability_below_zero": 0.0146484375,
+          "interpretation": "Theta-marginal held-out checks; no held-out outcome updates the posterior"
+        }
+      },
+      "interpretation": "Relative posterior concentration is not a predictive-adequacy test.",
+      "eligible_by_waveform_family": {
+        "hold": 4,
+        "ramp": 4,
+        "lagrange": 4,
+        "fourier": 4
+      },
+      "eligible_by_physical_regime": {
+        "0": 4,
+        "1": 4,
+        "2": 4,
+        "3": 4
+      },
+      "predictive_sampling_seed": 2878095543,
+      "max_abs_difference_from_logged_predictive_mean": 2.220446049250313e-15
+    },
+    "hold_seed42_epsilon_mixture": {
+      "n_unique_training_programs": 18,
+      "n_unique_eligible_heldout_programs": 16,
+      "excluded_training_overlap": 0,
+      "relative_model_probabilities": {
+        "c042": 0.009832583216422443,
+        "c008": 0.0162852109140353,
+        "charge_gated": 0.3860664682720568,
+        "memory": 0.5878157375974854
+      },
+      "model_checks": {
+        "c042": {
+          "n": 16,
+          "mean_log_predictive_density": 0.01424715497101095,
+          "rmse_transformed_damage": 0.1392414901562332,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 1.0,
+          "mean_predictive_probability_below_zero": 0.06842041015625,
+          "interpretation": "Theta-marginal held-out checks; no held-out outcome updates the posterior"
+        },
+        "c008": {
+          "n": 16,
+          "mean_log_predictive_density": -0.4439212364135028,
+          "rmse_transformed_damage": 0.3518441306851773,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 0.875,
+          "mean_predictive_probability_below_zero": 0.03546142578125,
+          "interpretation": "Theta-marginal held-out checks; no held-out outcome updates the posterior"
+        },
+        "charge_gated": {
+          "n": 16,
+          "mean_log_predictive_density": 0.335075515563342,
+          "rmse_transformed_damage": 0.10675094703733906,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 1.0,
+          "mean_predictive_probability_below_zero": 0.02105712890625,
+          "interpretation": "Theta-marginal held-out checks; no held-out outcome updates the posterior"
+        },
+        "memory": {
+          "n": 16,
+          "mean_log_predictive_density": 0.3988070406987525,
+          "rmse_transformed_damage": 0.09098226680656935,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 1.0,
+          "mean_predictive_probability_below_zero": 0.0155029296875,
+          "interpretation": "Theta-marginal held-out checks; no held-out outcome updates the posterior"
+        }
+      },
+      "interpretation": "Relative posterior concentration is not a predictive-adequacy test.",
+      "eligible_by_waveform_family": {
+        "hold": 4,
+        "ramp": 4,
+        "lagrange": 4,
+        "fourier": 4
+      },
+      "eligible_by_physical_regime": {
+        "0": 4,
+        "1": 4,
+        "2": 4,
+        "3": 4
+      },
+      "predictive_sampling_seed": 348294989,
+      "max_abs_difference_from_logged_predictive_mean": 3.9968028886505635e-15
+    },
+    "lagrange_seed42_epsilon_mixture": {
+      "n_unique_training_programs": 18,
+      "n_unique_eligible_heldout_programs": 16,
+      "excluded_training_overlap": 0,
+      "relative_model_probabilities": {
+        "c042": 0.009614022817136107,
+        "c008": 0.07927733562196158,
+        "charge_gated": 0.5020075059781106,
+        "memory": 0.4091011355827917
+      },
+      "model_checks": {
+        "c042": {
+          "n": 16,
+          "mean_log_predictive_density": 0.09817531488289913,
+          "rmse_transformed_damage": 0.12281064816081795,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 1.0,
+          "mean_predictive_probability_below_zero": 0.04949951171875,
+          "interpretation": "Theta-marginal held-out checks; no held-out outcome updates the posterior"
+        },
+        "c008": {
+          "n": 16,
+          "mean_log_predictive_density": -0.49824452790684914,
+          "rmse_transformed_damage": 0.3592914977300399,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 0.6875,
+          "mean_predictive_probability_below_zero": 0.03143310546875,
+          "interpretation": "Theta-marginal held-out checks; no held-out outcome updates the posterior"
+        },
+        "charge_gated": {
+          "n": 16,
+          "mean_log_predictive_density": 0.3026139963996128,
+          "rmse_transformed_damage": 0.13383690217893757,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 1.0,
+          "mean_predictive_probability_below_zero": 0.02276611328125,
+          "interpretation": "Theta-marginal held-out checks; no held-out outcome updates the posterior"
+        },
+        "memory": {
+          "n": 16,
+          "mean_log_predictive_density": 0.39400521028205426,
+          "rmse_transformed_damage": 0.08709911202929341,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 1.0,
+          "mean_predictive_probability_below_zero": 0.01422119140625,
+          "interpretation": "Theta-marginal held-out checks; no held-out outcome updates the posterior"
+        }
+      },
+      "interpretation": "Relative posterior concentration is not a predictive-adequacy test.",
+      "eligible_by_waveform_family": {
+        "hold": 4,
+        "ramp": 4,
+        "lagrange": 4,
+        "fourier": 4
+      },
+      "eligible_by_physical_regime": {
+        "0": 4,
+        "1": 4,
+        "2": 4,
+        "3": 4
+      },
+      "predictive_sampling_seed": 2610230071,
+      "max_abs_difference_from_logged_predictive_mean": 5.329070518200751e-15
+    },
+    "ramp_seed42_epsilon_mixture": {
+      "n_unique_training_programs": 18,
+      "n_unique_eligible_heldout_programs": 16,
+      "excluded_training_overlap": 0,
+      "relative_model_probabilities": {
+        "c042": 0.008592641972352062,
+        "c008": 0.001607619527081209,
+        "charge_gated": 0.3332463059428077,
+        "memory": 0.6565534325577591
+      },
+      "model_checks": {
+        "c042": {
+          "n": 16,
+          "mean_log_predictive_density": 0.04933177551267838,
+          "rmse_transformed_damage": 0.18712456122109808,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 1.0,
+          "mean_predictive_probability_below_zero": 0.05157470703125,
+          "interpretation": "Theta-marginal held-out checks; no held-out outcome updates the posterior"
+        },
+        "c008": {
+          "n": 16,
+          "mean_log_predictive_density": -0.20374942853912836,
+          "rmse_transformed_damage": 0.2493515335777083,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 1.0,
+          "mean_predictive_probability_below_zero": 0.04278564453125,
+          "interpretation": "Theta-marginal held-out checks; no held-out outcome updates the posterior"
+        },
+        "charge_gated": {
+          "n": 16,
+          "mean_log_predictive_density": 0.32142172104378003,
+          "rmse_transformed_damage": 0.0988283288464498,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 1.0,
+          "mean_predictive_probability_below_zero": 0.02203369140625,
+          "interpretation": "Theta-marginal held-out checks; no held-out outcome updates the posterior"
+        },
+        "memory": {
+          "n": 16,
+          "mean_log_predictive_density": 0.38714076605207204,
+          "rmse_transformed_damage": 0.08107021149766974,
+          "predictive_interval_level": 0.9,
+          "predictive_interval_coverage": 1.0,
+          "mean_predictive_probability_below_zero": 0.01226806640625,
+          "interpretation": "Theta-marginal held-out checks; no held-out outcome updates the posterior"
+        }
+      },
+      "interpretation": "Relative posterior concentration is not a predictive-adequacy test.",
+      "eligible_by_waveform_family": {
+        "hold": 4,
+        "ramp": 4,
+        "lagrange": 4,
+        "fourier": 4
+      },
+      "eligible_by_physical_regime": {
+        "0": 4,
+        "1": 4,
+        "2": 4,
+        "3": 4
+      },
+      "predictive_sampling_seed": 2601207407,
+      "max_abs_difference_from_logged_predictive_mean": 2.6645352591003757e-15
+    }
+  },
+  "eligible_heldout_rows_across_campaigns": 64,
+  "unique_heldout_physical_programs_across_campaigns": 16
+}

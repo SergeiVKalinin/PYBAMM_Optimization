@@ -1,0 +1,316 @@
+{
+  "LIGHT": {
+    "budget": {
+      "campaigns": 4,
+      "initial_per_campaign": 16,
+      "adaptive_per_campaign": 8,
+      "heldout_per_campaign": 16,
+      "shared_initial_physical_calls": 16,
+      "adaptive_physical_attempts": 32,
+      "shared_heldout_physical_calls": 16,
+      "candidate_calls_upper_bound": 64,
+      "planned_candidate_attempts": 64,
+      "logical_campaign_observations": 160,
+      "calibration_calls_per_session": 2,
+      "time_budget_hours": 0.5,
+      "finalization_reserve_minutes": 5.0,
+      "validation_calls": "Calibration and optional physical validation are recorded separately",
+      "note": "Generation targets are upper bounds. The elapsed-time limit can end discovery early; reserved tests follow frozen forecasts. Initial/test programs are physically shared once per seed. Failed attempts consume budget. Recovery retries are counted separately. Seeds are not independent battery cells."
+    },
+    "search": {
+      "initial_size": 16,
+      "rounds": 8,
+      "heldout_size": 16,
+      "batch_size": 1,
+      "population_size": 32,
+      "ga_generations": 2,
+      "dkl_steps": 40,
+      "dkl_hidden": 32,
+      "dkl_latent": 4,
+      "dkl_lr": 0.015,
+      "response_draws": 4,
+      "info_samples": 32,
+      "focus": "global",
+      "design_epsilon": 0.2,
+      "finalist_count": 3,
+      "finalist_info_samples": 96,
+      "dkl_min_train": 4,
+      "immigrant_fraction": 0.15,
+      "encoder_segment_samples": 32,
+      "crossover_probability": 0.35,
+      "tournament_size": 3
+    },
+    "runtime": {
+      "budget_seconds": 1800,
+      "finalization_reserve_seconds": 300,
+      "schedule": "round_robin_seeds_and_families"
+    },
+    "seeds": [
+      42
+    ],
+    "grammar": {
+      "max_segments": 8,
+      "min_duration_s": 60.0,
+      "max_duration_s": 600.0,
+      "max_horizon_s": 600.0,
+      "current_bounds_A": [
+        -15.0,
+        0.0
+      ],
+      "voltage_bounds_V": [
+        3.4,
+        4.2
+      ],
+      "allowed_modes": [
+        "I",
+        "V"
+      ],
+      "lagrange_degree": 5,
+      "fourier_harmonics": 4,
+      "fourier_amplitude_fraction": 0.12,
+      "parameter_mutation_fraction": 0.1,
+      "operator_regime": "structural",
+      "enable_global_duration": false
+    },
+    "prior_grid_id": "51e80a53e36bef3b9d2b82d26d42213081e48472fe24771f5d1fa7e96bea42dd",
+    "prior_bounds_identical_to_v5": true,
+    "physics_and_readouts_identical_to_v5": true
+  },
+  "MEDIUM": {
+    "budget": {
+      "campaigns": 12,
+      "initial_per_campaign": 32,
+      "adaptive_per_campaign": 20,
+      "heldout_per_campaign": 48,
+      "shared_initial_physical_calls": 96,
+      "adaptive_physical_attempts": 240,
+      "shared_heldout_physical_calls": 144,
+      "candidate_calls_upper_bound": 480,
+      "planned_candidate_attempts": 480,
+      "logical_campaign_observations": 1200,
+      "calibration_calls_per_session": 2,
+      "time_budget_hours": 2.0,
+      "finalization_reserve_minutes": 18.0,
+      "validation_calls": "Calibration and optional physical validation are recorded separately",
+      "note": "Generation targets are upper bounds. The elapsed-time limit can end discovery early; reserved tests follow frozen forecasts. Initial/test programs are physically shared once per seed. Failed attempts consume budget. Recovery retries are counted separately. Seeds are not independent battery cells."
+    },
+    "search": {
+      "initial_size": 32,
+      "rounds": 20,
+      "heldout_size": 48,
+      "batch_size": 1,
+      "population_size": 64,
+      "ga_generations": 3,
+      "dkl_steps": 80,
+      "dkl_hidden": 32,
+      "dkl_latent": 4,
+      "dkl_lr": 0.015,
+      "response_draws": 4,
+      "info_samples": 64,
+      "focus": "global",
+      "design_epsilon": 0.2,
+      "finalist_count": 3,
+      "finalist_info_samples": 192,
+      "dkl_min_train": 4,
+      "immigrant_fraction": 0.15,
+      "encoder_segment_samples": 64,
+      "crossover_probability": 0.35,
+      "tournament_size": 3
+    },
+    "runtime": {
+      "budget_seconds": 7200,
+      "finalization_reserve_seconds": 1080,
+      "schedule": "round_robin_seeds_and_families"
+    },
+    "seeds": [
+      42,
+      123,
+      2026
+    ],
+    "grammar": {
+      "max_segments": 8,
+      "min_duration_s": 60.0,
+      "max_duration_s": 600.0,
+      "max_horizon_s": 600.0,
+      "current_bounds_A": [
+        -15.0,
+        0.0
+      ],
+      "voltage_bounds_V": [
+        3.4,
+        4.2
+      ],
+      "allowed_modes": [
+        "I",
+        "V"
+      ],
+      "lagrange_degree": 5,
+      "fourier_harmonics": 4,
+      "fourier_amplitude_fraction": 0.12,
+      "parameter_mutation_fraction": 0.1,
+      "operator_regime": "structural",
+      "enable_global_duration": false
+    },
+    "prior_grid_id": "51e80a53e36bef3b9d2b82d26d42213081e48472fe24771f5d1fa7e96bea42dd",
+    "prior_bounds_identical_to_v5": true,
+    "physics_and_readouts_identical_to_v5": true
+  },
+  "FULL": {
+    "budget": {
+      "campaigns": 12,
+      "initial_per_campaign": 32,
+      "adaptive_per_campaign": 120,
+      "heldout_per_campaign": 48,
+      "shared_initial_physical_calls": 96,
+      "adaptive_physical_attempts": 1440,
+      "shared_heldout_physical_calls": 144,
+      "candidate_calls_upper_bound": 1680,
+      "planned_candidate_attempts": 1680,
+      "logical_campaign_observations": 2400,
+      "calibration_calls_per_session": 2,
+      "time_budget_hours": 12.0,
+      "finalization_reserve_minutes": 108.0,
+      "validation_calls": "Calibration and optional physical validation are recorded separately",
+      "note": "Generation targets are upper bounds. The elapsed-time limit can end discovery early; reserved tests follow frozen forecasts. Initial/test programs are physically shared once per seed. Failed attempts consume budget. Recovery retries are counted separately. Seeds are not independent battery cells."
+    },
+    "search": {
+      "initial_size": 32,
+      "rounds": 120,
+      "heldout_size": 48,
+      "batch_size": 1,
+      "population_size": 64,
+      "ga_generations": 3,
+      "dkl_steps": 80,
+      "dkl_hidden": 32,
+      "dkl_latent": 4,
+      "dkl_lr": 0.015,
+      "response_draws": 4,
+      "info_samples": 64,
+      "focus": "global",
+      "design_epsilon": 0.2,
+      "finalist_count": 3,
+      "finalist_info_samples": 192,
+      "dkl_min_train": 4,
+      "immigrant_fraction": 0.15,
+      "encoder_segment_samples": 64,
+      "crossover_probability": 0.35,
+      "tournament_size": 3
+    },
+    "runtime": {
+      "budget_seconds": 43200,
+      "finalization_reserve_seconds": 6480,
+      "schedule": "round_robin_seeds_and_families"
+    },
+    "seeds": [
+      42,
+      123,
+      2026
+    ],
+    "grammar": {
+      "max_segments": 8,
+      "min_duration_s": 60.0,
+      "max_duration_s": 600.0,
+      "max_horizon_s": 600.0,
+      "current_bounds_A": [
+        -15.0,
+        0.0
+      ],
+      "voltage_bounds_V": [
+        3.4,
+        4.2
+      ],
+      "allowed_modes": [
+        "I",
+        "V"
+      ],
+      "lagrange_degree": 5,
+      "fourier_harmonics": 4,
+      "fourier_amplitude_fraction": 0.12,
+      "parameter_mutation_fraction": 0.1,
+      "operator_regime": "structural",
+      "enable_global_duration": false
+    },
+    "prior_grid_id": "51e80a53e36bef3b9d2b82d26d42213081e48472fe24771f5d1fa7e96bea42dd",
+    "prior_bounds_identical_to_v5": true,
+    "physics_and_readouts_identical_to_v5": true
+  },
+  "HEAVY": {
+    "budget": {
+      "campaigns": 12,
+      "initial_per_campaign": 32,
+      "adaptive_per_campaign": 240,
+      "heldout_per_campaign": 48,
+      "shared_initial_physical_calls": 96,
+      "adaptive_physical_attempts": 2880,
+      "shared_heldout_physical_calls": 144,
+      "candidate_calls_upper_bound": 3120,
+      "planned_candidate_attempts": 3120,
+      "logical_campaign_observations": 3840,
+      "calibration_calls_per_session": 2,
+      "time_budget_hours": 24.0,
+      "finalization_reserve_minutes": 216.0,
+      "validation_calls": "Calibration and optional physical validation are recorded separately",
+      "note": "Generation targets are upper bounds. The elapsed-time limit can end discovery early; reserved tests follow frozen forecasts. Initial/test programs are physically shared once per seed. Failed attempts consume budget. Recovery retries are counted separately. Seeds are not independent battery cells."
+    },
+    "search": {
+      "initial_size": 32,
+      "rounds": 240,
+      "heldout_size": 48,
+      "batch_size": 1,
+      "population_size": 64,
+      "ga_generations": 3,
+      "dkl_steps": 80,
+      "dkl_hidden": 32,
+      "dkl_latent": 4,
+      "dkl_lr": 0.015,
+      "response_draws": 4,
+      "info_samples": 64,
+      "focus": "global",
+      "design_epsilon": 0.2,
+      "finalist_count": 3,
+      "finalist_info_samples": 192,
+      "dkl_min_train": 4,
+      "immigrant_fraction": 0.15,
+      "encoder_segment_samples": 64,
+      "crossover_probability": 0.35,
+      "tournament_size": 3
+    },
+    "runtime": {
+      "budget_seconds": 86400,
+      "finalization_reserve_seconds": 12960,
+      "schedule": "round_robin_seeds_and_families"
+    },
+    "seeds": [
+      42,
+      123,
+      2026
+    ],
+    "grammar": {
+      "max_segments": 8,
+      "min_duration_s": 60.0,
+      "max_duration_s": 600.0,
+      "max_horizon_s": 600.0,
+      "current_bounds_A": [
+        -15.0,
+        0.0
+      ],
+      "voltage_bounds_V": [
+        3.4,
+        4.2
+      ],
+      "allowed_modes": [
+        "I",
+        "V"
+      ],
+      "lagrange_degree": 5,
+      "fourier_harmonics": 4,
+      "fourier_amplitude_fraction": 0.12,
+      "parameter_mutation_fraction": 0.1,
+      "operator_regime": "structural",
+      "enable_global_duration": false
+    },
+    "prior_grid_id": "51e80a53e36bef3b9d2b82d26d42213081e48472fe24771f5d1fa7e96bea42dd",
+    "prior_bounds_identical_to_v5": true,
+    "physics_and_readouts_identical_to_v5": true
+  }
+}
