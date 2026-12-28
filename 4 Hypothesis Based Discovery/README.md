@@ -4,11 +4,13 @@
 
 **[Open V6 in Colab — LIGHT is selected](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/4%20Hypothesis%20Based%20Discovery/Active_Hypothesis_GA_DKL_v6.ipynb)**
 
-[Notebook](Active_Hypothesis_GA_DKL_v6.ipynb) · [Run guide](README_Active_Hypothesis_V6.md) · [Readable source](active_v6/src/) · [Validation](validation_v6/)
+[Notebook](Active_Hypothesis_GA_DKL_v6.ipynb) · [Run guide](README_Active_Hypothesis_V6.md) · [Development source](active_v6/src/) · [Validation](validation_v6/)
 
 V6 combines a genetic algorithm, joint deep kernel learning, and epsilon-mixture experimental design. The objective is to distinguish four damage hypotheses. Each eligible observation updates the hypothesis probabilities and the numerical parameters inside every functional. The workflow uses Hold, Ramp, Lagrange, and Fourier waveforms with current or voltage control.
 
 The notebook has two controls: `RUN_PROFILE` and an optional `RESUME_CHECKPOINT`. Add the Colab secret `GITHUB_TOKEN` with repository Contents read/write permission, grant notebook access, and choose **Runtime → Run all**.
+
+The entire implementation is visible as ordinary Python code cells in the notebook. It executes without loading custom project modules. The separate development source is provided for maintenance and tests.
 
 | Profile | Study time budget | Seeds | Adaptive generations per family/seed | Planned physical attempts |
 |---|---:|---:|---:|---:|

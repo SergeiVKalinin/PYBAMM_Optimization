@@ -444,11 +444,19 @@ def _get_designs(cfg, run_dir):
     return designs
 
 
-def _prepare_journal(cfg, run_dir, source_dir=None, resume=False):
+def _prepare_journal(cfg, run_dir, source_dir=None, resume=False, notebook_code=None):
     cfg = validate_config(copy.deepcopy(cfg))
     run_dir = Path(run_dir)
     cfg["run_id"] = run_dir.name
-    source_dir = Path(source_dir) if source_dir is not None else Path(__file__).resolve().parent
+    if notebook_code is not None:
+        if not isinstance(notebook_code, str) or not notebook_code.strip():
+            raise ValueError("The executed notebook code is required for a reproducible checkpoint")
+        source_texts = {"ah_notebook.py": notebook_code}
+    else:
+        source_dir = Path(source_dir) if source_dir is not None else Path(__file__).resolve().parent
+        source_texts = {p.name: p.read_text(encoding="utf-8") for p in sorted(source_dir.glob("ah_*.py"))}
+    if not source_texts:
+        raise ValueError("No executed source is available for this run")
     exists = (run_dir / "manifest.json").exists()
     if not resume and (run_dir / "evaluations.jsonl").exists():
         raise ValueError("This run already has observations; resume explicitly or choose a new run ID")
@@ -457,19 +465,15 @@ def _prepare_journal(cfg, run_dir, source_dir=None, resume=False):
     prior_status = None
     if exists:
         verify_integrity(run_dir, allow_local_progress=True)
-        verify_resume_compatibility(run_dir, cfg, source_dir, environment_info())
+        verify_resume_compatibility(run_dir, cfg, source_dir, environment_info(), notebook_code=notebook_code)
         prior_status = json.loads((run_dir / "manifest.json").read_text()).get("status")
         verify_journal_traces(run_dir, read_jsonl(run_dir / "evaluations.jsonl"))
         verify_parameter_sidecars(run_dir, read_jsonl(run_dir / "evaluations.jsonl"), read_jsonl(run_dir / "posterior_history.jsonl"), cfg)
     journal = RunJournal(run_dir, cfg, resume=exists)
-    files = sorted(source_dir.glob("ah_*.py"))
-    if not files:
-        raise ValueError("No runnable ah_*.py source modules are available for this run")
-    source_hashes = {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in files}
-    for source in files:
-        destination = run_dir / "source_code" / source.name
-        if source.resolve() != destination.resolve():
-            shutil.copyfile(source, destination)
+    source_hashes = {name: hashlib.sha256(text.encode("utf-8")).hexdigest()
+                     for name, text in source_texts.items()}
+    for name, text in source_texts.items():
+        (run_dir / "source_code" / name).write_text(text, encoding="utf-8")
     save_json(run_dir / "source_hashes.json", source_hashes)
     save_json(run_dir / "budget.json", budget_summary(cfg))
     if parameters_enabled(cfg):
@@ -481,9 +485,9 @@ def _prepare_journal(cfg, run_dir, source_dir=None, resume=False):
     return cfg, journal, designs, prior_status
 
 
-def prepare_run(cfg, run_dir, source_dir=None, resume=False):
+def prepare_run(cfg, run_dir, source_dir=None, resume=False, notebook_code=None):
     """Source/environment checks and verified Git write BEFORE physical validation."""
-    cfg, journal, designs, prior_status = _prepare_journal(cfg, run_dir, source_dir, resume)
+    cfg, journal, designs, prior_status = _prepare_journal(cfg, run_dir, source_dir, resume, notebook_code=notebook_code)
     receipt = preflight_publish(journal.run_dir, cfg)
     save_json(journal.run_dir / "publication_receipt.json", receipt)
     save_json(journal.run_dir / "preflight_receipt.json", receipt)
@@ -537,7 +541,7 @@ def _add_prediction(record, bank, cfg, stage, run_dir=None):
         record["realized_target_information_nats"] = max(0., raw)
 
 
-def execute_study(cfg, run_dir, source_dir=None, resume=False):
+def execute_study(cfg, run_dir, source_dir=None, resume=False, notebook_code=None):
     """Run epsilon-mixture campaigns; freeze models before any reserved outcome.
 
     Shared initial/test observations are reused exactly once per campaign view.
@@ -545,7 +549,7 @@ def execute_study(cfg, run_dir, source_dir=None, resume=False):
     A durable pending selection is always replayed after interruption. Campaigns
     advance round-robin; the single elapsed-time guard reserves finalization.
     """
-    cfg, journal, designs, prior_status = _prepare_journal(cfg, run_dir, source_dir, resume)
+    cfg, journal, designs, prior_status = _prepare_journal(cfg, run_dir, source_dir, resume, notebook_code=notebook_code)
     run_dir = journal.run_dir
     started = time.perf_counter()
     previous_wall = float(journal.manifest.get("wall_seconds", 0.))

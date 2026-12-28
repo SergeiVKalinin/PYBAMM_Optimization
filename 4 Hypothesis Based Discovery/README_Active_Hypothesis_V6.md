@@ -12,7 +12,9 @@ V6 is a streamlined implementation of active damage-hypothesis discovery. A gene
 4. Inspect the verified GitHub results link, parameter-evolution plots, and held-out assessment.
 5. Start a fresh study with MEDIUM, FULL, or HEAVY after reviewing LIGHT.
 
-These are the only user controls. All 15 reviewed source modules are embedded in one collapsed cell. Readable source and regression tests are in `active_v6/`. The exact sources, hashes, settings, and resolved software versions are saved with each run.
+These are the only user controls. The complete implementation appears in ordinary, visible Python cells, organized by waveform algebra, hypotheses, parameter learning, simulation, GA–DKL search, saving, and reporting. Run all cells in order; the notebook works without project-source downloads or custom module imports. The development source and regression tests in `active_v6/` are not required to execute it.
+
+Each run saves the exact executed implementation cells as a plain-text provenance snapshot, together with hashes, settings, and resolved software versions. That snapshot is an output artifact, never a program loaded to run the notebook. Only marked implementation cells are recorded; unrelated execution history and credential cells are excluded.
 
 ## Four explicit profiles
 
@@ -89,7 +91,7 @@ Results go to `4 Hypothesis Based Discovery/results_v6/<run_id>/`.
 - Publication updates changed paths in bounded tree batches and retries transient transport failures. Oversized requests are subdivided. Concurrent unrelated repository updates are preserved.
 - If publication cannot be verified after retries, the study pauses; local data and a portable ZIP are preserved. It does not continue accumulating unsaved experiments.
 
-To recover in a fresh Colab runtime, paste the last printed **commit-specific verified results URL** into `RESUME_CHECKPOINT`, then Run all. A local run directory is also accepted. Recovery checks source, environment, configuration, artifact hashes, physical identities, and parameter sidecars. It replays a durable pending action without selecting a different experiment, reconstructs missing posterior snapshots from durable observations, and reuses frozen test forecasts. The saved profile is retained.
+To recover in a fresh Colab runtime, use the same notebook code, paste the last printed **commit-specific verified results URL** into `RESUME_CHECKPOINT`, then Run all. A local run directory is also accepted. Recovery checks the executed cells, environment, configuration, artifact hashes, physical identities, and parameter sidecars. It replays a durable pending action without selecting a different experiment, reconstructs missing posterior snapshots from durable observations, and reuses frozen test forecasts. The saved profile is retained. A checkpoint created by an earlier notebook implementation must use that matching revision; existing results remain unchanged.
 
 Growing JSONL journals are stored on GitHub as deterministic gzip chunks with a `.chunks.json` reconstruction index. Recovery recreates the exact local JSONL bytes automatically. This avoids uploading the full accumulated journal at every save. Human-readable progress summaries, CSV reports, figures, and manifests remain directly available. The ZIP contains the canonical complete journals.
 

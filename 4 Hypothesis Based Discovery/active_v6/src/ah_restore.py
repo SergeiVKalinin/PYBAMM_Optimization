@@ -127,17 +127,20 @@ def verify_integrity(run_dir, allow_local_progress=False):
             "verified_files": verified, "run_id": index.get("run_id")}
 
 
-def verify_resume_compatibility(run_dir, cfg, source_dir, current_environment):
+def verify_resume_compatibility(run_dir, cfg, source_dir, current_environment, notebook_code=None):
     root = Path(run_dir)
     saved_cfg = json.loads((root / "config.json").read_text())
     if science_signature(saved_cfg) != science_signature(cfg):
         raise ValueError("Resume requires identical scientific settings; use a new run for changed settings")
     saved_sources = json.loads((root / "source_hashes.json").read_text())
-    supplied_root = Path(source_dir) if source_dir is not None else root / "source_code"
-    current_sources = {p.name: sha256_file(p) for p in sorted(supplied_root.glob("ah_*.py"))}
+    if notebook_code is not None:
+        current_sources = {"ah_notebook.py": hashlib.sha256(notebook_code.encode("utf-8")).hexdigest()}
+    else:
+        supplied_root = Path(source_dir) if source_dir is not None else root / "source_code"
+        current_sources = {p.name: sha256_file(p) for p in sorted(supplied_root.glob("ah_*.py"))}
     archived_sources = {p.name: sha256_file(p) for p in sorted((root / "source_code").glob("ah_*.py"))}
     if not saved_sources or saved_sources != current_sources or saved_sources != archived_sources:
-        raise ValueError("Resume source hashes differ; restore the exact archived modules or use a new run")
+        raise ValueError("Resume source hashes differ; use the same notebook code or start a new run")
     saved_environment = json.loads((root / "environment.json").read_text())
     problems = []
     if saved_environment.get("python", "").split(".")[:2] != current_environment.get("python", "").split(".")[:2]:
@@ -231,7 +234,7 @@ def _restore_chunked_journal(staging, relative, expected, download):
 
 
 def restore_run_from_github(repository, run_path, destination, ref="main", token=None,
-                            source_dir=None, expected_config=None, current_environment=None):
+                            source_dir=None, expected_config=None, current_environment=None, notebook_code=None):
     """Restore one run at the latest commit of ref, pinned before any download."""
     from ah_github import _request, github_token
     from ah_reporting import environment_info
@@ -292,7 +295,7 @@ def restore_run_from_github(repository, run_path, destination, ref="main", token
         integrity = verify_integrity(staging)
         saved_cfg = json.loads((staging / "config.json").read_text())
         compatible = verify_resume_compatibility(staging, expected_config or saved_cfg,
-            source_dir or staging / "source_code", current_environment or environment_info())
+            source_dir or staging / "source_code", current_environment or environment_info(), notebook_code=notebook_code)
         rows = [json.loads(line) for line in (staging / "evaluations.jsonl").read_text().splitlines() if line.strip()] if (staging / "evaluations.jsonl").exists() else []
         verify_journal_traces(staging, rows)
         receipt = {"status": "restored_verified", "repository": repository, "commit_sha": pinned,

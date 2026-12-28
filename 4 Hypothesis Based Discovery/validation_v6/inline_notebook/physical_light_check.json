@@ -1,0 +1,794 @@
+{
+  "scope": "Actual ordinary notebook cells in IPython; complete real LIGHT; ah_* imports blocked; GitHub transport disabled and tested separately",
+  "notebook_sha256": "f47f3be462dd7c2b7894d45a1292fc4ec544a9db874b7adc1467fe2eb89bf2d8",
+  "total_cells": 67,
+  "code_cells": 43,
+  "implementation_cells": 37,
+  "all_source_visible": true,
+  "custom_module_imports": [],
+  "profile_checks": {
+    "LIGHT": {
+      "campaigns": 4,
+      "initial_per_campaign": 16,
+      "adaptive_per_campaign": 8,
+      "heldout_per_campaign": 16,
+      "shared_initial_physical_calls": 16,
+      "adaptive_physical_attempts": 32,
+      "shared_heldout_physical_calls": 16,
+      "candidate_calls_upper_bound": 64,
+      "planned_candidate_attempts": 64,
+      "logical_campaign_observations": 160,
+      "calibration_calls_per_session": 2,
+      "time_budget_hours": 0.5,
+      "finalization_reserve_minutes": 5.0,
+      "validation_calls": "Calibration and optional physical validation are recorded separately",
+      "note": "Generation targets are upper bounds. The elapsed-time limit can end discovery early; reserved tests follow frozen forecasts. Initial/test programs are physically shared once per seed. Failed attempts consume budget. Recovery retries are counted separately. Seeds are not independent battery cells."
+    },
+    "MEDIUM": {
+      "campaigns": 12,
+      "initial_per_campaign": 32,
+      "adaptive_per_campaign": 20,
+      "heldout_per_campaign": 48,
+      "shared_initial_physical_calls": 96,
+      "adaptive_physical_attempts": 240,
+      "shared_heldout_physical_calls": 144,
+      "candidate_calls_upper_bound": 480,
+      "planned_candidate_attempts": 480,
+      "logical_campaign_observations": 1200,
+      "calibration_calls_per_session": 2,
+      "time_budget_hours": 2.0,
+      "finalization_reserve_minutes": 18.0,
+      "validation_calls": "Calibration and optional physical validation are recorded separately",
+      "note": "Generation targets are upper bounds. The elapsed-time limit can end discovery early; reserved tests follow frozen forecasts. Initial/test programs are physically shared once per seed. Failed attempts consume budget. Recovery retries are counted separately. Seeds are not independent battery cells."
+    },
+    "FULL": {
+      "campaigns": 12,
+      "initial_per_campaign": 32,
+      "adaptive_per_campaign": 120,
+      "heldout_per_campaign": 48,
+      "shared_initial_physical_calls": 96,
+      "adaptive_physical_attempts": 1440,
+      "shared_heldout_physical_calls": 144,
+      "candidate_calls_upper_bound": 1680,
+      "planned_candidate_attempts": 1680,
+      "logical_campaign_observations": 2400,
+      "calibration_calls_per_session": 2,
+      "time_budget_hours": 12.0,
+      "finalization_reserve_minutes": 108.0,
+      "validation_calls": "Calibration and optional physical validation are recorded separately",
+      "note": "Generation targets are upper bounds. The elapsed-time limit can end discovery early; reserved tests follow frozen forecasts. Initial/test programs are physically shared once per seed. Failed attempts consume budget. Recovery retries are counted separately. Seeds are not independent battery cells."
+    },
+    "HEAVY": {
+      "campaigns": 12,
+      "initial_per_campaign": 32,
+      "adaptive_per_campaign": 240,
+      "heldout_per_campaign": 48,
+      "shared_initial_physical_calls": 96,
+      "adaptive_physical_attempts": 2880,
+      "shared_heldout_physical_calls": 144,
+      "candidate_calls_upper_bound": 3120,
+      "planned_candidate_attempts": 3120,
+      "logical_campaign_observations": 3840,
+      "calibration_calls_per_session": 2,
+      "time_budget_hours": 24.0,
+      "finalization_reserve_minutes": 216.0,
+      "validation_calls": "Calibration and optional physical validation are recorded separately",
+      "note": "Generation targets are upper bounds. The elapsed-time limit can end discovery early; reserved tests follow frozen forecasts. Initial/test programs are physically shared once per seed. Failed attempts consume budget. Recovery retries are counted separately. Seeds are not independent battery cells."
+    }
+  },
+  "manifest": {
+    "schema_version": "active-hypotheses-6.0",
+    "run_id": "physical_light",
+    "created_utc": "2026-12-28T12:52:12.379723+00:00",
+    "status": "completed",
+    "updated_utc": "2026-12-28T12:57:46.516010+00:00",
+    "actual_simulator_calls": 64,
+    "eligible_damage_observations": 136,
+    "learning_observations": 72,
+    "heldout_observations": 64,
+    "observations": 160,
+    "proposals": 3072,
+    "selected_proposal_rows": 32,
+    "candidate_pool_files": 32,
+    "science_signature": "26146829bcfa88ad60cae5b41d1ae0b0a23e2a6ea2854e425cf097c63672f86b",
+    "physical_attempts_total": 64,
+    "physical_outcomes_durable": 64,
+    "attempts_without_durable_outcome": 0,
+    "calibration_calls": 2,
+    "wall_seconds": 333.7598202480003,
+    "phase": "completed",
+    "last_publication_attempt_physical_count": 64,
+    "last_verified_publication_physical_count": null,
+    "current_campaign": "fourier_seed42_epsilon_mixture",
+    "current_round": 8,
+    "completion_reason": "generation_target",
+    "campaign_rounds": {
+      "hold_seed42_epsilon_mixture": 8,
+      "ramp_seed42_epsilon_mixture": 8,
+      "lagrange_seed42_epsilon_mixture": 8,
+      "fourier_seed42_epsilon_mixture": 8
+    },
+    "last_completed_seed": 42,
+    "scientific_conclusion": "Relative support is evaluated with independent reserved tests and parameter-grid diagnostics"
+  },
+  "summary": {
+    "campaigns": [
+      {
+        "campaign": "fourier_seed42_epsilon_mixture",
+        "evaluated": 40,
+        "eligible": 34,
+        "learning": 18,
+        "heldout": 16,
+        "leading_hypothesis": "charge_gated",
+        "relative_model_probabilities": {
+          "c042": 0.0006902243941621384,
+          "c008": 0.005212073421691498,
+          "charge_gated": 0.6295248242521065,
+          "memory": 0.3645728779320398
+        },
+        "adequacy_screen": {
+          "minimum_eligible_heldout": 8,
+          "minimum_eligible_per_stratum": 1,
+          "minimum_eligible_per_family": 1,
+          "minimum_90pct_coverage": 0.75,
+          "maximum_log_rmse": 0.5,
+          "minimum_model_probability": 0.95,
+          "minimum_transformed_response_range": 0.01
+        },
+        "models_passing_predictive_screen": [
+          "c042",
+          "c008",
+          "charge_gated",
+          "memory"
+        ],
+        "conclusion_status": "insufficient_heldout_evidence",
+        "screen_note": "Declared engineering adequacy screen, not a formal truth or microscopic-causality test. The legacy fixed-parameter F1 comparison does not validate the learned memory family.",
+        "reused_deterministic_evaluations": 32,
+        "damage_range_mAh": [
+          0.08164488392959394,
+          34.09550609561078
+        ],
+        "interpretation": "Relative support among four approximate waveform laws; assess held-out predictive adequacy before any scientific conclusion.",
+        "diagnostics": [
+          "small held-out validity sample; probability calibration is not established",
+          "LIGHT verifies machinery; it does not establish a physical winner"
+        ]
+      },
+      {
+        "campaign": "hold_seed42_epsilon_mixture",
+        "evaluated": 40,
+        "eligible": 34,
+        "learning": 18,
+        "heldout": 16,
+        "leading_hypothesis": "memory",
+        "relative_model_probabilities": {
+          "c042": 0.009832583216422443,
+          "c008": 0.0162852109140353,
+          "charge_gated": 0.3860664682720568,
+          "memory": 0.5878157375974854
+        },
+        "adequacy_screen": {
+          "minimum_eligible_heldout": 8,
+          "minimum_eligible_per_stratum": 1,
+          "minimum_eligible_per_family": 1,
+          "minimum_90pct_coverage": 0.75,
+          "maximum_log_rmse": 0.5,
+          "minimum_model_probability": 0.95,
+          "minimum_transformed_response_range": 0.01
+        },
+        "models_passing_predictive_screen": [
+          "c042",
+          "c008",
+          "charge_gated",
+          "memory"
+        ],
+        "conclusion_status": "insufficient_heldout_evidence",
+        "screen_note": "Declared engineering adequacy screen, not a formal truth or microscopic-causality test. The legacy fixed-parameter F1 comparison does not validate the learned memory family.",
+        "reused_deterministic_evaluations": 0,
+        "damage_range_mAh": [
+          0.055386973327049366,
+          34.09550609561078
+        ],
+        "interpretation": "Relative support among four approximate waveform laws; assess held-out predictive adequacy before any scientific conclusion.",
+        "diagnostics": [
+          "small held-out validity sample; probability calibration is not established",
+          "LIGHT verifies machinery; it does not establish a physical winner"
+        ]
+      },
+      {
+        "campaign": "lagrange_seed42_epsilon_mixture",
+        "evaluated": 40,
+        "eligible": 34,
+        "learning": 18,
+        "heldout": 16,
+        "leading_hypothesis": "charge_gated",
+        "relative_model_probabilities": {
+          "c042": 0.009614022817136107,
+          "c008": 0.07927733562196158,
+          "charge_gated": 0.5020075059781106,
+          "memory": 0.4091011355827917
+        },
+        "adequacy_screen": {
+          "minimum_eligible_heldout": 8,
+          "minimum_eligible_per_stratum": 1,
+          "minimum_eligible_per_family": 1,
+          "minimum_90pct_coverage": 0.75,
+          "maximum_log_rmse": 0.5,
+          "minimum_model_probability": 0.95,
+          "minimum_transformed_response_range": 0.01
+        },
+        "models_passing_predictive_screen": [
+          "c042",
+          "charge_gated",
+          "memory"
+        ],
+        "conclusion_status": "insufficient_heldout_evidence",
+        "screen_note": "Declared engineering adequacy screen, not a formal truth or microscopic-causality test. The legacy fixed-parameter F1 comparison does not validate the learned memory family.",
+        "reused_deterministic_evaluations": 32,
+        "damage_range_mAh": [
+          0.08164488392959394,
+          34.09550609561078
+        ],
+        "interpretation": "Relative support among four approximate waveform laws; assess held-out predictive adequacy before any scientific conclusion.",
+        "diagnostics": [
+          "small held-out validity sample; probability calibration is not established",
+          "LIGHT verifies machinery; it does not establish a physical winner"
+        ]
+      },
+      {
+        "campaign": "ramp_seed42_epsilon_mixture",
+        "evaluated": 40,
+        "eligible": 34,
+        "learning": 18,
+        "heldout": 16,
+        "leading_hypothesis": "memory",
+        "relative_model_probabilities": {
+          "c042": 0.008592641972352062,
+          "c008": 0.001607619527081209,
+          "charge_gated": 0.3332463059428077,
+          "memory": 0.6565534325577591
+        },
+        "adequacy_screen": {
+          "minimum_eligible_heldout": 8,
+          "minimum_eligible_per_stratum": 1,
+          "minimum_eligible_per_family": 1,
+          "minimum_90pct_coverage": 0.75,
+          "maximum_log_rmse": 0.5,
+          "minimum_model_probability": 0.95,
+          "minimum_transformed_response_range": 0.01
+        },
+        "models_passing_predictive_screen": [
+          "c042",
+          "c008",
+          "charge_gated",
+          "memory"
+        ],
+        "conclusion_status": "insufficient_heldout_evidence",
+        "screen_note": "Declared engineering adequacy screen, not a formal truth or microscopic-causality test. The legacy fixed-parameter F1 comparison does not validate the learned memory family.",
+        "reused_deterministic_evaluations": 32,
+        "damage_range_mAh": [
+          0.08164488392959394,
+          34.09550609561078
+        ],
+        "interpretation": "Relative support among four approximate waveform laws; assess held-out predictive adequacy before any scientific conclusion.",
+        "diagnostics": [
+          "small held-out validity sample; probability calibration is not established",
+          "LIGHT verifies machinery; it does not establish a physical winner"
+        ]
+      }
+    ],
+    "damage_outcome": "gross deposition at prescheduled observation time [mAh]",
+    "transform": "log1p(gross_observation_mAh / damage_scale_mAh)",
+    "physics": "DFN/OKane2022; isothermal; partially reversible plating; deterministic cell parameters",
+    "uncertainty": "Bayesian functional-parameter quadrature, calibration/discrepancy and conditional DKL response uncertainty, not measured cell-population failure probability",
+    "heldout_eligible_rows": 64,
+    "unique_heldout_physical_programs": 16,
+    "heldout_adequacy_file": "adequacy.json",
+    "dkl_response_metrics_file": "dkl_response_metrics.csv",
+    "dkl_parameter_response_metrics_file": "dkl_parameter_response_metrics.csv",
+    "parameter_response_checks": {
+      "enabled": true,
+      "campaigns": {
+        "fourier_seed42_epsilon_mixture": {
+          "eligible_reserved_programs": 16,
+          "missing_or_malformed_parameter_forecasts": 0
+        },
+        "hold_seed42_epsilon_mixture": {
+          "eligible_reserved_programs": 16,
+          "missing_or_malformed_parameter_forecasts": 0
+        },
+        "lagrange_seed42_epsilon_mixture": {
+          "eligible_reserved_programs": 16,
+          "missing_or_malformed_parameter_forecasts": 0
+        },
+        "ramp_seed42_epsilon_mixture": {
+          "eligible_reserved_programs": 16,
+          "missing_or_malformed_parameter_forecasts": 0
+        }
+      },
+      "prediction_rows": 2000,
+      "prediction_file": "dkl_parameter_response_predictions.csv",
+      "metrics_file": "dkl_parameter_response_metrics.csv",
+      "conditioning": "Internal-parameter nodes and DKL forecasts frozen before shared reserved outcomes; exact all-current gates assessed separately"
+    },
+    "validity_metrics_file": "validity_metrics.json",
+    "frozen_transfer_metrics_file": "frozen_equation_metrics.csv",
+    "memory_ablation_file": "memory_ablation.json",
+    "planned_observations_file": "planned_experiments.jsonl",
+    "scientific_contract": "Four causal functional families with internal numerical parameters inferred jointly with positive calibration and discrepancy; full declared prior-grid evidence, with compressed posterior nodes used only for acquisition. Printed manuscript equations remain frozen diagnostics. All models may be inadequate.",
+    "replication_note": "Separate search seeds and cached deterministic programs are not independent cell-population replicates.",
+    "discovery_diagnostics": {
+      "default_design_epsilon": 0.2,
+      "planned_budget": {
+        "campaigns": 4,
+        "initial_per_campaign": 16,
+        "adaptive_per_campaign": 8,
+        "heldout_per_campaign": 16,
+        "shared_initial_physical_calls": 16,
+        "adaptive_physical_attempts": 32,
+        "shared_heldout_physical_calls": 16,
+        "candidate_calls_upper_bound": 64,
+        "planned_candidate_attempts": 64,
+        "logical_campaign_observations": 160,
+        "calibration_calls_per_session": 2,
+        "time_budget_hours": 0.5,
+        "finalization_reserve_minutes": 5.0,
+        "validation_calls": "Calibration and optional physical validation are recorded separately",
+        "note": "Generation targets are upper bounds. The elapsed-time limit can end discovery early; reserved tests follow frozen forecasts. Initial/test programs are physically shared once per seed. Failed attempts consume budget. Recovery retries are counted separately. Seeds are not independent battery cells."
+      },
+      "candidate_populations": "candidate_pools/*.jsonl.gz; indexed by candidate_pool_index.jsonl",
+      "scientific_vs_design": "scientific_and_design_history.csv",
+      "decisions": "discovery_decisions.csv",
+      "campaign_summary": "campaign_summary.csv",
+      "figure_folder": "figures/discovery_v6",
+      "figures": [
+        "hold_scientific_vs_design.png",
+        "hold_exploration_path.png",
+        "hold_hypothesis_influence.png",
+        "ramp_scientific_vs_design.png",
+        "ramp_exploration_path.png",
+        "ramp_hypothesis_influence.png",
+        "lagrange_scientific_vs_design.png",
+        "lagrange_exploration_path.png",
+        "lagrange_hypothesis_influence.png",
+        "fourier_scientific_vs_design.png",
+        "fourier_exploration_path.png",
+        "fourier_hypothesis_influence.png",
+        "physical_fronts_600s.png"
+      ],
+      "observations_are": "Deterministic simulator observations; search seeds are algorithmic replicates.",
+      "information_note": "Design information and realized scientific KL use different probability states.",
+      "complexity_note": "Orders are fixed; waveform complexity and physical fronts are diagnostics, not rewards."
+    },
+    "functional_parameter_learning": {
+      "enabled": true,
+      "parameter_history": "functional_parameter_history.csv",
+      "calibration_history": "calibration_parameter_history.csv",
+      "resolution_history": "parameter_resolution_history.csv",
+      "figure_folder": "figures/parameters",
+      "figures": [
+        "fourier_seed42_epsilon_mixture_functional_parameters.png",
+        "hold_seed42_epsilon_mixture_functional_parameters.png",
+        "lagrange_seed42_epsilon_mixture_functional_parameters.png",
+        "ramp_seed42_epsilon_mixture_functional_parameters.png",
+        "fourier_seed42_epsilon_mixture_calibration_parameters.png",
+        "hold_seed42_epsilon_mixture_calibration_parameters.png",
+        "lagrange_seed42_epsilon_mixture_calibration_parameters.png",
+        "ramp_seed42_epsilon_mixture_calibration_parameters.png",
+        "epsilon_mixture_seed42_c042_functional_parameters.png",
+        "epsilon_mixture_seed42_c008_functional_parameters.png",
+        "epsilon_mixture_seed42_charge_gated_functional_parameters.png",
+        "epsilon_mixture_seed42_memory_functional_parameters.png",
+        "epsilon_mixture_seed42_calibration_parameters.png"
+      ],
+      "parameter_rows": 400,
+      "resolution_warnings": [
+        {
+          "campaign": "hold_seed42_epsilon_mixture",
+          "round": 0,
+          "hypothesis": "c042",
+          "parameter_ess": 12.683975760614352,
+          "parameter_ess_fraction": 0.012386695078724953,
+          "parameter_max_weight": 0.23126160786833644,
+          "grid_resolution_warning": true
+        },
+        {
+          "campaign": "ramp_seed42_epsilon_mixture",
+          "round": 0,
+          "hypothesis": "c042",
+          "parameter_ess": 12.683975760614352,
+          "parameter_ess_fraction": 0.012386695078724953,
+          "parameter_max_weight": 0.23126160786833644,
+          "grid_resolution_warning": true
+        },
+        {
+          "campaign": "lagrange_seed42_epsilon_mixture",
+          "round": 0,
+          "hypothesis": "c042",
+          "parameter_ess": 12.683975760614352,
+          "parameter_ess_fraction": 0.012386695078724953,
+          "parameter_max_weight": 0.23126160786833644,
+          "grid_resolution_warning": true
+        },
+        {
+          "campaign": "fourier_seed42_epsilon_mixture",
+          "round": 0,
+          "hypothesis": "c042",
+          "parameter_ess": 12.683975760614352,
+          "parameter_ess_fraction": 0.012386695078724953,
+          "parameter_max_weight": 0.23126160786833644,
+          "grid_resolution_warning": true
+        },
+        {
+          "campaign": "hold_seed42_epsilon_mixture",
+          "round": 1,
+          "hypothesis": "c042",
+          "parameter_ess": 10.473373755626586,
+          "parameter_ess_fraction": 0.010227904058229088,
+          "parameter_max_weight": 0.26203132306573806,
+          "grid_resolution_warning": true
+        },
+        {
+          "campaign": "ramp_seed42_epsilon_mixture",
+          "round": 1,
+          "hypothesis": "c042",
+          "parameter_ess": 7.784835057669484,
+          "parameter_ess_fraction": 0.007602377986005355,
+          "parameter_max_weight": 0.22937700213913514,
+          "grid_resolution_warning": true
+        },
+        {
+          "campaign": "lagrange_seed42_epsilon_mixture",
+          "round": 1,
+          "hypothesis": "c042",
+          "parameter_ess": 7.409318610625476,
+          "parameter_ess_fraction": 0.007235662705688942,
+          "parameter_max_weight": 0.3059292924090102,
+          "grid_resolution_warning": true
+        },
+        {
+          "campaign": "fourier_seed42_epsilon_mixture",
+          "round": 1,
+          "hypothesis": "c042",
+          "parameter_ess": 9.50852497942434,
+          "parameter_ess_fraction": 0.009285668925219082,
+          "parameter_max_weight": 0.2359354222225716,
+          "grid_resolution_warning": true
+        },
+        {
+          "campaign": "hold_seed42_epsilon_mixture",
+          "round": 2,
+          "hypothesis": "c042",
+          "parameter_ess": 7.917196631359194,
+          "parameter_ess_fraction": 0.007731637335311713,
+          "parameter_max_weight": 0.31159802863502356,
+          "grid_resolution_warning": true
+        },
+        {
+          "campaign": "ramp_seed42_epsilon_mixture",
+          "round": 2,
+          "hypothesis": "c042",
+          "parameter_ess": 6.574927133506384,
+          "parameter_ess_fraction": 0.0064208272788148285,
+          "parameter_max_weight": 0.3048132530411652,
+          "grid_resolution_warning": true
+        },
+        {
+          "campaign": "lagrange_seed42_epsilon_mixture",
+          "round": 2,
+          "hypothesis": "c042",
+          "parameter_ess": 5.819144838259793,
+          "parameter_ess_fraction": 0.005682758631113079,
+          "parameter_max_weight": 0.36053641772822514,
+          "grid_resolution_warning": true
+        },
+        {
+          "campaign": "fourier_seed42_epsilon_mixture",
+          "round": 2,
+          "hypothesis": "c042",
+          "parameter_ess": 17.13369625920828,
+          "parameter_ess_fraction": 0.016732125253133084,
+          "parameter_max_weight": 0.17190511378171966,
+          "grid_resolution_warning": true
+        },
+        {
+          "campaign": "hold_seed42_epsilon_mixture",
+          "round": 3,
+          "hypothesis": "c042",
+          "parameter_ess": 5.513105787703713,
+          "parameter_ess_fraction": 0.0053838923708044075,
+          "parameter_max_weight": 0.3884379572040229,
+          "grid_resolution_warning": true
+        },
+        {
+          "campaign": "ramp_seed42_epsilon_mixture",
+          "round": 3,
+          "hypothesis": "c042",
+          "parameter_ess": 5.36525777482296,
+          "parameter_ess_fraction": 0.005239509545725547,
+          "parameter_max_weight": 0.36928343372121675,
+          "grid_resolution_warning": true
+        },
+        {
+          "campaign": "lagrange_seed42_epsilon_mixture",
+          "round": 3,
+          "hypothesis": "c042",
+          "parameter_ess": 9.100955479217822,
+          "parameter_ess_fraction": 0.008887651835173654,
+          "parameter_max_weight": 0.27189661089611844,
+          "grid_resolution_warning": true
+        },
+        {
+          "campaign": "fourier_seed42_epsilon_mixture",
+          "round": 3,
+          "hypothesis": "c042",
+          "parameter_ess": 14.74469714533169,
+          "parameter_ess_fraction": 0.014399118305987979,
+          "parameter_max_weight": 0.17389073141537645,
+          "grid_resolution_warning": true
+        },
+        {
+          "campaign": "hold_seed42_epsilon_mixture",
+          "round": 4,
+          "hypothesis": "c042",
+          "parameter_ess": 5.9296811078247424,
+          "parameter_ess_fraction": 0.0057907042068601,
+          "parameter_max_weight": 0.3852078670621896,
+          "grid_resolution_warning": true
+        },
+        {
+          "campaign": "ramp_seed42_epsilon_mixture",
+          "round": 4,
+          "hypothesis": "c042",
+          "parameter_ess": 4.749809267181532,
+          "parameter_ess_fraction": 0.004638485612481965,
+          "parameter_max_weight": 0.4036099430542214,
+          "grid_resolution_warning": true
+        },
+        {
+          "campaign": "lagrange_seed42_epsilon_mixture",
+          "round": 4,
+          "hypothesis": "c042",
+          "parameter_ess": 10.63711952394497,
+          "parameter_ess_fraction": 0.01038781203510251,
+          "parameter_max_weight": 0.2255451596181182,
+          "grid_resolution_warning": true
+        },
+        {
+          "campaign": "hold_seed42_epsilon_mixture",
+          "round": 5,
+          "hypothesis": "c042",
+          "parameter_ess": 6.611879819184792,
+          "parameter_ess_fraction": 0.0064569138859226485,
+          "parameter_max_weight": 0.3611214298648655,
+          "grid_resolution_warning": true
+        },
+        {
+          "campaign": "hold_seed42_epsilon_mixture",
+          "round": 5,
+          "hypothesis": "c008",
+          "parameter_ess": 15.84773670693456,
+          "parameter_ess_fraction": 0.015476305377865781,
+          "parameter_max_weight": 0.1443904864041912,
+          "grid_resolution_warning": true
+        },
+        {
+          "campaign": "ramp_seed42_epsilon_mixture",
+          "round": 5,
+          "hypothesis": "c042",
+          "parameter_ess": 3.8784891512554305,
+          "parameter_ess_fraction": 0.0037875870617728813,
+          "parameter_max_weight": 0.46312620740937605,
+          "grid_resolution_warning": true
+        },
+        {
+          "campaign": "lagrange_seed42_epsilon_mixture",
+          "round": 5,
+          "hypothesis": "c042",
+          "parameter_ess": 9.968483443268433,
+          "parameter_ess_fraction": 0.009734847112566829,
+          "parameter_max_weight": 0.2181619845919663,
+          "grid_resolution_warning": true
+        },
+        {
+          "campaign": "hold_seed42_epsilon_mixture",
+          "round": 6,
+          "hypothesis": "c008",
+          "parameter_ess": 14.377801301232656,
+          "parameter_ess_fraction": 0.014040821583235016,
+          "parameter_max_weight": 0.15403470577236122,
+          "grid_resolution_warning": true
+        },
+        {
+          "campaign": "ramp_seed42_epsilon_mixture",
+          "round": 6,
+          "hypothesis": "c042",
+          "parameter_ess": 3.5760002202651253,
+          "parameter_ess_fraction": 0.0034921877151026614,
+          "parameter_max_weight": 0.48549349212379317,
+          "grid_resolution_warning": true
+        },
+        {
+          "campaign": "lagrange_seed42_epsilon_mixture",
+          "round": 6,
+          "hypothesis": "c042",
+          "parameter_ess": 9.08704588466608,
+          "parameter_ess_fraction": 0.00887406824674422,
+          "parameter_max_weight": 0.2630280100839729,
+          "grid_resolution_warning": true
+        },
+        {
+          "campaign": "fourier_seed42_epsilon_mixture",
+          "round": 6,
+          "hypothesis": "c042",
+          "parameter_ess": 11.56984559308591,
+          "parameter_ess_fraction": 0.011298677336997959,
+          "parameter_max_weight": 0.18793866168685572,
+          "grid_resolution_warning": true
+        },
+        {
+          "campaign": "hold_seed42_epsilon_mixture",
+          "round": 7,
+          "hypothesis": "c042",
+          "parameter_ess": 12.093523102253968,
+          "parameter_ess_fraction": 0.01181008115454489,
+          "parameter_max_weight": 0.2418596741686359,
+          "grid_resolution_warning": true
+        },
+        {
+          "campaign": "ramp_seed42_epsilon_mixture",
+          "round": 7,
+          "hypothesis": "c042",
+          "parameter_ess": 3.0881245630611085,
+          "parameter_ess_fraction": 0.0030157466436143638,
+          "parameter_max_weight": 0.5278103970899453,
+          "grid_resolution_warning": true
+        },
+        {
+          "campaign": "lagrange_seed42_epsilon_mixture",
+          "round": 7,
+          "hypothesis": "c042",
+          "parameter_ess": 8.71167604949966,
+          "parameter_ess_fraction": 0.008507496142089512,
+          "parameter_max_weight": 0.26763372902696814,
+          "grid_resolution_warning": true
+        },
+        {
+          "campaign": "lagrange_seed42_epsilon_mixture",
+          "round": 7,
+          "hypothesis": "c008",
+          "parameter_ess": 20.111042007154488,
+          "parameter_ess_fraction": 0.019639689460111805,
+          "parameter_max_weight": 0.11899399484401715,
+          "grid_resolution_warning": true
+        },
+        {
+          "campaign": "fourier_seed42_epsilon_mixture",
+          "round": 7,
+          "hypothesis": "c042",
+          "parameter_ess": 10.510957311970106,
+          "parameter_ess_fraction": 0.010264606749970807,
+          "parameter_max_weight": 0.20001383650614107,
+          "grid_resolution_warning": true
+        },
+        {
+          "campaign": "hold_seed42_epsilon_mixture",
+          "round": 8,
+          "hypothesis": "c042",
+          "parameter_ess": 10.318306562703016,
+          "parameter_ess_fraction": 0.010076471252639664,
+          "parameter_max_weight": 0.2701002194637105,
+          "grid_resolution_warning": true
+        },
+        {
+          "campaign": "hold_seed42_epsilon_mixture",
+          "round": 8,
+          "hypothesis": "c008",
+          "parameter_ess": 18.95073226353671,
+          "parameter_ess_fraction": 0.01850657447611007,
+          "parameter_max_weight": 0.12361524844988835,
+          "grid_resolution_warning": true
+        },
+        {
+          "campaign": "ramp_seed42_epsilon_mixture",
+          "round": 8,
+          "hypothesis": "c042",
+          "parameter_ess": 5.858567787467587,
+          "parameter_ess_fraction": 0.005721257604948815,
+          "parameter_max_weight": 0.28800832200380233,
+          "grid_resolution_warning": true
+        },
+        {
+          "campaign": "lagrange_seed42_epsilon_mixture",
+          "round": 8,
+          "hypothesis": "c042",
+          "parameter_ess": 7.4200835197062,
+          "parameter_ess_fraction": 0.007246175312213086,
+          "parameter_max_weight": 0.29382377332484455,
+          "grid_resolution_warning": true
+        },
+        {
+          "campaign": "lagrange_seed42_epsilon_mixture",
+          "round": 8,
+          "hypothesis": "c008",
+          "parameter_ess": 17.30669421674616,
+          "parameter_ess_fraction": 0.01690106857104117,
+          "parameter_max_weight": 0.15295730915130468,
+          "grid_resolution_warning": true
+        },
+        {
+          "campaign": "fourier_seed42_epsilon_mixture",
+          "round": 8,
+          "hypothesis": "c042",
+          "parameter_ess": 20.130683917729815,
+          "parameter_ess_fraction": 0.019658871013408023,
+          "parameter_max_weight": 0.09784991432206103,
+          "grid_resolution_warning": true
+        }
+      ],
+      "generation_definition": "One outer experimental generation evaluates one selected waveform; parameters are updated after an eligible observation and stay frozen throughout the inner GA offspring generations. Generation zero follows shared initialization; minus one is the prior.",
+      "inference_scope": "All eligible unique learning observations update each family's parameter posterior. Reserved outcomes never fit parameters.",
+      "numerical_scope": "Deterministic scrambled-Sobol prior quadrature; within-family evidence uses all nodes. Posterior representative nodes are an acquisition approximation only. Inspect ESS, boundary mass and resolution warnings.",
+      "interval_scope": "Conditional within-family credible intervals over the declared finite prior grid; not uncertainty across search seeds or independent battery cells."
+    },
+    "completion_reason": "generation_target",
+    "campaign_rounds": {
+      "hold_seed42_epsilon_mixture": 8,
+      "ramp_seed42_epsilon_mixture": 8,
+      "lagrange_seed42_epsilon_mixture": 8,
+      "fourier_seed42_epsilon_mixture": 8
+    }
+  },
+  "wall_seconds_including_preflight": 343.88804069599973,
+  "physical_preflight": {
+    "status": "passed",
+    "candidate_calls": 5,
+    "calibration_calls": 2,
+    "full_orders_tested": true,
+    "cases": [
+      {
+        "name": "hold",
+        "status": "completed_probe",
+        "eligible": true,
+        "readout_s": 150.0,
+        "gross_mAh": 0.3763833922096919,
+        "command_error_A": 0.0
+      },
+      {
+        "name": "ramp",
+        "status": "completed_probe",
+        "eligible": true,
+        "readout_s": 300.0,
+        "gross_mAh": 0.7446460802849828,
+        "command_error_A": 8.881784197001252e-16
+      },
+      {
+        "name": "lagrange",
+        "status": "completed_probe",
+        "eligible": true,
+        "readout_s": 450.0,
+        "gross_mAh": 1.8906024246913007,
+        "command_error_A": 3.9968028886505635e-15
+      },
+      {
+        "name": "fourier",
+        "status": "completed_probe",
+        "eligible": true,
+        "readout_s": 600.0,
+        "gross_mAh": 2.983976038082066,
+        "command_error_A": 1.7763568394002505e-15
+      },
+      {
+        "name": "mixed_control",
+        "status": "completed_probe",
+        "eligible": true,
+        "readout_s": 450.0,
+        "gross_mAh": 4.698127087895858
+      }
+    ]
+  },
+  "figure_count": 34,
+  "source_hashes": {
+    "ah_notebook.py": "5ace98359a12c152552bdd419b912408c667a0309ce32e9680cd0ef56833a91d"
+  }
+}

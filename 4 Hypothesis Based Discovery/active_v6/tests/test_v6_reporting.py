@@ -100,12 +100,18 @@ def test_built_notebook_is_light_by_default_and_self_contained(tmp_path):
     for cell in code_cells:
         compile(''.join(cell['source']), cell['id'], 'exec')
         assert cell['execution_count'] is None and cell['outputs'] == []
-    assert len(notebook['cells']) == 15
-    assert len(code_cells) == 7
+    implementation = [cell for cell in code_cells
+                      if ''.join(cell['source']).startswith('# V6 implementation: ')]
+    assert len(implementation) >= 15
+    assert all(not cell['metadata'].get('collapsed', False) for cell in code_cells)
     settings = ''.join(code_cells[0]['source'])
     assert 'RUN_PROFILE = "LIGHT"' in settings
     assert '["LIGHT", "MEDIUM", "FULL", "HEAVY"]' in settings
     assert 'EXTENDED' not in settings
     assert 'RUN_COMPARISONS' not in settings and 'DESIGN_EPSILON' not in settings
-    bootstrap = ''.join(code_cells[2]['source'])
-    assert '_EMBEDDED_SOURCE' in bootstrap and '_SOURCE_HASHES' in bootstrap
+    visible_code = '\n'.join(''.join(cell['source']) for cell in code_cells)
+    assert '_EMBEDDED_SOURCE' not in visible_code
+    assert 'from ah_' not in visible_code and 'import ah_' not in visible_code
+    assert 'class ParametricHypothesisBank(HypothesisBank)' in visible_code
+    assert 'def execute_study(' in visible_code
+    assert 'NOTEBOOK_CODE = capture_notebook_code()' in visible_code

@@ -1,35 +1,158 @@
 """Build the self-contained V6 Colab notebook from its reviewed source modules.
 
 Usage: python build_notebook.py --source-dir src --output ../Active_Hypothesis_GA_DKL_v6.ipynb
-The notebook embeds exact source bytes; runtime does not fetch another notebook.
+The notebook contains ordinary Python definitions. It neither loads project modules
+nor executes packaged source strings. Development modules are flattened only here.
 """
 from __future__ import annotations
 import argparse
-import base64
+import ast
 import hashlib
 import json
 from pathlib import Path
-import zlib
 
 NAME = "Active_Hypothesis_GA_DKL_v6.ipynb"
 COLAB = "https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/4%20Hypothesis%20Based%20Discovery/" + NAME
+
+
+# Only these module-level constants have different meanings across sections.
+# Every scientific function/class retains its original readable name.
+CONSTANT_NAMES = {
+    "ah_grammar": {"FEATURE_NAMES": "COMMAND_FEATURE_NAMES"},
+    "ah_features": {"FEATURE_NAMES": "HYPOTHESIS_FEATURE_NAMES"},
+    "ah_reporting": {"NAMES": "REPORT_HYPOTHESIS_NAMES", "COLORS": "REPORT_COLORS"},
+    "ah_v3_reports": {"NAMES": "DISCOVERY_HYPOTHESIS_NAMES", "COLORS": "DISCOVERY_COLORS"},
+}
+SECTIONS = [
+    ("ah_grammar", "Waveform algebra", "Typed Hold, Ramp, Lagrange, and Fourier programs; exact restrictions, continuous bounds, and cached identities."),
+    ("ah_actions", "Causal experimental actions", "Prescheduled readouts, duplicate-prefix identities, and the command encoder."),
+    ("ah_features", "Electrical response functionals", "Features computed only from realized voltage, current, and their causal histories."),
+    ("ah_hypotheses", "Bayesian hypothesis evidence", "Positive calibration, discrepancy, predictive distributions, and epsilon-mixture information."),
+    ("ah_parameters", "Learned functional parameters", "Declared priors, numerical support, and parameter-dependent waveform functionals."),
+    ("ah_parametric", "Joint hypothesis and parameter inference", "Full-grid posterior updates and posterior representatives for experimental design."),
+    ("ah_parameter_io", "Parameter checkpoints", "Durable parameter features, complete posterior weights, and integrity checks."),
+    ("ah_physics", "Battery simulation", "The PyBaMM physical model, scheduled current/voltage programs, and observed deposition."),
+    ("ah_search", "Joint DKL and genetic search", "Response forecasting, active epsilon-mixture scores, GA operators, and independent finalist reranking."),
+    ("ah_reporting", "Reports and parameter evolution", "Observation journals, held-out assessment, physical diagnostics, and parameter-trajectory figures."),
+    ("ah_v3_reports", "Exploration-path diagnostics", "Scientific probabilities, design attention, selected waveforms, and actual hypothesis contributions."),
+    ("ah_github", "Incremental GitHub saving", "Runtime credentials, bounded tree updates, compressed data journals, and verified publication."),
+    ("ah_restore", "Checkpoint recovery", "Verified restoration of observations, parameters, source provenance, and frozen forecasts."),
+    ("ah_validation", "Preflight checks", "Waveform, inference, and physical checks used before a new study."),
+    ("ah_run", "Four profiles and study execution", "LIGHT, MEDIUM, FULL, HEAVY; balanced campaigns, prospective selection, and the elapsed-time boundary."),
+]
+
+
+def inline_source(module_name, source):
+    """Remove project imports and disambiguate constants at build time.
+
+    AST positions identify actual names/imports; edits preserve comments,
+    equations, formatting and numerical literals in the readable source.
+    """
+    tree = ast.parse(source)
+    lines = source.splitlines(keepends=True)
+    offsets, total = [], 0
+    for line in lines:
+        offsets.append(total)
+        total += len(line)
+
+    def offset(line_number, byte_column):
+        text = lines[line_number - 1]
+        return offsets[line_number - 1] + len(text.encode("utf-8")[:byte_column].decode("utf-8"))
+
+    renames = dict(CONSTANT_NAMES.get(module_name, {}))
+    removals = []
+    # A conditional that only imports already-visible definitions has no work
+    # left to perform. Only remove a plain-name condition (no side effects).
+    import_only_blocks = [
+        node for node in ast.walk(tree)
+        if isinstance(node, ast.If) and isinstance(node.test, ast.Name)
+        and not node.orelse and all(
+            isinstance(item, ast.ImportFrom) and item.module
+            and item.module.startswith("ah_") for item in node.body
+        )
+    ]
+    for node in import_only_blocks:
+        begin = offsets[node.lineno - 1]
+        end = offsets[node.end_lineno - 1] + len(lines[node.end_lineno - 1])
+        removals.append((begin, end, "\n" * (node.end_lineno - node.lineno + 1)))
+    for node in ast.walk(tree):
+        if isinstance(node, ast.ImportFrom) and node.module and node.module.startswith("ah_"):
+            for item in node.names:
+                if item.asname or item.name == "*":
+                    raise ValueError("Explicitly resolve custom import aliases before building: " + ast.unparse(node))
+                target = CONSTANT_NAMES.get(node.module, {}).get(item.name, item.name)
+                if target != item.name:
+                    previous = renames.setdefault(item.name, target)
+                    if previous != target:
+                        raise ValueError("Conflicting cross-section binding: " + item.name)
+            begin = offsets[node.lineno - 1]
+            end = offsets[node.end_lineno - 1] + len(lines[node.end_lineno - 1])
+            if not any(left <= begin < right for left, right, _ in removals):
+                removals.append((begin, end, "\n" * (node.end_lineno - node.lineno + 1)))
+    edits = list(removals)
+    for node in ast.walk(tree):
+        if isinstance(node, ast.Name) and node.id in renames:
+            begin, end = offset(node.lineno, node.col_offset), offset(node.end_lineno, node.end_col_offset)
+            if not any(left <= begin < right for left, right, _ in removals):
+                edits.append((begin, end, renames[node.id]))
+    if module_name == "ah_features":
+        # The original local import is used once as a function, then `duration`
+        # becomes a numeric loop variable. Preserve both meanings explicitly.
+        function = next(node for node in tree.body if isinstance(node, ast.FunctionDef) and node.name == "known_current_gate")
+        calls = [node.func for node in ast.walk(function)
+                 if isinstance(node, ast.Call) and isinstance(node.func, ast.Name) and node.func.id == "duration"]
+        if len(calls) != 1:
+            raise ValueError("Recheck the known-current duration binding")
+        call = calls[0]
+        edits.append((offset(call.lineno, call.col_offset), offset(call.end_lineno, call.end_col_offset), "protocol_duration"))
+        insertion = offsets[function.lineno - 1]
+        edits.append((insertion, insertion, "# Preserve the command-duration function while segment durations are local values.\nprotocol_duration = duration\n\n\n"))
+    for begin, end, replacement in sorted(edits, reverse=True):
+        source = source[:begin] + replacement + source[end:]
+    remaining = ast.parse(source)
+    if any(isinstance(node, ast.ImportFrom) and node.module and node.module.startswith("ah_") for node in ast.walk(remaining)):
+        raise AssertionError("A project import remains in the notebook")
+    return source
+
+
+def code_chunks(source, target_lines=180):
+    """Split only between complete top-level statements, preserving comments."""
+    tree = ast.parse(source)
+    lines = source.splitlines(keepends=True)
+    boundaries = [0]
+    previous = 0
+    for node in tree.body:
+        start = min([node.lineno] + [item.lineno for item in getattr(node, "decorator_list", [])]) - 1
+        if start - previous >= target_lines:
+            boundaries.append(start)
+            previous = start
+    boundaries.append(len(lines))
+    chunks = []
+    for left, right in zip(boundaries[:-1], boundaries[1:]):
+        text = "".join(lines[left:right]).strip()
+        if not text:
+            continue
+        # Future annotations apply to each independently executable notebook cell.
+        if "from __future__ import annotations" not in text:
+            text = "from __future__ import annotations\n\n" + text
+        chunks.append(text)
+    return chunks
 
 
 def build(source_dir: Path, output: Path):
     modules = {path.name: path.read_text(encoding="utf-8") for path in sorted(source_dir.glob("ah_*.py"))}
     if len(modules) != 15:
         raise ValueError("V6 requires all 15 reviewed source modules")
-    bundle = base64.b64encode(zlib.compress(json.dumps(modules, sort_keys=True).encode(), level=9)).decode()
-    hashes = {name: hashlib.sha256(value.encode()).hexdigest() for name, value in modules.items()}
     cells = []
 
-    def add(kind, source, folded=False):
+    def add(kind, source, marker=None):
         source = source.strip() + "\n"
         cell = {"cell_type": kind, "id": f"v6-{len(cells):02d}", "metadata": {}, "source": source.splitlines(keepends=True)}
         if kind == "code":
             cell.update(execution_count=None, outputs=[])
-            if folded:
-                cell["metadata"].update(collapsed=True, jupyter={"source_hidden": True})
+            if marker:
+                cell["source"] = ("# V6 implementation: " + marker + "\n" + source).splitlines(keepends=True)
+                cell["metadata"]["tags"] = ["v6-implementation"]
         cells.append(cell)
 
     add("markdown", f"""# Active hypothesis discovery · V6
@@ -69,7 +192,7 @@ Setup uses the existing Torch installation when available and installs CPU Torch
     add("code", '''import sys, subprocess, importlib, importlib.util, importlib.metadata
 from pathlib import Path
 from datetime import datetime, timezone
-import tempfile, uuid, json, hashlib
+import uuid, json, hashlib
 
 PINNED = {"pybamm": "26.3.0", "pybammsolvers": "0.6.0", "casadi": "3.7.2"}
 needed = []
@@ -97,23 +220,44 @@ torch.set_num_threads(1)
 from IPython.display import display, Markdown, Image, FileLink
 print({name: importlib.metadata.version(name) for name in [*PINNED, "numpy", "scipy", "torch"]})
 ''')
-    add("markdown", """## 2. Load the self-contained implementation
+    add("markdown", """## 2. Readable implementation
 
-This collapsed cell restores the exact source packaged with the notebook. The readable modules are also in the repository's `active_v6/src` folder. Their checksums are stored with every run.
+The following cells contain the complete implementation as ordinary Python functions, classes, and imports. Run them in order with **Runtime → Run all**. The notebook does not load project modules or decode source payloads. The sections are visible and editable.
 """)
-    add("code", f'''import base64, zlib
-_EMBEDDED_SOURCE = {bundle!r}
-_SOURCE_HASHES = {hashes!r}
-_SOURCE_TEXT = json.loads(zlib.decompress(base64.b64decode(_EMBEDDED_SOURCE)))
-SOURCE_DIR = Path(tempfile.mkdtemp(prefix="active_hypothesis_v6_modules_"))
-for filename, source in _SOURCE_TEXT.items():
-    if hashlib.sha256(source.encode()).hexdigest() != _SOURCE_HASHES[filename]:
-        raise ValueError("Embedded source checksum mismatch: " + filename)
-    (SOURCE_DIR / filename).write_text(source, encoding="utf-8")
-    sys.modules.pop(Path(filename).stem, None)
-sys.path.insert(0, str(SOURCE_DIR))
-print(f"V6 source loaded: {{len(_SOURCE_TEXT)}} verified modules")
-''', folded=True)
+    implementation_markers = []
+    for module_name, title, description in SECTIONS:
+        source = inline_source(module_name, modules[module_name + ".py"])
+        add("markdown", "### " + title + "\n\n" + description)
+        for index, chunk in enumerate(code_chunks(source), 1):
+            marker = module_name.removeprefix("ah_") + f"-{index:02d}"
+            implementation_markers.append(marker)
+            add("code", chunk, marker=marker)
+    implementation_markers.append("notebook-provenance")
+    add("markdown", """### Record the code that was actually run
+
+This helper records the visible implementation cells as plain-text run provenance. The saved text is an output artifact; it is never executed or imported to run the notebook.
+""")
+    provenance = "IMPLEMENTATION_CELL_ORDER = " + repr(implementation_markers) + "\n\n" + r'''
+def capture_notebook_code():
+    """Save the latest executed version of every visible implementation cell."""
+    shell = get_ipython()
+    history = getattr(getattr(shell, "history_manager", None), "input_hist_raw", None)
+    if history is None:
+        history = shell.user_ns.get("In", [])
+    latest = {}
+    prefix = "# V6 implementation: "
+    for cell in history:
+        first_line = str(cell).splitlines()[0] if str(cell).splitlines() else ""
+        if first_line.startswith(prefix):
+            marker = first_line[len(prefix):].strip()
+            if marker in IMPLEMENTATION_CELL_ORDER:
+                latest[marker] = str(cell).strip() + "\n"
+    missing = [marker for marker in IMPLEMENTATION_CELL_ORDER if marker not in latest]
+    if missing:
+        raise RuntimeError("Run all implementation cells before preparing the study. Missing: " + ", ".join(missing))
+    return "\n\n".join(latest[marker] for marker in IMPLEMENTATION_CELL_ORDER)
+'''
+    add("code", provenance, marker="notebook-provenance")
     add("markdown", r"""## 3. Prepare the study and verify saving
 
 The response is gross deposited lithium at a readout time chosen before simulation. The four competing functional families are **C042**, **C008**, **charge-gated current exposure**, and **causal voltage memory**. Their onset voltages, zeros, rate scales, charge threshold, and memory time are learned with calibration and discrepancy.
@@ -122,9 +266,7 @@ Scientific posterior weights $p_h$ and design weights $q_h$ remain separate: **$
 
 A held-out set is reserved before learning. Its outcomes are opened only after every relevant campaign model is frozen. LIGHT checks the connected workflow; a high posterior probability in LIGHT is not a validated physical conclusion.
 """)
-    add("code", '''from ah_run import make_config, validate_config, budget_summary, prepare_run, execute_study
-from ah_reporting import save_json, environment_info
-from ah_restore import restore_from_github_url
+    add("code", '''NOTEBOOK_CODE = capture_notebook_code()
 
 RESUMING = bool(RESUME_CHECKPOINT.strip())
 if RESUMING:
@@ -132,7 +274,7 @@ if RESUMING:
     if location.startswith("https://github.com/"):
         destination = Path.cwd() / "restored_active_v6" / location.rstrip("/").split("/")[-1]
         if not (destination / "manifest.json").exists():
-            restore_from_github_url(location, destination, source_dir=SOURCE_DIR)
+            restore_from_github_url(location, destination, notebook_code=NOTEBOOK_CODE)
         RUN_DIR = destination
     else:
         RUN_DIR = Path(location).expanduser().resolve()
@@ -159,7 +301,7 @@ prior_rows = [{"Hypothesis": hypothesis, "Parameter": prior["name"],
               for hypothesis, priors in CONFIG["functional_parameters"]["priors"].items()
               for prior in priors]
 display(pd.DataFrame(prior_rows))
-PREPARATION = prepare_run(CONFIG, RUN_DIR, source_dir=SOURCE_DIR, resume=RESUMING)
+PREPARATION = prepare_run(CONFIG, RUN_DIR, notebook_code=NOTEBOOK_CODE, resume=RESUMING)
 print("GitHub preflight:", PREPARATION["publication"].get("status"))
 print("Local run:", RUN_DIR)
 ''')
@@ -167,10 +309,7 @@ print("Local run:", RUN_DIR)
 
 New runs check waveform algebra, epsilon-mixture inference, learned parameters, and five short physical probes. These checks are recorded separately from the study's physical-attempt budget. A resumed run keeps its existing validation.
 """)
-    add("code", '''from ah_validation import algebra_checks, inference_checks, physical_checks
-from ah_parametric import parameter_learning_checks
-
-if not RESUMING:
+    add("code", '''if not RESUMING:
     validation_dir = RUN_DIR / "validation"
     validation_dir.mkdir(exist_ok=True)
     checks = {"algebra": algebra_checks(CONFIG, repetitions=2),
@@ -189,7 +328,7 @@ Every selected experiment and posterior update is saved locally. GitHub checkpoi
 
 For recovery after a runtime reset, copy the last **verified results URL** into `RESUME_CHECKPOINT` above and select Run all. Completed experiments are restored and verified before the campaign continues.
 """)
-    add("code", '''RESULT = execute_study(CONFIG, RUN_DIR, source_dir=SOURCE_DIR, resume=RESUMING)
+    add("code", '''RESULT = execute_study(CONFIG, RUN_DIR, notebook_code=NOTEBOOK_CODE, resume=RESUMING)
 print("Execution:", RESULT["manifest"]["status"])
 print("Completion reason:", RESULT["manifest"].get("completion_reason", "see manifest"))
 print("GitHub publication:", RESULT["publication"].get("status"))

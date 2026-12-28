@@ -1,0 +1,137 @@
+CELL_OK 1 # V6 implementation: grammar-01
+CELL_OK 2 # V6 implementation: grammar-02
+CELL_OK 3 # V6 implementation: grammar-03
+CELL_OK 4 # V6 implementation: grammar-04
+CELL_OK 5 # V6 implementation: grammar-05
+CELL_OK 6 # V6 implementation: actions-01
+CELL_OK 7 # V6 implementation: features-01
+CELL_OK 8 # V6 implementation: features-02
+CELL_OK 9 # V6 implementation: hypotheses-01
+CELL_OK 10 # V6 implementation: hypotheses-02
+CELL_OK 11 # V6 implementation: parameters-01
+CELL_OK 12 # V6 implementation: parameters-02
+CELL_OK 13 # V6 implementation: parametric-01
+CELL_OK 14 # V6 implementation: parametric-02
+CELL_OK 15 # V6 implementation: parameter_io-01
+CELL_OK 16 # V6 implementation: physics-01
+CELL_OK 17 # V6 implementation: physics-02
+CELL_OK 18 # V6 implementation: physics-03
+CELL_OK 19 # V6 implementation: search-01
+CELL_OK 20 # V6 implementation: search-02
+CELL_OK 21 # V6 implementation: search-03
+CELL_OK 22 # V6 implementation: reporting-01
+CELL_OK 23 # V6 implementation: reporting-02
+CELL_OK 24 # V6 implementation: reporting-03
+CELL_OK 25 # V6 implementation: reporting-04
+CELL_OK 26 # V6 implementation: reporting-05
+CELL_OK 27 # V6 implementation: v3_reports-01
+CELL_OK 28 # V6 implementation: github-01
+CELL_OK 29 # V6 implementation: github-02
+CELL_OK 30 # V6 implementation: github-03
+CELL_OK 31 # V6 implementation: restore-01
+CELL_OK 32 # V6 implementation: restore-02
+CELL_OK 33 # V6 implementation: validation-01
+CELL_OK 34 # V6 implementation: run-01
+CELL_OK 35 # V6 implementation: run-02
+CELL_OK 36 # V6 implementation: run-03
+CELL_OK 37 # V6 implementation: notebook-provenance
+GitHub preflight: disabled
+Physics: fixed scheduled probes, exact algebra; epsilon-mixture only. All forecasts are frozen before reserved test outcomes.
+hold_seed42_epsilon_mixture_initial000: completed_probe | eligible=True | readout=300.0s | gross_mAh=0.5247516791806363 | physical_calls=1
+hold_seed42_epsilon_mixture_initial001: completed_probe | eligible=True | readout=600.0s | gross_mAh=7.1951275277169735 | physical_calls=2
+hold_seed42_epsilon_mixture_initial002: completed_probe | eligible=True | readout=450.0s | gross_mAh=9.174111517549191 | physical_calls=3
+hold_seed42_epsilon_mixture_initial003: completed_probe | eligible=True | readout=600.0s | gross_mAh=34.09550609561078 | physical_calls=4
+hold_seed42_epsilon_mixture_initial004: completed_probe | eligible=True | readout=600.0s | gross_mAh=1.146377693867469 | physical_calls=5
+hold_seed42_epsilon_mixture_initial005: segment_initial_model_event | eligible=False | readout=600.0s | gross_mAh=nan | physical_calls=6
+hold_seed42_epsilon_mixture_initial006: completed_probe | eligible=True | readout=150.0s | gross_mAh=1.973858929374026 | physical_calls=7
+hold_seed42_epsilon_mixture_initial007: completed_probe | eligible=True | readout=450.0s | gross_mAh=4.3385628846582 | physical_calls=8
+hold_seed42_epsilon_mixture_initial008: physical_event | eligible=False | readout=300.0s | gross_mAh=6.72937862657987 | physical_calls=9
+hold_seed42_epsilon_mixture_initial009: physical_event | eligible=False | readout=150.0s | gross_mAh=0.7650454179628725 | physical_calls=10
+hold_seed42_epsilon_mixture_initial010: physical_event | eligible=False | readout=150.0s | gross_mAh=0.6202467939517184 | physical_calls=11
+hold_seed42_epsilon_mixture_initial011: physical_event | eligible=False | readout=300.0s | gross_mAh=13.473503651099803 | physical_calls=12
+hold_seed42_epsilon_mixture_initial012: completed_probe | eligible=True | readout=600.0s | gross_mAh=0.5902669537637857 | physical_calls=13
+hold_seed42_epsilon_mixture_initial013: completed_probe | eligible=True | readout=300.0s | gross_mAh=0.08164488392959394 | physical_calls=14
+hold_seed42_epsilon_mixture_initial014: completed_probe | eligible=True | readout=300.0s | gross_mAh=0.09553848186110725 | physical_calls=15
+hold_seed42_epsilon_mixture_initial015: physical_event | eligible=False | readout=600.0s | gross_mAh=nan | physical_calls=16
+hold_seed42_epsilon_mixture round 1/8: acquisition=6.390586e-01 | elapsed=0.8 min
+hold_seed42_epsilon_mixture_round001: completed_probe | eligible=True | readout=150.0s | gross_mAh=0.055386973327049366 | physical_calls=17
+ramp_seed42_epsilon_mixture round 1/8: acquisition=5.057723e-01 | elapsed=0.9 min
+ramp_seed42_epsilon_mixture_round001: completed_probe | eligible=True | readout=450.0s | gross_mAh=2.1306107298943884 | physical_calls=18
+lagrange_seed42_epsilon_mixture round 1/8: acquisition=3.831326e-01 | elapsed=1.1 min
+lagrange_seed42_epsilon_mixture_round001: completed_probe | eligible=True | readout=300.0s | gross_mAh=0.6323393538480915 | physical_calls=19
+fourier_seed42_epsilon_mixture round 1/8: acquisition=3.706370e-01 | elapsed=1.2 min
+fourier_seed42_epsilon_mixture_round001: completed_probe | eligible=True | readout=150.0s | gross_mAh=0.5876138339484336 | physical_calls=20
+hold_seed42_epsilon_mixture round 2/8: acquisition=3.935024e-01 | elapsed=1.3 min
+hold_seed42_epsilon_mixture_round002: completed_probe | eligible=True | readout=600.0s | gross_mAh=6.110707306089239 | physical_calls=21
+ramp_seed42_epsilon_mixture round 2/8: acquisition=3.678426e-01 | elapsed=1.4 min
+ramp_seed42_epsilon_mixture_round002: completed_probe | eligible=True | readout=150.0s | gross_mAh=0.6386280749088178 | physical_calls=22
+lagrange_seed42_epsilon_mixture round 2/8: acquisition=4.227231e-01 | elapsed=1.6 min
+lagrange_seed42_epsilon_mixture_round002: completed_probe | eligible=True | readout=600.0s | gross_mAh=6.213839487728512 | physical_calls=23
+fourier_seed42_epsilon_mixture round 2/8: acquisition=3.632884e-01 | elapsed=1.7 min
+fourier_seed42_epsilon_mixture_round002: completed_probe | eligible=True | readout=600.0s | gross_mAh=9.036955600154709 | physical_calls=24
+hold_seed42_epsilon_mixture round 3/8: acquisition=4.976504e-01 | elapsed=1.8 min
+hold_seed42_epsilon_mixture_round003: completed_probe | eligible=True | readout=450.0s | gross_mAh=4.993555013365654 | physical_calls=25
+ramp_seed42_epsilon_mixture round 3/8: acquisition=4.883269e-01 | elapsed=1.9 min
+ramp_seed42_epsilon_mixture_round003: completed_probe | eligible=True | readout=150.0s | gross_mAh=0.722443575556441 | physical_calls=26
+lagrange_seed42_epsilon_mixture round 3/8: acquisition=3.238046e-01 | elapsed=2.0 min
+lagrange_seed42_epsilon_mixture_round003: completed_probe | eligible=True | readout=450.0s | gross_mAh=9.050608227517198 | physical_calls=27
+fourier_seed42_epsilon_mixture round 3/8: acquisition=4.209648e-01 | elapsed=2.2 min
+fourier_seed42_epsilon_mixture_round003: completed_probe | eligible=True | readout=450.0s | gross_mAh=4.9222084024632204 | physical_calls=28
+hold_seed42_epsilon_mixture round 4/8: acquisition=5.675528e-01 | elapsed=2.2 min
+hold_seed42_epsilon_mixture_round004: completed_probe | eligible=True | readout=600.0s | gross_mAh=7.311081971518421 | physical_calls=29
+ramp_seed42_epsilon_mixture round 4/8: acquisition=4.081931e-01 | elapsed=2.3 min
+ramp_seed42_epsilon_mixture_round004: completed_probe | eligible=True | readout=600.0s | gross_mAh=3.4019109806854475 | physical_calls=30
+lagrange_seed42_epsilon_mixture round 4/8: acquisition=3.981462e-01 | elapsed=2.5 min
+lagrange_seed42_epsilon_mixture_round004: completed_probe | eligible=True | readout=300.0s | gross_mAh=4.533217914721314 | physical_calls=31
+fourier_seed42_epsilon_mixture round 4/8: acquisition=4.476584e-01 | elapsed=2.6 min
+fourier_seed42_epsilon_mixture_round004: completed_probe | eligible=True | readout=600.0s | gross_mAh=1.9177001716834448 | physical_calls=32
+hold_seed42_epsilon_mixture round 5/8: acquisition=5.030439e-01 | elapsed=2.6 min
+hold_seed42_epsilon_mixture_round005: completed_probe | eligible=True | readout=600.0s | gross_mAh=0.39387102804681007 | physical_calls=33
+ramp_seed42_epsilon_mixture round 5/8: acquisition=5.001798e-01 | elapsed=2.7 min
+ramp_seed42_epsilon_mixture_round005: completed_probe | eligible=True | readout=450.0s | gross_mAh=1.7601096561331162 | physical_calls=34
+lagrange_seed42_epsilon_mixture round 5/8: acquisition=4.061422e-01 | elapsed=2.8 min
+lagrange_seed42_epsilon_mixture_round005: completed_probe | eligible=True | readout=600.0s | gross_mAh=10.83078687107778 | physical_calls=35
+fourier_seed42_epsilon_mixture round 5/8: acquisition=4.552744e-01 | elapsed=2.9 min
+fourier_seed42_epsilon_mixture_round005: completed_probe | eligible=True | readout=300.0s | gross_mAh=1.9298648220298045 | physical_calls=36
+hold_seed42_epsilon_mixture round 6/8: acquisition=4.226217e-01 | elapsed=3.0 min
+hold_seed42_epsilon_mixture_round006: completed_probe | eligible=True | readout=450.0s | gross_mAh=5.546742909851128 | physical_calls=37
+ramp_seed42_epsilon_mixture round 6/8: acquisition=4.207930e-01 | elapsed=3.0 min
+ramp_seed42_epsilon_mixture_round006: completed_probe | eligible=True | readout=450.0s | gross_mAh=3.2274677150158557 | physical_calls=38
+lagrange_seed42_epsilon_mixture round 6/8: acquisition=7.073788e-01 | elapsed=3.3 min
+lagrange_seed42_epsilon_mixture_round006: completed_probe | eligible=True | readout=600.0s | gross_mAh=4.824716097209952 | physical_calls=39
+fourier_seed42_epsilon_mixture round 6/8: acquisition=6.924561e-01 | elapsed=3.4 min
+fourier_seed42_epsilon_mixture_round006: completed_probe | eligible=True | readout=600.0s | gross_mAh=1.315193163307252 | physical_calls=40
+hold_seed42_epsilon_mixture round 7/8: acquisition=3.778894e-01 | elapsed=3.5 min
+hold_seed42_epsilon_mixture_round007: completed_probe | eligible=True | readout=150.0s | gross_mAh=1.87437265075177 | physical_calls=41
+ramp_seed42_epsilon_mixture round 7/8: acquisition=5.573008e-01 | elapsed=3.5 min
+ramp_seed42_epsilon_mixture_round007: completed_probe | eligible=True | readout=450.0s | gross_mAh=1.2349939191025625 | physical_calls=42
+lagrange_seed42_epsilon_mixture round 7/8: acquisition=5.422475e-01 | elapsed=3.8 min
+lagrange_seed42_epsilon_mixture_round007: completed_probe | eligible=True | readout=450.0s | gross_mAh=5.466114830766108 | physical_calls=43
+fourier_seed42_epsilon_mixture round 7/8: acquisition=5.740402e-01 | elapsed=3.9 min
+fourier_seed42_epsilon_mixture_round007: completed_probe | eligible=True | readout=450.0s | gross_mAh=3.984602619416436 | physical_calls=44
+hold_seed42_epsilon_mixture round 8/8: acquisition=4.817196e-01 | elapsed=4.0 min
+hold_seed42_epsilon_mixture_round008: completed_probe | eligible=True | readout=600.0s | gross_mAh=5.552745309303715 | physical_calls=45
+ramp_seed42_epsilon_mixture round 8/8: acquisition=4.111098e-01 | elapsed=4.0 min
+ramp_seed42_epsilon_mixture_round008: completed_probe | eligible=True | readout=600.0s | gross_mAh=1.9177001716834448 | physical_calls=46
+lagrange_seed42_epsilon_mixture round 8/8: acquisition=6.347538e-01 | elapsed=4.2 min
+lagrange_seed42_epsilon_mixture_round008: completed_probe | eligible=True | readout=300.0s | gross_mAh=1.0009927998212687 | physical_calls=47
+fourier_seed42_epsilon_mixture round 8/8: acquisition=5.866562e-01 | elapsed=4.4 min
+fourier_seed42_epsilon_mixture_round008: completed_probe | eligible=True | readout=300.0s | gross_mAh=6.125160638081406 | physical_calls=48
+hold_seed42_epsilon_mixture_heldout000: completed_probe | eligible=True | readout=450.0s | gross_mAh=2.3881342504339123 | physical_calls=49
+hold_seed42_epsilon_mixture_heldout001: completed_probe | eligible=True | readout=300.0s | gross_mAh=0.2714554320643488 | physical_calls=50
+hold_seed42_epsilon_mixture_heldout002: completed_probe | eligible=True | readout=450.0s | gross_mAh=1.9470392739046862 | physical_calls=51
+hold_seed42_epsilon_mixture_heldout003: completed_probe | eligible=True | readout=300.0s | gross_mAh=0.5888622242836222 | physical_calls=52
+hold_seed42_epsilon_mixture_heldout004: completed_probe | eligible=True | readout=450.0s | gross_mAh=7.744602525286256 | physical_calls=53
+hold_seed42_epsilon_mixture_heldout005: completed_probe | eligible=True | readout=450.0s | gross_mAh=7.091993668258446 | physical_calls=54
+hold_seed42_epsilon_mixture_heldout006: completed_probe | eligible=True | readout=450.0s | gross_mAh=7.105799440701838 | physical_calls=55
+hold_seed42_epsilon_mixture_heldout007: completed_probe | eligible=True | readout=450.0s | gross_mAh=7.103325613770544 | physical_calls=56
+hold_seed42_epsilon_mixture_heldout008: completed_probe | eligible=True | readout=600.0s | gross_mAh=7.275585554617731 | physical_calls=57
+hold_seed42_epsilon_mixture_heldout009: completed_probe | eligible=True | readout=600.0s | gross_mAh=6.616860849317085 | physical_calls=58
+hold_seed42_epsilon_mixture_heldout010: completed_probe | eligible=True | readout=600.0s | gross_mAh=6.351764796975529 | physical_calls=59
+hold_seed42_epsilon_mixture_heldout011: completed_probe | eligible=True | readout=600.0s | gross_mAh=5.992918968860289 | physical_calls=60
+hold_seed42_epsilon_mixture_heldout012: completed_probe | eligible=True | readout=600.0s | gross_mAh=26.900260469223916 | physical_calls=61
+hold_seed42_epsilon_mixture_heldout013: completed_probe | eligible=True | readout=600.0s | gross_mAh=26.612772029789447 | physical_calls=62
+hold_seed42_epsilon_mixture_heldout014: completed_probe | eligible=True | readout=600.0s | gross_mAh=25.943669152419385 | physical_calls=63
+hold_seed42_epsilon_mixture_heldout015: completed_probe | eligible=True | readout=600.0s | gross_mAh=28.673373855274697 | physical_calls=64
+Completed: generation_target | physical attempts: 64 | study time: 5.6 minutes
+INLINE_VALIDATION_COMPLETE {"wall_seconds_including_preflight": 343.88804069599973, "figure_count": 34, "total_cells": 67, "code_cells": 43, "implementation_cells": 37, "custom_module_imports": []}
