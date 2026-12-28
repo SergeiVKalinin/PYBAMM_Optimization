@@ -1,0 +1,82 @@
+{
+  "profile": "LIGHT",
+  "status": "running",
+  "updated_utc": "2026-12-28T13:04:17.855831+00:00",
+  "physical_attempts": 16,
+  "wall_seconds": 60.67781337500014,
+  "campaigns": [
+    {
+      "campaign": "fourier_seed42_epsilon_mixture",
+      "generation": 0,
+      "n_learning": 10,
+      "scientific_probabilities": {
+        "c042": 0.08539754465239273,
+        "c008": 0.12614713203628528,
+        "charge_gated": 0.3000095856592718,
+        "memory": 0.4884457376520502
+      },
+      "design_weights": {
+        "c042": 0.11831803572191418,
+        "c008": 0.15091770562902823,
+        "charge_gated": 0.2900076685274175,
+        "memory": 0.44075659012164015
+      }
+    },
+    {
+      "campaign": "hold_seed42_epsilon_mixture",
+      "generation": 0,
+      "n_learning": 10,
+      "scientific_probabilities": {
+        "c042": 0.08539754465239273,
+        "c008": 0.12614713203628528,
+        "charge_gated": 0.3000095856592718,
+        "memory": 0.4884457376520502
+      },
+      "design_weights": {
+        "c042": 0.11831803572191418,
+        "c008": 0.15091770562902823,
+        "charge_gated": 0.2900076685274175,
+        "memory": 0.44075659012164015
+      }
+    },
+    {
+      "campaign": "lagrange_seed42_epsilon_mixture",
+      "generation": 0,
+      "n_learning": 10,
+      "scientific_probabilities": {
+        "c042": 0.08539754465239273,
+        "c008": 0.12614713203628528,
+        "charge_gated": 0.3000095856592718,
+        "memory": 0.4884457376520502
+      },
+      "design_weights": {
+        "c042": 0.11831803572191418,
+        "c008": 0.15091770562902823,
+        "charge_gated": 0.2900076685274175,
+        "memory": 0.44075659012164015
+      }
+    },
+    {
+      "campaign": "ramp_seed42_epsilon_mixture",
+      "generation": 0,
+      "n_learning": 10,
+      "scientific_probabilities": {
+        "c042": 0.08539754465239273,
+        "c008": 0.12614713203628528,
+        "charge_gated": 0.3000095856592718,
+        "memory": 0.4884457376520502
+      },
+      "design_weights": {
+        "c042": 0.11831803572191418,
+        "c008": 0.15091770562902823,
+        "charge_gated": 0.2900076685274175,
+        "memory": 0.44075659012164015
+      }
+    }
+  ],
+  "figures": [
+    "figures/progress_probabilities.png",
+    "figures/progress_parameters.png"
+  ],
+  "scope": "Current learned states only; held-out outcomes never update these posteriors."
+}
