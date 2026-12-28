@@ -1,82 +1,85 @@
 {
   "profile": "LIGHT",
   "status": "running",
-  "updated_utc": "2026-12-28T16:52:25.886803+00:00",
-  "physical_attempts": 16,
-  "wall_seconds": 67.37240513999996,
+  "updated_utc": "2026-12-28T16:58:17.282556+00:00",
+  "physical_attempts": 46,
+  "wall_seconds": 418.767817209,
   "campaigns": [
     {
       "campaign": "fourier_seed42_epsilon_mixture",
-      "generation": 0,
-      "n_learning": 11,
+      "generation": 7,
+      "n_learning": 17,
       "scientific_probabilities": {
-        "c042": 0.07630916053707891,
-        "c008": 0.11197328544328965,
-        "charge_gated": 0.3163862587290987,
-        "memory": 0.49533129529053266
+        "c042": 0.0030727754992649755,
+        "c008": 0.017222630240829016,
+        "charge_gated": 0.4215196747037359,
+        "memory": 0.5581849195561701
       },
       "design_weights": {
-        "c042": 0.11104732842966314,
-        "c008": 0.13957862835463175,
-        "charge_gated": 0.30310900698327903,
-        "memory": 0.4462650362324262
+        "c042": 0.05245822039941198,
+        "c008": 0.06377810419266322,
+        "charge_gated": 0.38721573976298873,
+        "memory": 0.4965479356449361
       }
     },
     {
       "campaign": "hold_seed42_epsilon_mixture",
-      "generation": 0,
-      "n_learning": 11,
+      "generation": 8,
+      "n_learning": 19,
       "scientific_probabilities": {
-        "c042": 0.07630916053707891,
-        "c008": 0.11197328544328965,
-        "charge_gated": 0.3163862587290987,
-        "memory": 0.49533129529053266
+        "c042": 0.008057888239016018,
+        "c008": 0.0002977154127261882,
+        "charge_gated": 0.3868664484377812,
+        "memory": 0.6047779479104766
       },
       "design_weights": {
-        "c042": 0.11104732842966314,
-        "c008": 0.13957862835463175,
-        "charge_gated": 0.30310900698327903,
-        "memory": 0.4462650362324262
+        "c042": 0.056446310591212814,
+        "c008": 0.05023817233018096,
+        "charge_gated": 0.359493158750225,
+        "memory": 0.5338223583283813
       }
     },
     {
       "campaign": "lagrange_seed42_epsilon_mixture",
-      "generation": 0,
-      "n_learning": 11,
+      "generation": 7,
+      "n_learning": 16,
       "scientific_probabilities": {
-        "c042": 0.07630916053707891,
-        "c008": 0.11197328544328965,
-        "charge_gated": 0.3163862587290987,
-        "memory": 0.49533129529053266
+        "c042": 0.030969034563182885,
+        "c008": 0.000870336242924028,
+        "charge_gated": 0.48095378361941316,
+        "memory": 0.48720684557448
       },
       "design_weights": {
-        "c042": 0.11104732842966314,
-        "c008": 0.13957862835463175,
-        "charge_gated": 0.30310900698327903,
-        "memory": 0.4462650362324262
+        "c042": 0.07477522765054631,
+        "c008": 0.050696268994339225,
+        "charge_gated": 0.43476302689553054,
+        "memory": 0.439765476459584
       }
     },
     {
       "campaign": "ramp_seed42_epsilon_mixture",
-      "generation": 0,
-      "n_learning": 11,
+      "generation": 8,
+      "n_learning": 19,
       "scientific_probabilities": {
-        "c042": 0.07630916053707891,
-        "c008": 0.11197328544328965,
-        "charge_gated": 0.3163862587290987,
-        "memory": 0.49533129529053266
+        "c042": 0.0029739360157962076,
+        "c008": 0.0039306777148401875,
+        "charge_gated": 0.7414838348038225,
+        "memory": 0.25161155146554104
       },
       "design_weights": {
-        "c042": 0.11104732842966314,
-        "c008": 0.13957862835463175,
-        "charge_gated": 0.30310900698327903,
-        "memory": 0.4462650362324262
+        "c042": 0.05237914881263697,
+        "c008": 0.05314454217187215,
+        "charge_gated": 0.6431870678430581,
+        "memory": 0.25128924117243284
       }
     }
   ],
   "figures": [
     "figures/progress_probabilities.png",
-    "figures/progress_parameters.png"
+    "figures/progress_parameters.png",
+    "figures/progress_acquisition_decomposition.png"
   ],
-  "scope": "Current learned states only; held-out outcomes never update these posteriors."
+  "scope": "Current learned states only; held-out outcomes never update these posteriors.",
+  "acquisition_components": "progress_acquisition_decomposition.csv",
+  "acquisition_scope": "Prospective scores of actual selected programs; parameter information is lambda-weighted, model posterior inference is unchanged."
 }
