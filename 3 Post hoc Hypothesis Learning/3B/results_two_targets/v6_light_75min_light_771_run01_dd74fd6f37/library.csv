@@ -1,0 +1,25 @@
+id,family,parameters,functional,cost
+0,voltage,"{'u': 3.9, 'p': 1.0}",I[S(v-3.9)^1],6
+1,voltage,"{'u': 4.23, 'p': 2.0}",I[S(v-4.23)^2],6
+2,current,"{'c': 1.2, 'p': 1.0}",I[S(j-1.2)^1],6
+3,current,"{'c': 2.8, 'p': 1.5}",I[S(j-2.8)^1.5],6
+4,joint,"{'u': 3.8, 'p': 1.0}",I[S(v-3.8)*P(j)^1],8
+5,joint,"{'u': 4.28, 'p': 1.5}",I[S(v-4.28)*P(j)^1.5],8
+6,joint,"{'u': 4.1, 'p': 2.0}",I[S(v-4.1)*P(j)^2],8
+7,moving,"{'u': 4.1, 'a': 0.05, 'p': 1.8}",I[S(v-4.1-(0.05)*j)*P(j)^1.8],11
+8,moving,"{'u': 3.94, 'a': 0.012, 'p': 1.0}",I[S(v-3.94-(0.012)*j)*P(j)^1],11
+9,gated,"{'q0': 0.35, 'p': 1.8}",I[sigmoid(55*(q-0.35))*P(j)^1.8],10
+10,stress_then_reverse,"{'u': 4.1, 'tau_s': 60.0}","I[L(P(v-4.1),60s)*P(-j)]",10
+11,memory,"{'u': 3.85, 'tau_s': 60.0}","I[z*M(z,60 s)] with z=S(v-3.85)",8
+12,reverse_then_stress,"{'u': 4.1, 'tau_s': 60.0}","I[L(P(-j),60s)*P(v-4.1)]",10
+13,reverse,"{'c': 0.12, 'p': 1.0}",I[S(-j-0.12)^1],7
+14,charge_then_reverse,{'tau_s': 60.0},"I[L(P(j),60s)*P(-j)]",8
+15,reverse_then_charge,{'tau_s': 60.0},"I[L(P(-j),60s)*P(j)]",8
+16,reverse_persistence,{'tau_s': 60.0},"I[L(z,60s)*z] with z=P(-j)",7
+17,duration,{},H,1
+18,net,{},I[j],1
+19,positive,{},I[P(j)],2
+20,variation,{},sum(abs(diff(j))),3
+21,dwell,{'u': 4.12},I[sigmoid(50*(v-4.12))],5
+22,rebound,"{'u': 4.1, 'p': 2.0, 'tau_s': 60.0}","I[L(P(-j),60s)*P(v-4.1)*P(j)^2]",14
+23,moving,"{'u': 4.27, 'a': -0.032, 'p': 1.55}",I[S(v-4.27-(-0.032)*j)*P(j)^1.55],11
