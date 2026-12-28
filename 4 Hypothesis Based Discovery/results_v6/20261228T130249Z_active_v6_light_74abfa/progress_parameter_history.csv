@@ -339,3 +339,23 @@ ramp_seed42_epsilon_mixture,8,c008,root_high_V,6.582567331070835,5.3848591363057
 ramp_seed42_epsilon_mixture,8,charge_gated,charge_gate_Ah,0.0570952379839684,0.007262970320880413,0.11924533173441887,Ah,uniform,ramp,42
 ramp_seed42_epsilon_mixture,8,memory,onset_voltage_V,3.489908423724469,3.447007308900356,3.525458476692438,V,uniform,ramp,42
 ramp_seed42_epsilon_mixture,8,memory,memory_tau_s,29.43642139486312,15.78391887858052,74.47859828106874,s,loguniform,ramp,42
+lagrange_seed42_epsilon_mixture,8,c042,amplitude,15.948141782396199,1.9896207101577106,96.59838647977242,rate scale; V/A numerical convention,loguniform,lagrange,42
+lagrange_seed42_epsilon_mixture,8,c042,onset_voltage_V,3.681342178582752,3.6184330508112907,3.8146016828715803,V,uniform,lagrange,42
+lagrange_seed42_epsilon_mixture,8,c042,zero_voltage_V,4.024748893391719,3.9223803631030023,4.543771987594663,V,uniform,lagrange,42
+lagrange_seed42_epsilon_mixture,8,c008,amplitude,0.05976454899168228,0.009965830308137245,0.1367460250891038,rate scale; V/A numerical convention,loguniform,lagrange,42
+lagrange_seed42_epsilon_mixture,8,c008,root_low_V,3.0491492776289295,2.8336710579693314,3.411694496870041,V,uniform,lagrange,42
+lagrange_seed42_epsilon_mixture,8,c008,root_mid_V,3.7137384300223464,3.612160484492779,3.7819408617913726,V,uniform,lagrange,42
+lagrange_seed42_epsilon_mixture,8,c008,root_high_V,6.291981021558552,4.68109764251858,7.4438352808356285,V,uniform,lagrange,42
+lagrange_seed42_epsilon_mixture,8,charge_gated,charge_gate_Ah,0.06123984670242845,0.007262970320880413,0.13207645155489445,Ah,uniform,lagrange,42
+lagrange_seed42_epsilon_mixture,8,memory,onset_voltage_V,3.497608112985919,3.447007308900356,3.5427573196589948,V,uniform,lagrange,42
+lagrange_seed42_epsilon_mixture,8,memory,memory_tau_s,27.033014480213584,15.78391887858052,63.9132386443489,s,loguniform,lagrange,42
+fourier_seed42_epsilon_mixture,8,c042,amplitude,24.690096436243078,1.9166352336976347,190.4052168140985,rate scale; V/A numerical convention,loguniform,fourier,42
+fourier_seed42_epsilon_mixture,8,c042,onset_voltage_V,3.7077121976386396,3.6351814649999143,3.7794375330209733,V,uniform,fourier,42
+fourier_seed42_epsilon_mixture,8,c042,zero_voltage_V,4.203446335524765,3.9223803631030023,4.587529908493161,V,uniform,fourier,42
+fourier_seed42_epsilon_mixture,8,c008,amplitude,0.06683110355489291,0.009965830308137245,0.14123830085180455,rate scale; V/A numerical convention,loguniform,fourier,42
+fourier_seed42_epsilon_mixture,8,c008,root_low_V,3.012048459093767,2.8055602520704266,3.4327647797763348,V,uniform,fourier,42
+fourier_seed42_epsilon_mixture,8,c008,root_mid_V,3.6834873161826462,3.603355669230223,3.7672807626426223,V,uniform,fourier,42
+fourier_seed42_epsilon_mixture,8,c008,root_high_V,6.478724430475616,4.817387438379228,7.467667923308909,V,uniform,fourier,42
+fourier_seed42_epsilon_mixture,8,charge_gated,charge_gate_Ah,0.059765003982291114,0.007262970320880413,0.12685432098805904,Ah,uniform,fourier,42
+fourier_seed42_epsilon_mixture,8,memory,onset_voltage_V,3.494316860446659,3.4512873895466325,3.5306410640478134,V,uniform,fourier,42
+fourier_seed42_epsilon_mixture,8,memory,memory_tau_s,28.022821115627234,15.78391887858052,66.54661540873333,s,loguniform,fourier,42
