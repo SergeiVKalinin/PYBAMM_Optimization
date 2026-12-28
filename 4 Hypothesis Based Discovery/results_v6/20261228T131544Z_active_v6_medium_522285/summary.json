@@ -1,0 +1,4998 @@
+{
+  "campaigns": [
+    {
+      "campaign": "fourier_seed123_epsilon_mixture",
+      "evaluated": 97,
+      "eligible": 81,
+      "learning": 33,
+      "heldout": 48,
+      "leading_hypothesis": "charge_gated",
+      "relative_model_probabilities": {
+        "c042": 2.5994707133275665e-06,
+        "c008": 1.8638217273900241e-06,
+        "charge_gated": 0.8252848437774783,
+        "memory": 0.17471069293008093
+      },
+      "adequacy_screen": {
+        "minimum_eligible_heldout": 32,
+        "minimum_eligible_per_stratum": 6,
+        "minimum_eligible_per_family": 6,
+        "minimum_90pct_coverage": 0.75,
+        "maximum_log_rmse": 0.5,
+        "minimum_model_probability": 0.95,
+        "minimum_transformed_response_range": 0.01
+      },
+      "models_passing_predictive_screen": [
+        "c042",
+        "c008",
+        "charge_gated",
+        "memory"
+      ],
+      "conclusion_status": "unresolved_relative_support",
+      "screen_note": "Declared engineering adequacy screen, not a formal truth or microscopic-causality test. The legacy fixed-parameter F1 comparison does not validate the learned memory family.",
+      "reused_deterministic_evaluations": 80,
+      "damage_range_mAh": [
+        0.09006637371443077,
+        34.09549759452854
+      ],
+      "interpretation": "Relative support among four approximate waveform laws; assess held-out predictive adequacy before any scientific conclusion.",
+      "diagnostics": []
+    },
+    {
+      "campaign": "fourier_seed2026_epsilon_mixture",
+      "evaluated": 97,
+      "eligible": 83,
+      "learning": 35,
+      "heldout": 48,
+      "leading_hypothesis": "charge_gated",
+      "relative_model_probabilities": {
+        "c042": 2.0186733079439683e-06,
+        "c008": 2.795210661217228e-08,
+        "charge_gated": 0.9435270831040816,
+        "memory": 0.0564708702705038
+      },
+      "adequacy_screen": {
+        "minimum_eligible_heldout": 32,
+        "minimum_eligible_per_stratum": 6,
+        "minimum_eligible_per_family": 6,
+        "minimum_90pct_coverage": 0.75,
+        "maximum_log_rmse": 0.5,
+        "minimum_model_probability": 0.95,
+        "minimum_transformed_response_range": 0.01
+      },
+      "models_passing_predictive_screen": [
+        "c042",
+        "c008",
+        "charge_gated",
+        "memory"
+      ],
+      "conclusion_status": "unresolved_relative_support",
+      "screen_note": "Declared engineering adequacy screen, not a formal truth or microscopic-causality test. The legacy fixed-parameter F1 comparison does not validate the learned memory family.",
+      "reused_deterministic_evaluations": 80,
+      "damage_range_mAh": [
+        0.028497292793651336,
+        34.09549759452854
+      ],
+      "interpretation": "Relative support among four approximate waveform laws; assess held-out predictive adequacy before any scientific conclusion.",
+      "diagnostics": []
+    },
+    {
+      "campaign": "fourier_seed42_epsilon_mixture",
+      "evaluated": 97,
+      "eligible": 84,
+      "learning": 36,
+      "heldout": 48,
+      "leading_hypothesis": "charge_gated",
+      "relative_model_probabilities": {
+        "c042": 5.105921129666273e-07,
+        "c008": 6.241780361087959e-08,
+        "charge_gated": 0.999400558083419,
+        "memory": 0.0005988689066644618
+      },
+      "adequacy_screen": {
+        "minimum_eligible_heldout": 32,
+        "minimum_eligible_per_stratum": 6,
+        "minimum_eligible_per_family": 6,
+        "minimum_90pct_coverage": 0.75,
+        "maximum_log_rmse": 0.5,
+        "minimum_model_probability": 0.95,
+        "minimum_transformed_response_range": 0.01
+      },
+      "models_passing_predictive_screen": [
+        "c008",
+        "charge_gated",
+        "memory"
+      ],
+      "conclusion_status": "supported_candidate_within_declared_bank",
+      "screen_note": "Declared engineering adequacy screen, not a formal truth or microscopic-causality test. The legacy fixed-parameter F1 comparison does not validate the learned memory family.",
+      "reused_deterministic_evaluations": 80,
+      "damage_range_mAh": [
+        0.020752034015154554,
+        34.09549759452854
+      ],
+      "interpretation": "Relative support among four approximate waveform laws; assess held-out predictive adequacy before any scientific conclusion.",
+      "diagnostics": []
+    },
+    {
+      "campaign": "hold_seed123_epsilon_mixture",
+      "evaluated": 97,
+      "eligible": 82,
+      "learning": 34,
+      "heldout": 48,
+      "leading_hypothesis": "charge_gated",
+      "relative_model_probabilities": {
+        "c042": 5.5223211082944324e-06,
+        "c008": 1.693183174414556e-07,
+        "charge_gated": 0.7000081559992469,
+        "memory": 0.29998615236132736
+      },
+      "adequacy_screen": {
+        "minimum_eligible_heldout": 32,
+        "minimum_eligible_per_stratum": 6,
+        "minimum_eligible_per_family": 6,
+        "minimum_90pct_coverage": 0.75,
+        "maximum_log_rmse": 0.5,
+        "minimum_model_probability": 0.95,
+        "minimum_transformed_response_range": 0.01
+      },
+      "models_passing_predictive_screen": [
+        "c042",
+        "charge_gated",
+        "memory"
+      ],
+      "conclusion_status": "unresolved_relative_support",
+      "screen_note": "Declared engineering adequacy screen, not a formal truth or microscopic-causality test. The legacy fixed-parameter F1 comparison does not validate the learned memory family.",
+      "reused_deterministic_evaluations": 0,
+      "damage_range_mAh": [
+        0.09006637371443077,
+        34.09549759452854
+      ],
+      "interpretation": "Relative support among four approximate waveform laws; assess held-out predictive adequacy before any scientific conclusion.",
+      "diagnostics": []
+    },
+    {
+      "campaign": "hold_seed2026_epsilon_mixture",
+      "evaluated": 97,
+      "eligible": 80,
+      "learning": 32,
+      "heldout": 48,
+      "leading_hypothesis": "charge_gated",
+      "relative_model_probabilities": {
+        "c042": 5.479117979519027e-05,
+        "c008": 3.2930538445940347e-07,
+        "charge_gated": 0.9331531760877415,
+        "memory": 0.0667917034270788
+      },
+      "adequacy_screen": {
+        "minimum_eligible_heldout": 32,
+        "minimum_eligible_per_stratum": 6,
+        "minimum_eligible_per_family": 6,
+        "minimum_90pct_coverage": 0.75,
+        "maximum_log_rmse": 0.5,
+        "minimum_model_probability": 0.95,
+        "minimum_transformed_response_range": 0.01
+      },
+      "models_passing_predictive_screen": [
+        "c042",
+        "c008",
+        "charge_gated",
+        "memory"
+      ],
+      "conclusion_status": "unresolved_relative_support",
+      "screen_note": "Declared engineering adequacy screen, not a formal truth or microscopic-causality test. The legacy fixed-parameter F1 comparison does not validate the learned memory family.",
+      "reused_deterministic_evaluations": 0,
+      "damage_range_mAh": [
+        0.028497292793651336,
+        34.09549759452854
+      ],
+      "interpretation": "Relative support among four approximate waveform laws; assess held-out predictive adequacy before any scientific conclusion.",
+      "diagnostics": []
+    },
+    {
+      "campaign": "hold_seed42_epsilon_mixture",
+      "evaluated": 98,
+      "eligible": 81,
+      "learning": 33,
+      "heldout": 48,
+      "leading_hypothesis": "charge_gated",
+      "relative_model_probabilities": {
+        "c042": 9.649876966864598e-07,
+        "c008": 2.369224782739359e-07,
+        "charge_gated": 0.9905924174680795,
+        "memory": 0.009406380621745555
+      },
+      "adequacy_screen": {
+        "minimum_eligible_heldout": 32,
+        "minimum_eligible_per_stratum": 6,
+        "minimum_eligible_per_family": 6,
+        "minimum_90pct_coverage": 0.75,
+        "maximum_log_rmse": 0.5,
+        "minimum_model_probability": 0.95,
+        "minimum_transformed_response_range": 0.01
+      },
+      "models_passing_predictive_screen": [
+        "c042",
+        "c008",
+        "charge_gated",
+        "memory"
+      ],
+      "conclusion_status": "supported_candidate_within_declared_bank",
+      "screen_note": "Declared engineering adequacy screen, not a formal truth or microscopic-causality test. The legacy fixed-parameter F1 comparison does not validate the learned memory family.",
+      "reused_deterministic_evaluations": 0,
+      "damage_range_mAh": [
+        0.020752034015154554,
+        34.09549759452854
+      ],
+      "interpretation": "Relative support among four approximate waveform laws; assess held-out predictive adequacy before any scientific conclusion.",
+      "diagnostics": []
+    },
+    {
+      "campaign": "lagrange_seed123_epsilon_mixture",
+      "evaluated": 97,
+      "eligible": 82,
+      "learning": 34,
+      "heldout": 48,
+      "leading_hypothesis": "charge_gated",
+      "relative_model_probabilities": {
+        "c042": 4.210311416183301e-06,
+        "c008": 1.0263605377908598e-06,
+        "charge_gated": 0.7009646383989993,
+        "memory": 0.29903012492904685
+      },
+      "adequacy_screen": {
+        "minimum_eligible_heldout": 32,
+        "minimum_eligible_per_stratum": 6,
+        "minimum_eligible_per_family": 6,
+        "minimum_90pct_coverage": 0.75,
+        "maximum_log_rmse": 0.5,
+        "minimum_model_probability": 0.95,
+        "minimum_transformed_response_range": 0.01
+      },
+      "models_passing_predictive_screen": [
+        "c042",
+        "charge_gated",
+        "memory"
+      ],
+      "conclusion_status": "unresolved_relative_support",
+      "screen_note": "Declared engineering adequacy screen, not a formal truth or microscopic-causality test. The legacy fixed-parameter F1 comparison does not validate the learned memory family.",
+      "reused_deterministic_evaluations": 80,
+      "damage_range_mAh": [
+        0.09006637371443077,
+        34.09549759452854
+      ],
+      "interpretation": "Relative support among four approximate waveform laws; assess held-out predictive adequacy before any scientific conclusion.",
+      "diagnostics": []
+    },
+    {
+      "campaign": "lagrange_seed2026_epsilon_mixture",
+      "evaluated": 97,
+      "eligible": 82,
+      "learning": 34,
+      "heldout": 48,
+      "leading_hypothesis": "charge_gated",
+      "relative_model_probabilities": {
+        "c042": 1.1151696564667083e-05,
+        "c008": 1.17684191049272e-06,
+        "charge_gated": 0.6741405201917069,
+        "memory": 0.325847151269818
+      },
+      "adequacy_screen": {
+        "minimum_eligible_heldout": 32,
+        "minimum_eligible_per_stratum": 6,
+        "minimum_eligible_per_family": 6,
+        "minimum_90pct_coverage": 0.75,
+        "maximum_log_rmse": 0.5,
+        "minimum_model_probability": 0.95,
+        "minimum_transformed_response_range": 0.01
+      },
+      "models_passing_predictive_screen": [
+        "c042",
+        "c008",
+        "charge_gated",
+        "memory"
+      ],
+      "conclusion_status": "unresolved_relative_support",
+      "screen_note": "Declared engineering adequacy screen, not a formal truth or microscopic-causality test. The legacy fixed-parameter F1 comparison does not validate the learned memory family.",
+      "reused_deterministic_evaluations": 80,
+      "damage_range_mAh": [
+        0.028497292793651336,
+        34.09549759452854
+      ],
+      "interpretation": "Relative support among four approximate waveform laws; assess held-out predictive adequacy before any scientific conclusion.",
+      "diagnostics": []
+    },
+    {
+      "campaign": "lagrange_seed42_epsilon_mixture",
+      "evaluated": 98,
+      "eligible": 84,
+      "learning": 36,
+      "heldout": 48,
+      "leading_hypothesis": "charge_gated",
+      "relative_model_probabilities": {
+        "c042": 1.3859366551539762e-06,
+        "c008": 2.622487750808543e-07,
+        "charge_gated": 0.9974902271997953,
+        "memory": 0.0025081246147744957
+      },
+      "adequacy_screen": {
+        "minimum_eligible_heldout": 32,
+        "minimum_eligible_per_stratum": 6,
+        "minimum_eligible_per_family": 6,
+        "minimum_90pct_coverage": 0.75,
+        "maximum_log_rmse": 0.5,
+        "minimum_model_probability": 0.95,
+        "minimum_transformed_response_range": 0.01
+      },
+      "models_passing_predictive_screen": [
+        "c042",
+        "c008",
+        "charge_gated",
+        "memory"
+      ],
+      "conclusion_status": "supported_candidate_within_declared_bank",
+      "screen_note": "Declared engineering adequacy screen, not a formal truth or microscopic-causality test. The legacy fixed-parameter F1 comparison does not validate the learned memory family.",
+      "reused_deterministic_evaluations": 80,
+      "damage_range_mAh": [
+        0.020752034015154554,
+        34.09549759452854
+      ],
+      "interpretation": "Relative support among four approximate waveform laws; assess held-out predictive adequacy before any scientific conclusion.",
+      "diagnostics": []
+    },
+    {
+      "campaign": "ramp_seed123_epsilon_mixture",
+      "evaluated": 97,
+      "eligible": 81,
+      "learning": 33,
+      "heldout": 48,
+      "leading_hypothesis": "charge_gated",
+      "relative_model_probabilities": {
+        "c042": 4.791662698914361e-07,
+        "c008": 1.3431348182577053e-06,
+        "charge_gated": 0.9265224075637881,
+        "memory": 0.0734757701351237
+      },
+      "adequacy_screen": {
+        "minimum_eligible_heldout": 32,
+        "minimum_eligible_per_stratum": 6,
+        "minimum_eligible_per_family": 6,
+        "minimum_90pct_coverage": 0.75,
+        "maximum_log_rmse": 0.5,
+        "minimum_model_probability": 0.95,
+        "minimum_transformed_response_range": 0.01
+      },
+      "models_passing_predictive_screen": [
+        "c042",
+        "c008",
+        "charge_gated",
+        "memory"
+      ],
+      "conclusion_status": "unresolved_relative_support",
+      "screen_note": "Declared engineering adequacy screen, not a formal truth or microscopic-causality test. The legacy fixed-parameter F1 comparison does not validate the learned memory family.",
+      "reused_deterministic_evaluations": 80,
+      "damage_range_mAh": [
+        0.09006637371443077,
+        34.09549759452854
+      ],
+      "interpretation": "Relative support among four approximate waveform laws; assess held-out predictive adequacy before any scientific conclusion.",
+      "diagnostics": []
+    },
+    {
+      "campaign": "ramp_seed2026_epsilon_mixture",
+      "evaluated": 97,
+      "eligible": 83,
+      "learning": 35,
+      "heldout": 48,
+      "leading_hypothesis": "charge_gated",
+      "relative_model_probabilities": {
+        "c042": 7.029395939314253e-06,
+        "c008": 2.4199431837541545e-08,
+        "charge_gated": 0.8808877311626824,
+        "memory": 0.11910521524194644
+      },
+      "adequacy_screen": {
+        "minimum_eligible_heldout": 32,
+        "minimum_eligible_per_stratum": 6,
+        "minimum_eligible_per_family": 6,
+        "minimum_90pct_coverage": 0.75,
+        "maximum_log_rmse": 0.5,
+        "minimum_model_probability": 0.95,
+        "minimum_transformed_response_range": 0.01
+      },
+      "models_passing_predictive_screen": [
+        "c042",
+        "c008",
+        "charge_gated",
+        "memory"
+      ],
+      "conclusion_status": "unresolved_relative_support",
+      "screen_note": "Declared engineering adequacy screen, not a formal truth or microscopic-causality test. The legacy fixed-parameter F1 comparison does not validate the learned memory family.",
+      "reused_deterministic_evaluations": 80,
+      "damage_range_mAh": [
+        0.028497292793651336,
+        34.09549759452854
+      ],
+      "interpretation": "Relative support among four approximate waveform laws; assess held-out predictive adequacy before any scientific conclusion.",
+      "diagnostics": []
+    },
+    {
+      "campaign": "ramp_seed42_epsilon_mixture",
+      "evaluated": 98,
+      "eligible": 83,
+      "learning": 35,
+      "heldout": 48,
+      "leading_hypothesis": "charge_gated",
+      "relative_model_probabilities": {
+        "c042": 8.451420921179272e-08,
+        "c008": 1.1133788634313099e-08,
+        "charge_gated": 0.9983830797459399,
+        "memory": 0.0016168246060623318
+      },
+      "adequacy_screen": {
+        "minimum_eligible_heldout": 32,
+        "minimum_eligible_per_stratum": 6,
+        "minimum_eligible_per_family": 6,
+        "minimum_90pct_coverage": 0.75,
+        "maximum_log_rmse": 0.5,
+        "minimum_model_probability": 0.95,
+        "minimum_transformed_response_range": 0.01
+      },
+      "models_passing_predictive_screen": [
+        "c042",
+        "c008",
+        "charge_gated",
+        "memory"
+      ],
+      "conclusion_status": "supported_candidate_within_declared_bank",
+      "screen_note": "Declared engineering adequacy screen, not a formal truth or microscopic-causality test. The legacy fixed-parameter F1 comparison does not validate the learned memory family.",
+      "reused_deterministic_evaluations": 80,
+      "damage_range_mAh": [
+        0.020752034015154554,
+        34.09549759452854
+      ],
+      "interpretation": "Relative support among four approximate waveform laws; assess held-out predictive adequacy before any scientific conclusion.",
+      "diagnostics": []
+    }
+  ],
+  "damage_outcome": "gross deposition at prescheduled observation time [mAh]",
+  "transform": "log1p(gross_observation_mAh / damage_scale_mAh)",
+  "physics": "DFN/OKane2022; isothermal; partially reversible plating; deterministic cell parameters",
+  "uncertainty": "Bayesian functional-parameter quadrature, calibration/discrepancy and conditional DKL response uncertainty, not measured cell-population failure probability",
+  "heldout_eligible_rows": 576,
+  "unique_heldout_physical_programs": 144,
+  "heldout_adequacy_file": "adequacy.json",
+  "dkl_response_metrics_file": "dkl_response_metrics.csv",
+  "dkl_parameter_response_metrics_file": "dkl_parameter_response_metrics.csv",
+  "parameter_response_checks": {
+    "enabled": true,
+    "campaigns": {
+      "fourier_seed123_epsilon_mixture": {
+        "eligible_reserved_programs": 48,
+        "missing_or_malformed_parameter_forecasts": 0
+      },
+      "fourier_seed2026_epsilon_mixture": {
+        "eligible_reserved_programs": 48,
+        "missing_or_malformed_parameter_forecasts": 0
+      },
+      "fourier_seed42_epsilon_mixture": {
+        "eligible_reserved_programs": 48,
+        "missing_or_malformed_parameter_forecasts": 0
+      },
+      "hold_seed123_epsilon_mixture": {
+        "eligible_reserved_programs": 48,
+        "missing_or_malformed_parameter_forecasts": 0
+      },
+      "hold_seed2026_epsilon_mixture": {
+        "eligible_reserved_programs": 48,
+        "missing_or_malformed_parameter_forecasts": 0
+      },
+      "hold_seed42_epsilon_mixture": {
+        "eligible_reserved_programs": 48,
+        "missing_or_malformed_parameter_forecasts": 0
+      },
+      "lagrange_seed123_epsilon_mixture": {
+        "eligible_reserved_programs": 48,
+        "missing_or_malformed_parameter_forecasts": 0
+      },
+      "lagrange_seed2026_epsilon_mixture": {
+        "eligible_reserved_programs": 48,
+        "missing_or_malformed_parameter_forecasts": 0
+      },
+      "lagrange_seed42_epsilon_mixture": {
+        "eligible_reserved_programs": 48,
+        "missing_or_malformed_parameter_forecasts": 0
+      },
+      "ramp_seed123_epsilon_mixture": {
+        "eligible_reserved_programs": 48,
+        "missing_or_malformed_parameter_forecasts": 0
+      },
+      "ramp_seed2026_epsilon_mixture": {
+        "eligible_reserved_programs": 48,
+        "missing_or_malformed_parameter_forecasts": 0
+      },
+      "ramp_seed42_epsilon_mixture": {
+        "eligible_reserved_programs": 48,
+        "missing_or_malformed_parameter_forecasts": 0
+      }
+    },
+    "prediction_rows": 14976,
+    "prediction_file": "dkl_parameter_response_predictions.csv",
+    "metrics_file": "dkl_parameter_response_metrics.csv",
+    "conditioning": "Internal-parameter nodes and DKL forecasts frozen before shared reserved outcomes; exact all-current gates assessed separately"
+  },
+  "validity_metrics_file": "validity_metrics.json",
+  "frozen_transfer_metrics_file": "frozen_equation_metrics.csv",
+  "memory_ablation_file": "memory_ablation.json",
+  "planned_observations_file": "planned_experiments.jsonl",
+  "scientific_contract": "Four causal functional families with internal numerical parameters inferred jointly with positive calibration and discrepancy; full declared prior-grid evidence, with compressed posterior nodes used only for acquisition. Printed manuscript equations remain frozen diagnostics. All models may be inadequate.",
+  "replication_note": "Separate search seeds and cached deterministic programs are not independent cell-population replicates.",
+  "discovery_diagnostics": {
+    "default_design_epsilon": 0.2,
+    "planned_budget": {
+      "campaigns": 12,
+      "initial_per_campaign": 32,
+      "adaptive_per_campaign": 20,
+      "heldout_per_campaign": 48,
+      "shared_initial_physical_calls": 96,
+      "adaptive_physical_attempts": 240,
+      "shared_heldout_physical_calls": 144,
+      "candidate_calls_upper_bound": 480,
+      "planned_candidate_attempts": 480,
+      "logical_campaign_observations": 1200,
+      "calibration_calls_per_session": 2,
+      "time_budget_hours": 2.0,
+      "finalization_reserve_minutes": 18.0,
+      "validation_calls": "Calibration and optional physical validation are recorded separately",
+      "note": "Generation targets are upper bounds. The elapsed-time limit can end discovery early; reserved tests follow frozen forecasts. Initial/test programs are physically shared once per seed. Failed attempts consume budget. Recovery retries are counted separately. Seeds are not independent battery cells."
+    },
+    "candidate_populations": "candidate_pools/*.jsonl.gz; indexed by candidate_pool_index.jsonl",
+    "scientific_vs_design": "scientific_and_design_history.csv",
+    "decisions": "discovery_decisions.csv",
+    "campaign_summary": "campaign_summary.csv",
+    "figure_folder": "figures/discovery_v6",
+    "figures": [
+      "hold_scientific_vs_design.png",
+      "hold_exploration_path.png",
+      "hold_hypothesis_influence.png",
+      "ramp_scientific_vs_design.png",
+      "ramp_exploration_path.png",
+      "ramp_hypothesis_influence.png",
+      "lagrange_scientific_vs_design.png",
+      "lagrange_exploration_path.png",
+      "lagrange_hypothesis_influence.png",
+      "fourier_scientific_vs_design.png",
+      "fourier_exploration_path.png",
+      "fourier_hypothesis_influence.png",
+      "physical_fronts_600s.png"
+    ],
+    "observations_are": "Deterministic simulator observations; search seeds are algorithmic replicates.",
+    "information_note": "Design information and realized scientific KL use different probability states.",
+    "complexity_note": "Orders are fixed; waveform complexity and physical fronts are diagnostics, not rewards."
+  },
+  "functional_parameter_learning": {
+    "enabled": true,
+    "parameter_history": "functional_parameter_history.csv",
+    "calibration_history": "calibration_parameter_history.csv",
+    "resolution_history": "parameter_resolution_history.csv",
+    "figure_folder": "figures/parameters",
+    "figures": [
+      "fourier_seed123_epsilon_mixture_functional_parameters.png",
+      "fourier_seed2026_epsilon_mixture_functional_parameters.png",
+      "fourier_seed42_epsilon_mixture_functional_parameters.png",
+      "hold_seed123_epsilon_mixture_functional_parameters.png",
+      "hold_seed2026_epsilon_mixture_functional_parameters.png",
+      "hold_seed42_epsilon_mixture_functional_parameters.png",
+      "lagrange_seed123_epsilon_mixture_functional_parameters.png",
+      "lagrange_seed2026_epsilon_mixture_functional_parameters.png",
+      "lagrange_seed42_epsilon_mixture_functional_parameters.png",
+      "ramp_seed123_epsilon_mixture_functional_parameters.png",
+      "ramp_seed2026_epsilon_mixture_functional_parameters.png",
+      "ramp_seed42_epsilon_mixture_functional_parameters.png",
+      "fourier_seed123_epsilon_mixture_calibration_parameters.png",
+      "fourier_seed2026_epsilon_mixture_calibration_parameters.png",
+      "fourier_seed42_epsilon_mixture_calibration_parameters.png",
+      "hold_seed123_epsilon_mixture_calibration_parameters.png",
+      "hold_seed2026_epsilon_mixture_calibration_parameters.png",
+      "hold_seed42_epsilon_mixture_calibration_parameters.png",
+      "lagrange_seed123_epsilon_mixture_calibration_parameters.png",
+      "lagrange_seed2026_epsilon_mixture_calibration_parameters.png",
+      "lagrange_seed42_epsilon_mixture_calibration_parameters.png",
+      "ramp_seed123_epsilon_mixture_calibration_parameters.png",
+      "ramp_seed2026_epsilon_mixture_calibration_parameters.png",
+      "ramp_seed42_epsilon_mixture_calibration_parameters.png",
+      "epsilon_mixture_seed42_c042_functional_parameters.png",
+      "epsilon_mixture_seed42_c008_functional_parameters.png",
+      "epsilon_mixture_seed42_charge_gated_functional_parameters.png",
+      "epsilon_mixture_seed42_memory_functional_parameters.png",
+      "epsilon_mixture_seed42_calibration_parameters.png",
+      "epsilon_mixture_seed123_c042_functional_parameters.png",
+      "epsilon_mixture_seed123_c008_functional_parameters.png",
+      "epsilon_mixture_seed123_charge_gated_functional_parameters.png",
+      "epsilon_mixture_seed123_memory_functional_parameters.png",
+      "epsilon_mixture_seed123_calibration_parameters.png",
+      "epsilon_mixture_seed2026_c042_functional_parameters.png",
+      "epsilon_mixture_seed2026_c008_functional_parameters.png",
+      "epsilon_mixture_seed2026_charge_gated_functional_parameters.png",
+      "epsilon_mixture_seed2026_memory_functional_parameters.png",
+      "epsilon_mixture_seed2026_calibration_parameters.png"
+    ],
+    "parameter_rows": 2310,
+    "resolution_warnings": [
+      {
+        "campaign": "hold_seed42_epsilon_mixture",
+        "round": 0,
+        "hypothesis": "c042",
+        "parameter_ess": 13.974241962097643,
+        "parameter_ess_fraction": 0.01364672066611098,
+        "parameter_max_weight": 0.13763248359741756,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed42_epsilon_mixture",
+        "round": 0,
+        "hypothesis": "memory",
+        "parameter_ess": 19.038975698267027,
+        "parameter_ess_fraction": 0.018592749705338894,
+        "parameter_max_weight": 0.1105394978979407,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed42_epsilon_mixture",
+        "round": 0,
+        "hypothesis": "c042",
+        "parameter_ess": 13.974241962097643,
+        "parameter_ess_fraction": 0.01364672066611098,
+        "parameter_max_weight": 0.13763248359741756,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed42_epsilon_mixture",
+        "round": 0,
+        "hypothesis": "memory",
+        "parameter_ess": 19.038975698267027,
+        "parameter_ess_fraction": 0.018592749705338894,
+        "parameter_max_weight": 0.1105394978979407,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed42_epsilon_mixture",
+        "round": 0,
+        "hypothesis": "c042",
+        "parameter_ess": 13.974241962097643,
+        "parameter_ess_fraction": 0.01364672066611098,
+        "parameter_max_weight": 0.13763248359741756,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed42_epsilon_mixture",
+        "round": 0,
+        "hypothesis": "memory",
+        "parameter_ess": 19.038975698267027,
+        "parameter_ess_fraction": 0.018592749705338894,
+        "parameter_max_weight": 0.1105394978979407,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed42_epsilon_mixture",
+        "round": 0,
+        "hypothesis": "c042",
+        "parameter_ess": 13.974241962097643,
+        "parameter_ess_fraction": 0.01364672066611098,
+        "parameter_max_weight": 0.13763248359741756,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed42_epsilon_mixture",
+        "round": 0,
+        "hypothesis": "memory",
+        "parameter_ess": 19.038975698267027,
+        "parameter_ess_fraction": 0.018592749705338894,
+        "parameter_max_weight": 0.1105394978979407,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed123_epsilon_mixture",
+        "round": 0,
+        "hypothesis": "c042",
+        "parameter_ess": 12.015597616489064,
+        "parameter_ess_fraction": 0.011733982047352601,
+        "parameter_max_weight": 0.18761956583728961,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed123_epsilon_mixture",
+        "round": 0,
+        "hypothesis": "c042",
+        "parameter_ess": 12.015597616489064,
+        "parameter_ess_fraction": 0.011733982047352601,
+        "parameter_max_weight": 0.18761956583728961,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed123_epsilon_mixture",
+        "round": 0,
+        "hypothesis": "c042",
+        "parameter_ess": 12.015597616489064,
+        "parameter_ess_fraction": 0.011733982047352601,
+        "parameter_max_weight": 0.18761956583728961,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed123_epsilon_mixture",
+        "round": 0,
+        "hypothesis": "c042",
+        "parameter_ess": 12.015597616489064,
+        "parameter_ess_fraction": 0.011733982047352601,
+        "parameter_max_weight": 0.18761956583728961,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 0,
+        "hypothesis": "c042",
+        "parameter_ess": 4.137797386142065,
+        "parameter_ess_fraction": 0.00404081775990436,
+        "parameter_max_weight": 0.4474321567200722,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 0,
+        "hypothesis": "c008",
+        "parameter_ess": 14.355488156098097,
+        "parameter_ess_fraction": 0.014019031402439548,
+        "parameter_max_weight": 0.23506735475877208,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 0,
+        "hypothesis": "c042",
+        "parameter_ess": 4.137797386142065,
+        "parameter_ess_fraction": 0.00404081775990436,
+        "parameter_max_weight": 0.4474321567200722,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 0,
+        "hypothesis": "c008",
+        "parameter_ess": 14.355488156098097,
+        "parameter_ess_fraction": 0.014019031402439548,
+        "parameter_max_weight": 0.23506735475877208,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed2026_epsilon_mixture",
+        "round": 0,
+        "hypothesis": "c042",
+        "parameter_ess": 4.137797386142065,
+        "parameter_ess_fraction": 0.00404081775990436,
+        "parameter_max_weight": 0.4474321567200722,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed2026_epsilon_mixture",
+        "round": 0,
+        "hypothesis": "c008",
+        "parameter_ess": 14.355488156098097,
+        "parameter_ess_fraction": 0.014019031402439548,
+        "parameter_max_weight": 0.23506735475877208,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed2026_epsilon_mixture",
+        "round": 0,
+        "hypothesis": "c042",
+        "parameter_ess": 4.137797386142065,
+        "parameter_ess_fraction": 0.00404081775990436,
+        "parameter_max_weight": 0.4474321567200722,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed2026_epsilon_mixture",
+        "round": 0,
+        "hypothesis": "c008",
+        "parameter_ess": 14.355488156098097,
+        "parameter_ess_fraction": 0.014019031402439548,
+        "parameter_max_weight": 0.23506735475877208,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed42_epsilon_mixture",
+        "round": 1,
+        "hypothesis": "c042",
+        "parameter_ess": 13.974241962097643,
+        "parameter_ess_fraction": 0.01364672066611098,
+        "parameter_max_weight": 0.13763248359741756,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed42_epsilon_mixture",
+        "round": 1,
+        "hypothesis": "memory",
+        "parameter_ess": 19.038975698267027,
+        "parameter_ess_fraction": 0.018592749705338894,
+        "parameter_max_weight": 0.1105394978979407,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed42_epsilon_mixture",
+        "round": 1,
+        "hypothesis": "c042",
+        "parameter_ess": 12.59256878808816,
+        "parameter_ess_fraction": 0.012297430457117344,
+        "parameter_max_weight": 0.14846982360368544,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed42_epsilon_mixture",
+        "round": 1,
+        "hypothesis": "memory",
+        "parameter_ess": 17.916308658478005,
+        "parameter_ess_fraction": 0.017496395174294927,
+        "parameter_max_weight": 0.11700480783921599,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed42_epsilon_mixture",
+        "round": 1,
+        "hypothesis": "c042",
+        "parameter_ess": 13.305819132663634,
+        "parameter_ess_fraction": 0.01299396399674183,
+        "parameter_max_weight": 0.14319771648413251,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed42_epsilon_mixture",
+        "round": 1,
+        "hypothesis": "memory",
+        "parameter_ess": 18.32893702726269,
+        "parameter_ess_fraction": 0.01789935256568622,
+        "parameter_max_weight": 0.1140989638125139,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed42_epsilon_mixture",
+        "round": 1,
+        "hypothesis": "c042",
+        "parameter_ess": 14.093556300728142,
+        "parameter_ess_fraction": 0.013763238574929827,
+        "parameter_max_weight": 0.17725249998225923,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed42_epsilon_mixture",
+        "round": 1,
+        "hypothesis": "memory",
+        "parameter_ess": 18.803748712732098,
+        "parameter_ess_fraction": 0.01836303585227744,
+        "parameter_max_weight": 0.11036577583341571,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed123_epsilon_mixture",
+        "round": 1,
+        "hypothesis": "c042",
+        "parameter_ess": 14.885229469698276,
+        "parameter_ess_fraction": 0.014536356904002222,
+        "parameter_max_weight": 0.12837827642902577,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed123_epsilon_mixture",
+        "round": 1,
+        "hypothesis": "c042",
+        "parameter_ess": 18.189305583798706,
+        "parameter_ess_fraction": 0.017762993734178424,
+        "parameter_max_weight": 0.11415862997139849,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 1,
+        "hypothesis": "c042",
+        "parameter_ess": 3.5562668832915687,
+        "parameter_ess_fraction": 0.0034729168782144226,
+        "parameter_max_weight": 0.44019534377464126,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 1,
+        "hypothesis": "c008",
+        "parameter_ess": 5.6485176064319065,
+        "parameter_ess_fraction": 0.005516130475031159,
+        "parameter_max_weight": 0.39828894338085286,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 1,
+        "hypothesis": "c042",
+        "parameter_ess": 4.674204902882533,
+        "parameter_ess_fraction": 0.004564653225471223,
+        "parameter_max_weight": 0.35374882893188536,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 1,
+        "hypothesis": "c008",
+        "parameter_ess": 6.44437330538962,
+        "parameter_ess_fraction": 0.006293333306044551,
+        "parameter_max_weight": 0.3708771175514498,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 1,
+        "hypothesis": "memory",
+        "parameter_ess": 18.98788383573203,
+        "parameter_ess_fraction": 0.01854285530833206,
+        "parameter_max_weight": 0.11117099440202088,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed2026_epsilon_mixture",
+        "round": 1,
+        "hypothesis": "c042",
+        "parameter_ess": 3.8882517364463185,
+        "parameter_ess_fraction": 0.003797120836373358,
+        "parameter_max_weight": 0.46516518643215954,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed2026_epsilon_mixture",
+        "round": 1,
+        "hypothesis": "c008",
+        "parameter_ess": 12.99432696359296,
+        "parameter_ess_fraction": 0.01268977242538375,
+        "parameter_max_weight": 0.24918608701393155,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed2026_epsilon_mixture",
+        "round": 1,
+        "hypothesis": "memory",
+        "parameter_ess": 20.12127470052155,
+        "parameter_ess_fraction": 0.019649682324728076,
+        "parameter_max_weight": 0.0994753001398999,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed2026_epsilon_mixture",
+        "round": 1,
+        "hypothesis": "c042",
+        "parameter_ess": 6.6749467555233,
+        "parameter_ess_fraction": 0.006518502690940723,
+        "parameter_max_weight": 0.28569223424602397,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed42_epsilon_mixture",
+        "round": 2,
+        "hypothesis": "c042",
+        "parameter_ess": 13.530978288142434,
+        "parameter_ess_fraction": 0.013213845984514095,
+        "parameter_max_weight": 0.1412552726266514,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed42_epsilon_mixture",
+        "round": 2,
+        "hypothesis": "memory",
+        "parameter_ess": 18.090905324001245,
+        "parameter_ess_fraction": 0.017666899730469966,
+        "parameter_max_weight": 0.115548813309606,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed42_epsilon_mixture",
+        "round": 2,
+        "hypothesis": "c042",
+        "parameter_ess": 3.9665871373001105,
+        "parameter_ess_fraction": 0.003873620251269639,
+        "parameter_max_weight": 0.4617351522170597,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed42_epsilon_mixture",
+        "round": 2,
+        "hypothesis": "memory",
+        "parameter_ess": 14.725160500788656,
+        "parameter_ess_fraction": 0.014380039551551422,
+        "parameter_max_weight": 0.1380409651858582,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed42_epsilon_mixture",
+        "round": 2,
+        "hypothesis": "c042",
+        "parameter_ess": 13.218682120150394,
+        "parameter_ess_fraction": 0.012908869257959369,
+        "parameter_max_weight": 0.15861444511056788,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed42_epsilon_mixture",
+        "round": 2,
+        "hypothesis": "memory",
+        "parameter_ess": 17.748035152864524,
+        "parameter_ess_fraction": 0.017332065578969262,
+        "parameter_max_weight": 0.11665041175454989,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed42_epsilon_mixture",
+        "round": 2,
+        "hypothesis": "c042",
+        "parameter_ess": 10.46868103413558,
+        "parameter_ess_fraction": 0.010223321322398027,
+        "parameter_max_weight": 0.2663148623937066,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed42_epsilon_mixture",
+        "round": 2,
+        "hypothesis": "memory",
+        "parameter_ess": 17.978543430933886,
+        "parameter_ess_fraction": 0.017557171319271373,
+        "parameter_max_weight": 0.11505920816542389,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed123_epsilon_mixture",
+        "round": 2,
+        "hypothesis": "c042",
+        "parameter_ess": 13.992393129912552,
+        "parameter_ess_fraction": 0.013664446415930226,
+        "parameter_max_weight": 0.13409136494616417,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed123_epsilon_mixture",
+        "round": 2,
+        "hypothesis": "c042",
+        "parameter_ess": 14.531010977405051,
+        "parameter_ess_fraction": 0.01419044040762212,
+        "parameter_max_weight": 0.14186915013000784,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed123_epsilon_mixture",
+        "round": 2,
+        "hypothesis": "c042",
+        "parameter_ess": 15.477096571960047,
+        "parameter_ess_fraction": 0.015114352121054733,
+        "parameter_max_weight": 0.14104939773092898,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 2,
+        "hypothesis": "c042",
+        "parameter_ess": 3.5562668832915687,
+        "parameter_ess_fraction": 0.0034729168782144226,
+        "parameter_max_weight": 0.44019534377464126,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 2,
+        "hypothesis": "c008",
+        "parameter_ess": 5.6485176064319065,
+        "parameter_ess_fraction": 0.005516130475031159,
+        "parameter_max_weight": 0.39828894338085286,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 2,
+        "hypothesis": "c042",
+        "parameter_ess": 4.199115197793126,
+        "parameter_ess_fraction": 0.004100698435344849,
+        "parameter_max_weight": 0.34153767780952965,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 2,
+        "hypothesis": "c008",
+        "parameter_ess": 3.183377745191001,
+        "parameter_ess_fraction": 0.003108767329288087,
+        "parameter_max_weight": 0.5357071220024716,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 2,
+        "hypothesis": "memory",
+        "parameter_ess": 18.13934408838771,
+        "parameter_ess_fraction": 0.017714203211316122,
+        "parameter_max_weight": 0.11477757394518413,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed2026_epsilon_mixture",
+        "round": 2,
+        "hypothesis": "c042",
+        "parameter_ess": 5.79554644151608,
+        "parameter_ess_fraction": 0.0056597133217930464,
+        "parameter_max_weight": 0.33929948285698547,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed2026_epsilon_mixture",
+        "round": 2,
+        "hypothesis": "c008",
+        "parameter_ess": 12.984914843060714,
+        "parameter_ess_fraction": 0.012680580901426479,
+        "parameter_max_weight": 0.25338740327519144,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed2026_epsilon_mixture",
+        "round": 2,
+        "hypothesis": "memory",
+        "parameter_ess": 18.634984091200295,
+        "parameter_ess_fraction": 0.018198226651562788,
+        "parameter_max_weight": 0.10910473053840763,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed2026_epsilon_mixture",
+        "round": 2,
+        "hypothesis": "c042",
+        "parameter_ess": 8.09883724261431,
+        "parameter_ess_fraction": 0.007909020744740538,
+        "parameter_max_weight": 0.21740532928084122,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed42_epsilon_mixture",
+        "round": 3,
+        "hypothesis": "c042",
+        "parameter_ess": 12.213813181241456,
+        "parameter_ess_fraction": 0.011927551934806109,
+        "parameter_max_weight": 0.15488845884586364,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed42_epsilon_mixture",
+        "round": 3,
+        "hypothesis": "memory",
+        "parameter_ess": 17.917720843287956,
+        "parameter_ess_fraction": 0.017497774261023395,
+        "parameter_max_weight": 0.1096591632830547,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed42_epsilon_mixture",
+        "round": 3,
+        "hypothesis": "c042",
+        "parameter_ess": 3.216357409341618,
+        "parameter_ess_fraction": 0.0031409740325601737,
+        "parameter_max_weight": 0.522005623687544,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed42_epsilon_mixture",
+        "round": 3,
+        "hypothesis": "memory",
+        "parameter_ess": 13.991261312456444,
+        "parameter_ess_fraction": 0.013663341125445747,
+        "parameter_max_weight": 0.14845454560099566,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed42_epsilon_mixture",
+        "round": 3,
+        "hypothesis": "c042",
+        "parameter_ess": 12.480186545358373,
+        "parameter_ess_fraction": 0.012187682173201536,
+        "parameter_max_weight": 0.16441302719105483,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed42_epsilon_mixture",
+        "round": 3,
+        "hypothesis": "memory",
+        "parameter_ess": 17.158436527472908,
+        "parameter_ess_fraction": 0.016756285671360262,
+        "parameter_max_weight": 0.11859427760387298,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed42_epsilon_mixture",
+        "round": 3,
+        "hypothesis": "c042",
+        "parameter_ess": 7.2251714452590425,
+        "parameter_ess_fraction": 0.007055831489510784,
+        "parameter_max_weight": 0.331440886216451,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed42_epsilon_mixture",
+        "round": 3,
+        "hypothesis": "memory",
+        "parameter_ess": 16.215260772096247,
+        "parameter_ess_fraction": 0.01583521559775024,
+        "parameter_max_weight": 0.12949861470227209,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed123_epsilon_mixture",
+        "round": 3,
+        "hypothesis": "c042",
+        "parameter_ess": 14.005465399243898,
+        "parameter_ess_fraction": 0.013677212303949119,
+        "parameter_max_weight": 0.16600471560295083,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed123_epsilon_mixture",
+        "round": 3,
+        "hypothesis": "c042",
+        "parameter_ess": 20.23273087614759,
+        "parameter_ess_fraction": 0.01975852624623788,
+        "parameter_max_weight": 0.11377303942533534,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed123_epsilon_mixture",
+        "round": 3,
+        "hypothesis": "c042",
+        "parameter_ess": 12.09206085784034,
+        "parameter_ess_fraction": 0.011808653181484706,
+        "parameter_max_weight": 0.19237452376011016,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed123_epsilon_mixture",
+        "round": 3,
+        "hypothesis": "c042",
+        "parameter_ess": 14.674167086450762,
+        "parameter_ess_fraction": 0.014330241295362072,
+        "parameter_max_weight": 0.1768567448123294,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 3,
+        "hypothesis": "c042",
+        "parameter_ess": 3.911844081835917,
+        "parameter_ess_fraction": 0.0038201602361678877,
+        "parameter_max_weight": 0.39411086822708846,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 3,
+        "hypothesis": "memory",
+        "parameter_ess": 20.100639537008636,
+        "parameter_ess_fraction": 0.019629530797859996,
+        "parameter_max_weight": 0.10214222680081374,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 3,
+        "hypothesis": "c042",
+        "parameter_ess": 4.069752693162762,
+        "parameter_ess_fraction": 0.00397436786441676,
+        "parameter_max_weight": 0.37176635724436685,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 3,
+        "hypothesis": "c008",
+        "parameter_ess": 6.58400772124028,
+        "parameter_ess_fraction": 0.006429695040273711,
+        "parameter_max_weight": 0.27169054554303074,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 3,
+        "hypothesis": "memory",
+        "parameter_ess": 17.62027003953309,
+        "parameter_ess_fraction": 0.017207294960481533,
+        "parameter_max_weight": 0.11753179344719818,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed2026_epsilon_mixture",
+        "round": 3,
+        "hypothesis": "c042",
+        "parameter_ess": 8.249598430669703,
+        "parameter_ess_fraction": 0.008056248467450882,
+        "parameter_max_weight": 0.25264518968147104,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed2026_epsilon_mixture",
+        "round": 3,
+        "hypothesis": "memory",
+        "parameter_ess": 17.709895635559047,
+        "parameter_ess_fraction": 0.01729481995660063,
+        "parameter_max_weight": 0.1145623056643295,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed2026_epsilon_mixture",
+        "round": 3,
+        "hypothesis": "c042",
+        "parameter_ess": 7.562398847115391,
+        "parameter_ess_fraction": 0.007385155124136124,
+        "parameter_max_weight": 0.23062535342740115,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed2026_epsilon_mixture",
+        "round": 3,
+        "hypothesis": "memory",
+        "parameter_ess": 20.16177597075727,
+        "parameter_ess_fraction": 0.019689234346442645,
+        "parameter_max_weight": 0.1074403840105683,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed42_epsilon_mixture",
+        "round": 4,
+        "hypothesis": "c042",
+        "parameter_ess": 7.64515640993729,
+        "parameter_ess_fraction": 0.007465973056579385,
+        "parameter_max_weight": 0.3271540195643196,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed42_epsilon_mixture",
+        "round": 4,
+        "hypothesis": "memory",
+        "parameter_ess": 17.254332681061694,
+        "parameter_ess_fraction": 0.01684993425884931,
+        "parameter_max_weight": 0.1117449524832675,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed42_epsilon_mixture",
+        "round": 4,
+        "hypothesis": "c042",
+        "parameter_ess": 3.406094565595994,
+        "parameter_ess_fraction": 0.003326264224214838,
+        "parameter_max_weight": 0.4983748629542248,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed42_epsilon_mixture",
+        "round": 4,
+        "hypothesis": "c008",
+        "parameter_ess": 18.76939366782301,
+        "parameter_ess_fraction": 0.01832948600373341,
+        "parameter_max_weight": 0.15331392814022846,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed42_epsilon_mixture",
+        "round": 4,
+        "hypothesis": "memory",
+        "parameter_ess": 13.084869797811823,
+        "parameter_ess_fraction": 0.012778193161925609,
+        "parameter_max_weight": 0.15796854103659616,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed42_epsilon_mixture",
+        "round": 4,
+        "hypothesis": "c042",
+        "parameter_ess": 12.252708313403966,
+        "parameter_ess_fraction": 0.01196553546230856,
+        "parameter_max_weight": 0.1595388955004068,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed42_epsilon_mixture",
+        "round": 4,
+        "hypothesis": "memory",
+        "parameter_ess": 16.43372662590886,
+        "parameter_ess_fraction": 0.016048561158114122,
+        "parameter_max_weight": 0.12212564728654537,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed42_epsilon_mixture",
+        "round": 4,
+        "hypothesis": "c042",
+        "parameter_ess": 5.454459119811894,
+        "parameter_ess_fraction": 0.005326620234191302,
+        "parameter_max_weight": 0.39825316090261254,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed42_epsilon_mixture",
+        "round": 4,
+        "hypothesis": "memory",
+        "parameter_ess": 15.518796845368932,
+        "parameter_ess_fraction": 0.015155075044305598,
+        "parameter_max_weight": 0.13482861841583968,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed123_epsilon_mixture",
+        "round": 4,
+        "hypothesis": "c042",
+        "parameter_ess": 11.357084999236008,
+        "parameter_ess_fraction": 0.011090903319566414,
+        "parameter_max_weight": 0.17172872889224933,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed123_epsilon_mixture",
+        "round": 4,
+        "hypothesis": "memory",
+        "parameter_ess": 19.154516971940748,
+        "parameter_ess_fraction": 0.018705582980410886,
+        "parameter_max_weight": 0.09687760994567662,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed123_epsilon_mixture",
+        "round": 4,
+        "hypothesis": "c042",
+        "parameter_ess": 19.286192668002926,
+        "parameter_ess_fraction": 0.018834172527346607,
+        "parameter_max_weight": 0.11793698271082473,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed123_epsilon_mixture",
+        "round": 4,
+        "hypothesis": "c042",
+        "parameter_ess": 11.788259489220712,
+        "parameter_ess_fraction": 0.011511972157442102,
+        "parameter_max_weight": 0.19587593536618977,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed123_epsilon_mixture",
+        "round": 4,
+        "hypothesis": "memory",
+        "parameter_ess": 20.08037366537962,
+        "parameter_ess_fraction": 0.019609739907597287,
+        "parameter_max_weight": 0.08827912383341618,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed123_epsilon_mixture",
+        "round": 4,
+        "hypothesis": "c042",
+        "parameter_ess": 14.246641874285576,
+        "parameter_ess_fraction": 0.013912736205357008,
+        "parameter_max_weight": 0.18106080285716641,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 4,
+        "hypothesis": "c042",
+        "parameter_ess": 4.565282579758422,
+        "parameter_ess_fraction": 0.004458283769295334,
+        "parameter_max_weight": 0.3010830318625862,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 4,
+        "hypothesis": "memory",
+        "parameter_ess": 18.90221937424931,
+        "parameter_ess_fraction": 0.01845919860766534,
+        "parameter_max_weight": 0.10626180909348486,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 4,
+        "hypothesis": "c042",
+        "parameter_ess": 3.993614749392355,
+        "parameter_ess_fraction": 0.0039000144037034715,
+        "parameter_max_weight": 0.35260397003667526,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 4,
+        "hypothesis": "c008",
+        "parameter_ess": 6.05616778143535,
+        "parameter_ess_fraction": 0.005914226349057959,
+        "parameter_max_weight": 0.2788433347422765,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 4,
+        "hypothesis": "memory",
+        "parameter_ess": 15.987524753707138,
+        "parameter_ess_fraction": 0.015612817142292127,
+        "parameter_max_weight": 0.13096445192518497,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed2026_epsilon_mixture",
+        "round": 4,
+        "hypothesis": "c042",
+        "parameter_ess": 10.706491331178073,
+        "parameter_ess_fraction": 0.010455557940603587,
+        "parameter_max_weight": 0.1680904720259446,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed2026_epsilon_mixture",
+        "round": 4,
+        "hypothesis": "memory",
+        "parameter_ess": 16.84474900451168,
+        "parameter_ess_fraction": 0.016449950199718438,
+        "parameter_max_weight": 0.12049694146188483,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed2026_epsilon_mixture",
+        "round": 4,
+        "hypothesis": "c042",
+        "parameter_ess": 7.951629133819255,
+        "parameter_ess_fraction": 0.007765262825995366,
+        "parameter_max_weight": 0.24224378869751362,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed2026_epsilon_mixture",
+        "round": 4,
+        "hypothesis": "memory",
+        "parameter_ess": 19.539383986275073,
+        "parameter_ess_fraction": 0.01908142967409675,
+        "parameter_max_weight": 0.11600706906149698,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed42_epsilon_mixture",
+        "round": 5,
+        "hypothesis": "c042",
+        "parameter_ess": 7.766676540704133,
+        "parameter_ess_fraction": 0.00758464505928138,
+        "parameter_max_weight": 0.2930760534429246,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed42_epsilon_mixture",
+        "round": 5,
+        "hypothesis": "memory",
+        "parameter_ess": 15.245499957263446,
+        "parameter_ess_fraction": 0.014888183552015084,
+        "parameter_max_weight": 0.13094535369284563,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed42_epsilon_mixture",
+        "round": 5,
+        "hypothesis": "c042",
+        "parameter_ess": 3.2075486468787116,
+        "parameter_ess_fraction": 0.0031323717254674917,
+        "parameter_max_weight": 0.515732187262661,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed42_epsilon_mixture",
+        "round": 5,
+        "hypothesis": "c008",
+        "parameter_ess": 16.815216215262332,
+        "parameter_ess_fraction": 0.01642110958521712,
+        "parameter_max_weight": 0.16849893570874186,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed42_epsilon_mixture",
+        "round": 5,
+        "hypothesis": "memory",
+        "parameter_ess": 13.08827928062659,
+        "parameter_ess_fraction": 0.012781522734986905,
+        "parameter_max_weight": 0.15754525362463725,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed42_epsilon_mixture",
+        "round": 5,
+        "hypothesis": "c042",
+        "parameter_ess": 10.668130463690641,
+        "parameter_ess_fraction": 0.010418096155947892,
+        "parameter_max_weight": 0.22216252170946568,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed42_epsilon_mixture",
+        "round": 5,
+        "hypothesis": "memory",
+        "parameter_ess": 15.870790154069494,
+        "parameter_ess_fraction": 0.01549881850983349,
+        "parameter_max_weight": 0.12297216608849701,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed42_epsilon_mixture",
+        "round": 5,
+        "hypothesis": "c042",
+        "parameter_ess": 4.825927007018786,
+        "parameter_ess_fraction": 0.004712819342791783,
+        "parameter_max_weight": 0.4288171173160875,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed42_epsilon_mixture",
+        "round": 5,
+        "hypothesis": "memory",
+        "parameter_ess": 14.808800903806558,
+        "parameter_ess_fraction": 0.014461719632623592,
+        "parameter_max_weight": 0.14072740450697402,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed123_epsilon_mixture",
+        "round": 5,
+        "hypothesis": "c042",
+        "parameter_ess": 8.293789986133877,
+        "parameter_ess_fraction": 0.008099404283333864,
+        "parameter_max_weight": 0.24403359913853967,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed123_epsilon_mixture",
+        "round": 5,
+        "hypothesis": "memory",
+        "parameter_ess": 15.474236120879878,
+        "parameter_ess_fraction": 0.015111558711796756,
+        "parameter_max_weight": 0.13309685094436025,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed123_epsilon_mixture",
+        "round": 5,
+        "hypothesis": "c042",
+        "parameter_ess": 10.980891683680134,
+        "parameter_ess_fraction": 0.010723527034843881,
+        "parameter_max_weight": 0.17490263062444308,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed123_epsilon_mixture",
+        "round": 5,
+        "hypothesis": "memory",
+        "parameter_ess": 18.78850036701046,
+        "parameter_ess_fraction": 0.018348144889658653,
+        "parameter_max_weight": 0.10568890128384363,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed123_epsilon_mixture",
+        "round": 5,
+        "hypothesis": "c042",
+        "parameter_ess": 10.503913948793402,
+        "parameter_ess_fraction": 0.010257728465618557,
+        "parameter_max_weight": 0.17459475698465218,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed123_epsilon_mixture",
+        "round": 5,
+        "hypothesis": "memory",
+        "parameter_ess": 18.369757391170047,
+        "parameter_ess_fraction": 0.0179392162023145,
+        "parameter_max_weight": 0.10777133875370472,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed123_epsilon_mixture",
+        "round": 5,
+        "hypothesis": "c042",
+        "parameter_ess": 12.803485864798102,
+        "parameter_ess_fraction": 0.012503404164841896,
+        "parameter_max_weight": 0.17604017041137432,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed123_epsilon_mixture",
+        "round": 5,
+        "hypothesis": "memory",
+        "parameter_ess": 19.75006884727403,
+        "parameter_ess_fraction": 0.019287176608666044,
+        "parameter_max_weight": 0.09372287539735608,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 5,
+        "hypothesis": "c042",
+        "parameter_ess": 3.156966814036003,
+        "parameter_ess_fraction": 0.0030829754043320344,
+        "parameter_max_weight": 0.427171991596207,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 5,
+        "hypothesis": "memory",
+        "parameter_ess": 15.914998218706064,
+        "parameter_ess_fraction": 0.01554199044795514,
+        "parameter_max_weight": 0.13075851545420464,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 5,
+        "hypothesis": "c042",
+        "parameter_ess": 3.3867004608966256,
+        "parameter_ess_fraction": 0.003307324668844361,
+        "parameter_max_weight": 0.4314471210307757,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 5,
+        "hypothesis": "c008",
+        "parameter_ess": 5.602593131725121,
+        "parameter_ess_fraction": 0.005471282355200314,
+        "parameter_max_weight": 0.2672598846914673,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 5,
+        "hypothesis": "memory",
+        "parameter_ess": 15.112165199073338,
+        "parameter_ess_fraction": 0.014757973827220057,
+        "parameter_max_weight": 0.13789923677346863,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed2026_epsilon_mixture",
+        "round": 5,
+        "hypothesis": "c042",
+        "parameter_ess": 9.286353368898613,
+        "parameter_ess_fraction": 0.009068704461815052,
+        "parameter_max_weight": 0.20421001824526572,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed2026_epsilon_mixture",
+        "round": 5,
+        "hypothesis": "memory",
+        "parameter_ess": 15.999457854820857,
+        "parameter_ess_fraction": 0.015624470561348493,
+        "parameter_max_weight": 0.12351705474688957,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed2026_epsilon_mixture",
+        "round": 5,
+        "hypothesis": "c042",
+        "parameter_ess": 10.529963498155885,
+        "parameter_ess_fraction": 0.010283167478667856,
+        "parameter_max_weight": 0.19041054343658745,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed2026_epsilon_mixture",
+        "round": 5,
+        "hypothesis": "memory",
+        "parameter_ess": 18.670374144267043,
+        "parameter_ess_fraction": 0.018232787250260785,
+        "parameter_max_weight": 0.1224383003502852,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed42_epsilon_mixture",
+        "round": 6,
+        "hypothesis": "c042",
+        "parameter_ess": 7.766676540704133,
+        "parameter_ess_fraction": 0.00758464505928138,
+        "parameter_max_weight": 0.2930760534429246,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed42_epsilon_mixture",
+        "round": 6,
+        "hypothesis": "memory",
+        "parameter_ess": 15.245499957263446,
+        "parameter_ess_fraction": 0.014888183552015084,
+        "parameter_max_weight": 0.13094535369284563,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed42_epsilon_mixture",
+        "round": 6,
+        "hypothesis": "c042",
+        "parameter_ess": 2.933739817552291,
+        "parameter_ess_fraction": 0.002864980290578409,
+        "parameter_max_weight": 0.5452555351173568,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed42_epsilon_mixture",
+        "round": 6,
+        "hypothesis": "memory",
+        "parameter_ess": 12.467338237667427,
+        "parameter_ess_fraction": 0.012175134997722097,
+        "parameter_max_weight": 0.16478724427026042,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed42_epsilon_mixture",
+        "round": 6,
+        "hypothesis": "c042",
+        "parameter_ess": 9.976224402733324,
+        "parameter_ess_fraction": 0.009742406643294262,
+        "parameter_max_weight": 0.23447061260665866,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed42_epsilon_mixture",
+        "round": 6,
+        "hypothesis": "memory",
+        "parameter_ess": 15.652882645101231,
+        "parameter_ess_fraction": 0.015286018208106671,
+        "parameter_max_weight": 0.11930062034331336,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed42_epsilon_mixture",
+        "round": 6,
+        "hypothesis": "c042",
+        "parameter_ess": 3.9232148962848212,
+        "parameter_ess_fraction": 0.0038312645471531457,
+        "parameter_max_weight": 0.48151248525095575,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed42_epsilon_mixture",
+        "round": 6,
+        "hypothesis": "memory",
+        "parameter_ess": 14.183259161448131,
+        "parameter_ess_fraction": 0.01385083902485169,
+        "parameter_max_weight": 0.14596658837925636,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed123_epsilon_mixture",
+        "round": 6,
+        "hypothesis": "c042",
+        "parameter_ess": 7.6259592024312015,
+        "parameter_ess_fraction": 0.00744722578362422,
+        "parameter_max_weight": 0.2731030478827619,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed123_epsilon_mixture",
+        "round": 6,
+        "hypothesis": "memory",
+        "parameter_ess": 14.912421121112867,
+        "parameter_ess_fraction": 0.014562911251086785,
+        "parameter_max_weight": 0.13694673065884008,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed123_epsilon_mixture",
+        "round": 6,
+        "hypothesis": "c042",
+        "parameter_ess": 10.513229222957813,
+        "parameter_ess_fraction": 0.01026682541304474,
+        "parameter_max_weight": 0.22168432652234868,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed123_epsilon_mixture",
+        "round": 6,
+        "hypothesis": "memory",
+        "parameter_ess": 18.201852328687117,
+        "parameter_ess_fraction": 0.017775246414733513,
+        "parameter_max_weight": 0.10727888357876424,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed123_epsilon_mixture",
+        "round": 6,
+        "hypothesis": "c042",
+        "parameter_ess": 9.226524891285475,
+        "parameter_ess_fraction": 0.009010278214145972,
+        "parameter_max_weight": 0.18800716835485348,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed123_epsilon_mixture",
+        "round": 6,
+        "hypothesis": "memory",
+        "parameter_ess": 17.536613520666727,
+        "parameter_ess_fraction": 0.0171255991412761,
+        "parameter_max_weight": 0.11517836690904826,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed123_epsilon_mixture",
+        "round": 6,
+        "hypothesis": "c042",
+        "parameter_ess": 7.661346336559686,
+        "parameter_ess_fraction": 0.007481783531796568,
+        "parameter_max_weight": 0.317875187125083,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed123_epsilon_mixture",
+        "round": 6,
+        "hypothesis": "memory",
+        "parameter_ess": 18.989963366261552,
+        "parameter_ess_fraction": 0.018544886099864797,
+        "parameter_max_weight": 0.09911782602004096,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 6,
+        "hypothesis": "c042",
+        "parameter_ess": 3.0049697693899335,
+        "parameter_ess_fraction": 0.002934540790419857,
+        "parameter_max_weight": 0.402043565762964,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 6,
+        "hypothesis": "memory",
+        "parameter_ess": 15.169097051373697,
+        "parameter_ess_fraction": 0.014813571339232126,
+        "parameter_max_weight": 0.13662557775125364,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 6,
+        "hypothesis": "c042",
+        "parameter_ess": 3.0889234406721626,
+        "parameter_ess_fraction": 0.003016526797531409,
+        "parameter_max_weight": 0.4602025097728349,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 6,
+        "hypothesis": "c008",
+        "parameter_ess": 5.3484595113316,
+        "parameter_ess_fraction": 0.005223104991534766,
+        "parameter_max_weight": 0.2803088451994957,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 6,
+        "hypothesis": "memory",
+        "parameter_ess": 14.210343502487085,
+        "parameter_ess_fraction": 0.013877288576647544,
+        "parameter_max_weight": 0.14488608127187036,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed2026_epsilon_mixture",
+        "round": 6,
+        "hypothesis": "c042",
+        "parameter_ess": 9.286353368898613,
+        "parameter_ess_fraction": 0.009068704461815052,
+        "parameter_max_weight": 0.20421001824526572,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed2026_epsilon_mixture",
+        "round": 6,
+        "hypothesis": "memory",
+        "parameter_ess": 15.999457854820857,
+        "parameter_ess_fraction": 0.015624470561348493,
+        "parameter_max_weight": 0.12351705474688957,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed2026_epsilon_mixture",
+        "round": 6,
+        "hypothesis": "c042",
+        "parameter_ess": 6.375581735250127,
+        "parameter_ess_fraction": 0.006226154038330202,
+        "parameter_max_weight": 0.26532916690754466,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed2026_epsilon_mixture",
+        "round": 6,
+        "hypothesis": "c008",
+        "parameter_ess": 12.318776395305928,
+        "parameter_ess_fraction": 0.012030055073540945,
+        "parameter_max_weight": 0.1759051552788982,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed2026_epsilon_mixture",
+        "round": 6,
+        "hypothesis": "memory",
+        "parameter_ess": 17.636128973567413,
+        "parameter_ess_fraction": 0.017222782200749426,
+        "parameter_max_weight": 0.12428753750260212,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed42_epsilon_mixture",
+        "round": 7,
+        "hypothesis": "c042",
+        "parameter_ess": 5.754088668739366,
+        "parameter_ess_fraction": 0.0056192272155657875,
+        "parameter_max_weight": 0.37311186812719965,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed42_epsilon_mixture",
+        "round": 7,
+        "hypothesis": "memory",
+        "parameter_ess": 14.147368961327025,
+        "parameter_ess_fraction": 0.013815790001295923,
+        "parameter_max_weight": 0.14132000527241698,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed42_epsilon_mixture",
+        "round": 7,
+        "hypothesis": "c042",
+        "parameter_ess": 2.4000119683684167,
+        "parameter_ess_fraction": 0.002343761687859782,
+        "parameter_max_weight": 0.6226756850290932,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed42_epsilon_mixture",
+        "round": 7,
+        "hypothesis": "memory",
+        "parameter_ess": 10.843011286035537,
+        "parameter_ess_fraction": 0.01058887820901908,
+        "parameter_max_weight": 0.18215740355144758,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed42_epsilon_mixture",
+        "round": 7,
+        "hypothesis": "c042",
+        "parameter_ess": 7.864498824723111,
+        "parameter_ess_fraction": 0.007680174633518663,
+        "parameter_max_weight": 0.23047132583499283,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed42_epsilon_mixture",
+        "round": 7,
+        "hypothesis": "memory",
+        "parameter_ess": 14.392640020657378,
+        "parameter_ess_fraction": 0.01405531252017322,
+        "parameter_max_weight": 0.13614376487721513,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed42_epsilon_mixture",
+        "round": 7,
+        "hypothesis": "c042",
+        "parameter_ess": 3.8243175373299048,
+        "parameter_ess_fraction": 0.003734685095048735,
+        "parameter_max_weight": 0.48984150391644693,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed42_epsilon_mixture",
+        "round": 7,
+        "hypothesis": "memory",
+        "parameter_ess": 13.595909292421565,
+        "parameter_ess_fraction": 0.013277255168380435,
+        "parameter_max_weight": 0.15127224212674215,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed123_epsilon_mixture",
+        "round": 7,
+        "hypothesis": "c042",
+        "parameter_ess": 10.043699853733996,
+        "parameter_ess_fraction": 0.009808300638412105,
+        "parameter_max_weight": 0.22798489368361088,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed123_epsilon_mixture",
+        "round": 7,
+        "hypothesis": "memory",
+        "parameter_ess": 14.079305519003853,
+        "parameter_ess_fraction": 0.0137493217959022,
+        "parameter_max_weight": 0.1443696332470607,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed123_epsilon_mixture",
+        "round": 7,
+        "hypothesis": "c042",
+        "parameter_ess": 8.878279931426775,
+        "parameter_ess_fraction": 0.00867019524553396,
+        "parameter_max_weight": 0.25454574683291836,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed123_epsilon_mixture",
+        "round": 7,
+        "hypothesis": "memory",
+        "parameter_ess": 17.56300617293804,
+        "parameter_ess_fraction": 0.017151373215759803,
+        "parameter_max_weight": 0.10573650750987874,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed123_epsilon_mixture",
+        "round": 7,
+        "hypothesis": "c042",
+        "parameter_ess": 8.298265365032108,
+        "parameter_ess_fraction": 0.008103774770539168,
+        "parameter_max_weight": 0.21063375283942837,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed123_epsilon_mixture",
+        "round": 7,
+        "hypothesis": "memory",
+        "parameter_ess": 16.79281189021758,
+        "parameter_ess_fraction": 0.016399230361540604,
+        "parameter_max_weight": 0.11932599489252006,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed123_epsilon_mixture",
+        "round": 7,
+        "hypothesis": "c042",
+        "parameter_ess": 5.172528901187325,
+        "parameter_ess_fraction": 0.005051297755065747,
+        "parameter_max_weight": 0.40055525644464196,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed123_epsilon_mixture",
+        "round": 7,
+        "hypothesis": "memory",
+        "parameter_ess": 18.293711294509617,
+        "parameter_ess_fraction": 0.017864952436044548,
+        "parameter_max_weight": 0.10267184202214619,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 7,
+        "hypothesis": "c042",
+        "parameter_ess": 2.1676829742655275,
+        "parameter_ess_fraction": 0.002116877904556179,
+        "parameter_max_weight": 0.55974098478849,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 7,
+        "hypothesis": "c008",
+        "parameter_ess": 13.96336877002763,
+        "parameter_ess_fraction": 0.013636102314480108,
+        "parameter_max_weight": 0.13213169345688988,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 7,
+        "hypothesis": "memory",
+        "parameter_ess": 11.54506047930908,
+        "parameter_ess_fraction": 0.011274473124325274,
+        "parameter_max_weight": 0.16819853479511868,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 7,
+        "hypothesis": "c042",
+        "parameter_ess": 2.9367875246183393,
+        "parameter_ess_fraction": 0.002867956567010097,
+        "parameter_max_weight": 0.4740450637031116,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 7,
+        "hypothesis": "c008",
+        "parameter_ess": 5.29595345973084,
+        "parameter_ess_fraction": 0.005171829550518398,
+        "parameter_max_weight": 0.2787883209100696,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 7,
+        "hypothesis": "memory",
+        "parameter_ess": 13.629838188438534,
+        "parameter_ess_fraction": 0.013310388855897005,
+        "parameter_max_weight": 0.15051545954186268,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed2026_epsilon_mixture",
+        "round": 7,
+        "hypothesis": "c042",
+        "parameter_ess": 9.665315024860242,
+        "parameter_ess_fraction": 0.00943878420396508,
+        "parameter_max_weight": 0.22887033765987486,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed2026_epsilon_mixture",
+        "round": 7,
+        "hypothesis": "memory",
+        "parameter_ess": 15.37768317700315,
+        "parameter_ess_fraction": 0.015017268727542138,
+        "parameter_max_weight": 0.12582342986509062,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed2026_epsilon_mixture",
+        "round": 7,
+        "hypothesis": "c042",
+        "parameter_ess": 6.194591601526971,
+        "parameter_ess_fraction": 0.006049405860866183,
+        "parameter_max_weight": 0.2824272016585832,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed2026_epsilon_mixture",
+        "round": 7,
+        "hypothesis": "c008",
+        "parameter_ess": 9.815168356970078,
+        "parameter_ess_fraction": 0.009585125348603592,
+        "parameter_max_weight": 0.22352613714908562,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed2026_epsilon_mixture",
+        "round": 7,
+        "hypothesis": "memory",
+        "parameter_ess": 17.01757226809461,
+        "parameter_ess_fraction": 0.016618722918061143,
+        "parameter_max_weight": 0.13263648471166964,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed42_epsilon_mixture",
+        "round": 8,
+        "hypothesis": "c042",
+        "parameter_ess": 6.970056698377648,
+        "parameter_ess_fraction": 0.006806695994509422,
+        "parameter_max_weight": 0.23195741277811507,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed42_epsilon_mixture",
+        "round": 8,
+        "hypothesis": "memory",
+        "parameter_ess": 11.612923832188853,
+        "parameter_ess_fraction": 0.011340745929871927,
+        "parameter_max_weight": 0.17613696329415865,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed42_epsilon_mixture",
+        "round": 8,
+        "hypothesis": "c042",
+        "parameter_ess": 2.4000119683684167,
+        "parameter_ess_fraction": 0.002343761687859782,
+        "parameter_max_weight": 0.6226756850290932,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed42_epsilon_mixture",
+        "round": 8,
+        "hypothesis": "memory",
+        "parameter_ess": 10.843011286035537,
+        "parameter_ess_fraction": 0.01058887820901908,
+        "parameter_max_weight": 0.18215740355144758,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed42_epsilon_mixture",
+        "round": 8,
+        "hypothesis": "c042",
+        "parameter_ess": 6.922743109393183,
+        "parameter_ess_fraction": 0.00676049131776678,
+        "parameter_max_weight": 0.2780514607955647,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed42_epsilon_mixture",
+        "round": 8,
+        "hypothesis": "memory",
+        "parameter_ess": 13.383535676547233,
+        "parameter_ess_fraction": 0.013069859059128157,
+        "parameter_max_weight": 0.15008656010163532,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed42_epsilon_mixture",
+        "round": 8,
+        "hypothesis": "c042",
+        "parameter_ess": 5.583831285376546,
+        "parameter_ess_fraction": 0.005452960239625534,
+        "parameter_max_weight": 0.35814767744269005,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed42_epsilon_mixture",
+        "round": 8,
+        "hypothesis": "memory",
+        "parameter_ess": 10.926193566076075,
+        "parameter_ess_fraction": 0.010670110904371167,
+        "parameter_max_weight": 0.1715366542422041,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed123_epsilon_mixture",
+        "round": 8,
+        "hypothesis": "c042",
+        "parameter_ess": 9.838926019539903,
+        "parameter_ess_fraction": 0.009608326190956936,
+        "parameter_max_weight": 0.22861358977441773,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed123_epsilon_mixture",
+        "round": 8,
+        "hypothesis": "memory",
+        "parameter_ess": 13.469973400920786,
+        "parameter_ess_fraction": 0.013154270899336705,
+        "parameter_max_weight": 0.15072867823573058,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed123_epsilon_mixture",
+        "round": 8,
+        "hypothesis": "c042",
+        "parameter_ess": 8.878279931426775,
+        "parameter_ess_fraction": 0.00867019524553396,
+        "parameter_max_weight": 0.25454574683291836,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed123_epsilon_mixture",
+        "round": 8,
+        "hypothesis": "memory",
+        "parameter_ess": 17.56300617293804,
+        "parameter_ess_fraction": 0.017151373215759803,
+        "parameter_max_weight": 0.10573650750987874,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed123_epsilon_mixture",
+        "round": 8,
+        "hypothesis": "c042",
+        "parameter_ess": 7.852304189585985,
+        "parameter_ess_fraction": 0.007668265810142564,
+        "parameter_max_weight": 0.2939307685046844,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed123_epsilon_mixture",
+        "round": 8,
+        "hypothesis": "memory",
+        "parameter_ess": 15.142783136791802,
+        "parameter_ess_fraction": 0.014787874157023245,
+        "parameter_max_weight": 0.11369889492124119,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed123_epsilon_mixture",
+        "round": 8,
+        "hypothesis": "c042",
+        "parameter_ess": 4.918788421412706,
+        "parameter_ess_fraction": 0.0048035043177858455,
+        "parameter_max_weight": 0.40853309999668846,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed123_epsilon_mixture",
+        "round": 8,
+        "hypothesis": "memory",
+        "parameter_ess": 17.554429272055355,
+        "parameter_ess_fraction": 0.017142997335991558,
+        "parameter_max_weight": 0.10439992871775194,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 8,
+        "hypothesis": "c042",
+        "parameter_ess": 2.232875822986009,
+        "parameter_ess_fraction": 0.0021805427958847745,
+        "parameter_max_weight": 0.4908853861456956,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 8,
+        "hypothesis": "c008",
+        "parameter_ess": 12.983666408786315,
+        "parameter_ess_fraction": 0.012679361727330385,
+        "parameter_max_weight": 0.1557575259945807,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 8,
+        "hypothesis": "memory",
+        "parameter_ess": 10.411357844090022,
+        "parameter_ess_fraction": 0.010167341644619162,
+        "parameter_max_weight": 0.19127645946863972,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 8,
+        "hypothesis": "c042",
+        "parameter_ess": 3.293133294220589,
+        "parameter_ess_fraction": 0.003215950482637294,
+        "parameter_max_weight": 0.477707521079146,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 8,
+        "hypothesis": "c008",
+        "parameter_ess": 7.488540111518489,
+        "parameter_ess_fraction": 0.0073130274526547745,
+        "parameter_max_weight": 0.2517537966035801,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 8,
+        "hypothesis": "memory",
+        "parameter_ess": 13.516284821986263,
+        "parameter_ess_fraction": 0.01319949689647096,
+        "parameter_max_weight": 0.14886908786209185,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed2026_epsilon_mixture",
+        "round": 8,
+        "hypothesis": "c042",
+        "parameter_ess": 9.40433158833122,
+        "parameter_ess_fraction": 0.009183917566729706,
+        "parameter_max_weight": 0.22863872627969667,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed2026_epsilon_mixture",
+        "round": 8,
+        "hypothesis": "memory",
+        "parameter_ess": 15.048032298335393,
+        "parameter_ess_fraction": 0.014695344041343157,
+        "parameter_max_weight": 0.12532463850809633,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed2026_epsilon_mixture",
+        "round": 8,
+        "hypothesis": "c042",
+        "parameter_ess": 5.9767162039329085,
+        "parameter_ess_fraction": 0.005836636917903231,
+        "parameter_max_weight": 0.27097383458005425,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed2026_epsilon_mixture",
+        "round": 8,
+        "hypothesis": "c008",
+        "parameter_ess": 8.876482555643847,
+        "parameter_ess_fraction": 0.008668439995745944,
+        "parameter_max_weight": 0.2267145935333383,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed2026_epsilon_mixture",
+        "round": 8,
+        "hypothesis": "memory",
+        "parameter_ess": 16.066562377839325,
+        "parameter_ess_fraction": 0.015690002322108716,
+        "parameter_max_weight": 0.14034839501429722,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed42_epsilon_mixture",
+        "round": 9,
+        "hypothesis": "c042",
+        "parameter_ess": 6.970056698377648,
+        "parameter_ess_fraction": 0.006806695994509422,
+        "parameter_max_weight": 0.23195741277811507,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed42_epsilon_mixture",
+        "round": 9,
+        "hypothesis": "memory",
+        "parameter_ess": 11.612923832188853,
+        "parameter_ess_fraction": 0.011340745929871927,
+        "parameter_max_weight": 0.17613696329415865,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed42_epsilon_mixture",
+        "round": 9,
+        "hypothesis": "c042",
+        "parameter_ess": 2.4654704648358066,
+        "parameter_ess_fraction": 0.0024076860008162173,
+        "parameter_max_weight": 0.6059129072804429,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed42_epsilon_mixture",
+        "round": 9,
+        "hypothesis": "memory",
+        "parameter_ess": 10.410476618464529,
+        "parameter_ess_fraction": 0.010166481072719266,
+        "parameter_max_weight": 0.19148581200276554,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed42_epsilon_mixture",
+        "round": 9,
+        "hypothesis": "c042",
+        "parameter_ess": 5.841332727771985,
+        "parameter_ess_fraction": 0.005704426491964829,
+        "parameter_max_weight": 0.35027527700028643,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed42_epsilon_mixture",
+        "round": 9,
+        "hypothesis": "memory",
+        "parameter_ess": 13.32218453044532,
+        "parameter_ess_fraction": 0.013009945830513008,
+        "parameter_max_weight": 0.14388895136979618,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed42_epsilon_mixture",
+        "round": 9,
+        "hypothesis": "c042",
+        "parameter_ess": 4.054427952435979,
+        "parameter_ess_fraction": 0.003959402297300761,
+        "parameter_max_weight": 0.43706420991991846,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed42_epsilon_mixture",
+        "round": 9,
+        "hypothesis": "memory",
+        "parameter_ess": 10.489927304771514,
+        "parameter_ess_fraction": 0.010244069633565932,
+        "parameter_max_weight": 0.1774484033932185,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed123_epsilon_mixture",
+        "round": 9,
+        "hypothesis": "c042",
+        "parameter_ess": 8.870407320496396,
+        "parameter_ess_fraction": 0.008662507148922262,
+        "parameter_max_weight": 0.25183226038466183,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed123_epsilon_mixture",
+        "round": 9,
+        "hypothesis": "memory",
+        "parameter_ess": 12.752837302561657,
+        "parameter_ess_fraction": 0.012453942678282868,
+        "parameter_max_weight": 0.15824889676109202,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed123_epsilon_mixture",
+        "round": 9,
+        "hypothesis": "c042",
+        "parameter_ess": 7.487555598001177,
+        "parameter_ess_fraction": 0.007312066013673024,
+        "parameter_max_weight": 0.3071317215270896,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed123_epsilon_mixture",
+        "round": 9,
+        "hypothesis": "memory",
+        "parameter_ess": 16.806118245004694,
+        "parameter_ess_fraction": 0.016412224848637396,
+        "parameter_max_weight": 0.1105416112937619,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed123_epsilon_mixture",
+        "round": 9,
+        "hypothesis": "c042",
+        "parameter_ess": 7.327599902561916,
+        "parameter_ess_fraction": 0.007155859279845621,
+        "parameter_max_weight": 0.3154864823650574,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed123_epsilon_mixture",
+        "round": 9,
+        "hypothesis": "memory",
+        "parameter_ess": 14.536854135385772,
+        "parameter_ess_fraction": 0.014196146616587668,
+        "parameter_max_weight": 0.11734674624245814,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed123_epsilon_mixture",
+        "round": 9,
+        "hypothesis": "c042",
+        "parameter_ess": 4.628993012336404,
+        "parameter_ess_fraction": 0.00452050098860977,
+        "parameter_max_weight": 0.420058239159298,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed123_epsilon_mixture",
+        "round": 9,
+        "hypothesis": "memory",
+        "parameter_ess": 16.98942605084367,
+        "parameter_ess_fraction": 0.01659123637777702,
+        "parameter_max_weight": 0.10819979677155432,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 9,
+        "hypothesis": "c042",
+        "parameter_ess": 2.232875822986009,
+        "parameter_ess_fraction": 0.0021805427958847745,
+        "parameter_max_weight": 0.4908853861456956,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 9,
+        "hypothesis": "c008",
+        "parameter_ess": 12.983666408786315,
+        "parameter_ess_fraction": 0.012679361727330385,
+        "parameter_max_weight": 0.1557575259945807,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 9,
+        "hypothesis": "memory",
+        "parameter_ess": 10.411357844090022,
+        "parameter_ess_fraction": 0.010167341644619162,
+        "parameter_max_weight": 0.19127645946863972,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 9,
+        "hypothesis": "c042",
+        "parameter_ess": 3.592012364097057,
+        "parameter_ess_fraction": 0.003507824574313532,
+        "parameter_max_weight": 0.4614156646602537,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 9,
+        "hypothesis": "c008",
+        "parameter_ess": 6.879031653338505,
+        "parameter_ess_fraction": 0.006717804348963384,
+        "parameter_max_weight": 0.27386199474385603,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 9,
+        "hypothesis": "memory",
+        "parameter_ess": 12.521836907653542,
+        "parameter_ess_fraction": 0.012228356355130412,
+        "parameter_max_weight": 0.16205746588533268,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed2026_epsilon_mixture",
+        "round": 9,
+        "hypothesis": "c042",
+        "parameter_ess": 8.72241335636077,
+        "parameter_ess_fraction": 0.008517981793321064,
+        "parameter_max_weight": 0.24134041333087972,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed2026_epsilon_mixture",
+        "round": 9,
+        "hypothesis": "memory",
+        "parameter_ess": 14.505126034890488,
+        "parameter_ess_fraction": 0.014165162143447742,
+        "parameter_max_weight": 0.12919168845730158,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed2026_epsilon_mixture",
+        "round": 9,
+        "hypothesis": "c042",
+        "parameter_ess": 5.385627291345512,
+        "parameter_ess_fraction": 0.005259401651704601,
+        "parameter_max_weight": 0.3321070726942783,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed2026_epsilon_mixture",
+        "round": 9,
+        "hypothesis": "c008",
+        "parameter_ess": 8.562801982344634,
+        "parameter_ess_fraction": 0.008362111310883432,
+        "parameter_max_weight": 0.24240640668787664,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed2026_epsilon_mixture",
+        "round": 9,
+        "hypothesis": "memory",
+        "parameter_ess": 15.357885355703619,
+        "parameter_ess_fraction": 0.014997934917679315,
+        "parameter_max_weight": 0.14632582417742743,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed42_epsilon_mixture",
+        "round": 10,
+        "hypothesis": "c042",
+        "parameter_ess": 5.933901227261931,
+        "parameter_ess_fraction": 0.005794825417247979,
+        "parameter_max_weight": 0.2974420411117787,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed42_epsilon_mixture",
+        "round": 10,
+        "hypothesis": "c008",
+        "parameter_ess": 19.22125158531593,
+        "parameter_ess_fraction": 0.018770753501285087,
+        "parameter_max_weight": 0.12916231364592798,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed42_epsilon_mixture",
+        "round": 10,
+        "hypothesis": "memory",
+        "parameter_ess": 11.049838419270383,
+        "parameter_ess_fraction": 0.010790857831318734,
+        "parameter_max_weight": 0.18392554110647055,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed42_epsilon_mixture",
+        "round": 10,
+        "hypothesis": "c042",
+        "parameter_ess": 2.121983180885103,
+        "parameter_ess_fraction": 0.0020722492000831085,
+        "parameter_max_weight": 0.6668824138180696,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed42_epsilon_mixture",
+        "round": 10,
+        "hypothesis": "memory",
+        "parameter_ess": 9.552754101143055,
+        "parameter_ess_fraction": 0.009328861426897515,
+        "parameter_max_weight": 0.20459081042287142,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed42_epsilon_mixture",
+        "round": 10,
+        "hypothesis": "c042",
+        "parameter_ess": 5.987592084615931,
+        "parameter_ess_fraction": 0.0058472578951327455,
+        "parameter_max_weight": 0.3108399095177667,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed42_epsilon_mixture",
+        "round": 10,
+        "hypothesis": "memory",
+        "parameter_ess": 12.521069061490588,
+        "parameter_ess_fraction": 0.012227606505361902,
+        "parameter_max_weight": 0.1477030614043465,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed42_epsilon_mixture",
+        "round": 10,
+        "hypothesis": "c042",
+        "parameter_ess": 4.038751987445533,
+        "parameter_ess_fraction": 0.003944093737739778,
+        "parameter_max_weight": 0.4320523075872234,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed42_epsilon_mixture",
+        "round": 10,
+        "hypothesis": "memory",
+        "parameter_ess": 10.036846664995139,
+        "parameter_ess_fraction": 0.009801608071284315,
+        "parameter_max_weight": 0.18310783421778654,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed123_epsilon_mixture",
+        "round": 10,
+        "hypothesis": "c042",
+        "parameter_ess": 9.895479912769554,
+        "parameter_ess_fraction": 0.009663554602314018,
+        "parameter_max_weight": 0.21518452733464394,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed123_epsilon_mixture",
+        "round": 10,
+        "hypothesis": "memory",
+        "parameter_ess": 12.544912689929392,
+        "parameter_ess_fraction": 0.012250891298759172,
+        "parameter_max_weight": 0.16106295738062895,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed123_epsilon_mixture",
+        "round": 10,
+        "hypothesis": "c042",
+        "parameter_ess": 11.090106250269349,
+        "parameter_ess_fraction": 0.010830181885028661,
+        "parameter_max_weight": 0.15657651227455208,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed123_epsilon_mixture",
+        "round": 10,
+        "hypothesis": "memory",
+        "parameter_ess": 14.19527216595316,
+        "parameter_ess_fraction": 0.013862570474563633,
+        "parameter_max_weight": 0.14358727598839488,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed123_epsilon_mixture",
+        "round": 10,
+        "hypothesis": "c042",
+        "parameter_ess": 4.458472038819011,
+        "parameter_ess_fraction": 0.00435397660040919,
+        "parameter_max_weight": 0.45221818835173994,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed123_epsilon_mixture",
+        "round": 10,
+        "hypothesis": "memory",
+        "parameter_ess": 14.050620440088663,
+        "parameter_ess_fraction": 0.013721309023524085,
+        "parameter_max_weight": 0.12145910640851419,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed123_epsilon_mixture",
+        "round": 10,
+        "hypothesis": "c042",
+        "parameter_ess": 4.5354830361756635,
+        "parameter_ess_fraction": 0.004429182652515296,
+        "parameter_max_weight": 0.42429669238873424,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed123_epsilon_mixture",
+        "round": 10,
+        "hypothesis": "memory",
+        "parameter_ess": 15.020289314690965,
+        "parameter_ess_fraction": 0.014668251283877895,
+        "parameter_max_weight": 0.13289217016050808,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 10,
+        "hypothesis": "c042",
+        "parameter_ess": 2.2627288381994215,
+        "parameter_ess_fraction": 0.0022096961310541226,
+        "parameter_max_weight": 0.5044317685532924,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 10,
+        "hypothesis": "c008",
+        "parameter_ess": 9.407355498693859,
+        "parameter_ess_fraction": 0.009186870604193221,
+        "parameter_max_weight": 0.22177390641513595,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 10,
+        "hypothesis": "memory",
+        "parameter_ess": 9.874568785104886,
+        "parameter_ess_fraction": 0.00964313357920399,
+        "parameter_max_weight": 0.20369427989745062,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 10,
+        "hypothesis": "c042",
+        "parameter_ess": 3.565741419951875,
+        "parameter_ess_fraction": 0.003482169355421753,
+        "parameter_max_weight": 0.4638316394375027,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 10,
+        "hypothesis": "c008",
+        "parameter_ess": 6.74711795900413,
+        "parameter_ess_fraction": 0.00658898238183997,
+        "parameter_max_weight": 0.2742058493840903,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 10,
+        "hypothesis": "memory",
+        "parameter_ess": 11.666974204333721,
+        "parameter_ess_fraction": 0.01139352949641965,
+        "parameter_max_weight": 0.17280763149887204,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed2026_epsilon_mixture",
+        "round": 10,
+        "hypothesis": "c042",
+        "parameter_ess": 8.147443945885277,
+        "parameter_ess_fraction": 0.00795648822840359,
+        "parameter_max_weight": 0.2485502587417913,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed2026_epsilon_mixture",
+        "round": 10,
+        "hypothesis": "memory",
+        "parameter_ess": 13.966659917337054,
+        "parameter_ess_fraction": 0.013639316325524467,
+        "parameter_max_weight": 0.1343802174731092,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed2026_epsilon_mixture",
+        "round": 10,
+        "hypothesis": "c042",
+        "parameter_ess": 5.378180108258936,
+        "parameter_ess_fraction": 0.005252129011971618,
+        "parameter_max_weight": 0.3509229141188811,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed2026_epsilon_mixture",
+        "round": 10,
+        "hypothesis": "c008",
+        "parameter_ess": 6.6867713910039726,
+        "parameter_ess_fraction": 0.006530050186527317,
+        "parameter_max_weight": 0.2961639234575153,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed2026_epsilon_mixture",
+        "round": 10,
+        "hypothesis": "memory",
+        "parameter_ess": 14.663394789364883,
+        "parameter_ess_fraction": 0.014319721473989144,
+        "parameter_max_weight": 0.1497659499450338,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed42_epsilon_mixture",
+        "round": 11,
+        "hypothesis": "c042",
+        "parameter_ess": 5.726288780012861,
+        "parameter_ess_fraction": 0.005592078886731309,
+        "parameter_max_weight": 0.30509967770206314,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed42_epsilon_mixture",
+        "round": 11,
+        "hypothesis": "c008",
+        "parameter_ess": 18.117158573635724,
+        "parameter_ess_fraction": 0.017692537669566136,
+        "parameter_max_weight": 0.13282220316253543,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed42_epsilon_mixture",
+        "round": 11,
+        "hypothesis": "memory",
+        "parameter_ess": 10.551587136851694,
+        "parameter_ess_fraction": 0.010304284313331732,
+        "parameter_max_weight": 0.19146584678156783,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed42_epsilon_mixture",
+        "round": 11,
+        "hypothesis": "c042",
+        "parameter_ess": 3.4219962418493113,
+        "parameter_ess_fraction": 0.003341793204930968,
+        "parameter_max_weight": 0.4681337980013219,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed42_epsilon_mixture",
+        "round": 11,
+        "hypothesis": "memory",
+        "parameter_ess": 8.763061691777336,
+        "parameter_ess_fraction": 0.008557677433376305,
+        "parameter_max_weight": 0.21690026568649964,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed42_epsilon_mixture",
+        "round": 11,
+        "hypothesis": "c042",
+        "parameter_ess": 5.753744117907948,
+        "parameter_ess_fraction": 0.00561889074014448,
+        "parameter_max_weight": 0.2793072415717229,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed42_epsilon_mixture",
+        "round": 11,
+        "hypothesis": "memory",
+        "parameter_ess": 11.531229844131888,
+        "parameter_ess_fraction": 0.011260966644660047,
+        "parameter_max_weight": 0.14447956873457457,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed42_epsilon_mixture",
+        "round": 11,
+        "hypothesis": "c042",
+        "parameter_ess": 4.058818234274435,
+        "parameter_ess_fraction": 0.003963689681908628,
+        "parameter_max_weight": 0.4101073113380089,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed42_epsilon_mixture",
+        "round": 11,
+        "hypothesis": "c008",
+        "parameter_ess": 19.91005868624586,
+        "parameter_ess_fraction": 0.019443416685786974,
+        "parameter_max_weight": 0.13461202897245023,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed42_epsilon_mixture",
+        "round": 11,
+        "hypothesis": "memory",
+        "parameter_ess": 8.923730466188255,
+        "parameter_ess_fraction": 0.008714580533386968,
+        "parameter_max_weight": 0.23460223264604943,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed123_epsilon_mixture",
+        "round": 11,
+        "hypothesis": "c042",
+        "parameter_ess": 8.626222565364516,
+        "parameter_ess_fraction": 0.008424045473988786,
+        "parameter_max_weight": 0.2463923663477749,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed123_epsilon_mixture",
+        "round": 11,
+        "hypothesis": "memory",
+        "parameter_ess": 11.930326792318352,
+        "parameter_ess_fraction": 0.01165070975812339,
+        "parameter_max_weight": 0.16848312724682088,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed123_epsilon_mixture",
+        "round": 11,
+        "hypothesis": "c042",
+        "parameter_ess": 9.212799188650976,
+        "parameter_ess_fraction": 0.008996874207666969,
+        "parameter_max_weight": 0.20728419603878034,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed123_epsilon_mixture",
+        "round": 11,
+        "hypothesis": "memory",
+        "parameter_ess": 12.348740721051565,
+        "parameter_ess_fraction": 0.012059317110401918,
+        "parameter_max_weight": 0.16515900422987237,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed123_epsilon_mixture",
+        "round": 11,
+        "hypothesis": "c042",
+        "parameter_ess": 4.119181974467243,
+        "parameter_ess_fraction": 0.004022638646940667,
+        "parameter_max_weight": 0.4731430211741612,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed123_epsilon_mixture",
+        "round": 11,
+        "hypothesis": "memory",
+        "parameter_ess": 13.569169083398236,
+        "parameter_ess_fraction": 0.01325114168300609,
+        "parameter_max_weight": 0.12448484753374961,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed123_epsilon_mixture",
+        "round": 11,
+        "hypothesis": "c042",
+        "parameter_ess": 4.030968540432556,
+        "parameter_ess_fraction": 0.003936492715266168,
+        "parameter_max_weight": 0.45761968723644514,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed123_epsilon_mixture",
+        "round": 11,
+        "hypothesis": "memory",
+        "parameter_ess": 14.372045101809766,
+        "parameter_ess_fraction": 0.0140352002947361,
+        "parameter_max_weight": 0.13909288254082558,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 11,
+        "hypothesis": "c042",
+        "parameter_ess": 2.2627288381994215,
+        "parameter_ess_fraction": 0.0022096961310541226,
+        "parameter_max_weight": 0.5044317685532924,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 11,
+        "hypothesis": "c008",
+        "parameter_ess": 9.407355498693859,
+        "parameter_ess_fraction": 0.009186870604193221,
+        "parameter_max_weight": 0.22177390641513595,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 11,
+        "hypothesis": "memory",
+        "parameter_ess": 9.874568785104886,
+        "parameter_ess_fraction": 0.00964313357920399,
+        "parameter_max_weight": 0.20369427989745062,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 11,
+        "hypothesis": "c042",
+        "parameter_ess": 3.865018338787059,
+        "parameter_ess_fraction": 0.0037744319714717372,
+        "parameter_max_weight": 0.4223149085981932,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 11,
+        "hypothesis": "c008",
+        "parameter_ess": 6.30558240947614,
+        "parameter_ess_fraction": 0.006157795321754043,
+        "parameter_max_weight": 0.3000800389657446,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 11,
+        "hypothesis": "memory",
+        "parameter_ess": 11.377631213821923,
+        "parameter_ess_fraction": 0.011110967982247972,
+        "parameter_max_weight": 0.17376798005712243,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed2026_epsilon_mixture",
+        "round": 11,
+        "hypothesis": "c042",
+        "parameter_ess": 6.504484986588977,
+        "parameter_ess_fraction": 0.006352036119715798,
+        "parameter_max_weight": 0.25903487253787005,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed2026_epsilon_mixture",
+        "round": 11,
+        "hypothesis": "memory",
+        "parameter_ess": 13.24080156150192,
+        "parameter_ess_fraction": 0.012930470274904219,
+        "parameter_max_weight": 0.13551308370379908,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed2026_epsilon_mixture",
+        "round": 11,
+        "hypothesis": "c042",
+        "parameter_ess": 5.036998416602217,
+        "parameter_ess_fraction": 0.004918943766213103,
+        "parameter_max_weight": 0.3712072481174313,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed2026_epsilon_mixture",
+        "round": 11,
+        "hypothesis": "c008",
+        "parameter_ess": 6.2898908629710855,
+        "parameter_ess_fraction": 0.006142471545870201,
+        "parameter_max_weight": 0.3097067864344709,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed2026_epsilon_mixture",
+        "round": 11,
+        "hypothesis": "memory",
+        "parameter_ess": 14.167304036247485,
+        "parameter_ess_fraction": 0.013835257847897934,
+        "parameter_max_weight": 0.1546161704852485,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed42_epsilon_mixture",
+        "round": 12,
+        "hypothesis": "c042",
+        "parameter_ess": 4.788802510726935,
+        "parameter_ess_fraction": 0.004676564951881772,
+        "parameter_max_weight": 0.390357969285042,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed42_epsilon_mixture",
+        "round": 12,
+        "hypothesis": "c008",
+        "parameter_ess": 15.061345483277433,
+        "parameter_ess_fraction": 0.014708345198513119,
+        "parameter_max_weight": 0.15479461907982583,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed42_epsilon_mixture",
+        "round": 12,
+        "hypothesis": "memory",
+        "parameter_ess": 8.849264195024926,
+        "parameter_ess_fraction": 0.008641859565454029,
+        "parameter_max_weight": 0.21836637071503007,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed42_epsilon_mixture",
+        "round": 12,
+        "hypothesis": "c042",
+        "parameter_ess": 3.5285234057927277,
+        "parameter_ess_fraction": 0.0034458236384694607,
+        "parameter_max_weight": 0.4661696028096579,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed42_epsilon_mixture",
+        "round": 12,
+        "hypothesis": "memory",
+        "parameter_ess": 8.455938274427561,
+        "parameter_ess_fraction": 0.008257752221120665,
+        "parameter_max_weight": 0.2238537882329596,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed42_epsilon_mixture",
+        "round": 12,
+        "hypothesis": "c042",
+        "parameter_ess": 5.753744117907948,
+        "parameter_ess_fraction": 0.00561889074014448,
+        "parameter_max_weight": 0.2793072415717229,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed42_epsilon_mixture",
+        "round": 12,
+        "hypothesis": "memory",
+        "parameter_ess": 11.531229844131888,
+        "parameter_ess_fraction": 0.011260966644660047,
+        "parameter_max_weight": 0.14447956873457457,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed42_epsilon_mixture",
+        "round": 12,
+        "hypothesis": "c042",
+        "parameter_ess": 3.520598247073965,
+        "parameter_ess_fraction": 0.003438084225658169,
+        "parameter_max_weight": 0.4466792624872986,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed42_epsilon_mixture",
+        "round": 12,
+        "hypothesis": "c008",
+        "parameter_ess": 19.83147444961802,
+        "parameter_ess_fraction": 0.0193666742672051,
+        "parameter_max_weight": 0.1331149724600031,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed42_epsilon_mixture",
+        "round": 12,
+        "hypothesis": "memory",
+        "parameter_ess": 8.668601784434722,
+        "parameter_ess_fraction": 0.008465431430112033,
+        "parameter_max_weight": 0.23530829856144925,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed123_epsilon_mixture",
+        "round": 12,
+        "hypothesis": "c042",
+        "parameter_ess": 7.693684498034086,
+        "parameter_ess_fraction": 0.007513363767611412,
+        "parameter_max_weight": 0.2732975040437957,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed123_epsilon_mixture",
+        "round": 12,
+        "hypothesis": "memory",
+        "parameter_ess": 11.496548607887709,
+        "parameter_ess_fraction": 0.01122709824989034,
+        "parameter_max_weight": 0.17427780105259458,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed123_epsilon_mixture",
+        "round": 12,
+        "hypothesis": "c042",
+        "parameter_ess": 8.534332758230475,
+        "parameter_ess_fraction": 0.008334309334209448,
+        "parameter_max_weight": 0.24172703752909586,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed123_epsilon_mixture",
+        "round": 12,
+        "hypothesis": "c008",
+        "parameter_ess": 20.288999409277405,
+        "parameter_ess_fraction": 0.019813475985622466,
+        "parameter_max_weight": 0.11680160246132766,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed123_epsilon_mixture",
+        "round": 12,
+        "hypothesis": "memory",
+        "parameter_ess": 11.878291649366746,
+        "parameter_ess_fraction": 0.011599894188834713,
+        "parameter_max_weight": 0.1706768196676692,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed123_epsilon_mixture",
+        "round": 12,
+        "hypothesis": "c042",
+        "parameter_ess": 2.9282714301460553,
+        "parameter_ess_fraction": 0.002859640068502007,
+        "parameter_max_weight": 0.5737937763908281,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed123_epsilon_mixture",
+        "round": 12,
+        "hypothesis": "memory",
+        "parameter_ess": 13.059174886404122,
+        "parameter_ess_fraction": 0.012753100475004026,
+        "parameter_max_weight": 0.1294390398776591,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed123_epsilon_mixture",
+        "round": 12,
+        "hypothesis": "c042",
+        "parameter_ess": 3.2888707146888034,
+        "parameter_ess_fraction": 0.0032117878073132846,
+        "parameter_max_weight": 0.5374747112356825,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed123_epsilon_mixture",
+        "round": 12,
+        "hypothesis": "memory",
+        "parameter_ess": 13.609466559165593,
+        "parameter_ess_fraction": 0.01329049468668515,
+        "parameter_max_weight": 0.13834388379296358,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 12,
+        "hypothesis": "c042",
+        "parameter_ess": 2.2244568699259797,
+        "parameter_ess_fraction": 0.0021723211620370895,
+        "parameter_max_weight": 0.49889367060760687,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 12,
+        "hypothesis": "c008",
+        "parameter_ess": 7.400282751465748,
+        "parameter_ess_fraction": 0.00722683862447827,
+        "parameter_max_weight": 0.27054585188008207,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 12,
+        "hypothesis": "memory",
+        "parameter_ess": 9.109886275120669,
+        "parameter_ess_fraction": 0.008896373315547528,
+        "parameter_max_weight": 0.21517731899129752,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 12,
+        "hypothesis": "c042",
+        "parameter_ess": 3.852718687120891,
+        "parameter_ess_fraction": 0.0037624205928914953,
+        "parameter_max_weight": 0.4366183909439396,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 12,
+        "hypothesis": "c008",
+        "parameter_ess": 6.47394694386141,
+        "parameter_ess_fraction": 0.006322213812364658,
+        "parameter_max_weight": 0.2716440109833022,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 12,
+        "hypothesis": "memory",
+        "parameter_ess": 11.189287203462182,
+        "parameter_ess_fraction": 0.010927038284631038,
+        "parameter_max_weight": 0.17238469780409452,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed2026_epsilon_mixture",
+        "round": 12,
+        "hypothesis": "c042",
+        "parameter_ess": 5.816439670731482,
+        "parameter_ess_fraction": 0.005680116865948713,
+        "parameter_max_weight": 0.29907544266497776,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed2026_epsilon_mixture",
+        "round": 12,
+        "hypothesis": "memory",
+        "parameter_ess": 12.840546592865948,
+        "parameter_ess_fraction": 0.012539596282095652,
+        "parameter_max_weight": 0.1286235137832064,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed2026_epsilon_mixture",
+        "round": 12,
+        "hypothesis": "c042",
+        "parameter_ess": 5.724212505573913,
+        "parameter_ess_fraction": 0.0055900512749745244,
+        "parameter_max_weight": 0.2829411270597437,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed2026_epsilon_mixture",
+        "round": 12,
+        "hypothesis": "c008",
+        "parameter_ess": 6.045150126546479,
+        "parameter_ess_fraction": 0.0059034669204555456,
+        "parameter_max_weight": 0.31296108645816195,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed2026_epsilon_mixture",
+        "round": 12,
+        "hypothesis": "memory",
+        "parameter_ess": 13.701501383372538,
+        "parameter_ess_fraction": 0.013380372444699744,
+        "parameter_max_weight": 0.1583760492859787,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed42_epsilon_mixture",
+        "round": 13,
+        "hypothesis": "c042",
+        "parameter_ess": 4.455541589893318,
+        "parameter_ess_fraction": 0.004351114833880194,
+        "parameter_max_weight": 0.40686173191565406,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed42_epsilon_mixture",
+        "round": 13,
+        "hypothesis": "c008",
+        "parameter_ess": 19.300847405581052,
+        "parameter_ess_fraction": 0.018848483794512746,
+        "parameter_max_weight": 0.1317045302348258,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed42_epsilon_mixture",
+        "round": 13,
+        "hypothesis": "memory",
+        "parameter_ess": 7.908747964909841,
+        "parameter_ess_fraction": 0.0077233866844822665,
+        "parameter_max_weight": 0.2378708827025886,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed42_epsilon_mixture",
+        "round": 13,
+        "hypothesis": "c042",
+        "parameter_ess": 3.5285234057927277,
+        "parameter_ess_fraction": 0.0034458236384694607,
+        "parameter_max_weight": 0.4661696028096579,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed42_epsilon_mixture",
+        "round": 13,
+        "hypothesis": "memory",
+        "parameter_ess": 8.455938274427561,
+        "parameter_ess_fraction": 0.008257752221120665,
+        "parameter_max_weight": 0.2238537882329596,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed42_epsilon_mixture",
+        "round": 13,
+        "hypothesis": "c042",
+        "parameter_ess": 5.261712571665115,
+        "parameter_ess_fraction": 0.005138391183266714,
+        "parameter_max_weight": 0.30152239404091025,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed42_epsilon_mixture",
+        "round": 13,
+        "hypothesis": "memory",
+        "parameter_ess": 11.17378990925236,
+        "parameter_ess_fraction": 0.010911904208254258,
+        "parameter_max_weight": 0.14797131441787936,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed42_epsilon_mixture",
+        "round": 13,
+        "hypothesis": "c042",
+        "parameter_ess": 2.8130659850455597,
+        "parameter_ess_fraction": 0.0027471347510210544,
+        "parameter_max_weight": 0.5458342241527904,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed42_epsilon_mixture",
+        "round": 13,
+        "hypothesis": "memory",
+        "parameter_ess": 8.083499075533842,
+        "parameter_ess_fraction": 0.007894042065951018,
+        "parameter_max_weight": 0.2428123749129042,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed123_epsilon_mixture",
+        "round": 13,
+        "hypothesis": "c042",
+        "parameter_ess": 6.894387314141147,
+        "parameter_ess_fraction": 0.006732800111465964,
+        "parameter_max_weight": 0.30365611289172756,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed123_epsilon_mixture",
+        "round": 13,
+        "hypothesis": "memory",
+        "parameter_ess": 10.90927743552429,
+        "parameter_ess_fraction": 0.01065359124562919,
+        "parameter_max_weight": 0.18225549412790232,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed123_epsilon_mixture",
+        "round": 13,
+        "hypothesis": "c042",
+        "parameter_ess": 8.078559165105911,
+        "parameter_ess_fraction": 0.007889217934673742,
+        "parameter_max_weight": 0.25366846223599493,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed123_epsilon_mixture",
+        "round": 13,
+        "hypothesis": "memory",
+        "parameter_ess": 11.411446375986793,
+        "parameter_ess_fraction": 0.011143990601549603,
+        "parameter_max_weight": 0.17546620546351274,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed123_epsilon_mixture",
+        "round": 13,
+        "hypothesis": "c042",
+        "parameter_ess": 2.277100259101442,
+        "parameter_ess_fraction": 0.002223730721778752,
+        "parameter_max_weight": 0.6544704952729841,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed123_epsilon_mixture",
+        "round": 13,
+        "hypothesis": "memory",
+        "parameter_ess": 12.689252749958637,
+        "parameter_ess_fraction": 0.012391848388631482,
+        "parameter_max_weight": 0.13147798882930375,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed123_epsilon_mixture",
+        "round": 13,
+        "hypothesis": "c042",
+        "parameter_ess": 3.2888707146888034,
+        "parameter_ess_fraction": 0.0032117878073132846,
+        "parameter_max_weight": 0.5374747112356825,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed123_epsilon_mixture",
+        "round": 13,
+        "hypothesis": "memory",
+        "parameter_ess": 13.609466559165593,
+        "parameter_ess_fraction": 0.01329049468668515,
+        "parameter_max_weight": 0.13834388379296358,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 13,
+        "hypothesis": "c042",
+        "parameter_ess": 2.199670479293367,
+        "parameter_ess_fraction": 0.0021481157024349287,
+        "parameter_max_weight": 0.49968177210965203,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 13,
+        "hypothesis": "c008",
+        "parameter_ess": 7.116804687911579,
+        "parameter_ess_fraction": 0.006950004578038652,
+        "parameter_max_weight": 0.27861775978741765,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 13,
+        "hypothesis": "memory",
+        "parameter_ess": 8.79182291160071,
+        "parameter_ess_fraction": 0.008585764562110068,
+        "parameter_max_weight": 0.22126318115286597,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 13,
+        "hypothesis": "c042",
+        "parameter_ess": 5.635510196383433,
+        "parameter_ess_fraction": 0.005503427926155696,
+        "parameter_max_weight": 0.3229504391409386,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 13,
+        "hypothesis": "c008",
+        "parameter_ess": 6.035340054287797,
+        "parameter_ess_fraction": 0.005893886771765427,
+        "parameter_max_weight": 0.3150606241468486,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 13,
+        "hypothesis": "memory",
+        "parameter_ess": 10.778227445436265,
+        "parameter_ess_fraction": 0.010525612739683853,
+        "parameter_max_weight": 0.17905576671281465,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed2026_epsilon_mixture",
+        "round": 13,
+        "hypothesis": "c042",
+        "parameter_ess": 5.3715733764646965,
+        "parameter_ess_fraction": 0.005245677125453805,
+        "parameter_max_weight": 0.32932758701066206,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed2026_epsilon_mixture",
+        "round": 13,
+        "hypothesis": "memory",
+        "parameter_ess": 12.414355865084064,
+        "parameter_ess_fraction": 0.012123394399496156,
+        "parameter_max_weight": 0.13244649070955425,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed2026_epsilon_mixture",
+        "round": 13,
+        "hypothesis": "c042",
+        "parameter_ess": 4.812220652991583,
+        "parameter_ess_fraction": 0.004699434231437093,
+        "parameter_max_weight": 0.34293701763692513,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed2026_epsilon_mixture",
+        "round": 13,
+        "hypothesis": "c008",
+        "parameter_ess": 5.5120921468603274,
+        "parameter_ess_fraction": 0.0053829024871682885,
+        "parameter_max_weight": 0.352074422555129,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed2026_epsilon_mixture",
+        "round": 13,
+        "hypothesis": "memory",
+        "parameter_ess": 13.233809359258961,
+        "parameter_ess_fraction": 0.01292364195240133,
+        "parameter_max_weight": 0.17045472385879307,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed42_epsilon_mixture",
+        "round": 14,
+        "hypothesis": "c042",
+        "parameter_ess": 4.46561799175713,
+        "parameter_ess_fraction": 0.004360955070075322,
+        "parameter_max_weight": 0.39876002964446733,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed42_epsilon_mixture",
+        "round": 14,
+        "hypothesis": "c008",
+        "parameter_ess": 18.70951088529604,
+        "parameter_ess_fraction": 0.018271006723921915,
+        "parameter_max_weight": 0.13673267286267907,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed42_epsilon_mixture",
+        "round": 14,
+        "hypothesis": "memory",
+        "parameter_ess": 7.57610374205269,
+        "parameter_ess_fraction": 0.00739853881059833,
+        "parameter_max_weight": 0.24558854329721755,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed42_epsilon_mixture",
+        "round": 14,
+        "hypothesis": "c042",
+        "parameter_ess": 5.901904573903757,
+        "parameter_ess_fraction": 0.005763578685452887,
+        "parameter_max_weight": 0.24456861181741466,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed42_epsilon_mixture",
+        "round": 14,
+        "hypothesis": "memory",
+        "parameter_ess": 8.159676550428408,
+        "parameter_ess_fraction": 0.007968434131277742,
+        "parameter_max_weight": 0.23030184882753144,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed42_epsilon_mixture",
+        "round": 14,
+        "hypothesis": "c042",
+        "parameter_ess": 4.9237967184068205,
+        "parameter_ess_fraction": 0.004808395232819161,
+        "parameter_max_weight": 0.3692807235697266,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed42_epsilon_mixture",
+        "round": 14,
+        "hypothesis": "memory",
+        "parameter_ess": 10.862949306652457,
+        "parameter_ess_fraction": 0.01060834893227779,
+        "parameter_max_weight": 0.1511927868280836,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed42_epsilon_mixture",
+        "round": 14,
+        "hypothesis": "c042",
+        "parameter_ess": 2.3628050083591527,
+        "parameter_ess_fraction": 0.002307426765975735,
+        "parameter_max_weight": 0.6183357736300749,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed42_epsilon_mixture",
+        "round": 14,
+        "hypothesis": "memory",
+        "parameter_ess": 7.640944818824125,
+        "parameter_ess_fraction": 0.007461860174632935,
+        "parameter_max_weight": 0.24250474755258314,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed123_epsilon_mixture",
+        "round": 14,
+        "hypothesis": "c042",
+        "parameter_ess": 7.776716929966028,
+        "parameter_ess_fraction": 0.007594450126919949,
+        "parameter_max_weight": 0.2552108027165774,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed123_epsilon_mixture",
+        "round": 14,
+        "hypothesis": "c008",
+        "parameter_ess": 19.970908872389824,
+        "parameter_ess_fraction": 0.019502840695693188,
+        "parameter_max_weight": 0.13448624220627142,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed123_epsilon_mixture",
+        "round": 14,
+        "hypothesis": "memory",
+        "parameter_ess": 10.397758720523935,
+        "parameter_ess_fraction": 0.010154061250511656,
+        "parameter_max_weight": 0.19032661391685524,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed123_epsilon_mixture",
+        "round": 14,
+        "hypothesis": "c042",
+        "parameter_ess": 7.106870023690092,
+        "parameter_ess_fraction": 0.006940302757509856,
+        "parameter_max_weight": 0.2582852074010743,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed123_epsilon_mixture",
+        "round": 14,
+        "hypothesis": "c008",
+        "parameter_ess": 15.277238896980561,
+        "parameter_ess_fraction": 0.01491917861033258,
+        "parameter_max_weight": 0.15916435722514688,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed123_epsilon_mixture",
+        "round": 14,
+        "hypothesis": "memory",
+        "parameter_ess": 10.226678637525193,
+        "parameter_ess_fraction": 0.009986990856958197,
+        "parameter_max_weight": 0.1956837806849415,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed123_epsilon_mixture",
+        "round": 14,
+        "hypothesis": "c042",
+        "parameter_ess": 1.5289648621077463,
+        "parameter_ess_fraction": 0.001493129748152096,
+        "parameter_max_weight": 0.806891901403879,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed123_epsilon_mixture",
+        "round": 14,
+        "hypothesis": "c008",
+        "parameter_ess": 17.97943243189015,
+        "parameter_ess_fraction": 0.017558039484267724,
+        "parameter_max_weight": 0.1381589233469742,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed123_epsilon_mixture",
+        "round": 14,
+        "hypothesis": "memory",
+        "parameter_ess": 12.083801927554653,
+        "parameter_ess_fraction": 0.01180058781987759,
+        "parameter_max_weight": 0.1439093010040178,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed123_epsilon_mixture",
+        "round": 14,
+        "hypothesis": "c042",
+        "parameter_ess": 3.15148768811371,
+        "parameter_ess_fraction": 0.003077624695423545,
+        "parameter_max_weight": 0.5484646269178242,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed123_epsilon_mixture",
+        "round": 14,
+        "hypothesis": "memory",
+        "parameter_ess": 13.075258512776085,
+        "parameter_ess_fraction": 0.012768807141382895,
+        "parameter_max_weight": 0.14037333639716373,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 14,
+        "hypothesis": "c042",
+        "parameter_ess": 2.2142395548548746,
+        "parameter_ess_fraction": 0.0021623433152879634,
+        "parameter_max_weight": 0.5268340633407115,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 14,
+        "hypothesis": "c008",
+        "parameter_ess": 4.5778490711523805,
+        "parameter_ess_fraction": 0.004470555733547247,
+        "parameter_max_weight": 0.36632129573477373,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 14,
+        "hypothesis": "memory",
+        "parameter_ess": 8.379683990695753,
+        "parameter_ess_fraction": 0.008183285147163821,
+        "parameter_max_weight": 0.21022340958518293,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 14,
+        "hypothesis": "c042",
+        "parameter_ess": 5.497752499250008,
+        "parameter_ess_fraction": 0.005368898925048836,
+        "parameter_max_weight": 0.33256719868671436,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 14,
+        "hypothesis": "c008",
+        "parameter_ess": 5.373633227058684,
+        "parameter_ess_fraction": 0.005247688698299496,
+        "parameter_max_weight": 0.34282527230832993,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 14,
+        "hypothesis": "memory",
+        "parameter_ess": 10.587630587620332,
+        "parameter_ess_fraction": 0.01033948299572298,
+        "parameter_max_weight": 0.17737192578192942,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed2026_epsilon_mixture",
+        "round": 14,
+        "hypothesis": "c042",
+        "parameter_ess": 5.190452886264776,
+        "parameter_ess_fraction": 0.005068801646742945,
+        "parameter_max_weight": 0.33720714463362034,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed2026_epsilon_mixture",
+        "round": 14,
+        "hypothesis": "memory",
+        "parameter_ess": 12.016489902424194,
+        "parameter_ess_fraction": 0.011734853420336127,
+        "parameter_max_weight": 0.1385904455331307,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed2026_epsilon_mixture",
+        "round": 14,
+        "hypothesis": "c042",
+        "parameter_ess": 4.531166435270925,
+        "parameter_ess_fraction": 0.004424967221944263,
+        "parameter_max_weight": 0.3612111659098492,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed2026_epsilon_mixture",
+        "round": 14,
+        "hypothesis": "c008",
+        "parameter_ess": 5.400377995024488,
+        "parameter_ess_fraction": 0.005273806635766102,
+        "parameter_max_weight": 0.34572118476838887,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed2026_epsilon_mixture",
+        "round": 14,
+        "hypothesis": "memory",
+        "parameter_ess": 12.672705754641628,
+        "parameter_ess_fraction": 0.012375689213517215,
+        "parameter_max_weight": 0.17652946299548794,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed42_epsilon_mixture",
+        "round": 15,
+        "hypothesis": "c042",
+        "parameter_ess": 4.80295292366836,
+        "parameter_ess_fraction": 0.004690383714519883,
+        "parameter_max_weight": 0.3583960903545063,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed42_epsilon_mixture",
+        "round": 15,
+        "hypothesis": "memory",
+        "parameter_ess": 7.405592326634208,
+        "parameter_ess_fraction": 0.007232023756478719,
+        "parameter_max_weight": 0.2581840590987697,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed42_epsilon_mixture",
+        "round": 15,
+        "hypothesis": "c042",
+        "parameter_ess": 5.709185576570812,
+        "parameter_ess_fraction": 0.005575376539619934,
+        "parameter_max_weight": 0.2315889231963439,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed42_epsilon_mixture",
+        "round": 15,
+        "hypothesis": "memory",
+        "parameter_ess": 7.8854792856364,
+        "parameter_ess_fraction": 0.007700663364879297,
+        "parameter_max_weight": 0.23925233265588275,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed42_epsilon_mixture",
+        "round": 15,
+        "hypothesis": "c042",
+        "parameter_ess": 4.54353968442076,
+        "parameter_ess_fraction": 0.0044370504730671485,
+        "parameter_max_weight": 0.3963511204685646,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed42_epsilon_mixture",
+        "round": 15,
+        "hypothesis": "memory",
+        "parameter_ess": 10.586579905307481,
+        "parameter_ess_fraction": 0.010338456938776837,
+        "parameter_max_weight": 0.15542420447578606,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed42_epsilon_mixture",
+        "round": 15,
+        "hypothesis": "c042",
+        "parameter_ess": 2.2677922009249287,
+        "parameter_ess_fraction": 0.0022146408212157507,
+        "parameter_max_weight": 0.6330274189145275,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed42_epsilon_mixture",
+        "round": 15,
+        "hypothesis": "memory",
+        "parameter_ess": 7.430034640020927,
+        "parameter_ess_fraction": 0.0072558932031454365,
+        "parameter_max_weight": 0.24544031584982573,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed123_epsilon_mixture",
+        "round": 15,
+        "hypothesis": "c042",
+        "parameter_ess": 6.367520959122754,
+        "parameter_ess_fraction": 0.006218282186643315,
+        "parameter_max_weight": 0.30665644655258134,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed123_epsilon_mixture",
+        "round": 15,
+        "hypothesis": "c008",
+        "parameter_ess": 20.358920397807935,
+        "parameter_ess_fraction": 0.019881758200984312,
+        "parameter_max_weight": 0.1293435129613229,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed123_epsilon_mixture",
+        "round": 15,
+        "hypothesis": "memory",
+        "parameter_ess": 9.071500513923187,
+        "parameter_ess_fraction": 0.008858887220628112,
+        "parameter_max_weight": 0.2117437446428846,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed123_epsilon_mixture",
+        "round": 15,
+        "hypothesis": "c042",
+        "parameter_ess": 6.061778633754963,
+        "parameter_ess_fraction": 0.005919705697026331,
+        "parameter_max_weight": 0.3366808348742657,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed123_epsilon_mixture",
+        "round": 15,
+        "hypothesis": "c008",
+        "parameter_ess": 14.475655712928798,
+        "parameter_ess_fraction": 0.01413638253215703,
+        "parameter_max_weight": 0.16453972096645783,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed123_epsilon_mixture",
+        "round": 15,
+        "hypothesis": "memory",
+        "parameter_ess": 10.185065078638756,
+        "parameter_ess_fraction": 0.00994635261585816,
+        "parameter_max_weight": 0.19593606910988157,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed123_epsilon_mixture",
+        "round": 15,
+        "hypothesis": "c042",
+        "parameter_ess": 1.4310233831923327,
+        "parameter_ess_fraction": 0.0013974837726487624,
+        "parameter_max_weight": 0.834581081607357,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed123_epsilon_mixture",
+        "round": 15,
+        "hypothesis": "c008",
+        "parameter_ess": 17.2875055061781,
+        "parameter_ess_fraction": 0.01688232959587705,
+        "parameter_max_weight": 0.1433838037539744,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed123_epsilon_mixture",
+        "round": 15,
+        "hypothesis": "memory",
+        "parameter_ess": 11.696083563674536,
+        "parameter_ess_fraction": 0.011421956605150914,
+        "parameter_max_weight": 0.14838790988556466,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed123_epsilon_mixture",
+        "round": 15,
+        "hypothesis": "c042",
+        "parameter_ess": 2.862378350035407,
+        "parameter_ess_fraction": 0.002795291357456452,
+        "parameter_max_weight": 0.5764511045356546,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed123_epsilon_mixture",
+        "round": 15,
+        "hypothesis": "memory",
+        "parameter_ess": 12.570310689852944,
+        "parameter_ess_fraction": 0.012275694033059515,
+        "parameter_max_weight": 0.1457475653057583,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 15,
+        "hypothesis": "c042",
+        "parameter_ess": 2.003854422232711,
+        "parameter_ess_fraction": 0.001956889084211632,
+        "parameter_max_weight": 0.6263756656478284,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 15,
+        "hypothesis": "c008",
+        "parameter_ess": 4.290212012196606,
+        "parameter_ess_fraction": 0.004189660168160748,
+        "parameter_max_weight": 0.38110960775536845,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 15,
+        "hypothesis": "memory",
+        "parameter_ess": 6.896242783373931,
+        "parameter_ess_fraction": 0.0067346120931386045,
+        "parameter_max_weight": 0.283515005040217,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 15,
+        "hypothesis": "c042",
+        "parameter_ess": 4.488309984542109,
+        "parameter_ess_fraction": 0.004383115219279404,
+        "parameter_max_weight": 0.3881911187728057,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 15,
+        "hypothesis": "c008",
+        "parameter_ess": 4.4174147777836,
+        "parameter_ess_fraction": 0.004313881618929297,
+        "parameter_max_weight": 0.4004158959782798,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 15,
+        "hypothesis": "memory",
+        "parameter_ess": 8.536261373578693,
+        "parameter_ess_fraction": 0.008336192747635442,
+        "parameter_max_weight": 0.23023487480581414,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed2026_epsilon_mixture",
+        "round": 15,
+        "hypothesis": "c042",
+        "parameter_ess": 5.020328484528521,
+        "parameter_ess_fraction": 0.004902664535672384,
+        "parameter_max_weight": 0.3015858999314605,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed2026_epsilon_mixture",
+        "round": 15,
+        "hypothesis": "memory",
+        "parameter_ess": 11.49862775939933,
+        "parameter_ess_fraction": 0.011229128671288408,
+        "parameter_max_weight": 0.14244949375920254,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed2026_epsilon_mixture",
+        "round": 15,
+        "hypothesis": "c042",
+        "parameter_ess": 2.8590900265663937,
+        "parameter_ess_fraction": 0.002792080104068744,
+        "parameter_max_weight": 0.5668543655872027,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed2026_epsilon_mixture",
+        "round": 15,
+        "hypothesis": "c008",
+        "parameter_ess": 3.813835541676298,
+        "parameter_ess_fraction": 0.00372444877116826,
+        "parameter_max_weight": 0.44614569597457215,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed2026_epsilon_mixture",
+        "round": 15,
+        "hypothesis": "memory",
+        "parameter_ess": 12.04730535334691,
+        "parameter_ess_fraction": 0.011764946634127842,
+        "parameter_max_weight": 0.17652950229951947,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed42_epsilon_mixture",
+        "round": 16,
+        "hypothesis": "c042",
+        "parameter_ess": 4.80295292366836,
+        "parameter_ess_fraction": 0.004690383714519883,
+        "parameter_max_weight": 0.3583960903545063,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed42_epsilon_mixture",
+        "round": 16,
+        "hypothesis": "memory",
+        "parameter_ess": 7.405592326634208,
+        "parameter_ess_fraction": 0.007232023756478719,
+        "parameter_max_weight": 0.2581840590987697,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed42_epsilon_mixture",
+        "round": 16,
+        "hypothesis": "c042",
+        "parameter_ess": 5.3896387355022535,
+        "parameter_ess_fraction": 0.005263319077638919,
+        "parameter_max_weight": 0.24234730161615547,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed42_epsilon_mixture",
+        "round": 16,
+        "hypothesis": "memory",
+        "parameter_ess": 7.66796707239339,
+        "parameter_ess_fraction": 0.00748824909413417,
+        "parameter_max_weight": 0.24457814455261132,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed42_epsilon_mixture",
+        "round": 16,
+        "hypothesis": "c042",
+        "parameter_ess": 3.016521044819541,
+        "parameter_ess_fraction": 0.002945821332831583,
+        "parameter_max_weight": 0.5537700470424839,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed42_epsilon_mixture",
+        "round": 16,
+        "hypothesis": "memory",
+        "parameter_ess": 10.324946649656894,
+        "parameter_ess_fraction": 0.01008295571255556,
+        "parameter_max_weight": 0.16714390860867853,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed42_epsilon_mixture",
+        "round": 16,
+        "hypothesis": "c042",
+        "parameter_ess": 2.9755676825078323,
+        "parameter_ess_fraction": 0.002905827814949055,
+        "parameter_max_weight": 0.40396212635409495,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed42_epsilon_mixture",
+        "round": 16,
+        "hypothesis": "c008",
+        "parameter_ess": 20.030966488364495,
+        "parameter_ess_fraction": 0.019561490711293452,
+        "parameter_max_weight": 0.11054112845521254,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed42_epsilon_mixture",
+        "round": 16,
+        "hypothesis": "memory",
+        "parameter_ess": 7.094174383635469,
+        "parameter_ess_fraction": 0.006927904671519013,
+        "parameter_max_weight": 0.2502378991910602,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed123_epsilon_mixture",
+        "round": 16,
+        "hypothesis": "c042",
+        "parameter_ess": 7.725826733414637,
+        "parameter_ess_fraction": 0.0075447526693502315,
+        "parameter_max_weight": 0.2674657835348675,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed123_epsilon_mixture",
+        "round": 16,
+        "hypothesis": "memory",
+        "parameter_ess": 8.297540990540766,
+        "parameter_ess_fraction": 0.008103067373574966,
+        "parameter_max_weight": 0.22514634781876133,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed123_epsilon_mixture",
+        "round": 16,
+        "hypothesis": "c042",
+        "parameter_ess": 3.9353090738640364,
+        "parameter_ess_fraction": 0.003843075267445348,
+        "parameter_max_weight": 0.4771179734908578,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed123_epsilon_mixture",
+        "round": 16,
+        "hypothesis": "c008",
+        "parameter_ess": 13.98393542130085,
+        "parameter_ess_fraction": 0.013656186934864112,
+        "parameter_max_weight": 0.16994100174944768,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed123_epsilon_mixture",
+        "round": 16,
+        "hypothesis": "memory",
+        "parameter_ess": 10.321502012386361,
+        "parameter_ess_fraction": 0.010079591808971056,
+        "parameter_max_weight": 0.18998594642292557,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed123_epsilon_mixture",
+        "round": 16,
+        "hypothesis": "c042",
+        "parameter_ess": 1.353778442872594,
+        "parameter_ess_fraction": 0.0013220492606177677,
+        "parameter_max_weight": 0.8584213802921996,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed123_epsilon_mixture",
+        "round": 16,
+        "hypothesis": "c008",
+        "parameter_ess": 17.08886443777388,
+        "parameter_ess_fraction": 0.016688344177513553,
+        "parameter_max_weight": 0.14500940543798474,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed123_epsilon_mixture",
+        "round": 16,
+        "hypothesis": "memory",
+        "parameter_ess": 11.22786021737505,
+        "parameter_ess_fraction": 0.010964707243530322,
+        "parameter_max_weight": 0.15889909985610742,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed123_epsilon_mixture",
+        "round": 16,
+        "hypothesis": "c042",
+        "parameter_ess": 4.585739802433493,
+        "parameter_ess_fraction": 0.004478261525813958,
+        "parameter_max_weight": 0.42740257016806293,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed123_epsilon_mixture",
+        "round": 16,
+        "hypothesis": "c008",
+        "parameter_ess": 20.217084714323228,
+        "parameter_ess_fraction": 0.019743246791331277,
+        "parameter_max_weight": 0.10378452249941361,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed123_epsilon_mixture",
+        "round": 16,
+        "hypothesis": "memory",
+        "parameter_ess": 11.764547485673639,
+        "parameter_ess_fraction": 0.011488815903978163,
+        "parameter_max_weight": 0.13559911227553126,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 16,
+        "hypothesis": "c042",
+        "parameter_ess": 2.099782291099475,
+        "parameter_ess_fraction": 0.002050568643651831,
+        "parameter_max_weight": 0.5601673808983112,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 16,
+        "hypothesis": "c008",
+        "parameter_ess": 3.9284883709257383,
+        "parameter_ess_fraction": 0.0038364144247321663,
+        "parameter_max_weight": 0.43270603574266636,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 16,
+        "hypothesis": "memory",
+        "parameter_ess": 6.659737904109528,
+        "parameter_ess_fraction": 0.006503650296981961,
+        "parameter_max_weight": 0.28820781276753493,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 16,
+        "hypothesis": "c042",
+        "parameter_ess": 4.091549640961757,
+        "parameter_ess_fraction": 0.003995653946251716,
+        "parameter_max_weight": 0.4203393398853908,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 16,
+        "hypothesis": "c008",
+        "parameter_ess": 3.5022508967496835,
+        "parameter_ess_fraction": 0.0034201668913571128,
+        "parameter_max_weight": 0.4901337215558319,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 16,
+        "hypothesis": "memory",
+        "parameter_ess": 8.344738397875973,
+        "parameter_ess_fraction": 0.008149158591675755,
+        "parameter_max_weight": 0.23448135104921203,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed2026_epsilon_mixture",
+        "round": 16,
+        "hypothesis": "c042",
+        "parameter_ess": 4.758926426334752,
+        "parameter_ess_fraction": 0.004647389088217531,
+        "parameter_max_weight": 0.31468021164900434,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed2026_epsilon_mixture",
+        "round": 16,
+        "hypothesis": "memory",
+        "parameter_ess": 11.148661747037703,
+        "parameter_ess_fraction": 0.010887364987341507,
+        "parameter_max_weight": 0.14576246975511628,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed2026_epsilon_mixture",
+        "round": 16,
+        "hypothesis": "c042",
+        "parameter_ess": 2.2669177119060375,
+        "parameter_ess_fraction": 0.0022137868280332398,
+        "parameter_max_weight": 0.646430683185246,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed2026_epsilon_mixture",
+        "round": 16,
+        "hypothesis": "c008",
+        "parameter_ess": 3.570402442441329,
+        "parameter_ess_fraction": 0.0034867211351966103,
+        "parameter_max_weight": 0.4714188227691485,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed2026_epsilon_mixture",
+        "round": 16,
+        "hypothesis": "memory",
+        "parameter_ess": 11.62586876227313,
+        "parameter_ess_fraction": 0.011353387463157354,
+        "parameter_max_weight": 0.18065129390238654,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed42_epsilon_mixture",
+        "round": 17,
+        "hypothesis": "c042",
+        "parameter_ess": 2.7454457425626084,
+        "parameter_ess_fraction": 0.0026810993579712973,
+        "parameter_max_weight": 0.5451730952080407,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed42_epsilon_mixture",
+        "round": 17,
+        "hypothesis": "c008",
+        "parameter_ess": 20.179422360624702,
+        "parameter_ess_fraction": 0.01970646714904756,
+        "parameter_max_weight": 0.12354219168412366,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed42_epsilon_mixture",
+        "round": 17,
+        "hypothesis": "memory",
+        "parameter_ess": 7.317373669536099,
+        "parameter_ess_fraction": 0.007145872724156347,
+        "parameter_max_weight": 0.26197439517478716,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed42_epsilon_mixture",
+        "round": 17,
+        "hypothesis": "c042",
+        "parameter_ess": 5.007874221542695,
+        "parameter_ess_fraction": 0.004890502169475288,
+        "parameter_max_weight": 0.30589072951803453,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed42_epsilon_mixture",
+        "round": 17,
+        "hypothesis": "memory",
+        "parameter_ess": 7.425637199227174,
+        "parameter_ess_fraction": 0.0072515988273702875,
+        "parameter_max_weight": 0.25247300802080286,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed42_epsilon_mixture",
+        "round": 17,
+        "hypothesis": "c042",
+        "parameter_ess": 2.6585324112362705,
+        "parameter_ess_fraction": 0.0025962230578479204,
+        "parameter_max_weight": 0.5961486746799386,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed42_epsilon_mixture",
+        "round": 17,
+        "hypothesis": "memory",
+        "parameter_ess": 10.007938965866092,
+        "parameter_ess_fraction": 0.009773377896353606,
+        "parameter_max_weight": 0.17102553819595026,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed42_epsilon_mixture",
+        "round": 17,
+        "hypothesis": "c042",
+        "parameter_ess": 2.861585453315282,
+        "parameter_ess_fraction": 0.002794517044253205,
+        "parameter_max_weight": 0.456142950319452,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed42_epsilon_mixture",
+        "round": 17,
+        "hypothesis": "c008",
+        "parameter_ess": 18.99444494094063,
+        "parameter_ess_fraction": 0.018549262637637336,
+        "parameter_max_weight": 0.11227354911804438,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed42_epsilon_mixture",
+        "round": 17,
+        "hypothesis": "memory",
+        "parameter_ess": 6.922684297953199,
+        "parameter_ess_fraction": 0.006760433884719921,
+        "parameter_max_weight": 0.24252301498748963,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed123_epsilon_mixture",
+        "round": 17,
+        "hypothesis": "c042",
+        "parameter_ess": 6.31537748783602,
+        "parameter_ess_fraction": 0.0061673608279648635,
+        "parameter_max_weight": 0.3118132375615123,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed123_epsilon_mixture",
+        "round": 17,
+        "hypothesis": "c008",
+        "parameter_ess": 18.637677757678382,
+        "parameter_ess_fraction": 0.018200857185232795,
+        "parameter_max_weight": 0.1336416346034118,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed123_epsilon_mixture",
+        "round": 17,
+        "hypothesis": "memory",
+        "parameter_ess": 7.057960504832752,
+        "parameter_ess_fraction": 0.006892539555500734,
+        "parameter_max_weight": 0.2426939646782,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed123_epsilon_mixture",
+        "round": 17,
+        "hypothesis": "c042",
+        "parameter_ess": 4.42216420794248,
+        "parameter_ess_fraction": 0.004318519734318828,
+        "parameter_max_weight": 0.44063295320791557,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed123_epsilon_mixture",
+        "round": 17,
+        "hypothesis": "c008",
+        "parameter_ess": 12.537501720684693,
+        "parameter_ess_fraction": 0.012243654024106146,
+        "parameter_max_weight": 0.19810369484930565,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed123_epsilon_mixture",
+        "round": 17,
+        "hypothesis": "memory",
+        "parameter_ess": 9.93130655571836,
+        "parameter_ess_fraction": 0.00969854155831871,
+        "parameter_max_weight": 0.19744004694520403,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed123_epsilon_mixture",
+        "round": 17,
+        "hypothesis": "c042",
+        "parameter_ess": 1.4135006663935712,
+        "parameter_ess_fraction": 0.0013803717445249719,
+        "parameter_max_weight": 0.8384120388167766,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed123_epsilon_mixture",
+        "round": 17,
+        "hypothesis": "c008",
+        "parameter_ess": 15.862917685681817,
+        "parameter_ess_fraction": 0.015491130552423649,
+        "parameter_max_weight": 0.15424016062444776,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed123_epsilon_mixture",
+        "round": 17,
+        "hypothesis": "memory",
+        "parameter_ess": 10.730751456232353,
+        "parameter_ess_fraction": 0.010479249468976907,
+        "parameter_max_weight": 0.16111046646363128,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed123_epsilon_mixture",
+        "round": 17,
+        "hypothesis": "c042",
+        "parameter_ess": 2.977150710875698,
+        "parameter_ess_fraction": 0.0029073737410895487,
+        "parameter_max_weight": 0.5459066549916542,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed123_epsilon_mixture",
+        "round": 17,
+        "hypothesis": "c008",
+        "parameter_ess": 20.311247349179816,
+        "parameter_ess_fraction": 0.019835202489433414,
+        "parameter_max_weight": 0.09765751404117491,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed123_epsilon_mixture",
+        "round": 17,
+        "hypothesis": "memory",
+        "parameter_ess": 11.464176579523652,
+        "parameter_ess_fraction": 0.011195484940941067,
+        "parameter_max_weight": 0.15222864894295962,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 17,
+        "hypothesis": "c042",
+        "parameter_ess": 2.080751892313807,
+        "parameter_ess_fraction": 0.0020319842698377022,
+        "parameter_max_weight": 0.5622735946061297,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 17,
+        "hypothesis": "c008",
+        "parameter_ess": 3.5535131239685027,
+        "parameter_ess_fraction": 0.003470227660125491,
+        "parameter_max_weight": 0.46437900855689246,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed2026_epsilon_mixture",
+        "round": 17,
+        "hypothesis": "memory",
+        "parameter_ess": 6.393904840396517,
+        "parameter_ess_fraction": 0.0062440476956997235,
+        "parameter_max_weight": 0.29694608988197696,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 17,
+        "hypothesis": "c042",
+        "parameter_ess": 3.2553703819929334,
+        "parameter_ess_fraction": 0.003179072638664974,
+        "parameter_max_weight": 0.49438922837690014,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 17,
+        "hypothesis": "c008",
+        "parameter_ess": 2.1966888000150275,
+        "parameter_ess_fraction": 0.0021452039062646753,
+        "parameter_max_weight": 0.6442911670785436,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed2026_epsilon_mixture",
+        "round": 17,
+        "hypothesis": "memory",
+        "parameter_ess": 8.414129069890846,
+        "parameter_ess_fraction": 0.00821692291981528,
+        "parameter_max_weight": 0.22839144638889852,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed2026_epsilon_mixture",
+        "round": 17,
+        "hypothesis": "c042",
+        "parameter_ess": 4.584440319990997,
+        "parameter_ess_fraction": 0.004476992499991208,
+        "parameter_max_weight": 0.3330668816944866,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed2026_epsilon_mixture",
+        "round": 17,
+        "hypothesis": "memory",
+        "parameter_ess": 10.727707246677253,
+        "parameter_ess_fraction": 0.010476276608083255,
+        "parameter_max_weight": 0.15242291894863283,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed2026_epsilon_mixture",
+        "round": 17,
+        "hypothesis": "c042",
+        "parameter_ess": 1.7858182153856037,
+        "parameter_ess_fraction": 0.0017439631009625036,
+        "parameter_max_weight": 0.7411633056457043,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed2026_epsilon_mixture",
+        "round": 17,
+        "hypothesis": "c008",
+        "parameter_ess": 2.3761411260233607,
+        "parameter_ess_fraction": 0.002320450318382188,
+        "parameter_max_weight": 0.6159086885235386,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "fourier_seed2026_epsilon_mixture",
+        "round": 17,
+        "hypothesis": "memory",
+        "parameter_ess": 11.211442798975426,
+        "parameter_ess_fraction": 0.01094867460837444,
+        "parameter_max_weight": 0.1768027399603992,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed42_epsilon_mixture",
+        "round": 18,
+        "hypothesis": "c042",
+        "parameter_ess": 2.1997794683581624,
+        "parameter_ess_fraction": 0.002148222137068518,
+        "parameter_max_weight": 0.6501904763025145,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed42_epsilon_mixture",
+        "round": 18,
+        "hypothesis": "c008",
+        "parameter_ess": 15.987872370915987,
+        "parameter_ess_fraction": 0.015613156612222644,
+        "parameter_max_weight": 0.16732833859612067,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "hold_seed42_epsilon_mixture",
+        "round": 18,
+        "hypothesis": "memory",
+        "parameter_ess": 6.4772957437712035,
+        "parameter_ess_fraction": 0.006325484124776566,
+        "parameter_max_weight": 0.2872323244703547,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed42_epsilon_mixture",
+        "round": 18,
+        "hypothesis": "c042",
+        "parameter_ess": 5.048559199136397,
+        "parameter_ess_fraction": 0.004930233592906638,
+        "parameter_max_weight": 0.28452315420935514,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "ramp_seed42_epsilon_mixture",
+        "round": 18,
+        "hypothesis": "memory",
+        "parameter_ess": 7.241874538162429,
+        "parameter_ess_fraction": 0.0070721431036742475,
+        "parameter_max_weight": 0.26034126323921813,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed42_epsilon_mixture",
+        "round": 18,
+        "hypothesis": "c042",
+        "parameter_ess": 2.265055009013191,
+        "parameter_ess_fraction": 0.0022119677822394442,
+        "parameter_max_weight": 0.652675166542756,
+        "grid_resolution_warning": true
+      },
+      {
+        "campaign": "lagrange_seed42_epsilon_mixture",
+        "round": 18,
+        "hypothesis": "memory",
+        "parameter_ess": 9.709928856775958,
+        "parameter_ess_fraction": 0.009482352399195272,
+        "parameter_max_weight": 0.17113607293324776,
+        "grid_resolution_warning": true
+      }
+    ],
+    "generation_definition": "One outer experimental generation evaluates one selected waveform; parameters are updated after an eligible observation and stay frozen throughout the inner GA offspring generations. Generation zero follows shared initialization; minus one is the prior.",
+    "inference_scope": "All eligible unique learning observations update each family's parameter posterior. Reserved outcomes never fit parameters.",
+    "numerical_scope": "Deterministic scrambled-Sobol prior quadrature; within-family evidence uses all nodes. Posterior representative nodes are an acquisition approximation only. Inspect ESS, boundary mass and resolution warnings.",
+    "interval_scope": "Conditional within-family credible intervals over the declared finite prior grid; not uncertainty across search seeds or independent battery cells."
+  },
+  "completion_reason": "time_budget",
+  "campaign_rounds": {
+    "hold_seed42_epsilon_mixture": 18,
+    "ramp_seed42_epsilon_mixture": 18,
+    "lagrange_seed42_epsilon_mixture": 18,
+    "fourier_seed42_epsilon_mixture": 17,
+    "hold_seed123_epsilon_mixture": 17,
+    "ramp_seed123_epsilon_mixture": 17,
+    "lagrange_seed123_epsilon_mixture": 17,
+    "fourier_seed123_epsilon_mixture": 17,
+    "hold_seed2026_epsilon_mixture": 17,
+    "ramp_seed2026_epsilon_mixture": 17,
+    "lagrange_seed2026_epsilon_mixture": 17,
+    "fourier_seed2026_epsilon_mixture": 17
+  }
+}

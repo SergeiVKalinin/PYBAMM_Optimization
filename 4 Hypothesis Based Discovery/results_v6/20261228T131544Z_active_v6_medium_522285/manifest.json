@@ -2,8 +2,8 @@
   "schema_version": "active-hypotheses-6.0",
   "run_id": "20261228T131544Z_active_v6_medium_522285",
   "created_utc": "2026-12-28T13:15:44.330241+00:00",
-  "status": "running",
-  "updated_utc": "2026-12-28T15:12:32.766277+00:00",
+  "status": "completed",
+  "updated_utc": "2026-12-28T15:15:05.856243+00:00",
   "actual_simulator_calls": 447,
   "eligible_damage_observations": 986,
   "learning_observations": 410,
@@ -17,10 +17,10 @@
   "physical_outcomes_durable": 447,
   "attempts_without_durable_outcome": 0,
   "calibration_calls": 2,
-  "wall_seconds": 6985.316038206999,
-  "last_publication_attempt_physical_count": 399,
-  "last_verified_publication_physical_count": 399,
-  "phase": "validation",
+  "wall_seconds": 7138.4058968750005,
+  "last_publication_attempt_physical_count": 447,
+  "last_verified_publication_physical_count": 447,
+  "phase": "completed",
   "current_campaign": "lagrange_seed42_epsilon_mixture",
   "current_round": 18,
   "completion_reason": "time_budget",
@@ -38,5 +38,6 @@
     "lagrange_seed2026_epsilon_mixture": 17,
     "fourier_seed2026_epsilon_mixture": 17
   },
-  "last_completed_seed": 2026
+  "last_completed_seed": 2026,
+  "scientific_conclusion": "Relative support is evaluated with independent reserved tests and parameter-grid diagnostics"
 }
