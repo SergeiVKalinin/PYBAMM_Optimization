@@ -1,6 +1,8 @@
+> **Archived version.** The executed V6 notebook is now in [Exploratiory/v6_hypothesis_information](Exploratiory/v6_hypothesis_information/). Its results remain at their original paths. For a new joint hypothesis/parameter study, use [V7](README_Active_Hypothesis_V7.md).
+
 # Active hypothesis discovery V6
 
-**[Open the LIGHT-default notebook in Colab](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/4%20Hypothesis%20Based%20Discovery/Active_Hypothesis_GA_DKL_v6.ipynb)**
+**[Open the LIGHT-default notebook in Colab](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/4%20Hypothesis%20Based%20Discovery/Exploratiory/v6_hypothesis_information/Active_Hypothesis_GA_DKL_v6.ipynb)**
 
 V6 is a streamlined implementation of active damage-hypothesis discovery. A genetic algorithm generates admissible electrical programs; joint deep kernel learning predicts the relevant electrical functionals; epsilon-mixture expected information selects one experiment; the observed trajectory and deposition update every hypothesis before that campaign selects another experiment.
 
@@ -116,3 +118,4 @@ The printed verified commit and its manifest identify the saved physical count. 
 The executed V5 notebook is archived at [Exploratiory/v5_epsilon_mixture](Exploratiory/v5_epsilon_mixture/). Existing V5 results and source stay at their original paths. V6 starts a new scientific run; use the matching archived notebook for V5 checkpoints.
 
 [Implementation verification](validation_v6/) records the tests and local physical validation performed for this release. It distinguishes real PyBaMM execution from synthetic fixtures and exporter mock tests.
+

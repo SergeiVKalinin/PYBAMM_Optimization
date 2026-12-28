@@ -1,0 +1,162 @@
+{
+  "validation_role": "Full LIGHT scientific profile from the visible notebook cells; GitHub transport off only for this local validation",
+  "status": "completed",
+  "completion_reason": "generation_target",
+  "wall_seconds_including_preflight": 345.7402649129981,
+  "scientific_wall_seconds": 329.87921643299705,
+  "notebook_sha256": "f0928b81d4147e1222088c2b1185e66163af73adfa6d8abee6a06573b0093133",
+  "visible_implementation_sha256": "c1eb04e4c78874ca1e78ca9c9dba94cf8e0505462ebf13e8b41d127081bbcd5e",
+  "visible_implementation_cells": 39,
+  "physical_attempts": 64,
+  "adaptive_attempts": 32,
+  "eligible_physical_outcomes": 56,
+  "adaptive_positive_parameter_information": 32,
+  "maximum_acquisition_decomposition_error": 0.0,
+  "selected_readout_times_s": [
+    60.0,
+    300.0,
+    450.0,
+    600.0
+  ],
+  "transport_note": "Local end-to-end test; network publication and recovery additionally exercised by GitHub transport regression fixtures",
+  "preflight_checks": {
+    "algebra": {
+      "status": "passed",
+      "cases": 16,
+      "orders_tested": [
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "maximum_restriction_error": 8.881784197001252e-15,
+      "physical_and_prefix_identity": true
+    },
+    "inference": {
+      "status": "passed",
+      "zero_information_for_identical_predictions": true,
+      "design_does_not_mutate_scientific_posterior": true,
+      "epsilon_zero_equivalence": true,
+      "planted_c008_probability": 0.9999999999999999,
+      "minimum_design_weight": 0.05,
+      "largest_design_information": 0.3857280186767662
+    },
+    "functional_parameters": {
+      "synthetic_only": true,
+      "physical_solver_calls": 0,
+      "nodes": 128,
+      "checks": {
+        "charge_gated": {
+          "passed": true,
+          "truth": [
+            0.6454691058024764
+          ],
+          "posterior_mean": [
+            0.6329657507751612
+          ],
+          "posterior_L1_change": 1.8301754748221706,
+          "prior_neighborhood_mass": 0.234375,
+          "posterior_neighborhood_mass": 0.9999991569820299,
+          "criterion": "Posterior L1 change >0.1 and greater mass in declared truth neighborhood than prior"
+        },
+        "memory": {
+          "passed": true,
+          "truth": [
+            3.742365824431181,
+            95.44708441172517
+          ],
+          "posterior_mean": [
+            3.720531370938278,
+            71.6939100798953
+          ],
+          "posterior_L1_change": 1.810362607342582,
+          "prior_neighborhood_mass": 0.234375,
+          "posterior_neighborhood_mass": 0.9591402649351913,
+          "criterion": "Posterior L1 change >0.1 and greater mass in declared truth neighborhood than prior"
+        }
+      },
+      "passed": true
+    },
+    "joint_information": {
+      "synthetic_only": true,
+      "physical_solver_calls": 0,
+      "checks": {
+        "collapsed_hypothesis_retains_parameter_information": true,
+        "identical_nodes_have_zero_parameter_information": true,
+        "singleton_theta_has_zero_parameter_information": true,
+        "scientific_family_and_parameter_weights_unchanged": true
+      },
+      "hypothesis_information_nats": 0.0,
+      "parameter_information_nats": 0.9631089465688886,
+      "combined_information_nats": 0.24077723664222214,
+      "identical_node_parameter_information_nats": 0.0,
+      "singleton_parameter_information_nats": 0.0,
+      "passed": true
+    }
+  },
+  "physical_preflight": {
+    "status": "passed",
+    "candidate_calls": 5,
+    "calibration_calls": 2,
+    "full_orders_tested": true,
+    "cases": [
+      {
+        "name": "hold",
+        "status": "completed_probe",
+        "eligible": true,
+        "readout_s": 150.0,
+        "gross_mAh": 0.376358311226018,
+        "command_error_A": 0.0
+      },
+      {
+        "name": "ramp",
+        "status": "completed_probe",
+        "eligible": true,
+        "readout_s": 300.0,
+        "gross_mAh": 0.7446294893818023,
+        "command_error_A": 8.881784197001252e-16
+      },
+      {
+        "name": "lagrange",
+        "status": "completed_probe",
+        "eligible": true,
+        "readout_s": 450.0,
+        "gross_mAh": 1.8905810718167682,
+        "command_error_A": 5.329070518200751e-15
+      },
+      {
+        "name": "fourier",
+        "status": "completed_probe",
+        "eligible": true,
+        "readout_s": 600.0,
+        "gross_mAh": 2.9839495609948825,
+        "command_error_A": 1.7763568394002505e-15
+      },
+      {
+        "name": "mixed_control",
+        "status": "completed_probe",
+        "eligible": true,
+        "readout_s": 450.0,
+        "gross_mAh": 4.697932387466488
+      }
+    ]
+  },
+  "integrity_check": {
+    "status": "verified_snapshot",
+    "verified_files": 327,
+    "run_id": "physical_light"
+  },
+  "release_notebook_sha256": "d9a4b22b75fd78714c0d0f71438d81c0c3866a4476e952ae39538d85a5cabc2a",
+  "notebook_hash_note": "Executed notebook reconstructed from the verified visible-code snapshot: release differs only in two unused fallback metadata strings, listed below. The original harness read the notebook file hash at completion; this audit corrects that field to the executed build.",
+  "release_visible_implementation_sha256": "d19d7e3601061164d4c885b5b94fa1b550d57dd1537382e99e5368c12d58b647",
+  "release_source_delta_verified": true,
+  "release_source_changes_after_physical_run_started": [
+    "RunJournal fallback schema active-hypotheses-6.0 -> active-hypotheses-7.0",
+    "GitHub fallback results_path results_v6 -> results_v7"
+  ],
+  "release_source_change_scope": "Both V7 make_config values were already explicit in the evaluated LIGHT run, so neither fallback was exercised. All scientific, search, physics, inference, reporting, and ordinary-code implementation text is otherwise exactly identical. Final visible-code, metadata, GitHub transport and recovery tests passed:20tests."
+}

@@ -1,0 +1,206 @@
+{
+  "status": "passed",
+  "scope": "Independent diagnostic simulations for V7 timing/readout changes; no campaign evidence or discovery benchmark.",
+  "source_test": "v7_build/tests/test_v7_design_review.py",
+  "config": {
+    "readout_times_s": [
+      30,
+      60,
+      150,
+      300,
+      450,
+      600
+    ],
+    "min_duration_s": 30,
+    "period_s": 1,
+    "probe_duration_s": 600,
+    "max_segments": 8,
+    "model": "PyBaMM DFN",
+    "parameter_set": "OKane2022"
+  },
+  "action_boundaries": {
+    "status": "passed",
+    "families": [
+      "hold",
+      "ramp",
+      "lagrange",
+      "fourier"
+    ],
+    "tested_times_s": [
+      15,
+      30,
+      30.000001,
+      60,
+      600
+    ],
+    "invalid_times_rejected": [
+      0,
+      -1,
+      600.0001,
+      "NaN"
+    ],
+    "unchanged_prefix_identity_and_encoder_under_suffix_change": true
+  },
+  "physical": {
+    "candidate_calls": 11,
+    "calibration_calls": 4,
+    "total_wall_s": 32.346906271999615,
+    "cases": [
+      {
+        "family": "hold",
+        "readout_s": 30,
+        "gross_mAh": 0.18411907197399552,
+        "wall_s": 3.337491308000608,
+        "points": 604,
+        "command_error_A": 0,
+        "status": "completed_probe",
+        "eligible": true,
+        "max_soc_boundary_jump": 0,
+        "exact_readout_present": true
+      },
+      {
+        "family": "hold",
+        "readout_s": 60,
+        "gross_mAh": 0.18411907197399552,
+        "wall_s": 2.2391924549992837,
+        "points": 604,
+        "command_error_A": 0,
+        "status": "completed_probe",
+        "eligible": true,
+        "max_soc_boundary_jump": 0,
+        "exact_readout_present": true
+      },
+      {
+        "family": "ramp",
+        "readout_s": 30,
+        "gross_mAh": 0.18738954658213486,
+        "wall_s": 2.4937899590004236,
+        "points": 604,
+        "command_error_A": 1.7763568394002505e-15,
+        "status": "completed_probe",
+        "eligible": true,
+        "max_soc_boundary_jump": 0,
+        "exact_readout_present": true
+      },
+      {
+        "family": "ramp",
+        "readout_s": 60,
+        "gross_mAh": 0.18738954658213486,
+        "wall_s": 2.0589068320005026,
+        "points": 604,
+        "command_error_A": 1.7763568394002505e-15,
+        "status": "completed_probe",
+        "eligible": true,
+        "max_soc_boundary_jump": 0,
+        "exact_readout_present": true
+      },
+      {
+        "family": "lagrange",
+        "readout_s": 30,
+        "gross_mAh": 0.20385310750144434,
+        "wall_s": 2.632191950997367,
+        "points": 604,
+        "command_error_A": 1.3322676295501878e-14,
+        "status": "completed_probe",
+        "eligible": true,
+        "max_soc_boundary_jump": 0,
+        "exact_readout_present": true
+      },
+      {
+        "family": "lagrange",
+        "readout_s": 60,
+        "gross_mAh": 0.20385310750144434,
+        "wall_s": 3.2020963319992006,
+        "points": 604,
+        "command_error_A": 1.3322676295501878e-14,
+        "status": "completed_probe",
+        "eligible": true,
+        "max_soc_boundary_jump": 0,
+        "exact_readout_present": true
+      },
+      {
+        "family": "fourier",
+        "readout_s": 30,
+        "gross_mAh": 0.17649528335663583,
+        "wall_s": 2.1223428340017563,
+        "points": 604,
+        "command_error_A": 7.105427357601002e-15,
+        "status": "completed_probe",
+        "eligible": true,
+        "max_soc_boundary_jump": 0,
+        "exact_readout_present": true
+      },
+      {
+        "family": "fourier",
+        "readout_s": 60,
+        "gross_mAh": 0.17649528335663583,
+        "wall_s": 2.766558860999794,
+        "points": 604,
+        "command_error_A": 7.105427357601002e-15,
+        "status": "completed_probe",
+        "eligible": true,
+        "max_soc_boundary_jump": 0,
+        "exact_readout_present": true
+      }
+    ],
+    "output_grid_check": {
+      "waveform": "30s nonconstant Fourier pulse,30s rest,30s pulse,510s low-current tail; four harmonics",
+      "reference_period_s": 0.5,
+      "reference_is_numerical_not_exact_truth": true,
+      "onset_voltage_V": [
+        3.48,
+        3.5
+      ],
+      "memory_tau_s": [
+        15,
+        20
+      ],
+      "readout_times_s": [
+        30,
+        60,
+        150,
+        600
+      ],
+      "accuracy": [
+        {
+          "period_s": 2,
+          "max_memory_relative_error": 0.00019855309309147617,
+          "max_gross_relative_error": 0.0006988150362663956
+        },
+        {
+          "period_s": 1,
+          "max_memory_relative_error": 0.000036682014655477134,
+          "max_gross_relative_error": 0.00012921400089446446
+        }
+      ],
+      "timing": [
+        {
+          "period_s": 0.5,
+          "wall_s": 2.3993114289987716,
+          "points": 1204
+        },
+        {
+          "period_s": 1,
+          "wall_s": 2.766558860999794,
+          "points": 604
+        },
+        {
+          "period_s": 2,
+          "wall_s": 2.6598039679993235,
+          "points": 304
+        }
+      ],
+      "timing_note": "Single repeated analytic waveform, not a replicated timing benchmark; observed wall time does not establish an output-period cost multiplier."
+    },
+    "later_failure": {
+      "status": "segment_initial_model_event",
+      "eligible": false,
+      "completed": false,
+      "observed_prefix_mAh": 0.01954804485951628,
+      "elapsed_s": 60,
+      "readout_s": 30,
+      "event_cutoff_override_V": 3.6,
+      "note": "Deliberate test-only tighter cutoff forces infeasible later segment. Earlier finite prefix remains ineligible because full-probe completion is required."
+    }
+  }
+}

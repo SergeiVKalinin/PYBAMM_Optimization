@@ -1,52 +1,51 @@
 # 4 · Hypothesis Based Discovery
 
-## Active notebook: V6
+## Active notebook: V7
 
-**[Open V6 in Colab — LIGHT is selected](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/4%20Hypothesis%20Based%20Discovery/Active_Hypothesis_GA_DKL_v6.ipynb)**
+**[Open V7 in Colab — LIGHT is selected](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/4%20Hypothesis%20Based%20Discovery/Active_Hypothesis_GA_DKL_v7.ipynb)**
 
-[Notebook](Active_Hypothesis_GA_DKL_v6.ipynb) · [Run guide](README_Active_Hypothesis_V6.md) · [Development source](active_v6/src/) · [Validation](validation_v6/)
+[Notebook](Active_Hypothesis_GA_DKL_v7.ipynb) · [Run guide](README_Active_Hypothesis_V7.md) · [Development source](active_v7/src/) · [Validation](validation_v7/)
 
-V6 combines a genetic algorithm, joint deep kernel learning, and epsilon-mixture experimental design. The objective is to distinguish four damage hypotheses. Each eligible observation updates the hypothesis probabilities and the numerical parameters inside every functional. The workflow uses Hold, Ramp, Lagrange, and Fourier waveforms with current or voltage control.
+V7 selects waveforms to learn both which damage hypothesis is supported and which numerical parameters inside each hypothesis are supported. It combines the existing exact waveform algebra, genetic algorithm, joint deep kernel learning, and epsilon-mixture design weights. Its acquisition is **hypothesis information + 0.25 × structural-parameter information**, averaged over DKL forecasts and weighted by physical eligibility.
 
-The notebook has two controls: `RUN_PROFILE` and an optional `RESUME_CHECKPOINT`. Add the Colab secret `GITHUB_TOKEN` with repository Contents read/write permission, grant notebook access, and choose **Runtime → Run all**.
+The four families remain C042, C008, charge-gated exposure, and causal voltage memory. Every unique eligible observation updates all four scientific family probabilities and their internal parameter posteriors. Scientific weights remain distinct from the design mixture `q = 0.8 p + 0.05`.
 
-The entire implementation is visible as ordinary Python code cells in the notebook. It executes without loading custom project modules. The separate development source is provided for maintenance and tests.
+The notebook is self-contained with ordinary, visible Python code cells. It does not load external project modules or execute packaged source strings. Add the Colab secret `GITHUB_TOKEN` with repository Contents read/write permission, grant notebook access, choose the profile, and select **Runtime → Run all**.
 
-| Profile | Study time budget | Seeds | Adaptive generations per family/seed | Planned physical attempts |
+| Profile | Study execution budget | Seeds | Adaptive generations per family/seed | Maximum planned physical attempts |
 |---|---:|---:|---:|---:|
 | **LIGHT — default** | 30 min | 1 | 8 | 64 |
 | MEDIUM | 2 h | 3 | 20 | 480 |
 | FULL | 12 h | 3 | 120 | 1,680 |
 | HEAVY | 24 h | 3 | 240 | 3,120 |
 
-Generation counts are caps. The run finishes at the cap or stops adaptive discovery at the elapsed-time boundary, reserving time for frozen held-out evaluation, reporting, and saving. A fast machine can finish earlier. Installation and setup are additional; the budget is a cooperative execution limit, not a guarantee against a slow individual solve or network request. HEAVY can continue across sessions from a verified checkpoint.
+All four waveform grammars are included. Generation counts are caps. The study reserves time for frozen validation and publication, and can finish earlier. Installation/preflight are additional; very slow individual calculations or network activity can overrun the cooperative time boundary. HEAVY is resumable across runtime sessions.
 
-### What changed
+### New in V7
 
-- Cached deterministic waveform algebra, bounds, encodings, and identities.
-- One active epsilon-mixture acquisition calculation; independent finalist reranking remains.
-- Smaller GA search populations, with identical scientific inference settings across profiles.
-- Round-robin advancement across families and seeds.
-- Full 1,024-node parameter inference in every mode; eight posterior representatives per hypothesis for candidate ranking.
-- Incremental GitHub updates, compressed journal chunks, bounded retries, and visible verified checkpoints.
-- Progress plots and complete parameter-evolution reports.
+- Explicit information reward for structural parameters, with calibration slope and discrepancy marginalized as nuisance quantities.
+- Separate saved hypothesis, parameter, and weighted-combined acquisition components and per-family contributions.
+- Corrected posterior-representative sampling so regular resampling positions cannot alias the Sobol grid's original order.
+- Readouts at 30 and 60 seconds in addition to 150, 300, 450, and 600 seconds; 30-second minimum segments and one-second electrical sampling.
+- Two early-time anchors inside the existing initialization budget.
+- Parameter means, medians, and uncertainty bands through generations, plus a separate prior → initialization → final comparison.
+- A fresh reserved test stream; the existing four-regime assessment and frozen-outcome protocol are retained.
 
-Results are written under `results_v6/<run_id>/`. Every checkpoint preserves the actual data and exact source. If a remote save cannot be verified after retries, the notebook pauses with its local data preserved. Paste the last verified results URL into `RESUME_CHECKPOINT` to recover in a fresh runtime. [Recovery and output details](README_Active_Hypothesis_V6.md#saving-and-recovery).
+The scientific priors and 1,024-node posterior grids are unchanged. Eight posterior representatives per family keep prospective scoring tractable. Parameter information is an approximation on that support; grid ESS, boundary mass, predictive adequacy, and search-seed differences remain essential diagnostics.
 
-### Scientific interpretation
+Results are written under `results_v7/<run_id>/`. Local saving occurs after every evaluation/update; verified incremental GitHub checkpoints occur approximately every five minutes at safe boundaries and at major phase boundaries. Paste a verified results URL into `RESUME_CHECKPOINT` to recover through the same notebook revision. See the [run guide](README_Active_Hypothesis_V7.md#saving-and-recovery).
 
-The hypotheses are C042, C008, charge-gated exposure, and causal voltage memory. Their ten internal numerical parameters, calibration slopes, and discrepancy distributions are learned. Design weights are `q = 0.8 p + 0.05`; scientific probabilities remain separate. Hypotheses use only measured voltage, current, and causal electrical history.
-
-Reserved test outcomes never update a hypothesis or DKL model. LIGHT verifies the connected workflow. Its model winner is not sufficient evidence of a physical law. Larger studies report held-out predictive adequacy, parameter-grid effective sample size, boundary mass, and differences between search seeds.
+LIGHT checks the workflow and diagnostics. It cannot by itself establish convergence, identifiability, or a correct physical damage law. The new acquisition makes parameter-sensitive experiments valuable without assuming they will resolve every uncertainty.
 
 ## Archived notebooks and existing results
 
-- **[Executed V5 notebook](Exploratiory/v5_epsilon_mixture/Active_Hypothesis_GA_DKL_v5.ipynb)** · [V5 Colab](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/4%20Hypothesis%20Based%20Discovery/Exploratiory/v5_epsilon_mixture/Active_Hypothesis_GA_DKL_v5.ipynb) · [V5 results](results_v5/) · [V5 source](active_v5/) · [Historical V5 guide](README_Active_Hypothesis_V5.md).
+- **[Executed V6 notebook](Exploratiory/v6_hypothesis_information/Active_Hypothesis_GA_DKL_v6.ipynb)** · [V6 Colab](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/4%20Hypothesis%20Based%20Discovery/Exploratiory/v6_hypothesis_information/Active_Hypothesis_GA_DKL_v6.ipynb) · [V6 results](results_v6/) · [V6 source](active_v6/) · [Historical guide](README_Active_Hypothesis_V6.md).
+- [Executed V5 notebook](Exploratiory/v5_epsilon_mixture/Active_Hypothesis_GA_DKL_v5.ipynb) · [V5 results](results_v5/) · [V5 source](active_v5/) · [Historical guide](README_Active_Hypothesis_V5.md).
 - [V4 three-policy archive](Exploratiory/v4_three_policy_benchmark/) · [V4 results](results_v4/) · [V4 source](active_v4/).
 - [V3 fixed-functional-parameter archive](Exploratiory/v3_fixed_functional_parameters/).
 - [Historical V2 notebook](Active_Hypothesis_GA_DKL_v2.ipynb) · [V2 recovery notebook](Active_Hypothesis_GA_DKL_v2_Resume_FULL.ipynb).
 - [Other exploratory notebooks](Exploratiory/).
 
-V5's code cells, saved execution outputs, and metadata are preserved in its archived notebook. Its first documentation badge points to the relocated file. Existing result directories remain at their original paths. V6 starts a fresh study; earlier checkpoints continue through their matching archived source.
+V6's code, saved outputs, and metadata are preserved in its archive. Existing results retain their original paths. V7 starts a fresh study; earlier checkpoints use their matching archived source.
 
 [Project overview](../README.md)

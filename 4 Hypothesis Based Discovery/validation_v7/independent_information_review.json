@@ -1,0 +1,262 @@
+{
+  "action_boundaries": {
+    "status": "passed",
+    "families": [
+      "hold",
+      "ramp",
+      "lagrange",
+      "fourier"
+    ],
+    "short_prefix_s": 15.0,
+    "exact_boundaries_s": [
+      30.0,
+      60.0,
+      600.0
+    ],
+    "no_suffix_in_evidence_encoder": true
+  },
+  "information": {
+    "status": "passed",
+    "scope": "Synthetic feature-oracle software diagnostics, not physical evidence",
+    "density_oracle": {
+      "independent_integral_nats": 1.4701447340578426,
+      "predictive_mass_range": [
+        0.999999999999989,
+        0.9999999999999938
+      ],
+      "mc_estimates_nats": [
+        1.4647320606194254,
+        1.457729631410714,
+        1.465143707232526,
+        1.4945489886953547,
+        1.4836048184766297,
+        1.4754228634200233,
+        1.475349174180059,
+        1.4668998873196077
+      ],
+      "mc_mean_nats": 1.4729288914192924,
+      "absolute_mc_mean_error_nats": 0.0027841573614497683
+    },
+    "unchanged_scientific_weights": true,
+    "weighted_permutation_alignment": true,
+    "dkl_source_node_alignment": true,
+    "duplicate_representatives_zero_entropy": true,
+    "representative_prior_unit_ranges": {
+      "8": {
+        "c042": [
+          [
+            0.04199006874114275,
+            0.9858631808310747
+          ],
+          [
+            0.14431035704910755,
+            0.6936142947524786
+          ],
+          [
+            0.014651953242719173,
+            0.8200178416445851
+          ]
+        ],
+        "c008": [
+          [
+            0.19147084094583988,
+            0.9131097784265876
+          ],
+          [
+            0.0737344715744257,
+            0.8648983547464013
+          ],
+          [
+            0.15875527914613485,
+            0.9706422472372651
+          ],
+          [
+            0.039703818038105965,
+            0.9926609601825476
+          ]
+        ],
+        "charge_gated": [
+          [
+            0.1078324094414711,
+            0.9753154953941703
+          ]
+        ],
+        "memory": [
+          [
+            0.1855244291946292,
+            0.46640160866081715
+          ],
+          [
+            0.29197486210614443,
+            0.8422333132475615
+          ]
+        ]
+      },
+      "16": {
+        "c042": [
+          [
+            0.07275315839797258,
+            0.9520526733249426
+          ],
+          [
+            0.06756279990077019,
+            0.9896852457895875
+          ],
+          [
+            0.021476994268596172,
+            0.8984013488516212
+          ]
+        ],
+        "c008": [
+          [
+            0.10467785410583019,
+            0.9241696940734982
+          ],
+          [
+            0.037943155504763126,
+            0.8257618080824614
+          ],
+          [
+            0.009316148236393929,
+            0.9459729176014662
+          ],
+          [
+            0.10411827731877565,
+            0.8653401033952832
+          ]
+        ],
+        "charge_gated": [
+          [
+            0.11794103123247623,
+            0.8028432996943593
+          ]
+        ],
+        "memory": [
+          [
+            0.04459231812506914,
+            0.8064970895648003
+          ],
+          [
+            0.18760565761476755,
+            0.9991553435102105
+          ]
+        ]
+      }
+    },
+    "benchmark": [
+      {
+        "representatives": 8,
+        "information_samples": 64,
+        "candidates": 12,
+        "repeats": 8,
+        "median_wall_s": 0.017791016998671694,
+        "mean_candidate_mc_sd_nats": 0.048025063641556426,
+        "selected_candidate_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          8
+        ]
+      },
+      {
+        "representatives": 8,
+        "information_samples": 192,
+        "candidates": 12,
+        "repeats": 8,
+        "median_wall_s": 0.026316576499084476,
+        "mean_candidate_mc_sd_nats": 0.028637430170155187,
+        "selected_candidate_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          8
+        ]
+      },
+      {
+        "representatives": 16,
+        "information_samples": 64,
+        "candidates": 12,
+        "repeats": 8,
+        "median_wall_s": 0.016021288001866196,
+        "mean_candidate_mc_sd_nats": 0.03958067403653862,
+        "selected_candidate_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          8
+        ]
+      },
+      {
+        "representatives": 16,
+        "information_samples": 192,
+        "candidates": 12,
+        "repeats": 8,
+        "median_wall_s": 0.03875798350054538,
+        "mean_candidate_mc_sd_nats": 0.024864892354233375,
+        "selected_candidate_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          8
+        ]
+      }
+    ],
+    "candidate_mean_score_rank_spearman_8_vs_16": 1.0,
+    "identical_family_oracle": [
+      {
+        "representatives": 8,
+        "hypothesis_information_nats": 0.2529997502704861,
+        "parameter_information_nats": 0.9623477517350048,
+        "combined_information_nats": 0.4935866882042373,
+        "wall_s": 0.03809423100028653
+      },
+      {
+        "representatives": 16,
+        "hypothesis_information_nats": 0.09685037352564249,
+        "parameter_information_nats": 1.1044141940472632,
+        "combined_information_nats": 0.37295392203745825,
+        "wall_s": 0.07164185999863548
+      },
+      {
+        "representatives": 1024,
+        "hypothesis_information_nats": 2.2175606873172087e-07,
+        "parameter_information_nats": 1.30987003613282,
+        "combined_information_nats": 0.3274677307892737,
+        "wall_s": 5.283823391000624
+      }
+    ],
+    "approximation_note": "Residual identity information in compressed identical-family example is finite-representative error; this is not proof eight or sixteen nodes accurately approximate all real posteriors."
+  }
+}
