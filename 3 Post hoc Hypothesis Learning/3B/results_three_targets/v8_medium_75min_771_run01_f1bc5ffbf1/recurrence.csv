@@ -1,0 +1,11 @@
+task,family,composed,campaigns
+D,"int(mul(soft(sub(sub(v,$u),mul($a,j))),pow(pos(j),$p)))",False,3
+D,"int(mul(soft(sub(v,$u)),pow(pos(j),$p)))",False,1
+D,"peak(mul(soft(sub(v,$u)),pow(pos(j),$p)))",False,1
+R,"int(mul(soft(sub(sub(v,$u),mul($a,j))),pow(pos(j),$p)))",False,2
+R,"int(pos(soft(sub(sub(v,$u),mul($a,j)))))",True,1
+T,"int(add(mul(soft(sub(sub(v,$u),mul($a,j))),pow(pos(j),$p)),mul(soft(sub(v,$u)),pow(pos(j),$p))))",True,1
+T,"int(ema(j,$tau_r))",True,1
+T,int(j),False,2
+T,"int(mul(sig(mul(55,sub(cum(j),$q0))),pow(pos(j),$p)))",False,1
+T,"int(mul(soft(sub(sub(v,$u),mul($a,j))),pow(pos(j),$p)))",False,1
