@@ -1,34 +1,36 @@
-# 3B · ShapeNet for damage prediction and distinct waveform selection
+# ShapeNet 3B · Damage prediction and waveform selection
 
-[Run version 5 in Colab](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/3%20Post%20hoc%20Hypothesis%20Learning/3B/ShapeNet_Two_Targets_v5.ipynb) · [View the code](ShapeNet_Two_Targets_v5.ipynb) · [v4 paper, notebook and runs](Exploratory/v4/) · [Earlier notebooks](Exploratory/) · [Three-target study](Three_Targets.md)
+[Run version 6 in Colab](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/3%20Post%20hoc%20Hypothesis%20Learning/3B/ShapeNet_Two_Targets_v6.ipynb) · [View the notebook](ShapeNet_Two_Targets_v6.ipynb) · [v5 notebook, results and analysis](Exploratory/v5/) · [v4 notebook, paper and results](Exploratory/v4/) · [Earlier notebooks](Exploratory/) · [Three-target study](Three_Targets.md)
 
-Use a CPU runtime and **Runtime → Run all**. The default Light run uses a 75-minute limit and light pruning. The notebook loads about 42 MB of verified data from an immutable repository revision. The full implementation is in ordinary Python cells.
+Use a CPU runtime and **Runtime → Run all**. The defaults are Light, a 75-minute charging deadline and light pruning. All project code is in the notebook. The first run downloads about 42 MB of verified waveform data from a fixed GitHub revision.
 
-- **D** estimates gross lithium deposition on 13,384 successful simulated charges. The primary metric is holdout RMSE in mAh.
-- **R** chooses low-deposition candidates that reach 80% SOC by `CAP_MINUTES`. The primary metric is exact expected first-pick regret over uniform subsets of 128 histories. For comparison, `sampled_128_mAh` reports the v4 estimate over 64 pools. Full-list decisions and shorter deadlines are evaluated separately.
+## Two independent searches
 
-### New in v5
+- **D** predicts simulated gross lithium deposition on 13,384 successful charges. Measure RMSE in mAh across the held-out histories.
+- **R** keeps charges that reach 80% SOC within the chosen deadline. Rank the eligible histories, take the first three distinct waveform groups and average the simulated deposition of those three in mAh. Lower is better. Use this rule for checkpoint selection, validation and testing. The neural training loss uses pairwise comparisons.
 
-All four presets include six ordered features measuring reversal before or after elevated voltage, reversal before or after charging, reverse-current persistence, and charging at high voltage after reversal. The memory uses only previous bins. Compare the original 24-filter control with the new 24-filter control on the same starts and data splits. The two differ in six slots.
+Each task has its own population, optimized filters, readout and symbolic Pareto front. The complexity of a formula includes its filters and readout. Current reversal and causal memory remain in the search library. Each task compares the two fixed 24-filter controls and matched frozen and adaptive refits.
 
-The batch selector keeps the top-scoring eligible waveform and skips later traces that match an earlier choice within **1 mV** and **10 mA** in every aligned bin and **1 second** in total duration. Change the three tolerances in the first cell if needed. Experimental diversity here means separating nearly identical electrical trajectories. No damage label or protocol name is used to make the shortlist.
+## What changed in v6
 
-The two branches have independent filter banks, populations, readouts and symbolic hypotheses. Each compares frozen and adaptive refits. The two Pareto fronts charge both the descriptors and the symbolic readout. Filtering uses realized time to 80% SOC. This is a retrospective analysis of the electrical response.
+Each optimization campaign (42, 12345 or 67890) is held out once. The other two contribute to fit, inner scoring and final validation in an approximate 70/15/15 split by waveform group. The default matching rule requires voltage within 1 mV and current within 10 mA in all 512 aligned bins, and total duration within one second. Transitive matches stay together. Development rows from a group present in the holdout are excluded. Each recommendation batch contains three different groups.
 
-| Preset | Filters | Max D / R | Population × generations × restarts | Total screens | Child refinements |
-|---|---:|---:|---:|---:|---:|
-| Light | 24 | 4 / 2 | 8 × 3 × 1 | 144 | 18 |
-| Medium | 32 | 6 / 3 | 12 × 8 × 1 | 576 | 96 |
-| Full | 48 | 8 / 4 | 16 × 12 × 2 | 2,304 | 432 |
-| Heavy | 64 | 10 / 5 | 20 × 20 × 3 | 7,200 | 1,440 |
+Every restart covers all library entries before repeating any. A short first screen compares a broad range of widths and filter parameters. Smaller later generations receive longer screens. In Light, each ranking search starts with eight single-filter banks and eight pairs. The table includes both objectives and all three campaigns in the screen and refinement totals.
 
-The unchanged session budgets are 30 minutes, 2 hours, 8 hours and 24 hours. Actual duration depends on the runtime and search. The totals include both objectives and all three held-out rotations. Light uses built-in symbolic regression. Larger presets also support time-limited PySR.
+| Mode | Library | Max D / R | Initial banks | Later rounds × new banks | Restarts | Early / later epochs | Screens | Joint refinements | Session limit |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Light | 24 | 4 / 2 | 16 | 2 × 4 | 1 | 10 / 25 | 144 | 18 | 30 min |
+| Medium | 32 | 6 / 3 | 26 | 7 × 10 | 1 | 15 / 40 | 576 | 96 | 2 h |
+| Full | 48 | 8 / 4 | 38 | 11 × 14 | 2 | 20 / 50 | 2,304 | 432 | 8 h |
+| Heavy | 64 | 10 / 5 | 58 | 19 × 18 | 3 | 25 / 60 | 7,200 | 1,440 | 24 h |
 
-### Checkpoints and results
+Session limits are checked between stages. Actual runtime varies. Light uses the built-in symbolic search. Larger runs can also use PySR. The streamlining changes what R measures, so compare v5 and v6 choices on the same candidates before interpreting their scores.
 
-Enable **GITHUB_TOKEN** for this notebook in Colab Secrets with Contents read/write for this repository. Each stage saves locally and synchronizes to `3B/results_two_targets/<run>/` when enabled. If a transfer fails, keep the runtime alive and call `sync_pending()`. Set `SAVE_GITHUB=False` for local-only output. No Google Drive mount is needed. Reuse the settings and label to resume. Change `RUN_LABEL` for a new run.
+## Save and resume
 
-Start with `summary.csv`, `reversal_errors.csv`, `pareto.png` and `shortlists.csv`. The latter contains the distinct recommendations. Compare `raw_shortlists.csv`, `diversity_summary.csv`, `skipped_duplicates.csv` and `diversity.png` to see which entries were replaced and why. The JSON checkpoints retain the genome history, model states, selection results and fitted equations. The older studies and their result directories remain available below.
+Enable the Colab secret **GITHUB_TOKEN** for this notebook with Contents read/write permission on this repository. Each completed stage saves locally and synchronizes to `3B/results_two_targets/v6_…/`. The notebook prints the exact link and save status. If uploads are pending, keep the runtime open and run `sync_pending()`. Set `SAVE_GITHUB=False` for local-only output. Google Drive is unnecessary. Resume with the same settings and run label. Use a different label for a fresh or concurrent run.
+
+Start with `summary.csv`, `recommendations.csv`, `recommendations.png` and `pareto.png`. Review `split_counts.csv` and `coverage.csv` to verify the partitions and first-generation coverage. The study uses realized voltage and current histories from successful simulated charges. New, unevaluated commands require a way to estimate their responses and feasibility.
 
 ---
 
