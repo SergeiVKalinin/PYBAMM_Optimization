@@ -18,6 +18,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
+from random import SystemRandom
 
 
 class GitHubExportError(RuntimeError):
@@ -50,7 +51,7 @@ def _settings(cfg):
     values.setdefault("branch", "main")
     values.setdefault("results_path", "4 Hypothesis Based Discovery/results_v7")
     values.setdefault("max_blob_mib", 30)
-    values.setdefault("max_commit_retries", 3)
+    values.setdefault("max_commit_retries", 8)
     return values
 
 
@@ -230,6 +231,15 @@ def _transport_path(path):
             or bool(re.search(r"\.part\d{4}$", path)) or path == "github_large_files.json")
 
 
+def _commit_reached_branch(token, route, candidate, observed_head):
+    """Recognize a successful update even if its response was lost and main moved."""
+    if candidate == observed_head:
+        return True
+    comparison = _request(token, "GET", route + "/compare/" + candidate + "..." + observed_head
+                          + "?per_page=1")
+    return comparison.get("merge_base_commit", {}).get("sha") == candidate
+
+
 def _publish(run_dir, cfg, stage, token):
     settings = _settings(cfg)
     repository, branch, destination = _validate_settings(settings, run_dir)
@@ -262,9 +272,8 @@ def _publish(run_dir, cfg, stage, token):
     transformed_originals = ({entry["original_path"] for entry in split_metadata}
                             | {item["path"][:-len(".chunks.json")] for item in payloads
                                if item["path"].endswith(".chunks.json")})
-    elements, byte_count, uploaded_bytes, uploaded_blobs = {}, 0, 0, 0
-    commit_sha = None
-    for attempt in range(int(settings["max_commit_retries"])):
+    def read_branch_snapshot():
+        # The manifest, prior paths and base tree must refer to one immutable head.
         head = _request(token, "GET", ref_route)["object"]["sha"]
         head_commit = _request(token, "GET", route + "/git/commits/" + head)
         existing_route = (route + "/contents/" + urllib.parse.quote(destination + "/manifest.json", safe="/")
@@ -290,30 +299,40 @@ def _publish(run_dir, cfg, stage, token):
                          _remote_tree(_request, token, repository, head, destination).items()}
         else:
             prior = {}
-        if not elements:
-            for item in payloads:
-                data = _read_payload(item)
-                byte_count += len(data)
-                digest = hashlib.sha256(data).hexdigest()
-                cached = cache["blobs"].get(item["path"], {})
-                uploaded_this = False
-                git_sha = hashlib.sha1(b"blob " + str(len(data)).encode() + b"\0" + data).hexdigest()
-                if prior.get(item["path"]) == git_sha:
-                    blob_sha = git_sha
-                elif cached.get("digest") == digest:
-                    blob_sha = cached["sha"]
-                else:
-                    blob = _request(token, "POST", route + "/git/blobs",
-                                    {"content": base64.b64encode(data).decode("ascii"), "encoding": "base64"})
-                    blob_sha = blob["sha"]
-                    uploaded_bytes += len(data)
-                    uploaded_blobs += 1
-                    uploaded_this = True
-                elements[item["path"]] = blob_sha
-                cache["blobs"][item["path"]] = {"digest": digest, "sha": blob_sha}
-                if uploaded_this:
-                    _atomic_index(cache_file, cache)
+        return head, head_commit, prior
+
+    attempts = max(1, int(settings["max_commit_retries"]))
+    _, _, prior = read_branch_snapshot()
+    elements, byte_count, uploaded_bytes, uploaded_blobs = {}, 0, 0, 0
+    for item in payloads:
+        data = _read_payload(item)
+        byte_count += len(data)
+        digest = hashlib.sha256(data).hexdigest()
+        cached = cache["blobs"].get(item["path"], {})
+        uploaded_this = False
+        git_sha = hashlib.sha1(b"blob " + str(len(data)).encode() + b"\0" + data).hexdigest()
+        if prior.get(item["path"]) == git_sha:
+            blob_sha = git_sha
+        elif cached.get("digest") == digest:
+            blob_sha = cached["sha"]
+        else:
+            blob = _request(token, "POST", route + "/git/blobs",
+                            {"content": base64.b64encode(data).decode("ascii"), "encoding": "base64"})
+            blob_sha = blob["sha"]
+            uploaded_bytes += len(data)
+            uploaded_blobs += 1
+            uploaded_this = True
+        elements[item["path"]] = blob_sha
+        cache["blobs"][item["path"]] = {"digest": digest, "sha": blob_sha}
+        if uploaded_this:
             _atomic_index(cache_file, cache)
+    _atomic_index(cache_file, cache)
+
+    # Blob transfer is the long operation. Refresh the base AFTER it, then rebuild
+    # both tree and parent on each race; never overwrite another writer's tree.
+    commit_sha = None
+    for attempt in range(attempts):
+        head, head_commit, prior = read_branch_snapshot()
         updates = [{"path": destination + "/" + path, "mode": "100644", "type": "blob", "sha": sha}
                    for path, sha in elements.items() if prior.get(path) != sha]
         deleted = {path for path in prior if path not in new_paths
@@ -332,12 +351,22 @@ def _publish(run_dir, cfg, stage, token):
             _request(token, "PATCH", update_route, {"sha": commit_sha, "force": False}, retries=0)
             break
         except GitHubExportError as exc:
+            non_fast_forward = (exc.status == 422 and
+                                any(text in str(exc).lower() for text in ("fast forward", "fast-forward")))
+            if exc.status not in {None, 409, 500, 502, 503, 504} and not non_fast_forward:
+                raise
             latest = _request(token, "GET", ref_route)["object"]["sha"]
-            if latest == commit_sha:
+            if _commit_reached_branch(token, route, commit_sha, latest):
                 break
-            if latest != head and attempt + 1 < int(settings["max_commit_retries"]):
-                continue
-            raise exc
+            if attempt + 1 >= attempts:
+                raise GitHubExportError(
+                    f"GitHub checkpoint could not be published after {attempts} commit attempts. "
+                    "Local results and uploaded blobs are preserved; retry publication. " + str(exc),
+                    status=exc.status) from None
+            # A separate system RNG leaves the scientific/search streams untouched.
+            print(f"GitHub checkpoint update not yet verified; retrying commit "
+                  f"{attempt + 2}/{attempts} from the latest branch head.", flush=True)
+            time.sleep(min(2 ** attempt, 8) + SystemRandom().random())
     else:
         raise GitHubExportError("Concurrent branch updates prevented publication; retry upload without rerunning simulations")
     verify_route = (route + "/contents/" + urllib.parse.quote(destination + "/manifest.json", safe="/")
@@ -357,6 +386,7 @@ def _publish(run_dir, cfg, stage, token):
             "commit_sha": commit_sha, "results_url": result_url, "manifest_verified": True,
             "published_files": len(elements), "published_bytes": byte_count,
             "changed_paths": len(updates), "uploaded_blobs": uploaded_blobs, "uploaded_bytes": uploaded_bytes,
+            "commit_attempts": attempt + 1,
             "split_artifacts": split_metadata,
             "journal_storage": "immutable gzip chunks; exact local reconstruction on restore",
             "physical_attempts_at_snapshot": local_manifest.get("physical_attempts_total", local_manifest.get("actual_simulator_calls", 0)),
@@ -399,3 +429,4 @@ def publish_results(run_dir, cfg, stage="completed"):
 def preflight_publish(run_dir, cfg):
     """Perform the small authenticated write check before campaign execution."""
     return publish_results(run_dir, cfg, stage="started")
+

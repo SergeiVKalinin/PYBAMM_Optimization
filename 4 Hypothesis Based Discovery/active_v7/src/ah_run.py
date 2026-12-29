@@ -105,7 +105,7 @@ def make_config(profile="LIGHT", run_id=None):
             "minimum_transformed_response_range": .01},
         "github": {"mode": "required", "repository": "SergeiVKalinin/PYBAMM_Optimization",
             "branch": "main", "results_path": "4 Hypothesis Based Discovery/results_v7",
-            "checkpoint_seconds": 300, "max_blob_mib": 30, "max_commit_retries": 4},
+            "checkpoint_seconds": 300, "max_blob_mib": 30, "max_commit_retries": 8},
     }
 
 
@@ -954,3 +954,4 @@ def execute_study(cfg, run_dir, source_dir=None, resume=False, notebook_code=Non
     return {"run_dir": str(run_dir), "summary": summary, "records": journal.records,
             "history": journal.history, "manifest": journal.manifest,
             "publication": publication, "archive": str(archive_path)}
+

@@ -42,6 +42,17 @@ class GitTransport:
             return {"object": {"sha": self.head}}
         if method == "GET" and "/git/commits/" in route:
             return self.commits[route.rsplit("/", 1)[1]]
+        if method == "GET" and "/compare/" in route:
+            base, head = route.split("/compare/", 1)[1].split("?", 1)[0].split("...")
+            pending, seen = [head], set()
+            while pending:
+                candidate = pending.pop()
+                if candidate == base:
+                    return {"merge_base_commit": {"sha": base}}
+                if candidate not in seen:
+                    seen.add(candidate)
+                    pending.extend(self.commits[candidate]["parents"])
+            return {"merge_base_commit": {"sha": "commit0"}}
         if method == "GET" and "/commits/" in route:
             ref = route.rsplit("/", 1)[1]
             return {"sha": self.head if ref == "main" else ref}
@@ -278,3 +289,4 @@ def test_transient_post_errors_retry_but_ref_timeout_stays_recoverable(monkeypat
     with pytest.raises(github.GitHubExportError, match="network"):
         github._request("fixture", "PATCH", "repos/owner/repo/git/refs/heads/main", {"sha":"ok"})
     assert calls == ["PATCH"]
+

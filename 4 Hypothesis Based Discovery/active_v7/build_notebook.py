@@ -336,6 +336,8 @@ else:
 
 Every selected experiment and posterior update is saved locally. GitHub checkpoints are incremental and run about every five minutes at safe boundaries; the output identifies the last verified publication. The notebook rotates across waveform families and seeds, then reserves time for held-out evaluation, plots, and final saving.
 
+The 29 December 2026 publication repair refreshes the branch after blob transfer and retries concurrent updates with bounded backoff, preserving unrelated commits. It also recognizes a successful update whose response was lost. Scientific settings are unchanged. For a run paused in an older copy, keep that runtime open and follow [GitHub checkpoint recovery](https://github.com/SergeiVKalinin/PYBAMM_Optimization/blob/main/4%20Hypothesis%20Based%20Discovery/active_v7/GITHUB_RECOVERY.md); exact-source recovery requires the notebook version that started the run.
+
 For recovery after a runtime reset, copy the last **verified results URL** into `RESUME_CHECKPOINT` above and select Run all. Completed experiments are restored and verified before the campaign continues.
 """)
     add("code", '''RESULT = execute_study(CONFIG, RUN_DIR, notebook_code=NOTEBOOK_CODE, resume=RESUMING)
@@ -416,3 +418,4 @@ if __name__ == "__main__":
     args = parser.parse_args()
     notebook = build(args.source_dir, args.output)
     print(f"Wrote {args.output}: {len(notebook['cells'])} cells, {sum(cell['cell_type'] == 'code' for cell in notebook['cells'])} code cells")
+
