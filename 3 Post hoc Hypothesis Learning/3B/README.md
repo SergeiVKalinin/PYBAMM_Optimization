@@ -1,5 +1,15 @@
 # ShapeNet 3B · Damage prediction and waveform selection
 
+## Version 10 · Shape and scale
+
+[Run v10 in Colab](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/3%20Post%20hoc%20Hypothesis%20Learning/3B/ShapeNet_Shape_and_Scale_v10.ipynb) · [View v10 with Light results](ShapeNet_Shape_and_Scale_v10.ipynb) · [Archived v9](Exploratory/v9/ShapeNet_Three_Targets_v9.ipynb)
+
+Compare FixedShapeNet and SparseShapeNet on global descriptors, unit-area signed current, standardized voltage and their combinations. The seven objectives cover gross deposition, residual plating, newly dead lithium, deposition per delivered Ah, the net stripping proxy, shortlist selection and charging time. The two time corrections learn excess charge before conversion to minutes.
+
+Choose Light, Medium, Full or Heavy in the first cell. Run all cells in a fresh CPU runtime. Light includes all three campaign rotations. Checkpoints and a results ZIP are local by default. Public synchronization requires enabling the GitHub option and supplying a Colab secret. Larger profiles can span multiple sessions.
+
+## Version 6 and earlier studies
+
 [Run version 6 in Colab](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/3%20Post%20hoc%20Hypothesis%20Learning/3B/ShapeNet_Two_Targets_v6.ipynb) · [View the notebook](ShapeNet_Two_Targets_v6.ipynb) · [v5 notebook, results and analysis](Exploratory/v5/) · [v4 notebook, paper and results](Exploratory/v4/) · [Earlier notebooks](Exploratory/) · [Three-target study](Three_Targets.md)
 
 Use a CPU runtime and **Runtime → Run all**. The defaults are Light, a 75-minute charging deadline and light pruning. All project code is in the notebook. The first run downloads about 42 MB of verified waveform data from a fixed GitHub revision.
