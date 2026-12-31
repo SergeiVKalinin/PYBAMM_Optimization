@@ -1,6 +1,12 @@
-# ShapeNet v14
+# ShapeNet v15 · Pareto screening and joint refitting
 
-[Open in Colab](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/3%20Post%20hoc%20Hypothesis%20Learning/3B/ShapeNet_v14.ipynb) · [Notebook](ShapeNet_v14.ipynb) · [Earlier 3B versions and results](Exploratory/Before_v14/) · [Older exploratory work](Exploratory/)
+[Open in Colab](https://colab.research.google.com/github/SergeiVKalinin/PYBAMM_Optimization/blob/main/3%20Post%20hoc%20Hypothesis%20Learning/3B/ShapeNet_v15_Pareto_Refit.ipynb) · [Notebook](ShapeNet_v15_Pareto_Refit.ipynb) · [Archived v14 and v15 notebooks](Exploratory/Before_Pareto_Refit/) · [Earlier releases](Exploratory/Before_v14/)
+
+For a first evaluation, select **Light** and choose **Runtime → Run all**. Section **8A** compares the original and refitted error–complexity fronts. The original diagnostics remain available.
+
+For each target, training cohort and held-out campaign, the new analysis keeps the entire validation front and any equation whose error is within 10% of the best error at equal or lower complexity. It groups structurally equivalent equations and jointly refits the filter parameters and readout coefficients using only fitting data. It then rebuilds the front, applies the same band and reports held-out errors. The 10% band spans the full front, including both endpoints.
+
+The verified ZIP includes `front_refit/` with the plots, original and reduced equation sets, refit history and replayable laws. Keep `FRONT_BAND = 0.10` for the default screen. This setting is independent of the physical waveform front and the knee indicator.
 
 ## What do dominated experiments teach us?
 
@@ -41,10 +47,10 @@ The MLP, gates and filter parameters learn together from the first optimizer ste
 
 ## Read the results
 
-- `tables/cohort_comparison.csv` gives paired errors and 95% waveform-group bootstrap intervals for continuous ShapeNet, projected ShapeNet and PySR. A positive gain means All had lower error. Intervals condition on fitted models.
+- `tables/cohort_comparison.csv` gives paired errors and 95% waveform-group bootstrap intervals for continuous ShapeNet, ShapeNet retrained after pruning and PySR. A positive gain means All had lower error. Intervals condition on fitted models.
 - `tables/law_pairs.csv` matches expressions, variable definitions, costs and template overlap across cohorts for each endpoint and campaign. The `Pareto/` and `All/` directories contain the complete expression trees and replayable JSON laws.
 - `tables/cohort_ranking.csv` compares the actual D1 and D3 of three selected protocols against each endpoint's oracle under the observed charging deadline.
 - `tables/cohort_normalization_summary.csv`, `cohort_attribution.csv`, `cohort_lag_controls.csv` and `cohort_low_exposure.csv` document representation and physical checks. These are retrospective diagnostics. A new physical intervention requires new simulator or experimental labels.
 - Each cohort's `tables/trajectory_index.csv` identifies the exact optimizer states in the shared `trajectories/` directory. The archive includes checkpoints, parameter paths, selected steps, configuration and file hashes.
 
-The earlier notebooks, source, data and results are preserved under [Exploratory/Before_v14](Exploratory/Before_v14/). The [previous 3B layout](https://github.com/SergeiVKalinin/PYBAMM_Optimization/tree/ffa9eb1dfc0029e91ed88a6a9a94626ebfd0c2df/3%20Post%20hoc%20Hypothesis%20Learning/3B) is available at its original revision.
+The original [v14 and v15 notebooks](Exploratory/Before_Pareto_Refit/) are archived. Their [v14](results_v14/) and [v15](results_v15/) results remain in place. Older notebooks, source, data and results are preserved under [Exploratory/Before_v14](Exploratory/Before_v14/). The [previous 3B layout](https://github.com/SergeiVKalinin/PYBAMM_Optimization/tree/ffa9eb1dfc0029e91ed88a6a9a94626ebfd0c2df/3%20Post%20hoc%20Hypothesis%20Learning/3B) is available at its original revision.
